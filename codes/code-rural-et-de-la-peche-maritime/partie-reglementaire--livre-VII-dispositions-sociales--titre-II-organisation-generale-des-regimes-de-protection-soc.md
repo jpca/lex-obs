@@ -3633,7 +3633,7 @@ Les dispositions de l'article R. 114-18 du code de la sécurité sociale, à l'e
 
 ##### Article R724-9
 
-Les dispositions des articles R. 243-59 à R. 243-59-10 du code de la sécurité sociale sont applicables aux contrôles effectués en application de l'article L. 724-7 du présent code auprès des cotisants mentionnés à l'article L. 724-11, sous réserve des adaptations particulières suivantes :
+Les dispositions des articles R. 243-59 à R. 243-59-10 et R. 243-60-2 à R. 243-60-5 du code de la sécurité sociale sont applicables aux contrôles effectués en application de l'article L. 724-7 du présent code auprès des cotisants mentionnés à l'article L. 724-11, sous réserve des adaptations particulières suivantes :
 
 1° Pour l'application de l'article R. 243-59 :
 
@@ -3671,12 +3671,7 @@ b) Les missions de l'inspecteur ou du contrôleur du recouvrement sont assurées
 
 9° Pour l'application de l'article R. 243-59-9, la référence à l'article R. 244-1 du code de la sécurité sociale est remplacée par la référence à l'article R. 725-6 du présent code.
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2025-1338 du 26 décembre 2025, ces dispositions, dans leur rédaction résultant du 1° de l'article 3 du décret précité, entrent en vigueur au 1er janvier 2026 et s'appliquent aux procédures engagées à compter de cette date.
->
-
-> Décret n°2025-1338 du 26 décembre 2025 - art. 3
+> Décret n°2026-1213 du 18 décembre 2026 - art. 3
 
 ##### Article R724-10
 

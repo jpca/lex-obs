@@ -1849,10 +1849,9 @@ II.-Outre les engagements précisés au I, le contrat mentionné à l'article L.
 
 ##### Article D6114-7
 
-Le contrat signé entre le directeur général de l'agence régionale de santé et le directeur de l'établissement de santé est porté à la connaissance de la caisse mentionnée aux articles L. 174-2, L. 174-2-1,
-L. 174-18 ou L. 752-1 du code de la sécurité sociale ainsi que de la caisse mentionnée à l'article 3 de l'ordonnance n° 77-1102 du 26 septembre 1977 portant extension et adaptation au département de Saint-Pierre-et-Miquelon de diverses dispositions relatives aux affaires sociales et à l'article 22 de l'ordonnance n° 96-1122 du 20 décembre 1996 relative à l'amélioration de la santé publique à Mayotte. La caisse est également informée de toute modification ou résiliation affectant ce contrat.
+Le contrat signé entre le directeur général de l'agence régionale de santé et le directeur de l'établissement de santé est porté à la connaissance de la caisse mentionnée aux articles L. 174-2, L. 162-27, L. 174-18 ou L. 752-1 du code de la sécurité sociale ainsi que de la caisse mentionnée à l'article 3 de l'ordonnance n° 77-1102 du 26 septembre 1977 portant extension et adaptation au département de Saint-Pierre-et-Miquelon de diverses dispositions relatives aux affaires sociales et à l'article 22 de l'ordonnance n° 96-1122 du 20 décembre 1996 relative à l'amélioration de la santé publique à Mayotte. La caisse est également informée de toute modification ou résiliation affectant ce contrat.
 
-> Décret n°2025-180 du 25 février 2025 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 2
 
 #### Sous-section 2 : Evaluation
 

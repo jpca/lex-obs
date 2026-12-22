@@ -1746,7 +1746,7 @@ Ne peuvent être membres d'une commission, pour une durée de cinq ans, ni le de
 
 Le président de la commission est élu par ses membres. Les représentants des professionnels de santé, des établissements de santé, des centres de santé, des établissements d'hébergement pour personnes âgées dépendantes, des laboratoires de biologie médicale, des fournisseurs et des autres prestataires de services prennent part à l'élection du président de la formation de la commission à laquelle ils participent.
 
-Les membres de la commission ne peuvent siéger lorsqu'ils ont un intérêt personnel ou direct à l'affaire qui est examinée ou lorsqu'ils font l'objet d'une plainte déposée par un organisme d'assurance maladie, d'une action devant une juridiction ordinale à l'initiative d'un organisme d'assurance maladie, d'une procédure conventionnelle, d'une pénalité ou d'une mise sous accord préalable prévue aux articles L. 162-1-15 et L. 162-1-17.
+Les membres de la commission ne peuvent siéger lorsqu'ils ont un intérêt personnel ou direct à l'affaire qui est examinée ou lorsqu'ils font l'objet d'une plainte déposée par un organisme d'assurance maladie, d'une action devant une juridiction ordinale à l'initiative d'un organisme d'assurance maladie, d'une procédure conventionnelle, d'une pénalité ou d'une mise sous accord préalable en application de l'article L. 162-1-15.
 
 Des suppléants en nombre égal au nombre de titulaires sont désignés dans les mêmes conditions que ceux-ci. Ils siègent lorsque les membres titulaires dont ils sont les suppléants sont empêchés ou intéressés par une affaire.
 
@@ -1764,12 +1764,7 @@ II.-La commission mentionnée à l'article L. 114-17-2 constituée au sein de la
 
 Les dispositions de l'article R. 114-12, à l'exception de son premier alinéa, sont applicables à cette commission.
 
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.
->
-
-> Décret n°2024-1267 du 31 décembre 2024 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article R147-5
 
@@ -1926,18 +1921,13 @@ a) De manquement aux règles de facturation et de cotation des actes et prestati
 
 b) D'inobservation des règles de prise en charge mentionnées à l'article L. 162-1-7, à l'exception des actes, produits ou prestations déjà pris en charge par une des dotations mentionnées aux articles L. 162-22-4 et L. 162-22-5 ;
 
-3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme local d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1, L. 114-9 à L. 114-21 et L. 162-1-17 ;
+3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme local d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1 et L. 114-9 à L. 114-21 ;
 
 4° N'ayant pas respecté les formalités administratives de facturation, notamment les formalités prévues à la section 4 du chapitre Ier du titre VI du livre Ier relatives aux modalités de présentation des documents auxquels sont subordonnées la constatation des soins et l'ouverture du droit aux prestations de l'assurance maladie ou n'ayant pas respecté, de manière répétée, l'obligation faite à tout établissement de santé délivrant des médicaments relevant des listes I et II et des médicaments stupéfiants d'apposer sur l'ordonnance les mentions relatives aux délivrances telles que prévues à l'article R. 5132-13 du code de la santé publique. ;
 
 5° Pour les faits mentionnés à l'article R. 147-8 du fait de leurs salariés.
 
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.
->
-
-> Décret n°2024-1267 du 31 décembre 2024 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 #### Sous-section 5 bis : Pénalités financières prononcées à l'égard des centres de santé
 
@@ -1958,13 +1948,13 @@ a) Non-respect des conditions de prise en charge ou prescription prévues lors d
 
 b) Abus constatés dans les conditions prévues à l'article L. 315-1 ;
 
-3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1, L. 114-9 à L. 114-21 et L. 162-1-17. La pénalité est, le cas échéant, prononcée sans préjudice de celles éventuellement dues au titre des faits dont la personne en cause tentait d'empêcher le contrôle ;
+3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1 et L. 114-9 à L. 114-21. La pénalité est, le cas échéant, prononcée sans préjudice de celles éventuellement dues au titre des faits dont la personne en cause tentait d'empêcher le contrôle ;
 
 4° N'ayant pas respecté les formalités administratives de facturation, notamment les formalités prévues à la section 4 du chapitre Ier du titre VI du livre Ier relatives aux modalités de présentation des documents auxquelles sont subordonnées la constatation des soins et l'ouverture du droit aux prestations de l'assurance maladie ;
 
 5° Pour les faits mentionnés à l'article R. 147-8 du fait de leurs salariés.
 
-> Décret n°2023-314 du 26 avril 2023 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 #### Sous-section 6 : Les pénalités financières prononcées à l'égard des établissements d'hébergement pour personnes âgées dépendantes
 

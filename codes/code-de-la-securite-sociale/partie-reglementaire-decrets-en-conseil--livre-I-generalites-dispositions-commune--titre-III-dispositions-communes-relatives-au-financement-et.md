@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-III-dispositions-communes-relatives-au-financement-et"
 version_du: 2026-11-06
-articles: 177
+articles: 178
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -153,46 +153,41 @@ Le conjoint survivant qui poursuit l'exploitation de l'entreprise du de cujus es
 
 #### Article R133-1
 
-Outre les mentions prévues au I de l'article L. 133-1, le document prévu au même article mentionne la période concernée, les faits constatés et, lorsqu'il est fait application des dispositions de l'article L. 8271-6-4 du code du travail, l'auteur du constat.
+Outre les mentions prévues au second alinéa du I de l'article L. 133-1, le procès-verbal de flagrance sociale prévu au même article mentionne la période concernée, les faits constatés, les circonstances susceptibles de menacer le recouvrement de tout ou partie de la créance et, lorsqu'il est fait application des dispositions de l'article L. 8271-6 du code du travail, l'auteur du constat.
 
-Le document mentionné au premier alinéa est établi et signé par l'agent chargé du contrôle qui a constaté les infractions ou a exploité les informations transmises aux organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1 du présent code ou à l'article L. 723-3 du code rural et de la pêche maritime en application des dispositions de l'article L. 8271-6-4 du code du travail.
-
-Il est notifié à la personne contrôlée par tout moyen permettant de rapporter la preuve de sa date de réception.
+ Une copie du procès-verbal est notifiée à la personne contrôlée par tout moyen permettant de rapporter la preuve de sa date de réception.
 
 **Notes :**
 
-> Conformément à l'article 5 du décret n° 2017-1409 du 25 septembre 2017, les dispositions du présent article sont applicables aux contrôles n'ayant pas fait l'objet d'un procès-verbal de travail dissimulé à la date de publication dudit décret.
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du a du 1° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027
 >
 
-> Décret n°2017-1409 du 25 septembre 2017 - art. 1 · Code de la sécurité sociale L165
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2 · Code de la sécurité sociale L165
 
 #### Article R133-1-1
 
-I. – Lorsque le document mentionné à l'article R. 133-1 est remis à la personne contrôlée, celle-ci adresse au directeur de l'organisme de recouvrement, par tout moyen permettant de rapporter la preuve de sa date de réception, les éléments justifiant de l'existence de garanties suffisant à couvrir le montant évalué dans le document et dont l'estimation de la valeur a été établie dans les trois mois qui précèdent sa réception par le directeur de l'organisme de recouvrement.
-
-Les garanties peuvent être constituées soit par des sûretés réelles, soit par un engagement solidaire souscrit par une ou plusieurs personnes physiques ou morales d'acquitter les sommes dues, soit par la production de tout autre élément probant relatif notamment au capital matériel ou immatériel de la personne contrôlée de nature à justifier de la solvabilité et de la permanence de la personne contrôlée au regard du recouvrement des sommes évaluées dans le document mentionné à l'article R. 133-1.
-
-II. – Lorsque le directeur de l'organisme de recouvrement constate que ces garanties sont suffisantes, il en informe la personne contrôlée et peut procéder à toutes les formalités utiles à leur constitution. Il peut évaluer les garanties qu'il retient pour un montant qui diffère de celles présentées par la personne contrôlée. Il peut, si cela lui paraît nécessaire, exiger des garanties complémentaires et solliciter auprès de la personne contrôlée une mise à jour des garanties.
-
-III. – En l'absence de production de garanties ou lorsque le directeur de l'organisme de recouvrement constate que les garanties produites sont insuffisantes au regard de l'estimation qu'il en a faite, le directeur peut procéder sur tous les biens du débiteur à une ou plusieurs mesures conservatoires, selon la procédure prévue aux articles R. 521-1 à R. 534-1 du code des procédures civiles d'exécution.
+I. – Après la notification de la copie du procès-verbal de flagrance sociale, le directeur peut procéder sur tous les biens du débiteur à une ou plusieurs mesures conservatoires, selon la procédure prévue aux articles R. 521-1 à R. 534-1 du code des procédures civiles d'exécution.
 
 La décision du directeur de faire procéder à une ou plusieurs mesures conservatoires est portée à la connaissance de la personne contrôlée dans l'acte de saisie conservatoire, dans l'acte de dénonciation de la saisie conservatoire ou dans l'acte de dénonciation de la sûreté provisoire. Elle est motivée et précise les voies et délais de recours.
 
-Afin d'obtenir la mainlevée des mesures prises, la personne contrôlée peut présenter ou compléter les garanties mentionnées au I au plus tard jusqu'à obtention par l'organisme de recouvrement d'un titre exécutoire définitif. Lorsque le directeur constate que les garanties nouvellement produites sont suffisantes, il procède sans délai à la mainlevée de la mesure conservatoire et en informe la personne contrôlée.
-
-IV. – Les mesures conservatoires sont prises dans un délai de trois mois à compter de la décision du directeur mentionnée au III de faire procéder à une ou plusieurs mesures conservatoires, à peine de caducité.
+II. – Les mesures conservatoires sont prises dans un délai de trois mois à compter de la décision du directeur mentionnée au I de faire procéder à une ou plusieurs mesures conservatoires, à peine de caducité.
 
 L'organisme de recouvrement adresse à la personne contrôlée le document mentionné à l'article R. 244-1 du présent code ou à l'article R. 725-6 du code rural et de la pêche maritime, dans les quatre mois qui suivent l'exécution des mesures conservatoires, à peine de caducité.
 
 Lorsque les mesures sont pratiquées entre les mains d'un tiers, l'organisme adresse à ce dernier une copie de ce document dans un délai de huit jours. A défaut, la mesure est caduque.
 
-V. – Les contestations mentionnées au III de l'article L. 133-1 sont portées soit devant le juge de l'exécution du lieu où est établie la personne contrôlée pour les demandes de mainlevée, soit devant le juge de l'exécution du lieu d'exécution de la mesure pour les autres contestations.
+III. – Les contestations mentionnées au III de l'article L. 133-1 sont portées soit devant le juge de l'exécution du lieu où est établie la personne contrôlée pour les demandes de mainlevée, soit devant le juge de l'exécution du lieu d'exécution de la mesure pour les autres contestations.
 
 Le juge peut ordonner la mainlevée de la mesure si les conditions énoncées au présent article ne sont pas réunies.
 
-Les dispositions du premier alinéa du présent V sont sans préjudice des recours pouvant être exercés par les personnes contrôlées à l'encontre des mesures conservatoires.
+Les dispositions du premier alinéa du présent III sont sans préjudice des recours pouvant être exercés par les personnes contrôlées à l'encontre des mesures conservatoires.
 
-> Décret n°2018-1154 du 13 décembre 2018 - art. 1
+**Notes :**
+
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du b du 1° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2
 
 ### Section 2 : Contrainte
 
@@ -213,6 +208,23 @@ La décision du tribunal, statuant sur opposition, se substitue à la contrainte
 >
 
 > Décret n°2026-683 du 27 juillet 2026 - art. 12 · Décret 59-139 1959-01-07 art. 4
+
+#### Article R133-4
+
+La demande d'arrêt de l'exécution provisoire mentionnée à l'article L. 244-9 du présent code et au 1° du II de l'article L. 725-3 du code rural et de la pêche maritime est formée par assignation.
+
+ Le président du tribunal judiciaire spécialement désigné en application de l'article L. 211-16 du code de l'organisation judiciaire statue en référé.
+
+ Sous réserve des dispositions particulières du présent article, les demandes sont formées, instruites et jugées conformément aux dispositions du code de procédure civile.
+
+ L'ordonnance rendue est insusceptible d'appel et de pourvoi. Elle peut être modifiée ou rapportée en référé en cas de circonstances nouvelles.
+
+**Notes :**
+
+> Conformément au 4° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du c du 1° de l'article 2 du décret précité, s'appliquent aux contraintes notifiées à compter du 1er janvier 2027
+>
+
+> Décret n°59-952 du 30 juillet 1959 - art. 1 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1213 du 18 décembre 2026 - art. 2
 
 #### Article R133-5
 

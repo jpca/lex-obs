@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-VI-dispositions-applicables-aux-tr — titre-I-dispositions-generales"
 version_du: 2026-11-06
-articles: 51
+articles: 71
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -574,6 +574,352 @@ Les travailleurs indépendants versent les cotisations et contributions sociales
 Lorsque leur résidence principale est située dans le ressort d'un autre organisme, ils peuvent s'adresser indifféremment à l'un ou l'autre organisme pour la réalisation des démarches, relevant de ces organismes, mentionnées au deuxième alinéa de l'article L. 233-1.
 
 > Décret n°85-1129 du 23 octobre 1985 - art. 6 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2019-718 du 5 juillet 2019 - art. 2 · Code de la sécurité sociale. - art. R133-2-7 (T) · Code de la sécurité sociale. - art. R615-6 (M) · Code de la sécurité sociale. - art. R615-6 (T)
+
+#### Article R613-6-1
+
+Pour les finalités mentionnées au premier alinéa du II de l'article L. 613-6-1, les vendeurs et prestataires transmettent aux opérateurs des plateformes auxquelles ils ont recours, dans les conditions prévues par chaque opérateur :
+
+1° Leur nom de famille, leurs prénoms, leur date et leur lieu de naissance ;
+
+2° Leur adresse postale, adresse électronique et leur numéro de téléphone ;
+
+3° Leur numéro SIRET ou à défaut le numéro SIREN sous lequel est enregistrée leur activité ;
+
+4° S'ils sont redevables de la taxe mentionnée au chapitre Ier du titre II de la première partie du livre Ier du code général des impôts, leur numéro d'identification mentionné à l'article 286 ter du même code.
+
+Ces données mentionnées au 1° à 3° sont transmises une fois par mois, au plus tard trois jours avant le dernier jour du mois, par les opérateurs mentionnés au premier alinéa à l'Agence centrale des organismes de sécurité sociale.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-2
+
+Avant le terme du mois civil au cours duquel l'opérateur de plateforme a procédé à la transmission des données mentionnée au dernier alinéa de l'article R. 613-6-1, l'Agence centrale des organismes de sécurité sociale lui transmet :
+
+1° La liste des vendeurs et prestataires devant faire l'objet d'un prélèvement par l'opérateur en application du I de l'article L. 613-6-1 au titre de leur activité sur cette plateforme, le cas échéant, au cours du mois suivant ;
+
+2° Le ou les taux de prélèvement applicables au cours du mois suivant pour chaque catégorie d'activité exercée sur la plateforme et selon la situation particulière de chaque vendeur ou prestataire.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-3
+
+Le montant des cotisations et contributions sociales, impôts et taxes dus par les vendeurs et les prestataires mentionnés au premier alinéa du I de l'article L. 613-6-1 est prélevé par les opérateurs mentionnés à ce même alinéa sur les sommes qu'ils versent à ces mêmes vendeurs et prestataires au titre du chiffre d'affaires ou des recettes réalisés par l'intermédiaire de leur plateforme à chacun de ces versements.
+
+Ces différents montants sont exprimés en euros. Si des ventes ou des prestations ont été effectuées dans une autre monnaie, l'opérateur de plateforme les convertit en euros en leur appliquant le taux de change en vigueur le jour du versement au vendeur ou au prestataire. Le change est effectué par application du taux de change publié par la Banque centrale européenne correspondant au jour concerné ou, si aucune publication n'est intervenue ce jour-là, du taux de change du jour de publication précédent.
+
+Pour réaliser les prélèvements mentionnés au premier alinéa, les opérateurs de plateforme appliquent le taux de prélèvement communiqué par l'Agence centrale des organismes de sécurité sociale selon les modalités prévues à l'article R. 613-6-2. Le taux appliqué correspond à la catégorie d'activité exercée par le vendeur ou prestataire, à la situation particulière de ce dernier et au mois du versement.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-4
+
+L'opérateur de plateforme transmet chaque mois, au plus tard le dixième jour du mois, à l'Agence centrale des organismes de sécurité sociale :
+
+1° Le montant du chiffre d'affaires ou des recettes réalisés le mois précédent par l'intermédiaire de la plateforme, par catégorie d'activité, par chaque vendeur ou prestataire déduction faite, le cas échéant, du montant de la taxe mentionnée au chapitre Ier du titre II de la première partie du livre Ier du code général des impôts appliqué à ce montant par le vendeur ou le prestataire quand ce montant est connu de l'opérateur ;
+
+2° Le cas échéant, le numéro d'identification mentionné au 4° de l'article R. 613-6-1 en précisant si l'opérateur a connaissance du montant de la taxe mentionné au 1° ;
+
+3° Le montant des sommes prélevées le mois précédent en application de l'article R. 613-6-3 pour chaque vendeur ou prestataire et par catégorie d'activité.
+
+S'il constate que les informations ou données transmises à l'Agence centrale des organismes de sécurité sociale doivent être corrigées, l'opérateur de plateforme lui transmet sans délai les corrections opérées auprès du vendeur ou du prestataire concerné ou, s'agissant d'une correction apportée au numéro d'identification mentionné au 2°, au plus tard lorsque le vendeur ou le prestataire concerné a été informé de cette correction.
+
+Les demandes de régularisation et les contestations des montants déclarés par l'opérateur en application du présent article formées par le vendeur ou le prestataire sont adressées à l'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont il relève.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-5
+
+Dans le délai mentionné au premier alinéa de l'article R. 613-6-4, l'opérateur de plateforme reverse les sommes prélevées le mois précédent en application de l'article R. 613-6-3 par virement à l'organisme mentionné à l'article L. 213-1 désigné à cette fin par le directeur de l'Agence centrale des organismes de sécurité sociale.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-6
+
+En l'absence de reversement par l'opérateur de plateforme des sommes prélevées en application de l'article R. 613-6-5, ces sommes sont recouvrées auprès de l'opérateur par l'organisme mentionné à l'article L. 213-1 désigné à cette fin par le directeur de l'Agence centrale des organismes de sécurité sociale dans les conditions et sous les garanties, sûretés et sanctions applicables aux cotisations et contributions précomptées sur la rémunération des salariés prévues aux chapitres III et IV du titre IV du livre II, sans préjudice des sanctions applicables en vertu des II et IV de l'article L. 613-6-1.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-7
+
+Les opérateurs de plateforme informent chaque vendeur et prestataire devant faire l'objet d'un prélèvement en application du I de l'article L. 613-6-1 :
+
+1° Avant le premier prélèvement :
+
+a) De la date à partir de laquelle les prélèvements commencent à s'appliquer aux ventes ou aux prestations qu'ils réalisent ainsi que de l'éventuelle suspension de ces prélèvements ;
+
+b) Des modalités de régularisation et de contestation auprès de l'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont relève le vendeur ou le prestataire des montants déclarés par l'opérateur en application de l'article R. 613-6-4 ;
+
+c) De ce que les prélèvements réalisés au titre de l'article R. 613-6-3 ne le dispensent pas des obligations de déclaration et de paiement des cotisations et contributions sociales, impôts et taxes auxquels les vendeurs et prestataires restent soumis pour la part de leur chiffre d'affaires ou de recettes qui n'a pas fait l'objet de ces prélèvements ;
+
+d) Du traitement de leurs données à caractère personnel mis en place pour réaliser les prélèvements mentionnés à l'article R. 613-6-3. Cette information comporte les mentions prévues aux articles 13 et 14 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, en particulier l'information selon laquelle le droit d'opposition ne s'applique pas au traitement mentionné à l'article R. 613-6-10 et à l'exercice de leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 du même règlement ; Les personnes dont les données et informations sont traitées peuvent exercer leurs droits auprès de l'Agence centrale des organismes de sécurité sociale ;
+
+2° Chaque mois :
+
+a) De leur identification par l'Agence centrale des organismes de sécurité sociale dans la liste des vendeurs et prestataires devant faire l'objet d'un prélèvement au cours du mois suivant mentionnée au 1° de l'article R. 613-6-3 ;
+
+b) Du ou des taux de prélèvement applicables au cours du mois suivant pour chaque catégorie d'activité et selon la situation particulière de chaque vendeur ou prestataire qui leur ont été communiqué par l'Agence centrale des organismes de sécurité sociale1 en application du 2° de l'article R. 613-6-2 ;
+
+3° Du montant des sommes prélevées, des montants de chiffre d'affaires ou de recettes auxquelles elles se rapportent et du taux appliqué.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-8
+
+L'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont relève le vendeur ou le prestataire informe les vendeurs et prestataires des montant prélevés et des montants de chiffre d'affaires ou de recettes auxquels ils se rapportent, tels que déclarés par les opérateurs de plateforme en application de l'article R. 243-6-4.
+
+Il informe également les vendeurs et prestataires du traitement de leurs données à caractère personnel mis en place en application de l'article R. 613-6-10. Cette information comporte les mentions prévues à l'article 14 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, en particulier l'information selon laquelle le droit d'opposition ne s'applique pas à ce traitement et à l'exercice de leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 du même règlement.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-9
+
+L'Agence centrale des organismes de sécurité sociale met en place un téléservice qui permet aux opérateurs de plateformes mentionnés au premier alinéa du II et du III de l'article L. 613-6-1 :
+
+1° De transmettre les données et informations mentionnées à l'article R. 613-6-1 et au 2° de l'article R. 613-6-4 ;
+
+2° De recevoir la liste des vendeurs et prestataires mentionnée au 1° de l'article R. 613-6-2 ;
+
+3° De recevoir les taux de prélèvement mentionnés au 2° de l'article R. 613-6-2 ;
+
+4° De déclarer les montants de chiffre d'affaires ou des recettes mentionnés au 1° de l'article R. 613-6-4 ;
+
+5° De déclarer le montant des sommes prélevées mentionné au 3° de l'article R. 613-6-4 ;
+
+6° De reverser les sommes mentionnées à l'article R. 613-6-5 et d'être remboursés par l'organisme mentionné à ce même article en cas de trop perçu ;
+
+7° De corriger, si nécessaire, les données, informations et montants mentionnés au 1°, au 4° et au 5° initialement transmis ou déclarés.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-10
+
+L'Agence centrale des organismes de sécurité sociale est autorisée à mettre en œuvre un traitement automatisé des données à caractère personnel enregistrées dans le téléservice mentionné à l'article R. 613-6-9 pour les finalités suivantes :
+
+1° L'établissement de la liste des vendeurs et prestataires mentionnée au 1° de l'article R. 613-6-2 ;
+
+2° La détermination des taux de prélèvement mentionnés au 2° de l'article R. 613 6-2 ;
+
+3° Le recouvrement des cotisations et contributions sociales ainsi que des taxes et, le cas échéant, du versement libératoire mentionné au I de l'article 151-0 du code général des impôts, mentionnés au premier alinéa du I de l'article L. 613-6-1 ;
+
+Le traitement est placé sous la responsabilité de traitement de l'Agence centrale des organismes de sécurité sociale et mis en œuvre pour l'exécution d'une mission d'intérêt public, conformément au e du 1 de l'article 6 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-11
+
+Les données à caractère personnel susceptibles d'être enregistrées pour les besoins du traitement mentionné à l'article R. 613-6-10 sont les suivantes :
+
+1° Les données mentionnées au dernier alinéa de l'article R. 613-6-1 ;
+
+2° Les données et informations mentionnées aux 1° à 3° de l'article R. 613-6-4.
+
+Seuls les agents de l'Agence centrale des organismes de sécurité sociale et des organismes désignés mentionnés aux articles R. 613-6-5 et R. 613-6-6 spécialement habilités par le directeur de ces organismes ont accès au traitement à raison de leurs attributions et dans la limite du besoin d'en connaître.
+
+Les personnels habilités des opérateurs de plateforme ont accès au traitement pour les seules données qui concernent les vendeurs et prestataires ayant recours à cette plateforme.
+
+Les agents des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1 ainsi que ceux des autres organismes de sécurité sociale et de l'administration fiscale, spécialement habilités par leur directeur, peuvent être destinataires des données enregistrées dans le traitement, pour l'accomplissement de leurs missions de recouvrement, d'ouverture de droits, de calcul des prestations, d'information des assurés et de contrôle à raison de leurs attributions et dans la limite du besoin d'en connaître.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-12
+
+Les données à caractère personnel mentionnées à l'article R. 613-6-11 ne peuvent être conservées dans le traitement au-delà de cinq ans.
+
+En cas de contestation ou de contentieux, ces délais sont prorogés, le cas échéant, jusqu'à l'intervention d'une décision juridictionnelle définitive.
+
+L'enregistrement, l'utilisation, la conservation et la transmission de ces données sont réalisés selon des modalités propres à garantir leur confidentialité.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-13
+
+En application du e du paragraphe 1 de l'article 23 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données et de l'article 56 de la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés, le droit d'opposition prévu à l'article 21 de ce même règlement ne s'applique pas au traitement de données prévu à l'article R. 631-6-10.
+
+Les vendeurs et prestataires dont les données à caractère personnel sont susceptibles d'être enregistrées pour les besoins du traitement mentionné à l'article R. 613-6-10 exercent leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 de ce même règlement auprès de l'Agence centrale des organismes de sécurité sociale.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-14
+
+Lorsque l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale envisage de prononcer la pénalité mentionnée au 2° du II de l'article L. 613-6-1, le directeur de l'organisme en informe l'opérateur de la plateforme en lui indiquant :
+
+1° Les documents, informations et données examinés, les données inexactes ou manquantes ainsi que les vendeurs et prestataires dont l'identification n'a pas été rendue possible ;
+
+2° Les périodes auxquelles se rapportent ces documents, informations et données et, le cas échéant, les données inexactes ou manquantes et les impossibilités d'identification mentionnées au 1° ;
+
+3° Le montant de la pénalité envisagé ;
+
+4° La faculté dont il dispose de régulariser les données inexactes ou manquantes dans un délai de trente jours ;
+
+5° La faculté dont il dispose de répondre aux observations faites et notamment de communiquer à l'organisme tout élément apportant la preuve que l'impossibilité d'identification des vendeurs et prestataires est imputable à un manquement de ces derniers aux obligations prévues au premier alinéa du II de l'article L. 643-6-1 dans ce même délai ;
+
+6° Le droit pour l'organisme d'engager la mise en recouvrement de la pénalité en l'absence de réponse ou de régularisation de sa part à l'issue dans ce même délai.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-15
+
+Lorsque l'opérateur a fait part de ses observations dans le délai prévu au 5° de l'article R. 613-6-14, le directeur de l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale répond aux observations de l'opérateur dans un délai de trente jours tenant compte, le cas échéant, des régularisations réalisées dans le délai prévu au 4° de l'article R. 613-6-14.
+
+Il lui confirme s'il maintient ou non la pénalité et s'il y a lieu, le cas échéant, de modifier le montant initialement envisagé mentionné au 3° de l'article R. 613-6-14.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-16
+
+Il est tenu compte pour déterminer le montant de la pénalité mentionnée au 2° du II de l'article L. 613-6-1 des éléments suivants :
+
+1° La proportion de données inexactes ou manquantes par rapport à l'ensemble des données à transmettre par l'opérateur de la plateforme ;
+
+2° Le chiffre d'affaires annuel réalisé par l'opérateur l'année précédente ;
+
+3° Les mesures mises en place par l'opérateur pour réduire le nombre de données inexactes ou manquantes et les impossibilités d'identification de vendeurs ou prestataires dont il a apporté la preuve ;
+
+4° L'inobservation répétée par l'opérateur des obligations de transmission prévues au premier alinéa du II de l'article L. 643-6-1 et de ses obligations de déclaration et de paiement auprès des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-17
+
+Lorsque l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale envisage de prononcer la pénalité mentionnée au 1° du II de l'article L. 613-6-1, il en informe le vendeur ou prestataire concerné en lui indiquant :
+
+1° Les documents, informations et données examinés ainsi que les données inexactes ou manquantes ;
+
+2° Les périodes auxquelles se rapportent ces documents, informations et données ; le cas échéant, les données inexactes ou manquantes ;
+
+3° Le montant de la pénalité envisagé ;
+
+4° La faculté dont il dispose de répondre à ces observations et notamment de communiquer à l'organisme tout élément permettant d'apporter la preuve de sa transmission à l'opérateur de plateforme des données permettant son identification dans un délai de trente jours ;
+
+5° Le droit pour l'organisme d'engager la mise en recouvrement de la pénalité en l'absence de réponse de sa part à l'issue de ce même délai.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-18
+
+Lorsque le vendeur ou prestataire a fait part de ses observations dans le délai prévu au 4° de l'article R. 613-6-17, l'organisme désigné mentionné à l'article L. 213-1 répond aux observations du vendeur ou du prestataire dans un délai de trente jours et lui confirme s'il maintient ou non la pénalité et s'il y a lieu, le cas échéant, de modifier le montant initialement envisagé mentionné au 3° de l'article R. 613-6-17.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-19
+
+Il est tenu compte pour déterminer le montant de la pénalité mentionnée au 1° du II de l'article L. 613-6-1 des éléments suivants :
+
+1° Le montant du chiffre d'affaires ou des recettes réalisés par le vendeur ou le prestataire par l'intermédiaire de la plateforme ;
+
+2° L'inobservation répétée par le vendeur ou le prestataire des obligations de transmission prévues au premier alinéa du II de l'article L. 643-6-1 et de ses obligations de déclaration et de paiement auprès des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1.
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
+
+#### Article R613-6-20
+
+L'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale engage, dans les conditions définies à l'article R. 244-1, la mise en recouvrement des pénalités prévues aux 1° et 2° du II de l'article L. 613-6-1 :
+
+1° Soit en l'absence de réponse de l'opérateur, du vendeur ou du prestataire à l'issue du délai fixé au 5° de l'article R. 613-6-14 et au 4° de l'article R. 613-6-17 ;
+
+2° Soit après la notification de la décision mentionnée aux articles R. 613-6-15 et R. 613-6-18
+
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
 
 ### Section 3 : Règlement simplifié des cotisations et contributions des travailleurs indépendants-Régime micro-social
 

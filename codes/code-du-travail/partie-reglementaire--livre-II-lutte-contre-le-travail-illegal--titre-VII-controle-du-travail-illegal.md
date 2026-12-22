@@ -102,26 +102,26 @@ A l'expiration du délai fixé, l'autorité compétente peut décider, au vu des
 
 ##### Article R8272-7
 
-Le préfet du département dans lequel est situé l'établissement, ou, à Paris et sur les emprises des aérodromes de Paris-Charles de Gaulle, Paris-Le Bourget et Paris-Orly, le préfet de police, peut décider, au vu des informations qui lui sont transmises, de mettre en œuvre à l'égard de l'employeur verbalisé l'une ou les mesures prévues aux articles L. 8272-2 et L. 8272-4, en tenant compte de l'ensemble des éléments de la situation constatée, et notamment des autres sanctions qu'il encourt. Préalablement, il informe l'entreprise, par lettre recommandée avec avis de réception ou par tout autre moyen permettant de faire la preuve de sa réception par le destinataire, de son intention en lui précisant la ou les mesures envisagées et l'invite à présenter ses observations dans un délai de quinze jours. A l'expiration de ce délai, au vu des observations éventuelles de l'entreprise, le préfet peut décider de la mise à exécution de la ou des sanctions appropriées. Il notifie sa décision à l'entreprise par lettre recommandée avec avis de réception ou par tout autre moyen permettant de faire la preuve de sa réception par le destinataire et transmet immédiatement une copie au procureur de la République. Il en adresse copie au préfet du siège de l'entreprise si l'établissement est situé dans un département différent.
+Le préfet du département dans lequel est situé l'établissement, ou, à Paris et sur les emprises des aérodromes de Paris-Charles de Gaulle, Paris-Le Bourget et Paris-Orly, le préfet de police, peut décider, au vu des informations qui lui sont transmises, de mettre en œuvre à l'égard de la personne concernée l'une ou les mesures prévues aux articles L. 8272-2 et L. 8272-4, en tenant compte de l'ensemble des éléments de la situation constatée, et notamment des autres sanctions qu'elle encourt. Préalablement, il informe l'entreprise, par lettre recommandée avec avis de réception ou par tout autre moyen permettant de faire la preuve de sa réception par le destinataire, de son intention en lui précisant la ou les mesures envisagées et l'invite à présenter ses observations dans un délai de quinze jours. A l'expiration de ce délai, au vu des observations éventuelles de l'entreprise, le préfet peut décider de la mise à exécution de la ou des sanctions appropriées. Il notifie sa décision à l'entreprise par lettre recommandée avec avis de réception ou par tout autre moyen permettant de faire la preuve de sa réception par le destinataire et transmet immédiatement une copie au procureur de la République. Il en adresse copie au préfet du siège de l'entreprise si l'établissement est situé dans un département différent.
 
-> Décret n°2018-583 du 6 juillet 2018 - art. 8
+> Décret n°2026-1213 du 18 décembre 2026 - art. 4
 
 #### Sous-section 2 : Fermeture administrative et arrêt d'activité
 
 
 ##### Article R8272-8
 
-Le préfet tient compte, pour déterminer la durée de fermeture d'au plus trois mois du ou des établissements ayant servi à commettre l'infraction conformément à l'article L. 8272-2, de la nature, du nombre, de la durée de la ou des infractions relevées, du nombre de salariés concernés ainsi que de la situation économique, sociale et financière de l'entreprise ou de l'établissement.
+Le préfet tient compte, pour déterminer la durée de fermeture d'au plus trois mois du ou des établissements mentionnés à l'article L. 8272-2, de la nature, du nombre, de la durée de la ou des infractions relevées ou des manquements constatés, du nombre de salariés concernés ainsi que de la situation économique, sociale et financière de l'entreprise ou de l'établissement.
 
 La décision du préfet est portée à la connaissance du public par voie d'affichage sur les lieux du ou des établissements.
 
-Si le préfet décide que la fermeture s'accompagne de la saisie conservatoire du matériel professionnel du contrevenant, la décision précise les machines-outils, les moyens de transport et tout autre matériel appartenant à l'employeur, utilisés dans le secteur d'activité dont relève l'établissement concerné, sur lesquels la saisie porte effet.
+Si le préfet décide que la fermeture s'accompagne de la saisie conservatoire du matériel professionnel du contrevenant, la décision précise les machines-outils, les moyens de transport et tout autre matériel lui appartenant, utilisés dans le secteur d'activité dont relève l'établissement concerné, sur lesquels la saisie porte effet.
 
-> Décret n°2019-555 du 4 juin 2019 - art. 4
+> Décret n°2026-1213 du 18 décembre 2026 - art. 4
 
 ##### Article R8272-9
 
-Lorsque l'activité de l'employeur mis en cause s'exerce dans un lieu temporaire de travail ou dans un établissement ne relevant pas de son entreprise, le préfet du département dans le ressort duquel se trouve l'établissement mis en cause, ou, à Paris et sur les emprises des aérodromes de Paris-Charles de Gaulle, Paris-Le Bourget et Paris-Orly, le préfet de police, peut infliger la sanction prévue à l'article L. 8272-2 en décidant la fermeture de l'établissement employeur dans les mêmes conditions qu'à l'article R. 8272-8 ou l'arrêt de l'activité de l'entreprise sur les lieux du chantier ou sur le site dans lesquels a été commis l'infraction ou le manquement.
+Lorsque l'activité de l'entreprise mise en cause s'exerce dans un lieu temporaire de travail ou dans un établissement ne relevant pas de celle-ci, le préfet du département dans le ressort duquel se trouve le lieu concerné, ou, à Paris et sur les emprises des aérodromes de Paris-Charles de Gaulle, Paris-Le Bourget et Paris-Orly, le préfet de police, peut infliger la sanction prévue à l'article L. 8272-2 en décidant la fermeture de l'établissement concerné dans les mêmes conditions qu'à l'article R. 8272-8 ou l'arrêt de l'activité de l'entreprise sur les lieux du chantier ou sur le site dans lesquels a été commis l'infraction ou le manquement.
 
 Dans le cas mentionné au cinquième alinéa de l'article L. 8272-2, le préfet peut décider de l'arrêt de l'activité sur un autre site où intervient l'entreprise. Dans ce cas, le préfet détermine la durée de fermeture ou de cessation de l'activité en tenant compte de la gravité de l'infraction ou du manquement constaté et du nombre de salariés qui sont employés sur cet autre site. Lorsque l'autre site sur lequel l'entreprise exerce son activité est situé dans un département distinct de celui où a été constaté l'infraction ou le manquement, le préfet de ce département en informe le préfet du département dans lequel est situé l'autre site et lui communique les documents relatifs au constat de l'infraction ou du manquement, afin qu'il décide, le cas échéant, de l'arrêt de l'activité de l'entreprise sur le site se trouvant dans son département.
 
@@ -129,7 +129,7 @@ Lorsque le site concerné est un chantier de bâtiment ou de travaux publics, la
 
 La décision du préfet est portée à la connaissance du public par voie d'affichage sur les lieux du chantier ou du site concerné par l'arrêt de l'activité.
 
-> Décret n°2019-555 du 4 juin 2019 - art. 4
+> Décret n°2026-1213 du 18 décembre 2026 - art. 4
 
 #### Sous-section 3 : Exclusion des contrats administratifs
 

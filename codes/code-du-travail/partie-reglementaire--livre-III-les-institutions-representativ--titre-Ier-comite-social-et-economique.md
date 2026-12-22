@@ -1352,15 +1352,15 @@ Sans préjudice de l'obligation de mise en place d'une base de données au nivea
 
 ###### Article R2312-16
 
-En l'absence d'accord prévu à l'article L. 2312-19, dans les entreprises de moins de trois cents salariés, l'employeur met à la disposition du comité social et économique en vue de la consultation sur la situation économique et financière de l'entreprise les informations prévues aux rubriques 1° B, 7° A et 7° F, 8°, 9° et 10° du tableau de l'article R. 2312-8.
+En l'absence d'accord prévu à l'article L. 2312-19, dans les entreprises de moins de trois cents salariés, l'employeur met à la disposition du comité social et économique en vue de la consultation sur la situation économique et financière de l'entreprise les informations prévues aux rubriques 1° B, 7° A à D, et 7° F, 8°, 9° et 10° du tableau de l'article R. 2312-8.
 
-> Décret n°2022-678 du 26 avril 2022 - art. 2
+> Décret n°2026-1211 du 16 décembre 2026 - art. 1
 
 ###### Article R2312-17
 
-En l'absence d'accord prévu à l'article L. 2312-19, dans les entreprises d'au moins trois cents salariés, l'employeur met à la disposition du comité social et économique en vue de la consultation sur la situation économique et financière de l'entreprise les informations prévues aux rubriques 1° B, 1° C, 7° A, 7° F, 8°, 9° et 10° du tableau de l'article R. 2312-9.
+En l'absence d'accord prévu à l'article L. 2312-19, dans les entreprises d'au moins trois cents salariés, l'employeur met à la disposition du comité social et économique en vue de la consultation sur la situation économique et financière de l'entreprise les informations prévues aux rubriques 1° B, 7° A à D, 7° F, 8°, 9° et 10° du tableau de l'article R. 2312-9.
 
-> Décret n°2022-678 du 26 avril 2022 - art. 2
+> Décret n°2026-1211 du 16 décembre 2026 - art. 1
 
 ##### Paragraphe 3 : Consultation sur la politique sociale, les conditions de travail et l'emploi
 

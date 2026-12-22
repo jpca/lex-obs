@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-simples — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-11-06
-articles: 179
+articles: 178
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1995,20 +1995,6 @@ Les dotations participent au financement de ces missions dans la limite des dép
 
 > Décret 46-1834 1946-08-20 art. 8 al. 1, al. 2 · Décret n°2025-186 du 26 février 2025 - art. 1
 
-##### Article D162-10
-
-I. – Lorsqu'un établissement de santé fait l'objet d'une mise sous accord préalable en application des dispositions de l'article L. 162-1-17, le directeur général de l'agence régionale de santé notifie à l'établissement, par tout moyen permettant de rapporter la preuve de sa date de réception, la liste des actes, prestations ou prescriptions pour lesquels il envisage la mise en œuvre de la procédure de mise sous accord préalable.
-
-Le représentant légal de l'établissement peut présenter ses observations écrites ou demander à être entendu par le directeur général de l'agence régionale de santé dans le délai d'un mois à compter de la date de réception de la notification.
-
-A l'expiration de ce délai et après avis de l'organisme local d'assurance maladie, le directeur général de l'agence régionale de santé notifie sa décision à l'établissement, par tout moyen permettant de rapporter la preuve de la date de réception. La décision est motivée. Elle précise au représentant légal de l'établissement, qui en informe dans les meilleurs délais les professionnels concernés, la date effective d'entrée en vigueur de la mise sous accord préalable, son terme, les actes, prestations ou prescriptions concernés, la procédure applicable ainsi que les voies et délais de recours.
-
-Le directeur général de l'agence régionale de santé fait connaître sa décision au directeur de l'organisme local d'assurance maladie.
-
-II. – Les sanctions mentionnées au septième alinéa de l'article L. 162-1-17 sont applicables lorsque l'établissement de santé faisant l'objet d'une mise sous accord délivre des actes, prestations ou prescriptions malgré une décision de refus de prise en charge et lorsqu'il omet, en l'absence d'urgence, de solliciter l'accord du service du contrôle médical placé près de l'organisme local d'assurance maladie.
-
-> Décret n°46-1834 du 20 août 1946 - art. 9 (Ab) · Décret n°2025-1392 du 28 décembre 2025 - art. 1
-
 ##### Article D162-10-1
 
 Le comité économique de l'hospitalisation publique et privée comprend :
@@ -2113,7 +2099,7 @@ V.-Pour l'application du IV de l'article L. 162-23-13-1, l'organisation national
 
 ##### Article D162-11
 
-I. – Le plan d'actions pluriannuel régional d'amélioration de la pertinence des soins mentionné aux articles L. 162-1-17, L. 162-30-2 et L. 162-30-3 précise :
+I. – Le plan d'actions pluriannuel régional d'amélioration de la pertinence des soins mentionné aux articles L. 162-30-2 et L. 162-30-3 précise :
 
 1° Le diagnostic de la situation régionale, réalisé sur un champ thématique délimité par la commission régionale de coordination des actions de l'agence régionale de santé et de l'assurance maladie mentionnée à l'article R. 1434-13 du code de la santé publique avec le concours de l'instance régionale d'amélioration de la pertinence des soins mentionnée à l'article D. 162-12 du présent code ;
 
@@ -2131,12 +2117,7 @@ b) Les établissements faisant l'objet de la procédure de mise sous accord pré
 
 II. – Le plan d'actions pluriannuel régional d'amélioration de la pertinence des soins est arrêté par le directeur général de l'agence régionale de santé pour une durée de quatre ans, après avis de la commission régionale de coordination des actions de l'agence régionale de santé et de l'assurance maladie mentionnée à l'article R. 1434-13 du code de la santé publique. Il est révisé chaque année dans les mêmes conditions.
 
-**Notes :**
-
-> Conformément à l'article 2 du décret n° 2021-1231 du 25 septembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
->
-
-> Décret n°46-1834 du 20 août 1946 - art. 10 (Ab) · Décret n°85-1354 du 17 décembre 1985 · Décret n°2021-1231 du 25 septembre 2021 - art. 1
+> Décret n°46-1834 du 20 août 1946 - art. 10 (Ab) · Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article D162-12
 

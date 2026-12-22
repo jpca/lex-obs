@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-II-organisation-du-regime-general — titre-IV-ressources"
 version_du: 2026-11-06
-articles: 101
+articles: 105
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -739,13 +739,18 @@ Cette majoration est appliquée à la part du montant du redressement résultant
 
 Le directeur de l'organisme chargé du recouvrement liquide les majorations et pénalités prévues :
 
-1° Aux articles L. 133-5-5, L. 133-8-7, L. 137-34 à L. 137-37, R. 131-1, R. 243-12, R. 243-13, R. 243-15, R. 243-16, R. 613-9 et R. 613-10 ;
+1° Aux articles L. 133-5-5, L. 133-8-7, L. 137-34 à L. 137-37, au L. 613-6-1, R. 131-1, R. 243-12, R. 243-13, R. 243-15, R. 243-16, R. 613-9 et R. 613-10 ;
 
 2° Aux articles L. 243-7-2, L. 243-7-6, L. 243-7-7, et L. 243-12-1.
 
 Elles doivent être versées dans le mois de leur notification par mise en demeure dans les conditions prévues aux articles L. 244-2 et L. 244-3 et sont recouvrées comme en matière de cotisations.
 
-> Décret n°72-230 du 24 mars 1972 - art. 13 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-296 du 20 avril 2023 - art. 1
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°72-230 du 24 mars 1972 - art. 13 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1213 du 18 décembre 2026 - art. 1
 
 ##### Article R243-20
 
@@ -1214,13 +1219,13 @@ Lorsqu'il est envisagé d'appliquer la pénalité prévue au deuxième alinéa d
 
 Lorsqu'une infraction mentionnée à l'article L. 8221-1 du code du travail a été constatée, la lettre d'observations mentionne en outre, le cas échéant :
 
-1° La référence au document prévu à l'article R. 133-1 ou les différents éléments listés au premier alinéa de cet article lorsque l'infraction a été constatée à l'occasion du contrôle réalisé par eux ;
+1° La référence au procès-verbal prévu à l'article R. 133-1 lorsque l'infraction a été constatée à l'occasion du contrôle réalisé par eux ;
 
-2° La référence au document mentionné à l'article R. 133-1 ainsi que les faits constatés par les agents de contrôle mentionnés à l'article L. 8271-1-2 du code du travail lorsque le constat d'infraction de travail dissimulé a été transmis en application des dispositions de l'article L. 8271-6-4 du code du travail.
+2° La référence au procès-verbal mentionné à l'article R. 133-1 ainsi que les faits constatés par les agents de contrôle mentionnés à l'article L. 8271-1-2 du code du travail lorsque le constat d'infraction de travail dissimulé a été transmis en application des dispositions de l'article L. 8271-6-4 du code du travail.
 
 Les observations sont motivées par chef de redressement. A ce titre, elles comprennent les considérations de droit et de fait qui constituent leur fondement et, le cas échéant, l'indication du montant des assiettes correspondant, ainsi que pour les cotisations et contributions sociales l'indication du mode de calcul et du montant des redressements et des éventuelles majorations et pénalités définies aux articles L. 243-7-2, L. 243-7-6 et L. 243-7-7 qui sont envisagés. Les observations sont faites au regard des éléments déclarés à la date d'envoi de l'avis de contrôle.
 
-Le montant des redressements indiqué dans la lettre d'observations peut être différent du montant évalué le cas échéant dans le document mentionné à l'article R. 133-1. S'il est inférieur, il est procédé sans délai à la mainlevée des éventuelles mesures conservatoires prises en application de l'article R. 133-1-1 à hauteur de la différence entre ces deux montants. S'il est supérieur, l'organisme peut engager des mesures conservatoires complémentaires dans les conditions prévues au même article à hauteur de la différence entre ces deux montants.
+Le montant des redressements indiqué dans la lettre d'observations peut être différent du montant évalué le cas échéant dans le procès-verbal mentionné à l'article R. 133-1. S'il est inférieur, il est procédé sans délai à la mainlevée des éventuelles mesures conservatoires prises en application de l'article R. 133-1-1 à hauteur de la différence entre ces deux montants. S'il est supérieur, l'organisme peut engager des mesures conservatoires complémentaires dans les conditions prévues au même article à hauteur de la différence entre ces deux montants.
 
 En cas de réitération, postérieure soit à la mise en demeure mentionnée au premier alinéa de l'article L. 244-2 soit à la réception des observations mentionnées au deuxième alinéa du présent IV, d'une pratique ayant déjà fait l'objet d'une observation ou d'un redressement lors d'un précédent contrôle, la lettre d'observations précise les éléments caractérisant le constat d'absence de mise en conformité défini à l'article L. 243-7-6.
 
@@ -1230,7 +1235,7 @@ Dans sa réponse, la personne contrôlée peut indiquer toute précision ou tout
 
 Lorsque la personne contrôlée répond avant la fin du délai imparti, l'agent chargé du contrôle est tenu de répondre. Chaque observation exprimée de manière circonstanciée par la personne contrôlée fait l'objet d'une réponse motivée. Cette réponse détaille, par motif de redressement, les montants qui, le cas échéant, ne sont pas retenus et les redressements qui demeurent envisagés.
 
-La période contradictoire prend fin, en l'absence de réponse de la personne contrôlée, au terme des délais prévus au huitième alinéa du présent III ou à la date d'envoi de la réponse de l'agent chargé du contrôle mentionnée au dixième alinéa du même III.
+La période contradictoire prend fin, en l'absence de réponse de la personne contrôlée, au terme des délais prévus au neuvième alinéa du présent III ou à la date d'envoi de la réponse de l'agent chargé du contrôle mentionnée au onzième alinéa du même III.
 
 IV.-A l'issue de la période contradictoire, afin d'engager la mise en recouvrement des cotisations, des majorations et pénalités faisant l'objet du redressement, l'agent chargé du contrôle transmet à l'organisme effectuant le recouvrement le rapport de contrôle faisant état des échanges prévus au III.
 
@@ -1244,10 +1249,10 @@ V.-Les documents mentionnés au présent article sont adressés à la personne c
 
 **Notes :**
 
-> Conformément à l'article 4 du décret n° 2025-1338 du 26 décembre 2025, ces dispositions, dans leur rédaction résultant du a du 4° de l'article 1er du décret précité, entrent en vigueur au 1er janvier 2026 et s'appliquent aux procédures engagées à compter de cette date.
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027.
 >
 
-> Décret n°46-1378 du 8 juin 1946 - art. 164 (Ab) · Décret n°2025-1338 du 26 décembre 2025 - art. 1
+> Décret n°46-1378 du 8 juin 1946 - art. 164 (Ab) · Décret n°2026-1213 du 18 décembre 2026 - art. 2
 
 #### Article R243-59-1
 
@@ -1396,9 +1401,14 @@ L'organisme effectuant le recouvrement informe la personne contrôlée dans un d
 
 #### Article R243-59-9
 
-Les formalités prévues aux articles R. 142-1, R. 243-43-4, R. 243-59, R. 243-59-1, R. 243-59-2, R. 243-59-4-1, R. 243-59-6, R. 243-59-8, R. 243-59-10 et R. 244-1 peuvent être effectuées par tout moyen donnant date certaine à leur réception.
+Les formalités prévues aux articles R. 142-1, R. 243-59, R. 243-59-1, R. 243-59-2, R. 243-59-4-1, R. 243-59-6, R. 243-59-8, R. 243-59-10, R. 244-1, R. 613-6-14, R. 613-6-15, R. 613-6-17, R. 613-6-18, R. 613-18 et R. 613-19 peuvent être effectuées par tout moyen donnant date certaine à leur réception.
 
-> Décret n°2023-262 du 12 avril 2023 - art. 1
+**Notes :**
+
+> Conformément au 3° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 1
 
 #### Article R243-59-10
 
@@ -1429,6 +1439,70 @@ Le contrôle de l'Agence centrale des organismes de sécurité sociale relève d
 La pénalité prévue au deuxième alinéa de l'article L. 243-7-2 est appliquée aux seules cotisations et contributions redressées sur la base de constats relevant un abus de droit.
 
 > Décret n°2025-1338 du 26 décembre 2025 - art. 1
+
+#### Article R243-60-2
+
+Le délai mentionné au deuxième alinéa du II de l'article L. 243-7-7 est de trente jours à compter de la notification de la mise en demeure.
+
+**Notes :**
+
+> Conformément au 1° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du b du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 25 décembre 2026.
+>
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2
+
+#### Article R243-60-3
+
+I. - L'autorisation mentionnée à l'article L. 243-10 est délivrée par écrit. Elle indique :
+
+ 1° L'identité de l'agent de contrôle qui en est bénéficiaire et le numéro d'immatriculation administrative qui lui est attribué ;
+
+ 2° La procédure au titre de laquelle elle est délivrée ;
+
+ 3° Les conditions d'exercice du contrôle qui la motivent.
+
+ En cas d'urgence, par dérogation au premier alinéa, l'autorisation peut être délivrée par tout moyen. Dans ce cas, le directeur de l'organisme dont relève l'agent la confirme dès le premier jour ouvrable suivant sa délivrance dans les conditions prévues aux 1° à 3° du présent I.
+
+ II. - Cette autorisation est valable pour toute la durée de la procédure au titre de laquelle elle est délivrée et pour l'ensemble des actes liés à l'exercice de la mission de l'agent qui en est bénéficiaire.
+
+**Notes :**
+
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027.
+>
+> Conformément au 5° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du c du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du lendemain de la publication du présent décret, soit le 21 décembre 2026.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2
+
+#### Article R243-60-4
+
+I. - Le numéro d'immatriculation administrative mentionné au I de l'article L. 243-10 est constitué d'un code composé de caractères alphanumériques attribué individuellement à l'agent et permettant de l'identifier avec certitude.
+
+II. - Dans le cas où le numéro d'immatriculation délivré à l'agent ne permet plus d'assurer son anonymat, un nouveau numéro peut lui être attribué par l'autorité compétente.
+
+**Notes :**
+
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027.
+>
+> Conformément au 5° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du d du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du lendemain de la publication du présent décret, soit le 21 décembre 2026.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2
+
+#### Article R243-60-5
+
+Pour l'application du deuxième alinéa du II de l'article L. 243-10, la requête est adressée, par lettre recommandée avec demande d'avis de réception ou par remise, au greffe de la juridiction de jugement, contre récépissé.
+
+**Notes :**
+
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1er janvier 2027.
+>
+> Conformément au 5° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du d du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du lendemain de la publication du présent décret, soit le 21 décembre 2026.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 2
 
 ### Section 5 : Encaissement des cotisations, contributions et taxes sociales recouvrées par les organismes visés à l'article L. 213-1
 

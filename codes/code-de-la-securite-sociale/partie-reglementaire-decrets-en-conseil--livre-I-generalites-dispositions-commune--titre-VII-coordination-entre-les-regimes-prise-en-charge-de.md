@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-VII-coordination-entre-les-regimes-prise-en-charge-de"
 version_du: 2026-11-06
-articles: 128
+articles: 131
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -744,13 +744,33 @@ En cas de cessation simultanée d'activités relevant de régimes de retraite de
 
 ##### Article R174-2-1
 
-Pour l'application de l'article L. 174-2-1, on entend par :
+Pour l'application de l'article L. 162-27, on entend par :
 
-1° Caisse de paiement unique, la caisse d'assurance maladie obligatoire, déterminée conformément aux dispositions du premier alinéa de l'article L. 174-2, qui paie à un établissement de santé, pour le compte de l'ensemble des régimes d'assurance maladie, les factures émises par cet établissement en application de l'article L. 174-2-1 ;
+1° Caisse de paiement unique, la caisse d'assurance maladie obligatoire, déterminée conformément aux dispositions du premier alinéa de l'article L. 174-2, qui paie à un établissement de santé, pour le compte de l'ensemble des régimes d'assurance maladie, les factures émises par cet établissement en application de l'article L. 162-27 ;
 
-2° Caisse gestionnaire, l'organisme gestionnaire de l'assurance maladie obligatoire dont relève l'assuré qui a bénéficié des prestations facturées en application de l'article L. 174-2-1.
+2° Caisse gestionnaire, l'organisme gestionnaire de l'assurance maladie obligatoire dont relève l'assuré qui a bénéficié des prestations facturées en application de l'article L. 162-27.
 
-> DÉCRET n°2014-1765 du 31 décembre 2014 - art. 2
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
+
+##### Article R174-2-1-1
+
+En vue du remboursement des prestations d'hospitalisation, des médicaments et des produits et prestations fondé sur la valorisation des données d'activité, prévu au deuxième alinéa de l'article L. 162-27, les établissements mentionnés aux a à c de l'article L. 162-22 transmettent à l'agence régionale de santé, dans les conditions définies à l'article L. 6113-8 du code de la santé publique et dans les délais fixés par l'arrêté mentionné au deuxième alinéa de l'article L. 162-27, les données relatives aux prestations d'hospitalisation réalisées, y compris celles relatives à la consommation des spécialités pharmaceutiques et des produits et prestations, selon les modalités de financement applicables à l'activité concernée.
+
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
+
+##### Article R174-2-1-2
+
+Les données transmises en application de l'article R. 174-2-1-1 peuvent faire l'objet de contrôles en application de l'article L. 162-23-13.
+
+Lorsque des anomalies sont constatées, les régularisations financières correspondantes sont opérées, après que l'établissement de santé concerné a été mis en mesure de présenter ses observations, dans les conditions prévues aux articles L. 133-4 et R. 133-9-1, sans préjudice de l'application de la sanction financière prévue à l'article L. 162-23-13.
+
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
+
+##### Article R174-2-1-3
+
+L'agence régionale de santé notifie à l'établissement de santé et à la caisse mentionnée à l'article L. 174-2 le montant résultant de la valorisation des données d'activité mentionnées à l'article R. 174-2-1-1 établie selon les référentiels nationaux applicables et dans les conditions définies par arrêté des ministres chargés de la santé et de la sécurité sociale.
+
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article R174-2-2
 
@@ -781,7 +801,7 @@ Si la facture est conforme aux conditions de prise en charge et aux modalités d
 
 ##### Article R174-2-4
 
-En cas d'accord de paiement, la caisse de paiement unique paie à l'établissement, dans un délai de douze jours ouvrés à compter de la réception de la facture, pour le compte de la caisse gestionnaire, l'intégralité de la part des prestations mentionnées à l'article L. 174-2-1 prise en charge par le régime obligatoire d'assurance maladie dont relève la caisse gestionnaire.
+En cas d'accord de paiement, la caisse de paiement unique paie à l'établissement, dans un délai de douze jours ouvrés à compter de la réception de la facture, pour le compte de la caisse gestionnaire, l'intégralité de la part des prestations mentionnées à l'article L. 162-27 prise en charge par le régime obligatoire d'assurance maladie dont relève la caisse gestionnaire.
 
 La caisse de paiement unique paie les sommes dues au titre de chaque facture acceptée par la caisse gestionnaire au moyen d'un virement bancaire sur le compte du comptable public de l'établissement lorsqu'il s'agit d'un établissement mentionné au a de l'article L. 162-22 ou sur le compte de l'établissement lorsqu'il s'agit d'un établissement mentionné au b ou c du même article.
 
@@ -789,12 +809,7 @@ La caisse de paiement unique adresse à l'établissement ou à son comptable pub
 
 En cas de rejet d'une facture, la caisse de paiement unique informe, dans un délai de douze jours ouvrés à compter de la date de réception de la facture et selon des modalités fixées par arrêté des ministres chargés de la santé, de la sécurité sociale et du budget, l'établissement et, lorsqu'il s'agit d'un établissement mentionné au a de l'article L. 162-22, le comptable public de cet établissement, des motifs de rejet formulés par la caisse gestionnaire ainsi que des références de la facture. L'établissement annule alors la facture ainsi que le titre de recette correspondant, sauf s'il conteste ce rejet dans les conditions prévues au chapitre II du titre IV du livre Ier.
 
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.
->
-
-> Décret n°2024-1267 du 31 décembre 2024 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article R174-2-5
 
@@ -1382,7 +1397,7 @@ Pour l'application du 3° de l'article R. 162-33-1 aux hôpitaux des armées, le
 
 ###### Article R174-45
 
-I.-Pour l'application du I de l'article L. 162-23-15 aux activités exercées par le service de santé des armées :
+Pour l'application de l'article L. 162-23-15 aux activités exercées par le service de santé des armées :
 
 1° Les hôpitaux des armées procèdent au recueil des indicateurs mentionnés à l'article R. 162-36. Sur cette base et sur celle des dispositions de l'article R. 162-36-2, le directeur général de l'agence régionale de santé d'Ile-de-France propose le montant de la dotation complémentaire alloué au service de santé des armées qui est arrêté par les ministres chargés de la santé et de la sécurité sociale dans les délais prévus à l'article R. 162-30 ;
 
@@ -1390,20 +1405,7 @@ I.-Pour l'application du I de l'article L. 162-23-15 aux activités exercées pa
 
 3° L'agence communique au ministre de la défense le rapport mentionné au quatrième alinéa de l'article R. 162-36.
 
-II.-Pour l'application du II de l'article L. 162-23-15 aux activités exercées par le service de santé des armées :
-
-1° Lorsqu'un hôpital des armées n'atteint pas le seuil minimal de résultats requis pour un indicateur le directeur général de l'agence mentionnée au I informe le ministre de la défense de la pénalité encourue en cas de manquement pendant trois années consécutives ainsi que de la liste des indicateurs concernés ;
-
-2° Le montant de la sanction proposée par le directeur général de l'agence mentionnée au I est communiqué aux ministres chargés de la santé et de la sécurité sociale et au ministre de la défense. Ce dernier dispose d'un délai d'un mois pour présenter ses observations ;
-
-3° Les ministres chargés de la santé et de la sécurité sociale prononcent la sanction et en informent le ministre de la défense et la notifient à la caisse mentionnée à l'article L. 174-15.
-
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2025-1390 du 28 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2026.
->
-
-> Décret n°2025-1390 du 28 décembre 2025 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ###### Article R174-46
 

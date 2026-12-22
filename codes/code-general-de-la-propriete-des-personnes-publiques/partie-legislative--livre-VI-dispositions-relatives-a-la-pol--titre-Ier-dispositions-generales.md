@@ -26,14 +26,14 @@ Sous la seule réserve des adaptations prévues par le présent livre et sauf me
 
  |
 
-DISPOSITIONS APPLICABLES
+ DISPOSITIONS APPLICABLES
  |
 
-DANS LEUR RÉDACTION
+ DANS LEUR RÉDACTION
 
  |
 
-Dans la deuxième partie :
+ Dans la deuxième partie :
  |
 
  |
@@ -62,7 +62,7 @@ L. 2124-32-1 à L. 2124-35
 
  |
 
-Résultant de la loi n° 2014-626 du 18 juin 2014
+ Résultant de la loi n° 2014-626 du 18 juin 2014
 
  |
 L. 2125-1
@@ -100,7 +100,7 @@ L. 2141-3,
  |
 L. 2222-9
 
- | Résultant de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic
+ | Résultant de la loi n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire
 
  |
 L. 2311-1, L. 2312-1 et L. 2321-3
@@ -113,7 +113,7 @@ L. 2321-4
 
  |
 
-Résultant de la loi n° 2008-561 du 17 juin 2008
+ Résultant de la loi n° 2008-561 du 17 juin 2008
 
  |
 
@@ -127,7 +127,7 @@ L. 2323-3 et L. 2323-5
 
  |
 
-Résultant de la loi n° 2010-1658 du 29 décembre 2010 jusqu'à l'entrée en vigueur des dispositions de la loi n° 2014-58 du 27 janvier 2014
+ Résultant de la loi n° 2010-1658 du 29 décembre 2010 jusqu'à l'entrée en vigueur des dispositions de la loi n° 2014-58 du 27 janvier 2014
 
  |
 
@@ -141,7 +141,7 @@ L. 2323-14
 
  |
 
-Résultant de l'ordonnance n° 2006-460 du 21 avril 2006 jusqu'à l'entrée en vigueur des dispositions de la loi n° 2014-58 du 27 janvier 2014
+ Résultant de l'ordonnance n° 2006-460 du 21 avril 2006 jusqu'à l'entrée en vigueur des dispositions de la loi n° 2014-58 du 27 janvier 2014
 
  |
 
@@ -149,11 +149,11 @@ L. 2331-1
 
  |
 
-Résultant de la loi n° 2010-853 du 23 juillet 2010
+ Résultant de la loi n° 2010-853 du 23 juillet 2010
 
  |
 
-Dans la troisième partie :
+ Dans la troisième partie :
  |
 
  |
@@ -166,7 +166,7 @@ L. 3112-4
 
  | Résultant de l'ordonnance n° 2017-562 du 19 avril 2017
 
-> LOI n°2025-532 du 13 juin 2025 - art. 64 (V)
+> LOI n°2026-1185 du 16 décembre 2026 - art. 4 · Loi n°2026-1185 du 16 décembre 2026, v. init
 
 ### Article L5611-4
 

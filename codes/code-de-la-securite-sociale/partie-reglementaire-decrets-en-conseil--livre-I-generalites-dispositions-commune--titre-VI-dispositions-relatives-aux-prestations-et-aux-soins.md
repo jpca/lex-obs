@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-11-06
-articles: 703
+articles: 702
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -4792,18 +4792,13 @@ c) De la mise à disposition de l'ensemble des moyens nécessaires à l'accueil 
 
 La prise en charge des frais occasionnés par ces prestations est assurée par des forfaits ;
 
-6° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition des moyens nécessaires à l'utilisation d'un secteur opératoire ou l'observation du patient dans un environnement hospitalier. La prise en charge des frais résultant de l'utilisation de ces moyens est assurée par des forfaits facturés pour chaque passage à l'exception des cas où le passage est réalisé dans les conditions du 2° ou du 4° du présent article ;
+6° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition des moyens nécessaires à l'utilisation d'un secteur opératoire ou l'observation du patient dans un environnement hospitalier. La prise en charge des frais résultant de l'utilisation de ces moyens est assurée par des forfaits facturés pour chaque passage à l'exception des cas où le passage est réalisé dans les conditions du 3° ou du 5° du présent article ;
 
 7° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition de l'ensemble des moyens nécessaires à l'administration, en environnement hospitalier, des spécialités pharmaceutiques inscrites sur la liste mentionnée à l'article L. 162-22-7 ou de produits et prestations mentionnés à l'article L. 165-1, à l'exception des moyens faisant l'objet d'une prise en charge distincte en application des dispositions de l'article R. 162-33-2.
 
 La prise en charge des frais occasionnés par ces prestations est assurée par des forfaits facturés pour chaque administration d'un ou plusieurs produits, prestations ou spécialités pharmaceutiques mentionnées au précédent alinéa.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2025-1390 du 28 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2026.
->
-
-> Décret n°2025-1390 du 28 décembre 2025 - art. 1
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ###### Article R162-33-2
 
@@ -5282,25 +5277,29 @@ Ce montant annuel est versé par douzième par la caisse dont relève l'établis
 
 ##### Article R162-33-25
 
-I.-Le montant de la dotation populationnelle mentionnée au 1° de l'article L. 162-22-8-2 est fixé par arrêté des ministres chargés de la santé et de la sécurité sociale, pour chaque région, dans un délai de quinze jours suivant la publication de l'arrêté mentionné au I de l'article R. 162-33-4, selon les critères suivants :
+I. - L'arrêté des ministres chargés de la santé et de la sécurité sociale fixant, pour chaque région, le montant de la dotation populationnelle mentionnée au 1° de l'article L. 162-22-8-2, est pris dans le délai prévu au I de l'article R. 162-30.
 
-1° Les caractéristiques de la population résidente et non résidente du territoire concerné ;
+II. - Pour chaque région, la dotation populationnelle est déterminée en tenant compte des besoins de la population et des caractéristiques de l'offre de soins évalués à partir :
 
-2° Les caractéristiques du territoire concerné ;
+1° Des caractéristiques de la population résidente et non résidente du territoire concerné ;
 
-3° Les caractéristiques de l'offre de médecine de ville du territoire concerné ;
+2° De l'état de santé de la population ;
 
-4° Les caractéristiques de l'offre de médecine d'urgence, autorisée selon les modalités prévues au 2° et 3° de l'article R. 6123-1 du code de la santé publique, du territoire concerné ;
+3° Des caractéristiques du territoire concerné ;
 
-5° Les caractéristiques de l'état de santé de la population.
+4° De l'offre de soins de ville ;
 
-II.-Pour encadrer la fixation des critères de répartition de la dotation populationnelle entre les régions, les ministres chargés de la santé et de la sécurité sociale précisent, en tant que de besoin, les critères mentionnés au I., leur durée d'application, ainsi que la trajectoire de réduction des inégalités dans l'allocation des ressources entre les régions.
+5° De l'offre de médecine d'urgence autorisée selon les modalités prévues aux 2° et 3° de l'article R. 6123-1 du code de la santé publique.
 
-Le montant versé à chaque établissement est fixé par le directeur de l'agence régionale de santé sur la base de critères définis au niveau régional. Ces critères sont fixés après avis du comité mentionné à l'article R. 162-29 du présent code.
+La répartition de la dotation populationnelle entre les régions tient compte, en outre, des financements antérieurement alloués aux établissements de santé, conformément à l'objectif de réduction progressive des inégalités dans l'allocation de ressources régionales mentionné au troisième alinéa du 1° de l'article L. 162-22-8-2.
 
-Cette dotation est versée par douzième par la caisse dont relève l'établissement en application des articles L. 174-2 et L. 174-18.
+Les critères et pondérations permettant le calcul du besoin régional ainsi que la durée d'application des trajectoires régionales de réduction des inégalités sont fixés par arrêté des ministres chargés de la santé et de la sécurité sociale.
 
-> Décret n°2021-216 du 25 février 2021 - art. 8
+III. - Le montant de la dotation populationnelle versé à chaque établissement de santé est arrêté par le directeur de l'agence régionale de santé sur la base de critères définis au niveau régional. Ces critères sont fixés après avis du comité mentionné à l'article R. 162-29.
+
+Cette dotation est versée, par douzième, par la caisse primaire d'assurance maladie dont relève l'établissement en application des articles L. 174-2 et L. 174-18.
+
+> Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article R162-33-26
 
@@ -5794,7 +5793,7 @@ Pour l'application des articles R. 162-35-7 à R. 162-35-12, les praticiens cons
 
 La liste des indicateurs retenus pour le calcul de la dotation mentionnée à l'article L. 162-23-15 est fixée par arrêté des ministres chargés de la santé et de la sécurité sociale pris après avis de la Haute Autorité de santé. Pour certains de ces indicateurs liés à la qualité et à la sécurité des soins mentionnés aux articles L. 6144-1 et L. 6161-2-2, ce recueil n'est obligatoire qu'au-delà d'un seuil d'activité fixé par arrêté des mêmes ministres.
 
-Les établissements exerçant les activités mentionnées aux 1°, 2° et 4° de l'article L. 162-22 peuvent bénéficier de la dotation complémentaire mentionnée à l'article L. 162-23-15 et faire l'objet d'une pénalité financière dans les conditions définies au même article.
+Les établissements exerçant les activités mentionnées aux 1°, 2° et 4° de l'article L. 162-22 peuvent bénéficier de la dotation complémentaire mentionnée à l'article L. 162-23-15.
 
 A l'issue du contrôle du recueil des indicateurs de qualité et de sécurité des soins, l'autorité en charge du contrôle procède à la rédaction d'un rapport mentionnant : la période du contrôle, son objet, sa durée ainsi que les résultats de ce contrôle. Ces résultats font apparaître les indicateurs pour lesquels le recueil a été invalidé et les motifs de cette invalidation. Ce rapport est daté, signé et transmis sans délai au directeur d'établissement ou son représentant légal par l'autorité en charge du contrôle.
 
@@ -5806,12 +5805,7 @@ Le délai entre la réalisation du contrôle sur place et l'adoption par le dire
 
 A l'issue de cette phase contradictoire, le directeur général de l'agence régionale de santé décide de l'octroi d'une dotation complémentaire au titre du ou des indicateurs concernés pour l'année considérée.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2025-1390 du 28 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2026.
->
-
-> Décret n°73-183 du 22 février 1973 - art. 11 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2025-1390 du 28 décembre 2025 - art. 1
+> Décret n°73-183 du 22 février 1973 - art. 11 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1210 du 16 décembre 2026 - art. 1
 
 ##### Article R162-36-1
 
@@ -5862,39 +5856,6 @@ Lorsqu'un établissement de santé n'obtient pas un résultat suffisant à un in
 >
 
 > Décret n°2025-1390 du 28 décembre 2025 - art. 1
-
-##### Article R162-36-3
-
-I. - Pour certains des indicateurs mentionnés à l'article R. 162-36 retenus dans le calcul de la dotation complémentaire, un seuil minimal de résultats est fixé par arrêté des ministres de la santé et de la sécurité sociale.
-
-Ce seuil est fixé, par indicateur, pour une durée minimale de trois ans, sur la base des résultats obtenus par l'ensemble des établissements de santé concernés l'année qui précède la fixation du seuil minimal. Un seuil minimal n'est pas fixé lors de la première année de prise en compte d'un indicateur dans le calcul de la dotation complémentaire si l'indicateur concerné n'a jamais fait l'objet d'un recueil généralisé et obligatoire dans le cadre d'une campagne nationale.
-
-II. - Lorsqu'un établissement de santé n'atteint pas le seuil minimal requis pour un indicateur, il en est informé par tout moyen permettant de déterminer la date de réception, par l'agence régionale de santé lors de la notification de sa dotation complémentaire. L'agence propose également des modalités d'accompagnement.
-
-Lorsqu'un manquement est constaté pendant trois années consécutives le directeur général de l'agence régionale de santé notifie à l'établissement de santé, par tout moyen donnant date certaine à leur réception, dans le mois suivant la notification de sa dotation complémentaire, la liste des indicateurs concernés ainsi que le montant de la pénalité financière encourue en application de l'article L. 162-23-15.
-
-L'établissement de santé concerné présente ses observations écrites dans un délai d'un mois à compter de la date de réception de la notification.
-
-A l'expiration de ce délai, le directeur général de l'agence régionale de santé dispose de quinze jours pour faire part de sa décision motivée à l'établissement de santé et lui notifier le montant retenu de la pénalité. Il en informe la caisse mentionnée aux articles L. 174-2 ou L. 174-18.
-
-Le cas échéant, le directeur général de l'agence régionale de santé peut, en raison de circonstances particulières tenant à la situation de l'établissement, décider de ne pas appliquer la pénalité retenue, dans les conditions de l'article L. 162-23-15.
-
-La caisse mentionnée aux articles L. 174-2 ou L. 174-18, conformément aux dispositions de l'article L. 133-4, notifie à l'établissement de santé concerné le montant qui résulte de la décision du directeur général de l'agence régionale de santé.
-
-L'établissement de santé concerné dispose d'un délai de deux mois suivant la notification pour payer la pénalité.
-
-III. - Le montant de la pénalité financière globale prévue par l'article L. 162-23-15 est déterminé, dans des conditions fixées par arrêté des ministres de la santé et de la sécurité sociale, en fonction :
-
-1° Du nombre d'indicateurs mentionnés à l'article R. 162-36 pour lesquels, pendant trois années consécutives sans changement dans la définition de l'indicateur, le résultat de l'établissement de santé est inférieur au seuil minimal mentionné au même article ;
-
-2° Pour les établissements exerçant les activités mentionnées aux 1°, 2° et 4° de l'article L. 162-22, de l'activité réalisée par les établissements de santé au cours de l'année civile précédant l'année considérée ou des recettes d'assurance maladie perçues.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur à compter de l'exercice 2026.
->
-
-> Décret n°2024-1267 du 31 décembre 2024 - art. 1
 
 #### Sous-section 8 : Inscription des spécialités pharmaceutiques sur la liste mentionnée à l'article L. 162-22-7
 

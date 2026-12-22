@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-lutte-contre-le-travail-illegal — titre-II-travail-dissimule"
 version_du: 2026-11-06
-articles: 16
+articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -54,6 +54,17 @@ Le numéro d'identification mentionné au a du 1° de l'article L. 8221-7 est le
 Les vérifications à la charge de la personne qui conclut un contrat, prévues à l'article L. 8222-1, sont obligatoires pour toute opération d'un montant au moins égal à 5 000 euros hors taxes.
 
 > DÉCRET n°2015-364 du 30 mars 2015 - art. 13
+
+#### Article R8222-1-1
+
+Le montant minimal mentionné au premier alinéa de l'article L. 8222-1-1 est fixé à 5 000 euros hors taxes.
+
+**Notes :**
+
+> Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 3° de l'article 4 du décret précité, s'appliquent aux contrôles engagés à compter du 25 décembre 2026.
+>
+
+> Décret n°2026-1213 du 18 décembre 2026 - art. 4
 
 #### Article R8222-2
 
