@@ -471,7 +471,7 @@ b) Articles L. 922-2, R. 243-2, R. 243-13, R. 243-14 et R. 312-4 du code de la s
 
 c) Articles L. 1221-10 et L. 1221-11, relatifs à la déclaration préalable à l'embauche ;
 
-d) Article R. 1234-9, relatif à l'attestation d'assurance chômage ;
+d) Article R. 1234-9, relatif au document d'assurance chômage ;
 
 e) Article L. 4622-6, relatif aux dépenses afférentes aux services de santé au travail ;
 
@@ -481,7 +481,7 @@ g) Articles R. 4622-1 à R. 4622-4, relatifs à l'organisation du service de san
 
 h) Articles R. 4624-10 à R. 4624-15, relatifs à la visite d'information et de prévention, ou aux articles R. 4624-24 à R. 4624-27 relatif à l'examen médical d'aptitude ;
 
-i) Articles R. 5422-5 et R. 5422-6, relatifs à l'obligation d'assurance contre le risque de privation d'emploi et à l'obligation pour l'employeur d'adresser à l'opérateur France Travail des déclarations (1) ;
+i) Articles R. 5422-5 et R. 5422-6, relatifs à l'obligation d'assurance contre le risque de privation d'emploi et à l'obligation pour l'employeur d'adresser à l'opérateur France Travail des déclarations ;
 
 j) Article D. 7121-40, relatif à l'affiliation à la caisse de congés payés des artistes du spectacle ;
 
@@ -501,12 +501,7 @@ f) A la caisse des congés payés mentionnée à l'article D. 7121-38 ;
 
 g) A l'administration fiscale.
 
-**Notes :**
-
-> Conformément à l’article 21 du décret n° 2024-606 du 26 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> Décret n°2000-609 du 29 juin 2000 - art. 5 (Ab) · Décret n°2024-606 du 26 juin 2024 - art. 8 · Code du travail - art. R7122-31 (T)
+> Décret n°2000-609 du 29 juin 2000 - art. 5 (Ab) · Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R7122-31 (T)
 
 #### Article R7122-17
 
@@ -628,9 +623,9 @@ Au plus tard dans les deux jours suivant l'embauche, l'employeur remet au salari
 
 #### Article R7122-22
 
-Au terme du contrat de travail, l'employeur remet au salarié un exemplaire du second volet de la déclaration unique et simplifiée permettant de satisfaire aux obligations de délivrance des attestations d'assurance chômage, du certificat de travail et du certificat justificatif du droit au congé, prévues par les articles L. 1234-19, R. 1234-9 et D. 3141-9.
+Au terme du contrat de travail, l'employeur remet au salarié un exemplaire du second volet de la déclaration unique et simplifiée permettant de satisfaire aux obligations de délivrance du document d'assurance chômage, du certificat de travail et du certificat justificatif du droit au congé, prévues par les articles L. 1234-19, R. 1234-9 et D. 3141-9.
 
-> Décret n°2000-609 du 29 juin 2000 - art. 4 al 9 (Ab) · Décret n°2021-1340 du 13 octobre 2021 - art. 2 · Code du travail - art. R7122-37 (T)
+> Décret n°2000-609 du 29 juin 2000 - art. 4 al 9 (Ab) · Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R7122-37 (T)
 
 #### Article R7122-23
 

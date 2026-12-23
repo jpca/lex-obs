@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-le-contrat-de-travail — titre-V-contrat-de-travail-temporaire-autres-contrats-de-mis"
 version_du: 2026-11-06
-articles: 101
+articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -426,159 +426,8 @@ Passé le délai de quinze jours prévu au 3° de l'article D. 1251-33, l'accept
 ## Chapitre III : Contrats conclus avec un groupement d'employeurs
 
 
-### Section 1 : Groupement d'employeurs entrant dans le champ d'application d'une même convention collective
-
-
-#### Article D1253-1
-
-Pour l'application de l'article L. 1253-6, le groupement d'employeurs adresse à l'inspection du travail dont relève son siège social, dans le mois suivant sa constitution, les informations et documents suivants :
-1° Le nom, le siège social et la forme juridique du groupement ;
-2° Les noms, prénoms et domicile des dirigeants du groupement ;
-3° Les statuts ;
-4° Une copie de l'extrait de déclaration d'association publiée au Journal officiel de la République française ou, dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle, une copie de l'inscription au registre des associations ou le numéro d'immatriculation de la coopérative artisanale au registre du commerce et des sociétés ;
-5° Une liste des membres du groupement comportant pour chacun d'eux :
-a) Lorsqu'il s'agit d'une personne morale, son siège et l'adresse de ses établissements, ainsi que la nature de sa ou de ses activités ;
-b) Lorsqu'il s'agit d'une personne physique, son adresse et, le cas échéant, le siège de l'entreprise au titre de laquelle elle adhère au groupement ainsi que la nature de la ou des activités et l'adresse des établissements ;
-c) Le nombre de salariés qu'il occupe ;
-6° La convention collective dans le champ d'application de laquelle entre le groupement.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-1 al 5 et al 6 à 10 (Ab)
-
-#### Article D1253-2
-
-La note d'information, datée et signée par la personne habilitée à cet effet par le groupement d'employeurs, est adressée par lette recommandée avec avis de réception.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-1 al 11 (Ab)
-
-#### Article D1253-3
-
-Le groupement d'employeurs informe l'agent de contrôle de l'inspection du travail de toute modification apportée aux informations mentionnées aux 1° à 3°, aux a et b du 5° et au 6° de l'article D. 1253-1, dans un délai d'un mois suivant la modification.
-
-> Décret n°2021-143 du 10 février 2021 - art. 10 · Code du travail - art. R127-1 al 12 (Ab)
-
 ### Section 2 : Groupement d'employeurs n'entrant pas dans le champ d'application d'une même convention collective
 
-
-#### Sous-section 1 : Déclaration
-
-
-##### Article D1253-4
-
-La déclaration d'activité prévue à l'article L. 1253-17 est adressée au directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi du département dans lequel le groupement d'employeurs a son siège social.
-
-Lorsque le contrôle du respect de la législation du travail par les différents membres du groupement relève de plusieurs autorités administratives, la déclaration est adressée au directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi.
-Cette déclaration, datée et signée par la personne habilitée à cet effet par le groupement, est adressée par lette recommandée avec avis de réception.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-2 al 1 et 2 et 3(Ab)
-
-##### Article D1253-5
-
-La déclaration d'activité du groupement d'employeurs comporte :
-1° Les informations mentionnées aux articles D. 1253-1 ;
-2° L'intitulé de la convention collective dans le champ d'application de laquelle entre chacun de ses membres ;
-3° La convention collective qu'il souhaite appliquer ;
-4° Le nombre et la qualification des salariés qu'il envisage d'employer.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-3 (Ab)
-
-##### Article D1253-6
-
-Le groupement d'employeurs informe le directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi de toute modification apportée aux informations mentionnées aux articles D. 1253-1, dans un délai d'un mois à compter de la modification.
-Le groupement adresse une nouvelle déclaration lorsqu'il envisage de changer de convention collective.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-5 (Ab)
-
-#### Sous-section 2 : Opposition
-
-
-##### Article D1253-7
-
-Lorsque la convention collective choisie par le groupement d'employeurs n'apparaît pas adaptée aux classifications professionnelles, aux niveaux d'emploi des salariés ou à l'activité des différents membres du groupement, ou lorsque les dispositions légales relatives aux groupements d'employeurs ne sont pas respectées au moment de la déclaration, l'autorité administrative dispose d'un délai d'un mois à compter de la réception de la déclaration pour notifier au groupement qu'elle s'oppose à l'exercice de son activité.
- La notification est adressée par lettre recommandée avec avis de réception.
- A défaut d'opposition notifiée dans le délai prévu au premier alinéa, le groupement peut exercer son activité.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-4 (Ab)
-
-##### Article D1253-8
-
-A tout moment, l'autorité administrative peut, par décision motivée, notifier son opposition à l'exercice de l'activité du groupement d'employeurs :
-1° Lorsque cet exercice ne respecte pas les dispositions légales relatives aux groupements d'employeurs ;
-2° Lorsque les stipulations de la convention collective choisie ne sont pas respectées ou lorsque celle-ci a été dénoncée ;
-3° Lorsqu'il n'est plus satisfait aux conditions prévues au premier alinéa de l'article D. 1253-7.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-6 al 1 à 4 (Ab)
-
-##### Article D1253-9
-
-Lorsque le contrôle de l'application de la législation du travail par les différents membres du groupement d'employeurs relève de plusieurs autorités administratives, le directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi ne peut s'opposer à l'exercice de l'activité du groupement qu'après avoir recueilli l'accord des autres autorités administratives compétentes.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-2 al 2 (Ab)
-
-##### Article D1253-10
-
-Le groupement d'employeurs est informé au préalable des motifs de l'opposition envisagée à la poursuite de son activité et invité à présenter ses observations dans un délai d'un mois suivant la réception de cet avis.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-6 al 5 (Ab)
-
-##### Article D1253-11
-
-La décision d'opposition fixe le délai dans lequel il cesse son activité. Ce délai ne peut être supérieur à trois mois.
- La décision lui est notifiée par lettre recommandée avec avis de réception.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-6 al 6 et 7 (Ab)
-
-#### Sous-section 3 : Recours administratif
-
-
-##### Article R1253-12
-
-La décision d'opposition peut faire l'objet d'un recours auprès du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi. Lorsque le contrôle du respect de la réglementation du travail par les membres du groupement relève de plusieurs autorités administratives, le recours est exercé auprès du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi, qui prend sa décision après accord de ces autorités.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-7 al 1 et 2 (Ab)
-
-##### Article R1253-13
-
-Le recours prévu à l'article R. 1253-12 est formé dans un délai d'un mois à compter de la notification de la décision contestée.
-La décision est notifiée au demandeur par lettre recommandée avec avis de réception dans un délai d'un mois à compter de la réception du recours.
-A défaut de notification dans ce délai, le recours est réputé rejeté.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-7 al 3 et 4 (Ab)
 
 ### Section 3 : Groupement d'employeurs pour le remplacement de chefs d'exploitation agricole ou d'entreprises artisanales, industrielles ou commerciales ou de personnes physiques exerçant une profession libérale
 
@@ -624,143 +473,6 @@ Seules les personnes mentionnées à l'article R. 1253-14 ayant adhéré au grou
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-1 al 1 (Ab)
 
-#### Sous-section 2 : Agrément
-
-
-##### Paragraphe 1 : Demande d'agrément
-
-
-###### Article R1253-19
-
-Le groupement d'employeurs adresse une demande d'agrément au directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi du département dans lequel le groupement d'employeurs a son siège social.
-
-Lorsque le contrôle du respect de la législation du travail par les différents membres du groupement relève de plusieurs autorités administratives, la déclaration est adressée au directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-9-2 al 1 (Ab)
-
-###### Article R1253-20
-
-Sont joints à la demande d'agrément, les renseignements et les documents énumérés aux 1° à 5° de l'article D. 1253-1 ainsi que la convention collective que le groupement d'employeurs envisage d'appliquer.
-La demande d'agrément est datée et signée par la personne habilitée à cet effet par le groupement.
-Elle est adressée dans le mois suivant sa constitution, par lettre recommandée avec avis de réception.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-2 al 1 et 2 (Ab)
-
-##### Paragraphe 2 : Délivrance de l'agrément
-
-
-###### Article R1253-21
-
-Pour être agréé, le groupement d'employeurs doit répondre aux conditions suivantes :
- 1° La convention collective qu'il entend appliquer doit être la mieux adaptée à l'activité de ses différents membres et aux emplois exercés par ses salariés ;
- 2° Ses statuts doivent définir la zone géographique d'exécution des contrats de travail des salariés qu'il envisage d'employer et prévoir que ces contrats contiendront des clauses prenant en compte les sujétions liées aux changements de lieux d'emploi et à la durée des missions de ces salariés.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-3 (Ab)
-
-###### Article R1253-22
-
-L'autorité administrative dispose d'un délai d'un mois suivant la réception de la demande d'agrément pour notifier sa décision au groupement d'employeurs. En cas de refus, la décision est motivée.
- Cette notification est adressée par lettre recommandée avec avis de réception.
- A défaut de notification dans le délai d'un mois suivant la réception de la demande, l'agrément est réputé refusé.
-
-> Code du travail - art. R127-9-4 al 1 à 3 (Ab) · Code du travail - art. R127-9-4 al 4 (Ab) · Décret n°2008-244 du 7 mars 2008 - art. (V)
-
-###### Article R1253-23
-
-Les organisations d'employeurs et de salariés représentatives dans le champ de la convention collective choisie sont informées par l'autorité administrative des agréments délivrés.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V)
-
-###### Article R1253-24
-
-Le groupement d'employeurs fait connaître ultérieurement à l'autorité administrative toute modification des informations mentionnées aux 1° à 3° de l'article D. 1253-1 dans un délai d'un mois suivant la modification.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-5 al 1 (Ab)
-
-###### Article R1253-25
-
-Le groupement d'employeurs tient en permanence à la disposition de l'autorité administrative tous les documents permettant à celle-ci de vérifier, pour chaque adhérent du groupement, les indications mentionnées au 5° de l'article D. 1253-1 et de connaître le motif, le lieu et la durée des interventions de chacun des salariés du groupement.
-Ces justificatifs sont conservés pendant une durée minimale de cinq ans suivant l'année civile au cours de laquelle ils ont été établis, sous réserve des dispositions légales plus contraignantes.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-5 al 2 (Ab)
-
-###### Article R1253-26
-
-L'autorité administrative peut demander au groupement d'employeurs de choisir une autre convention collective lorsque celle qui est appliquée n'apparaît plus adaptée à l'activité des différents membres du groupement ou aux emplois exercés par les salariés, ou lorsque cette convention a cessé de produire effet.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-6 (Ab)
-
-##### Paragraphe 3 : Retrait d'agrément
-
-
-###### Article R1253-27
-
-L'autorité administrative peut mettre fin à l'agrément du groupement, par décision motivée :
-1° Lorsque ne sont pas respectées les dispositions légales relatives aux groupements d'employeurs ;
-2° Lorsque les stipulations de la convention collective choisie ne sont pas respectées ;
-3° Lorsque le groupement ne donne pas suite à la demande de l'autorité administrative de choisir une nouvelle convention collective en application de l'article R. 1253-26.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-7 al 1 à 4 (Ab)
-
-###### Article R1253-28
-
-Le groupement d'employeurs est informé au préalable des motifs du projet de retrait de l'agrément et invité à présenter ses observations dans un délai d'un mois suivant la réception de l'avis.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-7 al 5 (Ab)
-
-###### Article R1253-29
-
-La décision de retrait d'agrément est notifiée au groupement d'employeurs par lettre recommandée avec avis de réception.
- Le groupement cesse son activité dans un délai fixé par la décision de retrait. Ce délai ne peut dépasser trois mois.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-7 al 6 (Ab)
-
-##### Paragraphe 4 : Recours hiérarchique
-
-
-###### Article R1253-30
-
-Les décisions de délivrance d'agrément, de changement de convention collective et de retrait d'agrément du groupement d'employeurs peuvent faire l'objet d'un recours auprès de l'autorité mentionnée à l'article R. 1253-12 dans un délai d'un mois à compter de la notification de la décision contestée.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-8 al 1 et 2 (Ab)
-
-###### Article R1253-31
-
-L'autorité administrative saisie d'un recours dispose d'un délai de quinze jours pour prendre sa décision à compter de sa saisine.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-8 al 3 (Ab)
-
-###### Article R1253-32
-
-Lorsque le contrôle du respect de la réglementation du travail par les membres du groupement relève de plusieurs autorités administratives, la décision est prise par le directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi après accord de ces autorités.
-
-**Notes :**
-
-> Décret n° 2009-1377 du 10 novembre 2009 article 7 I : Les dispositions du présent décret prennent effet, dans chaque région, à la date de nomination du directeur régional des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (Les arrêtés de nomination de ces directeurs ont été publiés par arrêtés des 30 décembre 2009 et 9 février 2010, parus respectivement au Journal officiel des 5 janvier et 14 février 2010).
->
-> Conformément à l'article 15 du même décret elles ne s'appliquent ni à la région Ile-de-France ni aux régions d'outre-mer.
->
-> Conformément à l'article 2 du décret n° 2010-687 du 24 juin 2010, les dispositions du décret n° 2009-1377 du 10 novembre 2009 s'appliquent à la région Ile-de-France à compter du 1er juillet 2010.
->
-
-> Décret n°2009-1377 du 10 novembre 2009 - art. 11 (V) · Code du travail - art. R127-9-8 al 4 (Ab)
-
-###### Article R1253-33
-
-La décision est notifiée au requérant par lettre recommandée avec avis de réception dans un délai d'un mois à compter de la réception du recours.
- A défaut de notification dans ce délai, le recours est réputé rejeté.
-
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-9-8 al 5 (Ab)
-
 #### Sous-section 3 : Contrats de travail
 
 
@@ -792,14 +504,6 @@ Les moyens de toute nature affectés au groupement d'employeurs sont identifiés
 Lorsque le groupement d'employeurs n'est constitué qu'au bénéfice d'une partie seulement des associés d'une société interprofessionnelle de soins ambulatoires, les charges communes à ces associés constituent pour chacun d'entre eux, en fonction de leur quote-part, une charge individuelle.
 
 > Décret n°2021-747 du 9 juin 2021 - art. 1 · Code du travail - art. R127-12 al 2 (Ab)
-
-##### Article R1253-37
-
-La société déclare l'exercice d'une activité de groupement d'employeurs selon les modalités prévues aux articles D. 1253-1 à D. 1253-3.
-
-Elle précise l'organisation qu'elle entend mettre en œuvre pour respecter les obligations de la présente section.
-
-> Décret n°2021-747 du 9 juin 2021 - art. 1 · Code du travail - art. R127-13 (Ab)
 
 #### Sous-section 2 : Conditions d'emploi et de travail
 
@@ -847,15 +551,34 @@ Dans le cas d'une mise à disposition du salarié, prévue au 1° de l'article R
 #### Article R1253-43
 
 Lorsque les adhérents de droit privé du groupement d'employeurs comprenant des collectivités territoriales entrent dans le champ de la même convention collective, celle-ci s'applique au groupement constitué en application de l'article L. 1253-19.
-Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement, sous réserve des dispositions de l'article D. 1253-7.
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-10 (Ab)
+Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement.
+
+> Décret n°2026-1214 du 21 décembre 2026 - art. 3 · Code du travail - art. R127-10 (Ab)
 
 #### Article R1253-44
 
-La compétence de l'autorité administrative pour l'information prévue à l'article D. 1253-1 et la déclaration prévue aux articles D. 1253-4 et D. 1253-6 est appréciée en fonction des activités des seuls adhérents de droit privé.
+En application de l'article L. 1253-23, le groupement d'employeur adresse à l'inspection du travail dont relève son siège social, dans le mois suivant sa constitution, les informations et documents suivants :
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R127-11 (Ab)
+ 1° Le nom, le siège social et la forme juridique du groupement ;
+
+ 2° Les noms, prénoms et domicile des dirigeants du groupement ;
+
+ 3° Les statuts ;
+
+ 4° Une copie de l'extrait de déclaration d'association publiée au Journal officiel de la République française ou, dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle, une copie de l'inscription au registre des associations ou le numéro d'immatriculation de la coopérative artisanale au registre du commerce et des sociétés ;
+
+ 5° Une liste des membres du groupement comportant pour chacun d'eux :
+
+ a) Lorsqu'il s'agit d'une personne morale, son siège et l'adresse de ses établissements, ainsi que la nature de sa ou de ses activités ;
+
+ b) Lorsqu'il s'agit d'une personne physique, son adresse et, le cas échéant, le siège de l'entreprise au titre de laquelle elle adhère au groupement ainsi que la nature de la ou des activités et l'adresse des établissements ;
+
+ c) Le nombre de salariés qu'il occupe ;
+
+ 6° La convention collective dans le champ d'application de laquelle entre le groupement.
+
+> Décret n°2026-1214 du 21 décembre 2026 - art. 3 · Code du travail - art. R127-11 (Ab)
 
 ### Section 6 : Groupements d'employeurs pour l'insertion et la qualification
 
@@ -981,44 +704,6 @@ A l'exception des articles R. 1251-12, R. 1251-18 et R. 1251-25 à R. 1251-29, l
 
 > Décret n°2015-1886 du 30 décembre 2015 - art. 2 · Code du travail - art. R1255-2 (V) · Code du travail - art. R152-5 (Ab)
 
-### Article R1254-3
-
-La déclaration préalable d'entreprise de portage salarial prévue à l'article L. 1254-27 comporte les mentions suivantes :
-
-1° L'indication de l'opération envisagée : création d'une entreprise de portage salarial, ouverture d'une succursale, d'une agence ou d'un bureau annexe, déplacement du siège ou cessation d'activité ;
-
-2° Le nom, le siège et le caractère juridique de l'entreprise ainsi que, le cas échéant, la localisation de la succursale, de l'agence ou du bureau annexe ;
-
-3° La date d'effet de l'opération envisagée ;
-
-4° Les nom, prénoms, domicile et nationalité des dirigeants de l'entreprise ou de la succursale ou de l'agence ou du bureau annexe intéressés ;
-
-5° La désignation de l'organisme auquel l'entreprise de portage salarial verse les cotisations de sécurité sociale ainsi que son numéro d'employeur ;
-
-6° Les domaines géographiques et professionnels dans lesquels l'entreprise entend porter ses salariés ;
-
-7° Le nombre de salariés permanents que l'entreprise emploie ou envisage d'employer pour assurer le fonctionnement de ses propres services.
-
-> Décret n°2015-1886 du 30 décembre 2015 - art. 2 · Code du travail - art. R1255-3 (V) · Code du travail - art. R152-6 al 1 et 2 (Ab)
-
-### Article R1254-4
-
-La déclaration préalable est datée et signée par le représentant légal de l'entreprise de portage salarial.
-
- Elle est adressée en deux exemplaires, sous pli recommandé avec accusé de réception, à l'inspection du travail dont relève le siège de l'entreprise. Elle est adressée dans les mêmes conditions à l'inspection du travail dont relève la succursale, l'agence ou le bureau annexe dont l'ouverture est prévue.
-
- L'entreprise de portage salarial informe l'inspection du travail des modifications de sa situation.
-
-> Décret n°2015-1886 du 30 décembre 2015 - art. 2 · Code du travail - art. R1255-4 (V) · Code du travail - art. R152-6-1 al 1 et 2 (Ab)
-
-### Article R1254-5
-
-L'agent de contrôle de l'inspection du travail, après s'être assuré de la conformité de la déclaration préalable avec les obligations prévues aux articles R. 1254-2 et R. 1254-3, en retourne un exemplaire visé à l'expéditeur dans un délai de quinze jours à compter de la réception.
-
-L'entrée en activité de l'entreprise, de la succursale, de l'agence ou du bureau annexe ne peut précéder la réception du document mentionné au premier alinéa ou l'expiration du délai prévu par cet alinéa.
-
-> Décret n°2021-143 du 10 février 2021 - art. 10 · Code du travail - art. R1255-5 (V) · Code du travail - art. R152-6-1 al 1 et 3 (Ab)
-
 ## Chapitre V : Dispositions pénales
 
 
@@ -1091,9 +776,3 @@ Le fait, pour la personne responsable de la gestion des installations ou des moy
 La récidive de la contravention prévue au présent article est réprimée conformément aux articles 132-11 et 132-15 du code pénal.
 
 > Décret n°2015-1886 du 30 décembre 2015 - art. 1 · Code du travail - art. R1254-8 (T)
-
-#### Article R1255-9
-
-Le fait, pour la personne mentionnée à l'article D. 1253-2 et au dernier alinéa de l'article D. 1253-4, de transmettre des informations inexactes ou de ne pas faire connaître leur modification dans le délai fixé à ces articles, est puni de l'amende prévue pour les contraventions de la deuxième classe.
-
-> Décret n°2015-1886 du 30 décembre 2015 - art. 1 · Code du travail - art. R1254-9 (T)

@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-le-contrat-de-travail — titre-III-rupture-du-contrat-de-travail-a-duree-indeterminee"
 version_du: 2026-11-06
-articles: 135
+articles: 137
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -939,43 +939,44 @@ Le reçu pour solde de tout compte est dénoncé par lettre recommandée.
 #### Sous-section 3 : Attestation d'assurance chômage
 
 
-##### Article R1234-9
-
-L'employeur délivre au salarié, au moment de l'expiration ou de la rupture du contrat de travail, les attestations et justifications qui lui permettent d'exercer ses droits aux prestations mentionnées à l'article L. 5421-2 et transmet sans délai ces mêmes attestations à l'opérateur France Travail.
-
-Les employeurs d'au moins onze salariés effectuent cette transmission à l'opérateur France Travail par voie électronique, sauf impossibilité pour une cause qui leur est étrangère, selon des modalités précisées par un arrêté du ministre chargé de l'emploi. (1)
-
-**Notes :**
-
-> (1) Décret n° 2011-138 du 1er février 2011, article 2 : ces dispositions sont applicables à compter du 1er janvier 2012.
->
-> Conformément à l’article 21 du décret n° 2024-606 du 26 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> Décret n°2024-606 du 26 juin 2024 - art. 8 · Code du travail - art. R351-5 al 1 (Ab)
-
 ##### Article R1234-10
 
-Un modèle d'attestation est établi par l'organisme gestionnaire du régime d'assurance chômage.
+Un modèle de document d'assurance chômage est établi par l'organisme gestionnaire du régime d'assurance chômage.
 
-**Notes :**
-
-> Conformément à l'article 14 du décret n° 2008-1010 du 29 septembre 2008, les dispositions de l'article 7 dudit décret entrent en vigueur à la date mentionnée à l'article 9 de la loi n° 2008-126 du 13 février 2008 relative à la réforme de l'organisation du service public de l'emploi. Cette date correspond à la première réunion du conseil d'administration de l'institution prévue à l'article L. 5312-1 du code du travail. La création de pôle emploi est effective depuis le 1er janvier 2009.
->
-
-> Décret n°2008-1010 du 29 septembre 2008 - art. 7 · Code du travail - art. R351-5 al 2 (Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 2 (Ab)
 
 ##### Article R1234-11
 
-Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne remettre les attestations et justifications mentionnées à l'article R. 1234-9 que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ces documents dès le jour d'expiration du contrat.
+Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne délivrer le document d'assurance chômage mentionné à l'article R. 1234-9 que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ce document dès le jour d'expiration du contrat.
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R351-5 al 3 (Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 3 (Ab)
 
 ##### Article R1234-12
 
-Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article L. 1251-46, tiennent lieu d'attestation pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle d'attestation prévu à l'article R. 1234-10.
+Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article L. 1251-46, tiennent lieu de document d'assurance chômage pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle de document d'assurance chômage prévu à l'article R. 1234-10.
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R351-5 al 4 (Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 4 (Ab)
+
+### Section 3 : Document d'assurance chômage
+
+
+#### Article R1234-10
+
+Un modèle de document d'assurance chômage est établi par l'organisme gestionnaire du régime d'assurance chômage.
+
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 2 (Ab)
+
+#### Article R1234-11
+
+Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne délivrer le document d'assurance chômage mentionné à l'article R. 1234-9 que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ce document dès le jour d'expiration du contrat.
+
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 3 (Ab)
+
+#### Article R1234-12
+
+Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article L. 1251-46, tiennent lieu de document d'assurance chômage pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle de document d'assurance chômage prévu à l'article R. 1234-10.
+
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R351-5 al 4 (Ab)
 
 ## Chapitre V : Contestations et sanctions des irrégularités du licenciement
 
@@ -1561,6 +1562,6 @@ Le fait de méconnaître les dispositions des articles R. 1233-15 et R. 1233-16,
 
 ### Article R1238-7
 
-Le fait de méconnaître les dispositions des articles R. 1234-9 à R. 1234-12, relatives à l'attestation d'assurance chômage, est puni de l'amende prévue pour les contraventions de la cinquième classe.
+Le fait pour l'employeur de méconnaître les dispositions des articles R. 1234-9 à R. 1234-12, relatives au document d'assurance chômage, est puni de l'amende prévue pour les contraventions de la cinquième classe.
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R365-1 (Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code du travail - art. R365-1 (Ab)

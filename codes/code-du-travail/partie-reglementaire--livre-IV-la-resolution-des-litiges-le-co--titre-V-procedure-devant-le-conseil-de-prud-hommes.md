@@ -465,18 +465,13 @@ e) Le versement de l'indemnité de fin de contrat prévue à l'article L. 1243-8
 
 4° Toutes mesures nécessaires à la conservation des preuves ou des objets litigieux.
 
-Au vu des pièces fournies par le salarié, il peut prendre une décision provisoire palliant l'absence de délivrance par l'employeur de l'attestation prévue à l'article R. 1234-9. Cette décision récapitule les éléments du modèle d'attestation prévu à l'article R. 1234-10, permettant au salarié d'exercer ses droits aux prestations mentionnées à l'article L. 5421-2.
+Au vu des pièces fournies par le salarié, il peut prendre une décision provisoire palliant l'absence de délivrance par l'employeur du document d'assurance chômage prévu à l'article R. 1234-9. Cette décision récapitule les éléments du modèle de document prévu à l'article R. 1234-10, permettant au salarié d'exercer ses droits aux prestations mentionnées à l'article L. 5421-2.
 
-Cette décision ne libère pas l'employeur de ses obligations résultant des dispositions des articles R. 1234-9 à R. 1234-12 relatives à l'attestation d'assurance chômage.
+Cette décision ne libère pas l'employeur de ses obligations résultant des dispositions des articles R. 1234-9 à R. 1234-12 relatives au document d'assurance chômage.
 
 Elle est notifiée à l'opérateur France Travail du lieu de domicile du salarié. Tierce opposition peut être formée par l'opérateur France Travail dans le délai de deux mois.
 
-**Notes :**
-
-> Conformément à l’article 21 du décret n° 2024-606 du 26 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> Décret n°2024-606 du 26 juin 2024 - art. 8 · Code de procédure civile - art. 879 (M) · Code du travail - art. R516-18 al 1 et 2 et al 3 et al 4 et 5(Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code de procédure civile - art. 879 (M) · Code du travail - art. R516-18 al 1 et 2 et al 3 et al 4 et 5(Ab)
 
 #### Article R1454-15
 
@@ -642,14 +637,9 @@ Les décisions du conseil de prud'hommes sont notifiées aux parties par le gref
 
 Les parties sont informées des mesures d'administration judiciaire par tous moyens.
 
-Lorsque le bureau de conciliation et d'orientation a pris une décision provisoire palliant l'absence de délivrance par l'employeur de l'attestation prévue à l'article R. 1234-9, la décision rendue au fond par le bureau de jugement est notifiée à l'agence de l'opérateur France Travail dans le ressort de laquelle est domicilié le salarié. L'opérateur France Travail peut former tierce opposition dans le délai de deux mois.
+Lorsque le bureau de conciliation et d'orientation a pris une décision provisoire palliant l'absence de délivrance par l'employeur du document d'assurance chômage prévu à l'article R. 1234-9, la décision rendue au fond par le bureau de jugement est notifiée à l'agence de l'opérateur France Travail dans le ressort de laquelle est domicilié le salarié. L'opérateur France Travail peut former tierce opposition dans le délai de deux mois.
 
-**Notes :**
-
-> Conformément à l’article 21 du décret n° 2024-606 du 26 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> Décret n°2024-606 du 26 juin 2024 - art. 8 · Code de procédure civile - art. 879 (M) · Code du travail - art. R516-42 (Ab)
+> Décret n°2026-1214 du 21 décembre 2026 - art. 1 · Code de procédure civile - art. 879 (M) · Code du travail - art. R516-42 (Ab)
 
 #### Article R1454-27
 

@@ -376,7 +376,7 @@ Le recours à un dispositif simplifié par les employeurs mentionnés au 1° et 
 
 1° Formalités prévues par les articles D. 4622-1 à D. 4622-4, relatifs aux services de santé au travail, et R. 4624-10 à R. 4624-14, relatifs à l'examen d'embauche ;
 
-2° Déclarations auprès de l'ensemble des administrations ou organismes intéressés au titre des articles R. 1234-9 à R. 1234-12, relatifs à l'attestation d'emploi, et R. 5422-5 à R. 5422-8, relatifs aux obligations d'assurance contre le risque de privation d'emploi et de déclaration des rémunérations ;
+2° Déclarations auprès de l'ensemble des administrations ou organismes intéressés au titre des articles R. 1234-9 à R. 1234-12, relatifs au document d'assurance chômage, et R. 5422-5 à R. 5422-8, relatifs aux obligations d'assurance contre le risque de privation d'emploi et de déclaration des rémunérations ;
 
 3° Déclaration auprès des administrations ou organismes intéressés au titre de l'article L. 3141-32, relatif aux caisses de congés payés ;
 
@@ -384,7 +384,7 @@ Le recours à un dispositif simplifié par les employeurs mentionnés au 1° et 
 
 5° Déclarations prescrites par les institutions mentionnées au livre IX du code de la sécurité sociale.
 
-> Code du travail - art. D1273-7 (T) · Code du travail - art. R128-1 al 4 (Ab) · Décret n°2019-198 du 15 mars 2019 - art. 2 · Code du travail - art. R128-2 al 1 et 2 (Ab)
+> Code du travail - art. R128-1 al 4 (Ab) · Décret n°2026-1215 du 21 décembre 2026 - art. 1 · Code du travail - art. D1273-7 (T) · Code du travail - art. R128-2 al 1 et 2 (Ab)
 
 ### Article D1272-3
 
