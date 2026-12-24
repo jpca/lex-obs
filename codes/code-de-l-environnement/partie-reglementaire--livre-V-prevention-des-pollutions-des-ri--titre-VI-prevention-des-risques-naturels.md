@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-VI-prevention-des-risques-naturels"
 version_du: 2026-10-25
-articles: 123
+articles: 126
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2049,11 +2049,35 @@ Les stratégies locales ne comprennent pas de mesures augmentant sensiblement, d
 ### Section 6 : Dispositions communes
 
 
-#### Article R566-18
+#### Sous-section 1 : Coordination transfrontalière
 
-Lorsqu'un bassin ou groupement de bassins s'étend au-delà des frontières sur le territoire d'un Etat membre de l'Union européenne, le préfet coordonnateur de bassin est chargé, sous l'autorité du ministre des affaires étrangères, d'assurer avec les autorités compétentes de cet Etat l'échange d'informations pertinentes relatives à l'évaluation préliminaire des risques d'inondation mentionnée à l'article L. 566-3, la coordination pour l'identification des territoires mentionnés à l'article L. 566-5, l'échange d'informations préalables à l'élaboration des cartes des surfaces inondables et des risques d'inondation mentionnées à l'article L. 566-6, et la coordination lors de l'élaboration du plan de gestion des risques d'inondation mentionné à l'article L. 566-7
 
-> Décret n°2011-227 du 2 mars 2011 - art. 1
+##### Article R566-18
+
+Lorsqu'un bassin ou groupement de bassins s'étend au-delà des frontières sur le territoire d'un Etat membre de l'Union européenne, le préfet coordonnateur de bassin est chargé, sous l'autorité du ministre des affaires étrangères, d'assurer avec les autorités compétentes de cet Etat l'échange d'informations pertinentes relatives à l'évaluation préliminaire des risques d'inondation mentionnée à l'article L. 566-3, la coordination pour l'identification des territoires mentionnés à l'article L. 566-5, l'échange d'informations préalables à l'élaboration des cartes des surfaces inondables et des risques d'inondation mentionnées à l'article L. 566-6, et la coordination lors de l'élaboration du plan de gestion des risques d'inondation mentionné à l'article L. 566-7.
+
+> Décret n°2026-1220 du 22 décembre 2026 - art. 1
+
+#### Sous-section 2 : Réserve d'ingénierie
+
+
+##### Article D566-19
+
+En application de l'article L. 566-2-1, par délibérations concordantes de leurs organes délibérants, les collectivités territoriales et les établissements publics de coopération intercommunale peuvent instituer une réserve d'ingénierie. Le périmètre géographique d'intervention de cette réserve peut dépasser le ressort territorial des collectivités et établissements l'ayant institué.
+
+> Décret n°2026-1220 du 22 décembre 2026 - art. 2
+
+##### Article D566-20
+
+Lorsqu'une collectivité territoriale ou un établissement public de coopération intercommunale ayant contribué à instituer une réserve d'ingénierie souhaite s'en désengager, il en avertit les autres collectivités territoriales et établissements publics de coopération intercommunale concernés avec un préavis de trois mois. Ce préavis est porté à six mois lorsque cette collectivité ou cet établissement assure l'accueil de la réserve d'ingénierie.
+
+> Décret n°2026-1220 du 22 décembre 2026 - art. 2
+
+##### Article D566-21
+
+A tout moment, toute commune localisée dans le périmètre géographique d'intervention de la réserve d'ingénierie, et satisfaisant à la condition prévue par le premier alinéa de l'article L. 566-2-1, peut solliciter l'appui de la réserve d'ingénierie. Cet appui peut également être sollicité par un établissement public de coopération intercommunale à fiscalité propre au bénéfice d'une ou plusieurs communes satisfaisant à la condition prévue au premier alinéa de l'article L. 566-2-1 et qui sont localisées dans le périmètre géographique d'intervention de la réserve.
+
+> Décret n°2026-1220 du 22 décembre 2026 - art. 2
 
 ## Chapitre VII : Dispositions particulières relatives à la prévention des incendies de forêt et de végétation
 

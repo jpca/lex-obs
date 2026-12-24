@@ -3,7 +3,7 @@ code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-III-l-organisation-des-enseignemen — titre-Ier-l-organisation-generale-des-enseignements"
 version_du: 2026-10-31
-articles: 176
+articles: 174
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1510,39 +1510,6 @@ En application de l'article L. 313-5, les centres mentionnés à l'article D. 31
 #### Sous-section 1 : Organisation administrative
 
 
-##### Article D313-14
-
-I.-Conformément aux dispositions de l'article L. 313-6 et en liaison avec les établissements d'enseignement, les administrations, les professions et organismes intéressés, l'Office national d'information sur les enseignements et les professions est chargé :
-
-1° D'élaborer, de diffuser et de mettre à la disposition de tous les publics, selon toutes modalités et supports adaptés, la documentation de portée nationale et les ressources pédagogiques nécessaires à la construction d'un parcours d'orientation scolaire et professionnel tout au long de la vie en lien avec les délégués régionaux académiques de l'information et de l'orientation et les chefs de service académique de l'information et de l'orientation ;
-
-2° D'alimenter, d'actualiser et de mettre à la disposition de tous les publics, les données nationales sur l'offre de formation et la certification ;
-
-3° D'apporter son concours aux régions pour l'élaboration de la documentation de portée régionale sur les enseignements et les professions ;
-
-4° De contribuer aux études et recherches relatives aux méthodes et aux moyens propres à faciliter l'information et l'accompagnement à l'orientation tout au long de la vie ;
-
-5° De contribuer aux études et recherches tendant à améliorer la connaissance des activités professionnelles et de leur évolution ;
-
-6° De contribuer à la définition des orientations générales de la politique de formation des équipes éducatives chargées de l'accompagnement et de l'information sur les enseignements et les professions et de participer à son perfectionnement.
-
-II.-Dans ce cadre, l'office peut passer convention avec tous les organismes intéressés, notamment avec :
-
-1° Les universités, pour leur permettre de remplir les missions définies aux articles L. 611-2 et L. 611-3 et de contribuer, dans le cadre de la planification établie par le Conseil national de l'enseignement supérieur et de la recherche, à l'adaptation réciproque des débouchés professionnels et des enseignements universitaires dispensés ;
-
-1° bis.-Les organismes de recherche pour promouvoir les connaissances sur le processus d'orientation et favoriser le développement des compétences à s'orienter ;
-
-2° L'opérateur France Travail.
-
-Il est également chargé d'apporter sa collaboration aux administrations et aux organismes intéressés par les questions qui relèvent de sa compétence, et notamment à France compétences instituée par les articles L. 6123-5 à L. 6123-14 du code du travail en vue de l'élaboration et de la mise en oeuvre de la politique coordonnée de formation professionnelle et de promotion sociale.
-
-**Notes :**
-
-> Conformément à l’article 21 du décret n° 2024-606 du 26 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> Décret n°70-238 du 19 mars 1970 - art. 1 (Ab) · Décret n°70-239 du 19 mars 1970 - art. 1 (Ab) · Décret n°2024-606 du 26 juin 2024 - art. 13
-
 ##### Article D313-15
 
 L'Office national d'information sur les enseignements et les professions est administré par un conseil d'administration assisté d'un conseil d'orientation. Il est dirigé par un directeur général.
@@ -1769,26 +1736,6 @@ Le directeur adjoint et le secrétaire général sont nommés, après avis du di
 Tout fonctionnaire nommé à l'un de ces emplois peut se voir retirer cet emploi dans l'intérêt du service.
 
 > Décret 2005-1312 2005-10-21 art. 2, alinéas 1 et 2, en ce qui concerne l'ONISEP, art. 7, en ce qui concerne l'ONISEP · Décret n°2005-1312 du 21 octobre 2005 - art. 2, v. init · Décret n°2005-1312 du 21 octobre 2005 - art. 7, v. init · Décret n°2006-583 du 23 mai 2006 · Décret n°2023-596 du 13 juillet 2023 - art. 8
-
-##### Article D313-24
-
-Dans chaque région académique, une direction territoriale de l'Office national d'information sur les enseignements et les professions est dirigée par un directeur territorial exerçant sous l'autorité fonctionnelle du délégué régional académique à l'information et à l'orientation et sous l'autorité hiérarchique du directeur général de l'Office national sur les enseignements et les professions.
-
- La direction territoriale est chargée notamment :
-
- 1° D'alimenter et d'actualiser les données à l'échelle de la région académique de la formation initiale et participer à la production de ressources pédagogiques en orientation ;
-
- 2° D'accompagner les acteurs régionaux dans la bonne utilisation des données mises à disposition ;
-
- 3° De mettre à la disposition des centres chargés de l'information et de l'orientation les moyens de documentation et d'information nécessaires à leur action ;
-
- 4° De participer avec les services académiques, sous la direction du délégué régional académique à l'information et à l'orientation, aux actions de promotion et de formation visant à renforcer la connaissance et l'information nécessaire à la construction d'un parcours d'orientation scolaire et professionnel ;
-
- 5° De participer en réseau aux études et enquêtes visant à mieux analyser les besoins et usages des parties prenantes de l'orientation ainsi que l'évolution des besoins en compétences, en particulier pour l'analyse des besoins des usagers et l'évolution des qualifications professionnelles.
-
- A ces fins, la direction territoriale collabore avec les divers services ou organismes régionaux compétents, et notamment avec le comité régional de l'emploi, de la formation et de l'orientation professionnelles prévu aux articles L. 6123-3 et R. 6123-3-3 du code du travail. Elle passe également, au nom de l'office, avec les régions, les universités et les autres établissements à caractère scientifique, culturel et professionnel, les conventions de coopération nécessaires.
-
-> Décret n°70-239 du 19 mars 1970 - art. 9 (M) · Décret n°70-239 du 19 mars 1970 - art. 9 (Ab) · Décret n°2023-596 du 13 juillet 2023 - art. 10
 
 #### Sous-section 2 : Organisation financière
 

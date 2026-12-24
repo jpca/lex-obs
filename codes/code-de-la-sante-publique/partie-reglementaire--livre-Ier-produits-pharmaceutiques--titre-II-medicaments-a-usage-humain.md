@@ -647,7 +647,7 @@ Elle indique, le cas échéant, le classement du médicament dans les catégorie
 
 3° Médicament soumis à prescription restreinte en application des dispositions de l'article R. 5121-77.
 
-Pour un médicament classé dans une des catégories de médicaments mentionnées au 1°, 2°, 3° ou 4° de l'article R. 5121-77, elle comporte, le cas échéant, la mention " Article R. 5121-96 du code de la santé publique " et désigne les utilisateurs habilités. Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes, elle indique la ou les spécialités requises pour pouvoir le prescrire.
+Pour un médicament classé dans une des catégories de médicaments mentionnées au 1°, 2°, 3° ou 4° de l'article R. 5121-77, elle comporte, le cas échéant, la mention " Article R. 5121-96 du code de la santé publique " et désigne les utilisateurs habilités. Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins, elle indique la ou les spécialités ou compétences complémentaires requises dans les conditions prévues au 1° de l'article R. 5121-91 pour pouvoir le prescrire.
 
 Elle indique le cas échéant que le médicament ne peut être délivré qu'aux professionnels de santé habilités à les prescrire et à les administrer en vertu de l'article R. 5121-80.
 
@@ -657,7 +657,7 @@ Elle indique la fréquence de transmission du rapport périodique actualisé de 
 
 L'autorisation est accompagnée du résumé des caractéristiques du produit mentionné à l'article R. 5121-21, du libellé de la notice et du libellé de l'étiquetage, tels qu'approuvés par le directeur général de l'agence.
 
-> Décret n°2021-1931 du 30 décembre 2021 - art. 1 · Code de la santé publique - art. R5135 (Ab) · Code de la santé publique R5135 al. 1 à 9
+> Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5135 (Ab) · Code de la santé publique R5135 al. 1 à 9
 
 ##### Article R5121-36-1
 
@@ -2191,22 +2191,17 @@ L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre
 
 3° Médicament à prescription initiale hospitalière ;
 
-4° Médicament à prescription réservée à certains médecins spécialistes ;
+4° Médicament à prescription réservée à certains médecins ;
 
 5° Médicament nécessitant une surveillance particulière pendant le traitement.
 
-Le classement d'un médicament dans la catégorie mentionnée au 5° ne fait pas obstacle à son classement dans une autre catégorie de médicaments soumis à prescription restreinte.
+Le classement d'un médicament dans la catégorie mentionnée au 4° ou au 5° ne fait pas obstacle à son classement dans une autre catégorie de médicaments soumis à prescription restreinte.
 
 L'autorisation de mise sur le marché, l'autorisation d'accès précoce ou compassionnel ou le cadre de prescription compassionnelle ou l'autorisation d'importation d'un médicament soumis à prescription restreinte peut, pour tout ou partie des risques liés à son utilisation, imposer au prescripteur de mentionner sur l'ordonnance qu'il a informé le patient de ces risques.
 
 Lorsque la spécialité de référence d'une spécialité générique est classée dans une catégorie de médicaments soumis à prescription restreinte, l'autorisation de mise sur le marché de la spécialité générique procède au même classement.
 
-**Notes :**
-
-> Conformément à l’article 4 du décret n° 2021-869 du 30 juin 2021, ces dispositions entrent en vigueur le 1er juillet 2021 sous réserve des dispositions mentionnées au présent article.
->
-
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-869 du 30 juin 2021 - art. 1 · Code de la santé publique - art. R5143-5-1 (Ab) · Code de la santé publique - art. R5143-5-1 (M)
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5143-5-1 (Ab) · Code de la santé publique - art. R5143-5-1 (M)
 
 ##### Article R5121-78
 
@@ -2292,14 +2287,9 @@ Le classement dans la catégorie des médicaments à prescription hospitalière 
 
 ##### Article R5121-86
 
-L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut réserver sa prescription aux médecins mentionnés à l'article R. 5121-85 qui possèdent une qualification reconnue dans les conditions prévues à l'article R. 5121-91. L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut, en outre, prévoir que, pendant tout ou partie du traitement, il doit être administré au cours d'actes de soins ou de diagnostic effectués, sans hospitalisation, dans un établissement de santé ou un établissement de transfusion sanguine autorisé à dispenser des médicaments aux malades qui y sont traités.
+L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut réserver sa prescription à certains des médecins mentionnés à l'article R. 5121-85, en fonction de leur spécialité ou de leurs compétences complémentaires, dans les conditions prévues au 1° de l'article R. 5121-91. L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut, en outre, prévoir que, pendant tout ou partie du traitement, il doit être administré au cours d'actes de soins ou de diagnostic effectués, sans hospitalisation, dans un établissement de santé ou un établissement de transfusion sanguine autorisé à dispenser des médicaments aux malades qui y sont traités.
 
-**Notes :**
-
-> Conformément à l’article 4 du décret n° 2021-869 du 30 juin 2021, ces dispositions entrent en vigueur le 1er juillet 2021 sous réserve des dispositions mentionnées au présent article.
->
-
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-869 du 30 juin 2021 - art. 1 · Code de la santé publique - art. R5143-5-3 (Ab) · Code de la santé publique - art. R5143-5-3 (M) · Code de la santé publique R5143-5-3, III
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5143-5-3 (Ab) · Code de la santé publique - art. R5143-5-3 (M) · Code de la santé publique R5143-5-3, III
 
 #### Sous-section 4 : Médicaments à prescription initiale hospitalière
 
@@ -2333,33 +2323,36 @@ c) Dans les établissements publics de santé, à toute autre personne habilité
 
 ##### Article R5121-89
 
-L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut réserver sa prescription aux médecins mentionnés à l'article R. 5121-88 qui possèdent une qualification reconnue dans les conditions prévues à l'article R. 5121-91. L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut en fonction des caractéristiques de celui-ci, fixer un délai au terme duquel la prescription initiale devient caduque et ne peut plus être renouvelée sans l'intervention d'un diagnostic dans un établissement mentionné à l'article R. 5121-88 et sans l'élaboration d'une nouvelle prescription initiale.
+L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut réserver sa prescription à certains des médecins mentionnés à l'article R. 5121-88, en fonction de leur spécialité ou de leurs compétences complémentaires, dans les conditions prévues au 1° de l'article R. 5121-91. L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut en fonction des caractéristiques de celui-ci, fixer un délai au terme duquel la prescription initiale devient caduque et ne peut plus être renouvelée sans l'intervention d'un diagnostic dans un établissement mentionné à l'article R. 5121-88 et sans l'élaboration d'une nouvelle prescription initiale.
 
-**Notes :**
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5143-5-4 (Ab) · Code de la santé publique - art. R5143-5-4 (M)
 
-> Conformément à l’article 4 du décret n° 2021-869 du 30 juin 2021, ces dispositions entrent en vigueur le 1er juillet 2021 sous réserve des dispositions mentionnées au présent article.
->
-
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-869 du 30 juin 2021 - art. 1 · Code de la santé publique - art. R5143-5-4 (Ab) · Code de la santé publique - art. R5143-5-4 (M)
-
-#### Sous-section 5 : Médicaments à prescription réservée à certains médecins spécialistes
+#### Sous-section 5 : Médicaments à prescription réservée à certains médecins
 
 
 ##### Article R5121-90
 
-Le classement dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes ne peut intervenir que si les restrictions apportées à la prescription du médicament sont justifiées par les contraintes de mise en oeuvre du traitement, eu égard à la spécificité de la pathologie et aux caractéristiques pharmacologiques du médicament, à son degré d'innovation, ou à un autre motif de santé publique.
+Le classement dans la catégorie des médicaments à prescription réservée à certains médecins ne peut intervenir que si les restrictions apportées à la prescription du médicament sont justifiées par les contraintes de mise en oeuvre du traitement, eu égard à la spécificité de la pathologie et aux caractéristiques pharmacologiques du médicament, à son degré d'innovation, ou à un autre motif de santé publique.
 
-> Décret 2004-802 2004-07-29 · Code de la santé publique - art. R5143-5-5 (Ab) · Code de la santé publique - art. R5143-5-5 (M) · Code de la santé publique R5143-5-5, II
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5143-5-5 (Ab) · Code de la santé publique - art. R5143-5-5 (M) · Code de la santé publique R5143-5-5, II
 
 ##### Article R5121-91
 
-Le classement dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes a les effets suivants :
+Le classement dans la catégorie des médicaments à prescription réservée à certains médecins a les effets suivants :
 
- 1° La prescription ou la prescription initiale du médicament est réservée aux médecins auxquels a été reconnue une qualification de spécialiste dans les conditions prévues par le décret n° 2004-252 du 19 mars 2004 relatif aux conditions dans lesquelles les docteurs en médecine peuvent obtenir une qualification de spécialiste ;
+ 1° La prescription ou la prescription initiale du médicament est réservée, en fonction de la spécialité ou des compétences complémentaires requises pour le prescrire, à certains des médecins suivants :
 
- 2° Dans l'hypothèse où seule la prescription initiale du médicament est réservée à certains médecins spécialistes, le traitement peut, après la première prescription, être renouvelé par tout médecin dans les conditions de droit commun. L'ordonnance de renouvellement, lorsqu'elle est rédigée par un prescripteur autre que ceux qui sont autorisés à effectuer la première prescription, reprend les mentions de l'ordonnance initiale. En cas de nécessité, elle peut comporter une modification de la posologie ou de la durée du traitement.
+ a) Les médecins auxquels a été reconnue une qualification de spécialiste conformément au règlement de qualification des médecins ;
 
-> Décret 2004-802 2004-07-29 · Code de la santé publique - art. R5143-5-5 (Ab) · Code de la santé publique R5143-5-5 I, sauf dernier alinéa
+ b) Les médecins titulaires d'un diplôme d'études spécialisées complémentaires ;
+
+ c) Les médecins ayant validé une option mentionnée à l'article R. 632-21 du code de l'éducation ou une formation spécialisée transversale mentionnée à l'article R. 632-22 du même code ;
+
+ d) Les médecins titulaires d'un droit d'exercice complémentaire mentionné à l'article R. 4131-30 du présent code ;
+
+2° Dans l'hypothèse où seule la prescription initiale du médicament est réservée à ces médecins, le traitement peut, après la première prescription, être renouvelé par tout médecin dans les conditions de droit commun. L'ordonnance de renouvellement, lorsqu'elle est rédigée par un prescripteur autre que ceux qui sont autorisés à effectuer la première prescription, reprend les mentions de l'ordonnance initiale. En cas de nécessité, elle peut comporter une modification de la posologie ou de la durée du traitement.
+
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5143-5-5 (Ab) · Code de la santé publique R5143-5-5 I, sauf dernier alinéa
 
 ##### Article R5121-92
 

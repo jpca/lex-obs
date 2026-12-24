@@ -247,7 +247,7 @@ Ne sont pas soumis aux dispositions de la présente section :
 
 La prescription de médicaments ou produits destinés à la médecine humaine mentionnés à la présente section est établie, après examen du malade, sur une ordonnance et indique lisiblement :
 
-1° Les nom et prénoms, la qualité et, le cas échéant, le titre, ou la spécialité du prescripteur telle que définie à l'article R. 5121-91, son identifiant lorsqu'il existe, son adresse professionnelle précisant la mention " France ", ses coordonnées téléphoniques précédées de l'indicatif international " + 33 " et son adresse électronique, sa signature, la date à laquelle l'ordonnance a été établie, et pour les médicaments à prescription hospitalière ou pour les médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé ;
+1° Les nom et prénoms, la qualité et, le cas échéant, le titre ou la spécialité du prescripteur et, lorsqu'elles sont requises pour effectuer la prescription en application du 1° de l'article R. 5121-91, ses compétences complémentaires, son identifiant lorsqu'il existe, son adresse professionnelle précisant la mention " France ", ses coordonnées téléphoniques précédées de l'indicatif international " + 33 " et son adresse électronique, sa signature, la date à laquelle l'ordonnance a été établie, et pour les médicaments à prescription hospitalière ou pour les médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé ;
 
 2° La dénomination du médicament ou du produit prescrit, ou le principe actif du médicament désigné par sa dénomination commune, la posologie et le mode d'emploi, et, s'il s'agit d'une préparation, la formule détaillée ;
 
@@ -263,7 +263,7 @@ La prescription de médicaments ou produits destinés à la médecine humaine me
 
 8° Le cas échéant, les éléments requis en application de l'article L. 162-19-1 du code de la sécurité sociale et éventuellement précisés par les arrêtés d'inscription mentionnés aux articles R. 162-37-2, R. 162-38, R. 163-2, R. 165-1 et R. 165-93 du même code ou par la décision des ministres prévue à l'article R. 163-32 du même code.
 
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2023-1222 du 20 décembre 2023 - art. 2 · Code de la santé publique - art. R5194 (Ab) · Code de la santé publique - art. R5194 (M) · Code de la santé publique R5194, al. 1 à 10
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5194 (Ab) · Code de la santé publique - art. R5194 (M) · Code de la santé publique R5194, al. 1 à 10
 
 ###### Article R5132-3-1
 
@@ -402,11 +402,11 @@ c) La mention : " Usage professionnel " ;
 
 5° Pour un médicament classé dans la catégorie des médicaments à prescription hospitalière ou dans celle des médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé et le nom du prescripteur ayant effectué la prescription ou la prescription initiale ;
 
-6° Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes, la spécialité du prescripteur telle que définie à l'article R. 5121-91.
+6° Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins, la spécialité du prescripteur et, lorsqu'elles sont requises pour effectuer la prescription en application du 1° de l'article R. 5121-91, ses compétences complémentaires.
 
 Les registres ou les enregistrements informatisés sont conservés pendant une durée de dix ans et sont tenus à la disposition des autorités de contrôle pendant la durée prescrite. Ces enregistrements doivent pouvoir être édités sur papier et être classés par patient, par médicament et par ordre chronologique. Ils sont mis à la disposition des autorités de contrôle à leur demande.
 
-> Décret n°2008-87 du 24 janvier 2008 - art. 1 · Code de la santé publique - art. R5198 (Ab) · Code de la santé publique - art. R5198 (M) · Code de la santé publique R5198, al. 2 à 12
+> Décret n°2026-1230 du 21 décembre 2026 - art. 1 · Code de la santé publique - art. R5198 (Ab) · Code de la santé publique - art. R5198 (M) · Code de la santé publique R5198, al. 2 à 12
 
 ###### Article R5132-11
 
