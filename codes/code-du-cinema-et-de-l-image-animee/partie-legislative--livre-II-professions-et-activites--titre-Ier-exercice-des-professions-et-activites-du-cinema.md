@@ -3,7 +3,7 @@ code: "Code du cinéma et de l'image animée"
 cid_texte: LEGITEXT000020908868
 section: "partie-legislative — livre-II-professions-et-activites — titre-Ier-exercice-des-professions-et-activites-du-cinema"
 version_du: 2026-11-01
-articles: 103
+articles: 104
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000020908868/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -654,57 +654,45 @@ Un décret en Conseil d'Etat, pris après avis de l'Autorité de la concurrence,
 
 #### Article L212-27
 
-L'agrément est accordé si les conditions prévues aux articles L. 212-28 à L. 212-30 sont remplies.
+Tout exploitant d'établissement de spectacles cinématographiques qui propose une formule d'accès au cinéma donnant droit à des entrées multiples en nombre non défini à l'avance détermine un prix de référence par place, qui ne peut être inférieur à un montant minimal fixé dans des conditions prévues par décret en Conseil d'Etat. Ce montant minimal est déterminé au regard des prix des entrées vendues sur le marché de l'exploitation sur une période donnée, afin de contribuer à une juste rémunération des distributeurs et des ayants droit.
 
-Les éléments du dossier de demande d'agrément, la durée et les procédures de délivrance et de retrait de l'agrément sont fixés par décret en Conseil d'Etat pris après avis de l'Autorité de la concurrence.
-
-> Ordonnance n°2009-1358 du 5 novembre 2009 - art. 2
+> LOI n°2026-1233 du 23 décembre 2026 - art. 1
 
 #### Article L212-28
 
-Pour accorder l'agrément prévu à l'article L. 212-27, le président du Centre national du cinéma et de l'image animée doit s'assurer, à partir de données économiques mesurables, notamment de celles que l'exploitant joint à sa demande, qu'un prix de référence par place est fixé en tenant compte de l'évolution du prix moyen des entrées vendues à l'unité par l'exploitant, de la situation du marché de l'exploitation et des effets constatés et attendus de la formule d'accès.
-
-Le prix de référence sert d'assiette à la rémunération des ayants droit.
+Le prix de référence par place mentionné à l'article L. 212-27 sert d'assiette à la rémunération des distributeurs et des ayants droit.
 
 Le taux de participation proportionnelle aux recettes est identique au taux convenu pour les entrées vendues à l'unité.
 
-Un décret en Conseil d'Etat pris après avis de l'Autorité de la concurrence précise le contenu et la durée minimale des engagements de l'exploitant.
-
-**Notes :**
-
-> Conformément à l'article 42 de l'ordonnance 2017-762 du 4 mai 2017, les présentes dispostions s'appliquent pour l'instruction des demandes de renouvellement de ces formules.
->
-
-> Ordonnance n°2017-762 du 4 mai 2017 - art. 15
+> LOI n°2026-1233 du 23 décembre 2026 - art. 1
 
 #### Article L212-29
 
-L'exploitant qui ne bénéficie pas de la garantie prévue à l'article L. 212-30 est tenu d'appliquer, dans les contrats de concession des droits de représentation cinématographique qu'il conclut, le prix de référence pratiqué par l'exploitant titulaire de l'agrément en application de l'article L. 212-28.
+L'exploitant qui s'associe à une formule d'accès au cinéma et qui ne bénéficie pas de la garantie prévue à l'article L. 212-30 est tenu d'appliquer, dans les contrats de concession des droits de représentation cinématographique qu'il conclut, le prix de référence pratiqué par l'exploitant émetteur de la formule.
 
-> Ordonnance n°2009-1358 du 5 novembre 2009 - art. 2
+> LOI n°2026-1233 du 23 décembre 2026 - art. 1
 
 #### Article L212-30
 
-Lorsqu'il demande l'agrément d'une formule d'accès en application de l'article L. 212-27, tout exploitant d'établissement de spectacles cinématographiques qui réalise plus de 25 % des entrées ou des recettes dans une zone d'attraction donnée ou plus de 3 % des recettes au niveau national doit offrir aux exploitants de la même zone d'attraction dont la part de marché représente moins de 25 % des entrées ou des recettes dans la zone considérée, à l'exception de ceux réalisant plus de 0,5 % des entrées au niveau national, de s'associer à cette formule. Pour les exploitants d'établissements de spectacles cinématographiques situés dans les départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne, qui sont regardés comme une zone d'attraction unique, les deux seuils de 25 % mentionnés au présent alinéa sont ramenés respectivement à 15 % et 8 %.
+Tout exploitant d'établissement de spectacles cinématographiques qui propose une formule d'accès au cinéma et qui réalise plus de 25 % des entrées ou des recettes dans une zone d'attraction donnée ou plus de 3 % des recettes au niveau national doit offrir aux exploitants de la même zone d'attraction dont la part de marché représente moins de 25 % des entrées ou des recettes dans la zone considérée, à l'exception de ceux réalisant plus de 0,5 % des entrées au niveau national, de s'associer à cette formule. Pour les exploitants d'établissements de spectacles cinématographiques situés dans les départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne, qui sont regardés comme une zone d'attraction unique, les deux seuils de 25 % mentionnés au présent alinéa sont ramenés respectivement à 15 % et 8 %.
 
 L'offre mentionnée à l'alinéa précédent donne lieu à la conclusion d'un contrat d'association avec chacun des exploitants associés à la formule dans des conditions équitables et non discriminatoires. Ce contrat :
 
- 1° Fixe un prix de référence par entrée constatée qui est déterminé en tenant compte du prix moyen réduit pratiqué par l'exploitant associé. Le prix de référence est exprimé toutes taxes comprises. Il sert d'assiette à la rémunération des distributeurs avec lesquels l'exploitant associé conclut des contrats de concession de droits de représentation cinématographique ainsi qu'à la rémunération des ayants droit ;
+1° Fixe un prix de référence par entrée constatée qui est déterminé en tenant compte du prix moyen réduit pratiqué par l'exploitant associé. Le prix de référence est exprimé toutes taxes comprises. Il sert d'assiette à la rémunération des distributeurs avec lesquels l'exploitant associé conclut des contrats de concession de droits de représentation cinématographique ainsi qu'à la rémunération des ayants droit ;
 
- 2° Prévoit les modalités de versement à l'exploitant associé d'une rémunération garantie par entrée constatée égale au prix de référence tel que défini au 1°.
+2° Prévoit les modalités de versement à l'exploitant associé d'une rémunération garantie par entrée constatée égale au prix de référence tel que défini au 1° ;
 
-**Notes :**
+3° Ne peut contenir ni de clause relative à la programmation des établissements de spectacles cinématographiques des exploitants associés, ni de clause d'appartenance exclusive à une formule d'accès.
 
-> Conformément à l'article 42 de l'ordonnance 2017-762 du 4 mai 2017, les présentes dispostions s'appliquent pour l'instruction des demandes de renouvellement de ces formules.
->
+Avant la mise en place d'une formule d'accès au cinéma, le président du Centre national du cinéma et de l'image animée homologue un contrat-type d'association. La délivrance de cette homologation est subordonnée au caractère équitable et non discriminatoire des conditions d'association proposées par l'exploitant émetteur de la formule.
 
-> Ordonnance n°2017-762 du 4 mai 2017 - art. 16
+> LOI n°2026-1233 du 23 décembre 2026 - art. 1
 
 #### Article L212-31
 
-Un décret en Conseil d'Etat pris après avis de l'Autorité de la concurrence précise le régime du contrat d'association prévu par les articles L. 212-29 et L. 212-30. Ce contrat ne peut contenir ni clause relative à la programmation des établissements de spectacles cinématographiques des exploitants associés, ni clause d'appartenance exclusive à une formule d'accès
+Un décret en Conseil d'Etat précise les conditions d'association à la formule des exploitants bénéficiant de la garantie.
 
-> Ordonnance n°2009-1358 du 5 novembre 2009 - art. 2
+> LOI n°2026-1233 du 23 décembre 2026 - art. 1
 
 ### Section 7 : Contrôle des recettes d'exploitation cinématographique
 
@@ -739,26 +727,26 @@ Le droit d'entrée à une séance de spectacles cinématographiques organisée p
 
 #### Article L212-34
 
-Le fait, pour un exploitant d'établissement de spectacles cinématographiques, d'offrir à un spectateur, quelles que soient les modalités de l'offre, la vente d'un droit d'entrée à une séance de spectacle cinématographique :
+Le fait, pour un exploitant d'établissement de spectacles cinématographiques, d'offrir à un spectateur, quelles que soient les modalités de l'offre, la vente d'un droit d'entrée à une séance de spectacle cinématographique associée, avec ou sans supplément de prix, à la remise d'un bien ou à la fourniture d'un service ne peut avoir pour effet d'entraîner une diminution de la valeur de ce droit d'entrée par rapport au prix de vente du droit d'entrée qui aurait été remis au spectateur, dans les mêmes conditions et pour la même séance, s'il n'avait pas choisi cette offre ou n'en avait pas bénéficié, ce prix constituant dans tous les cas l'assiette de la taxe prévue au 1° de l'article L. 115-1 et l'assiette de la répartition des recettes prévue à l'article L. 213-10.
 
-1° Soit associée, avec ou sans supplément de prix, à la remise d'un bien ou à la fourniture d'un service ;
-
-2° Soit dans le cadre d'un service de vente ou de réservation en ligne,
-
-ne peut avoir pour effet d'entraîner une diminution de la valeur de ce droit d'entrée par rapport au prix de vente du droit d'entrée qui aurait été remis au spectateur, dans les mêmes conditions et pour la même séance, s'il n'avait pas choisi cette offre ou n'en avait pas bénéficié, ce prix constituant dans tous les cas la contrepartie mentionnée au a du 1° de l'article L. 452-5 du code des impositions sur les biens et services pour déterminer le montant de la taxe sur les spectacles cinématographiques et l'assiette de la répartition des recettes prévue à l'article L. 213-10.
-
-**Notes :**
-
-> Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
->
-
-> Ordonnance n°2023-1210 du 20 décembre 2023 - art. 9
+> LOI n°2026-1233 du 23 décembre 2026 - art. 3
 
 #### Article L212-35
 
 Les modalités d'application de la présente section sont fixées par voie réglementaire.
 
 > LOI n°2016-925 du 7 juillet 2016 - art. 27
+
+## Chapitre II bis : Secteur de la distribution cinématographique
+
+
+### Article L212-36
+
+Lorsqu'il apparaît que la diffusion des œuvres cinématographiques d'art et d'essai, prévue dans un nombre important d'établissements de spectacles cinématographiques, n'est pour autant pas assurée de manière équilibrée sur le territoire national, le président du Centre national du cinéma et de l'image animée, après consultation du médiateur du cinéma, peut imposer des engagements de diffusion aux distributeurs de ces œuvres afin qu'ils consacrent une part minimale du plan de diffusion de celles-ci à des établissements situés dans des périmètres géographiques identifiés au regard de leur faible nombre d'habitants.
+
+Un décret fixe les caractéristiques des œuvres d'art et d'essai, les périmètres géographiques concernés ainsi que les situations justifiant l'intervention du président du Centre national du cinéma et de l'image animée.
+
+> LOI n°2026-1233 du 23 décembre 2026 - art. 4
 
 ## Chapitre III : Rapports entre exploitants d'établissements de spectacles cinématographiques et distributeurs d'œuvres cinématographiques
 
@@ -841,14 +829,9 @@ La concession des droits de représentation publique d'une œuvre cinématograph
 
 #### Article L213-10
 
-L'assiette de la participation proportionnelle est déterminée par le produit de la vente des entrées ou, en cas de formule d'accès au cinéma donnant droit à des entrées multiples, des sommes correspondant au prix de référence par place déterminé dans les conditions prévues aux articles L. 212-28 à L. 212-30, compte non tenu dedu terme prévu au 1° de l'article L. 452-5 du code des impositions sur les biens et service pour déterminer le montant de la taxe sur les spectacles cinématographiques. Elle est exprimée, ainsi que la participation proportionnelle qui en résulte au profit du concédant, en valeur hors taxe sur la valeur ajoutée.
+L'assiette de la participation proportionnelle est déterminée par le produit de la vente des entrées ou, en cas de formule d'accès au cinéma donnant droit à des entrées multiples, des sommes correspondant au prix de référence par place déterminé dans les conditions prévues aux articles L. 212-27 à L. 212-30, compte non tenu dedu terme prévu au 1° de l'article L. 452-5 du code des impositions sur les biens et service pour déterminer le montant de la taxe sur les spectacles cinématographiques. Elle est exprimée, ainsi que la participation proportionnelle qui en résulte au profit du concédant, en valeur hors taxe sur la valeur ajoutée.
 
-**Notes :**
-
-> Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
->
-
-> Ordonnance n°2023-1210 du 20 décembre 2023 - art. 9
+> LOI n°2026-1233 du 23 décembre 2026 - art. 7
 
 #### Article L213-11
 

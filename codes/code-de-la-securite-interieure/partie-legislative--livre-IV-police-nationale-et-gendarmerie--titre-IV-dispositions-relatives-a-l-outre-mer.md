@@ -36,7 +36,7 @@ Pour l'application du présent livre à Mayotte :
 
 ### Article L445-1
 
-Sont applicables en Polynésie française, dans leur rédaction résultant de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, les dispositions du présent livre, sous réserve des adaptations suivantes :
+Sont applicables en Polynésie française, dans leur rédaction résultant de la loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions, les dispositions du présent titre, sous réserve des adaptations suivantes :
 
 1° Lorsqu'ils sont exécutés en Polynésie française, le contrat de droit public des policiers adjoints mentionné à l'article L. 411-5 et le contrat d'accompagnement dans l'emploi mentionné à l'article L. 411-6 sont soumis, sauf stipulations expresses contraires, aux dispositions applicables localement ;
 
@@ -50,14 +50,14 @@ Sont applicables en Polynésie française, dans leur rédaction résultant de la
 
 4° (Abrogé)
 
-> LOI n°2017-86 du 27 janvier 2017 - art. 224 (V) · LOI n°2026-791 du 16 août 2026 - art. 56 (V) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2026-1237 du 23 décembre 2026 - art. unique · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ## Chapitre VI : Dispositions applicables en Nouvelle-Calédonie
 
 
 ### Article L446-1
 
-Sont applicables en Nouvelle-Calédonie, dans leur rédaction résultant de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, les dispositions du présent livre, sous réserve des adaptations suivantes :
+Sont applicables en Nouvelle-Calédonie, dans leur rédaction résultant de la loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions, les dispositions du présent titre, sous réserve des adaptations suivantes :
 
 1° Lorsqu'ils sont exécutés en Nouvelle-Calédonie, le contrat de droit public des policiers adjoints mentionné à l'article L. 411-5 et le contrat d'accompagnement dans l'emploi mentionné à l'article L. 411-6 sont soumis, sauf stipulations expresses contraires, aux dispositions applicables localement ;
 
@@ -67,14 +67,14 @@ Sont applicables en Nouvelle-Calédonie, dans leur rédaction résultant de la l
 
 3° (Abrogé)
 
-> LOI n°2017-86 du 27 janvier 2017 - art. 224 (V) · LOI n°2026-791 du 16 août 2026 - art. 56 (V) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2026-1237 du 23 décembre 2026 - art. unique · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ## Chapitre VII : Dispositions applicables à Wallis-et-Futuna
 
 
 ### Article L447-1
 
-Sont applicables à Wallis-et-Futuna, dans leur rédaction résultant de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, les dispositions du présent livre, sous réserve des adaptations suivantes :
+Sont applicables à Wallis-et-Futuna, dans leur rédaction résultant de la loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions, les dispositions du présent titre, sous réserve des adaptations suivantes :
 
 1° Lorsqu'ils sont exécutés dans les îles Wallis et Futuna, le contrat de droit public des policiers adjoints mentionné à l'article L. 411-5 et le contrat d'accompagnement dans l'emploi mentionné à l'article L. 411-6 sont soumis, sauf stipulations expresses contraires, aux dispositions applicables localement ;
 
@@ -84,15 +84,15 @@ Sont applicables à Wallis-et-Futuna, dans leur rédaction résultant de la loi 
 
 3° (Abrogé)
 
-> LOI n°2017-86 du 27 janvier 2017 - art. 224 (V) · LOI n°2026-791 du 16 août 2026 - art. 56 (V) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2026-1237 du 23 décembre 2026 - art. unique · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ## Chapitre VIII : Dispositions applicables dans les Terres australes et antarctiques françaises
 
 
 ### Article L448-1
 
-Le présent livre est applicable dans les Terres australes et antarctiques françaises, à l'exception des articles L. 411-5 et L. 411-6, dans sa rédaction résultant de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense.
+Le présent livre est applicable dans les Terres australes et antarctiques françaises, à l'exception des articles L. 411-5 et L. 411-6, dans sa rédaction résultant de la loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions.
 
-> LOI n°2026-791 du 16 août 2026 - art. 56 (V) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2026-1237 du 23 décembre 2026 - art. unique · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ## LIVRE V : POLICES MUNICIPALES

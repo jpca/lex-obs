@@ -2,8 +2,8 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-1-principes-generaux-de-la-defens — livre-III-mise-en-uvre-de-la-defense-non — titre-III-defense-economique"
-version_du: 2026-10-29
-articles: 64
+version_du: 2026-12-17
+articles: 51
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -23,136 +23,6 @@ Ces groupements peuvent être organisés dès le temps de paix par l'autorité a
 Les organisations syndicales représentatives du patronat et des salariés y sont représentées.
 
 > Loi 1938-07-11 art. 49 · Ordonnance 2004-1374 2004-12-20 JORF 21 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1, v. init
-
-## Chapitre II : Protection des installations d'importance vitale
-
-
-### Section 1 : Dispositions générales
-
-
-#### Article L1332-2
-
-Les obligations prescrites par le présent chapitre peuvent être étendues à des établissements mentionnés à l'article L. 511-1 du code de l'environnement ou comprenant une installation nucléaire de base visée à l'article L. 593-1 du code de l'environnement quand la destruction ou l'avarie de certaines installations de ces établissements peut présenter un danger grave pour la population. Ces établissements sont désignés par l'autorité administrative.
-
-> Ordonnance n°58-1371 du 29 décembre 1958 - art. 2 (Ab) · LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-2-1
-
-L'accès à tout ou partie des établissements, installations et ouvrages désignés en application du présent chapitre est autorisé par l'opérateur qui peut demander l'avis de l'autorité administrative compétente dans les conditions et selon les modalités définies par décret en Conseil d'Etat.
-
-L'avis est rendu à la suite d'une enquête administrative qui peut donner lieu à la consultation du bulletin n° 2 du casier judiciaire et de traitements automatisés de données à caractère personnel relevant de l'article 31 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés, à l'exception des fichiers d'identification.
-
-La personne concernée est informée de l'enquête administrative dont elle fait l'objet.
-
-**Notes :**
-
-> Conformément à l'article 29 de l’ordonnance n° 2018-1125 du 12 décembre 2018, ces dispositions entrent en vigueur en même temps que le décret n° 2019-536 du 29 mai 2019 pris pour l'application de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés au 1er juin 2019.
->
-
-> Ordonnance n°2018-1125 du 12 décembre 2018 - art. 5
-
-#### Article L1332-3
-
-Les opérateurs dont un ou plusieurs établissements, installations et ouvrages sont désignés en application du présent chapitre réalisent pour chacun d'eux les mesures de protection prévues à un plan particulier de protection dressé par l'opérateur et approuvé par l'autorité administrative.
-
- Ces mesures comportent notamment des dispositions efficaces de surveillance, d'alarme et de protection matérielle. En cas de non-approbation du plan et de désaccord persistant, la décision est prise par l'autorité administrative.
-
-**Notes :**
-
-> Loi 2005-1550 du 12 décembre 2005 art. 3 : Les dispositions du présent article produisent effet à compter de l'entrée en vigueur des dispositions réglementaires désignant l'autorité administrative compétente. Cette autorité administrative a été désignée par le décret n° 2006-212 du 23 février 2006 publié au JORF du 24 février 2006.
->
-
-> Ordonnance 58-1371 1958-12-29 art. 3, alinéa 1 · Ordonnance n°58-1371 du 29 décembre 1958 - art. 3 (Ab) · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-4
-
-En cas de refus des opérateurs de préparer leur plan particulier de protection, l'autorité administrative met, par arrêtés, les chefs d'établissements ou d'entreprises assujettis en demeure de l'établir dans le délai qu'elle fixe.
-
-**Notes :**
-
-> Loi 2005-1550 du 12 décembre 2005 art. 3 : Les dispositions du présent article produisent effet à compter de l'entrée en vigueur des dispositions réglementaires désignant l'autorité administrative compétente. Cette autorité a été désignée par le décret n° 2006-212 du 23 février 2006 publié au JORF du 24 février 2006.
->
-
-> Ordonnance n°58-1371 du 29 décembre 1958 - art. 4 (Ab) · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-5
-
-Le plan de protection établi dans les conditions prévues à l'article L. 1332-4, l'autorité administrative met, par arrêtés, les chefs d'établissements ou d'entreprises en demeure de le réaliser dans le délai qu'elle fixe.
-
-**Notes :**
-
-> Loi 2005-1550 du 12 décembre 2005 art. 3 : Les dispositions du présent article produisent effet à compter de l'entrée en vigueur des dispositions réglementaires désignant l'autorité administrative compétente. Cette autorité a été désignée par le décret n° 2006-212 du 23 février 2006 publié au JORF du 24 février 2006.
->
-
-> Ordonnance 58-1371 1958-12-29 art. 4 bis · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-6
-
-Les arrêtés de mise en demeure prévus aux articles L. 1332-4 et L. 1332-5 fixent un délai qui ne peut être inférieur à un mois, et qui est déterminé en tenant compte des conditions de fonctionnement de l'opérateur et des travaux à exécuter.
-
-Les arrêtés concernant les entreprises nationales ou faisant appel au concours financier de l'Etat sont transmis au ministre de tutelle et au ministre de l'économie et des finances, qui sont immédiatement informés des difficultés susceptibles de se produire dans l'application de l'arrêté.
-
-**Notes :**
-
-> Loi 2005-1550 du 12 décembre 2005 art. 3 : Les dispositions du présent article produisent effet à compter de l'entrée en vigueur des dispositions réglementaires désignant l'autorité administrative compétente. Cette autorité a été désignée par le décret n° 2006-212 du 23 février 2006 publié au JORF du 24 février 2006.
->
-
-> Ordonnance 58-1371 1958-12-29 art. 4 ter · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-### Section 1 bis : Dispositifs techniques concourant à la protection des installations d'importance vitale
-
-
-#### Article L1332-6-1 A
-
-A des fins de protection des établissements, installations et ouvrages d'importance vitale mentionnés aux articles L. 1332-1 et L. 1332-2, les services de l'Etat concourant à la défense nationale, à la sûreté de l'Etat et à la sécurité intérieure peuvent procéder, au moyen de caméras installées sur des aéronefs, à la captation, à l'enregistrement et à la transmission d'images dans les conditions définies aux articles L. 2364-2 à L. 2364-4.
-
-> LOI n°2021-646 du 25 mai 2021 - art. 47 (V)
-
-### Section 2 : Dispositions spécifiques à la sécurité des systèmes d'information
-
-
-#### Article L1332-6-1
-
-Le Premier ministre fixe les règles de sécurité nécessaires à la protection des systèmes d'information des opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 et des opérateurs publics ou privés qui participent à ces systèmes pour lesquels l'atteinte à la sécurité ou au fonctionnement risquerait de diminuer d'une façon importante le potentiel de guerre ou économique, la sécurité ou la capacité de survie de la Nation ou pourrait présenter un danger grave pour la population. Ces opérateurs sont tenus d'appliquer ces règles à leurs frais.
-
-Les règles mentionnées au premier alinéa peuvent notamment prescrire que les opérateurs mettent en œuvre des systèmes qualifiés de détection des événements susceptibles d'affecter la sécurité de leurs systèmes d'information. Ces systèmes de détection sont exploités sur le territoire national par des prestataires de service qualifiés en matière de sécurité de systèmes d'information, par l'autorité nationale de sécurité des systèmes d'information ou par d'autres services de l'Etat désignés par le Premier ministre.
-
-Les qualifications des systèmes de détection et des prestataires de service exploitant ces systèmes sont délivrées par le Premier ministre.
-
-> LOI n°2015-917 du 28 juillet 2015 - art. 27
-
-#### Article L1332-6-2
-
-Les opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 informent sans délai le Premier ministre des incidents affectant le fonctionnement ou la sécurité des systèmes d'information mentionnés au premier alinéa de l'article L. 1332-6-1.
-
-> LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-6-3
-
-A la demande du Premier ministre, les opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 soumettent leurs systèmes d'information à des contrôles destinés à vérifier le niveau de sécurité et le respect des règles de sécurité prévues à l'article L. 1332-6-1. Les contrôles sont effectués par l'autorité nationale de sécurité des systèmes d'information ou par des services de l'Etat désignés par le Premier ministre ou par des prestataires de service qualifiés par ce dernier. Le coût des contrôles est à la charge de l'opérateur.
-
-> LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-6-4
-
-Pour répondre aux crises majeures menaçant ou affectant la sécurité des systèmes d'information, le Premier ministre peut décider des mesures que les opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 doivent mettre en œuvre.
-
-> LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-6-5
-
-L'Etat préserve la confidentialité des informations qu'il recueille auprès des opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 dans le cadre de l'application de la présente section.
-
-> LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-#### Article L1332-6-6
-
-Un décret en Conseil d'Etat précise les conditions et limites dans lesquelles s'appliquent les dispositions de la présente section
-
-> LOI n°2013-1168 du 18 décembre 2013 - art. 22
-
-### Section 3 : Dispositions pénales
-
 
 ## Chapitre III : Matières et installations nucléaires
 

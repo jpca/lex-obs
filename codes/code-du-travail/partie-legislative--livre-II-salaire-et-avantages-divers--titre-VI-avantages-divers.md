@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-II-salaire-et-avantages-divers — titre-VI-avantages-divers"
 version_du: 2026-11-06
-articles: 20
+articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -188,50 +188,6 @@ Un décret en Conseil d'Etat détermine les modalités des prises en charge pré
 ### Section 1 : Emission
 
 
-#### Article L3262-1
-
-Le titre-restaurant est un titre spécial de paiement remis par l'employeur aux salariés pour leur permettre d'acquitter en tout ou en partie le prix du repas consommé au restaurant ou acheté auprès d'une personne ou d'un organisme mentionné au deuxième alinéa de l'article L. 3262-3. Ce repas peut être composé de fruits et légumes, qu'ils soient ou non directement consommables.
-
-Ces titres sont émis :
-
-1° Soit par l'employeur au profit des salariés directement ou par l'intermédiaire du comité social et économique ;
-
-2° Soit par une entreprise spécialisée qui les cède à l'employeur contre paiement de leur valeur libératoire et, le cas échéant, d'une commission.
-
-Un décret détermine les conditions d'application du présent article.
-
-> Ordonnance n°67-830 du 27 septembre 1967 - art. 19 (VD) · Ordonnance n°2017-1386 du 22 septembre 2017 - art. 4 · Loi 67-830 1967-09-27 art. 19 alinéas 1 à 5 et 9
-
-#### Article L3262-2
-
-L'émetteur de titres-restaurant ouvre un compte bancaire ou postal sur lequel sont uniquement versés les fonds qu'il perçoit en contrepartie de la cession de ces titres.
-
-Toutefois, cette règle n'est pas applicable à l'employeur émettant ses titres au profit des salariés.
-
-Le montant des versements est égal à la valeur libératoire des titres mis en circulation. Les fonds provenant d'autres sources, et notamment des commissions éventuellement perçues par les émetteurs ne peuvent être versés aux comptes ouverts en application du présent article.
-
-**Notes :**
-
-> Conformément au XIV de l’article 11 de la loi n° 2019-486 du 22 mai 2019, les dispositions entrent en vigueur le 1er janvier 2020.
->
-
-> Ordonnance n°67-830 du 27 septembre 1967 - art. 23 (AbD) · Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2019-486 du 22 mai 2019 - art. 11 (V) · Loi 67-830 1967-09-27 art. 23
-
-#### Article L3262-3
-
-Les comptes prévus à l'article L. 3262-2 sont des comptes de dépôts de fonds intitulés " comptes de titres-restaurant ".
-
-Sous réserve des dispositions des articles L. 3262-4 et L. 3262-5, ils ne peuvent être débités qu'au profit de personnes ou d'organismes exerçant la profession de restaurateur, d'hôtelier restaurateur ou une activité assimilée, ou la profession de détaillant en fruits et légumes.
-
-Les émetteurs spécialisés mentionnés au 2° de l'article L. 3262-1, qui n'ont pas déposé à l'avance à leur compte de titres-restaurant le montant de la valeur libératoire des titres-restaurant qu'ils cèdent à des employeurs, ne peuvent recevoir de ces derniers, en contrepartie de cette valeur, que des versements effectués au crédit de leur compte, à l'exclusion d'espèces, d'effets ou de valeurs quelconques.
-
-**Notes :**
-
-> Loi 2009-879 du 21 juillet 2009, art 113 IV : Un décret fixe les conditions d'application de l'extension de l'utilisation du titre-restaurant auprès des détaillants en fruits et légumes.
->
-
-> Ordonnance n°67-830 du 27 septembre 1967 - art. 24 (AbD) · LOI n°2009-879 du 21 juillet 2009 - art. 113 (V) · Loi 67-830 1967-09-27 art. 24
-
 ### Section 2 : Utilisation
 
 
@@ -240,19 +196,6 @@ Les émetteurs spécialisés mentionnés au 2° de l'article L. 3262-1, qui n'on
 En cas de procédure de sauvegarde, de redressement ou de liquidation judiciaire de l'émetteur, les salariés détenteurs de titres non utilisés mais encore valables et échangeables à la date du jugement déclaratif peuvent, par priorité à toute autre créance privilégiée ou non, se faire rembourser immédiatement, sur les fonds déposés aux comptes ouverts en application de l'article L. 3262-2, le montant des sommes versées pour l'acquisition de ces titres-restaurant.
 
 > Ordonnance n°67-830 du 27 septembre 1967 - art. 21 (AbD) · Ordonnance 2007-329 2007-03-12 JORF 13 mars 2007 · Loi 67-830 1967-09-27 art. 21
-
-#### Article L3262-5
-
-Les titres qui n'ont pas été présentés au remboursement par un restaurant ou un détaillant en fruits et légumes avant la fin du deuxième mois suivant l'expiration de leur période d'utilisation sont définitivement périmés.
-
-Sous réserve de prélèvements autorisés par le décret prévu à l'article L. 3262-7, la contre-valeur des titres périmés est versée au budget des activités sociales et culturelles des entreprises auprès desquelles les salariés se sont procuré leurs titres.
-
-**Notes :**
-
-> Loi 2009-879 du 21 juillet 2009, art 113 IV : Un décret fixe les conditions d'application de l'extension de l'utilisation du titre-restaurant auprès des détaillants en fruits et légumes.
->
-
-> Ordonnance n°67-830 du 27 septembre 1967 - art. 22 (AbD) · LOI n°2009-879 du 21 juillet 2009 - art. 113 (V) · Loi 67-830 1967-09-27 art. 22 alinéas 1 et 4
 
 ### Section 3 : Exonérations
 
@@ -270,20 +213,6 @@ Conformément à l'article 81 du code général des impôts, lorsque l'employeur
 
 ### Section 4 : Dispositions d'application
 
-
-#### Article L3262-7
-
-Un décret en Conseil d'Etat détermine les modalités d'application du présent titre, notamment :
-
-1° Les mentions qui figurent sur les titres-restaurant et les conditions d'apposition de ces mentions ;
-
-2° Les conditions d'utilisation et de remboursement de ces titres ;
-
-3° Les règles de fonctionnement des comptes bancaires ou postaux spécialement affectés à l'émission et à l'utilisation des titres-restaurant ;
-
-4° Les conditions du contrôle de la gestion des fonds mentionnées à l'article L. 3262-2.
-
-> LOI n°2008-67 du 21 janvier 2008 - art. 3
 
 ## Chapitre III : Chèques-vacances
 

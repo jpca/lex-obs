@@ -644,13 +644,13 @@ Si l’un des époux ne remplit pas ses obligations, il peut y être contraint p
 
 ### Article 215
 
-Les époux s'obligent mutuellement à une communauté de vie.
+Les époux s'obligent mutuellement à une communauté de vie. Cette communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles.
 
- La résidence de la famille est au lieu qu'ils choisissent d'un commun accord.
+La résidence de la famille est au lieu qu'ils choisissent d'un commun accord.
 
- Les époux ne peuvent l'un sans l'autre disposer des droits par lesquels est assuré le logement de la famille, ni des meubles meublants dont il est garni. Celui des deux qui n'a pas donné son consentement à l'acte peut en demander l'annulation : l'action en nullité lui est ouverte dans l'année à partir du jour où il a eu connaissance de l'acte, sans pouvoir jamais être intentée plus d'un an après que le régime matrimonial s'est dissous.
+Les époux ne peuvent l'un sans l'autre disposer des droits par lesquels est assuré le logement de la famille, ni des meubles meublants dont il est garni. Celui des deux qui n'a pas donné son consentement à l'acte peut en demander l'annulation : l'action en nullité lui est ouverte dans l'année à partir du jour où il a eu connaissance de l'acte, sans pouvoir jamais être intentée plus d'un an après que le régime matrimonial s'est dissous.
 
-> Loi n°65-570 du 13 juillet 1965 - art. 1 () JORF 14 juillet 1965 en vigueur le 1er février 1966 · Loi n°65-570 du 13 juillet 1965 - art. 9, v. init · Loi n°70-459 du 4 juin 1970 - art. 2 () JORF 5 juin 1970 en vigueur le 1er janvier 1971 · Loi n° 75-617 du 11 juillet 1975 - art. 3 · Loi 1803-03-14 · Loi 1803-03-17 promulguée le 27 mars 1803
+> LOI n°2026-1235 du 23 décembre 2026 - art. unique · Loi 1803-03-14
 
 ### Article 216
 

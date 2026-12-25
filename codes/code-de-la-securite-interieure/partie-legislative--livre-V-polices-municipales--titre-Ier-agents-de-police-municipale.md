@@ -72,9 +72,9 @@ Un décret en Conseil d'Etat précise, par type de mission, les circonstances et
 
 #### Article L511-5-1
 
-Les agents de police municipale autorisés à porter une arme selon les modalités définies à l'article L. 511-5 peuvent faire usage de leurs armes dans les conditions prévues au premier alinéa de l'article L. 435-1 et dans les cas prévus au 1° du même article L. 435-1.
+Les agents de police municipale autorisés à porter une arme selon les modalités définies à l'article L. 511-5 peuvent faire usage de leurs armes dans les conditions prévues au premier alinéa du I de l'article L. 435-1 et dans les cas prévus au 1° du même I.
 
-> LOI n°2017-258 du 28 février 2017 - art. 1
+> LOI n°2026-1237 du 23 décembre 2026 - art. unique
 
 ### Section 4 bis : Brigades cynophiles de police municipale
 

@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-simples — livre-III-dispositions-relatives-aux-ass — titre-V-assurance-vieillesse-assurance-veuvage"
-version_du: 2026-12-23
+version_du: 2026-12-25
 articles: 89
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

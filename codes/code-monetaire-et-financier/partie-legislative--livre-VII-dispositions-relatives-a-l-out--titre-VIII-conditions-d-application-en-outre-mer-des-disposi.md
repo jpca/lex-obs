@@ -178,7 +178,7 @@ I.-Sont applicables en Nouvelle-Calédonie, sous réserve des adaptations mentio
  | la loi n° 2016-1691 du 9 décembre 2016
 
  | L. 613-38
- | l'ordonnance n° 2020-1636 du 21 décembre 2020
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  | L. 613-39 à l'exception de son II
  | l'ordonnance n° 2015-1024 du 20 août 2015
@@ -399,7 +399,12 @@ b) Le 2° du III est ainsi rédigé :
 
 18° Au b) du 2° du I de l'article L. 613-62-1, les mots : et que cet établissement de crédit ou entreprise d'investissement ne sera soumis dans un délai raisonnable dans le pays où il est établi à aucune des mesures mentionnées à l'article L. 613-31-2 sont supprimés.
 
-> LOI n°2025-391 du 30 avril 2025 - art. 2 (V) · Code monétaire et financier - art. L746-3 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L746-3 (Ab)
 
 #### Sous-section 4 : Institutions consultatives et autres institutions
 
@@ -631,13 +636,13 @@ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus, à l'
 
 ##### Article L783-13
 
-I.-Sous réserve des adaptations prévues au II et au III, sont applicables en Nouvelle-Calédonie les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sous réserve des adaptations prévues au II et au III, sont applicables en Nouvelle-Calédonie les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
  | L. 631-1
- | l'ordonnance n° 2026-255 du 8 avril 2026
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  | L. 631-2
  | la loi n° 2013-672 du 26 juillet 2013
@@ -651,9 +656,9 @@ I.-Sous réserve des adaptations prévues au II et au III, sont applicables en N
  | L. 631-2-3
  | la loi n° 2013-672 du 26 juillet 2013
 
-II.-Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
+II. - Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
 
-III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° A l'article L. 631-1 :
 
@@ -663,13 +668,18 @@ a) Le deuxième alinéa du II est remplacé par les dispositions suivantes :
 
 "La Banque de France, l'Institut d'émission des départements d'outre-mer, l'Institut d'émission d'outre-mer, l'Autorité de contrôle prudentiel et de résolution et l'autorité administrative chargée de la concurrence compétente localement se communiquent les renseignements utiles à l'exercice de leurs missions respectives afin d'assurer le respect des opérations de virements et de prélèvements en euros définies à l'article L. 722-1."
 
-b) Les deux derniers alinéas du II sont supprimés ;
+b) Les cinquième et avant-dernier alinéas du II sont supprimés ;
 
 c) Au quatrième alinéa du III, les références aux procédures fiscales ainsi qu'aux procédures de sauvegarde, de redressement judiciaire ou de liquidation judiciaire s'entendent des procédures engagées sur la base des dispositions en vigueur localement ayant le même effet ;
 
 2° Au premier alinéa de l'article L. 631-2-2, après le mot : "peut", sont insérés les mots : "faire appel à l'expertise de l'Institut d'émission d'outre-mer. Il peut également".
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 80 · Code monétaire et financier - art. L746-8 (Ab), en partie
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L746-8 (Ab), en partie
 
 #### Sous-section 2 : Coopération et échanges d'informations avec l'étranger
 
@@ -910,7 +920,7 @@ L. 613-37, à l'exception des IV à VII
  |
 L. 613-38
 
- | l'ordonnance n° 2020-1636 du 21 décembre 2020
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  |
 L. 613-39 à l'exception de son II
@@ -1121,7 +1131,7 @@ L. 613-62 et L. 613-62-1
 L. 613-62-2 à L. 613-64-2
  | l'ordonnance n° 2015-1024 du 20 août 2015
 
- |  L. 613-71 à L. 613-77
+ | L. 613-71 à L. 613-77
  | l'ordonnance n° 2023-836 du 30 août 2023
 
 II.-Pour l'application du I :
@@ -1190,7 +1200,12 @@ b) Le 2° du III est ainsi rédigé :
 
 18° Au b) du 2° du I de l'article L. 613-62-1, les mots : et que cet établissement de crédit ou entreprise d'investissement ne sera soumis dans un délai raisonnable dans le pays où il est établi à aucune des mesures mentionnées à l'article L. 613-31-2 sont supprimés.
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2025-391 du 30 avril 2025 - art. 2 (V) · Code monétaire et financier - art. L756-3 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L756-3 (Ab)
 
 #### Sous-section 4 : Institutions consultatives et les autres institutions
 
@@ -1428,13 +1443,13 @@ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus, à l'
 
 ##### Article L784-13
 
-I.-Sous réserve des adaptations prévues au II et au III, sont applicables en Polynésie française les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sous réserve des adaptations prévues au II et au III, sont applicables en Polynésie française les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
  | L. 631-1
- | l'ordonnance n° 2026-255 du 8 avril 2026
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  | L. 631-2
  | la loi n° 2013-672 du 26 juillet 2013
@@ -1448,9 +1463,9 @@ I.-Sous réserve des adaptations prévues au II et au III, sont applicables en P
  | L. 631-2-3
  | la loi n° 2013-672 du 26 juillet 2013
 
-II.-Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
+II. - Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
 
-III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° A l'article L. 631-1 :
 
@@ -1460,13 +1475,18 @@ a) Le deuxième alinéa du II est remplacé par les dispositions suivantes :
 
 "La Banque de France, l'Institut d'émission des départements d'outre-mer, l'Institut d'émission d'outre-mer, l'Autorité de contrôle prudentiel et de résolution et l'autorité administrative chargée de la concurrence compétente localement se communiquent les renseignements utiles à l'exercice de leurs missions respectives afin d'assurer le respect des opérations de virements et de prélèvements en euros définies à l'article L. 722-1."
 
-b) Les deux derniers alinéas du II sont supprimés ;
+b) Les cinquième et avant-dernier alinéas du II sont supprimés ;
 
 c) Au quatrième alinéa du III, les références aux procédures fiscales ainsi qu'aux procédures de sauvegarde, de redressement judiciaire ou de liquidation judiciaire s'entendent des procédures engagées sur la base des dispositions en vigueur localement ayant le même effet ;
 
 2° Au premier alinéa de l'article L. 631-2-2, après le mot : "peut", sont insérés les mots : "faire appel à l'expertise de l'Institut d'émission d'outre-mer. Il peut également".
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 80 · Code monétaire et financier - art. L756-8 (Ab), en partie
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L756-8 (Ab), en partie
 
 #### Sous-section 2 : Coopération et échanges d'informations avec l'étranger
 
@@ -1701,7 +1721,7 @@ L. 613-37, à l'exception des IV à VII
  |
 L. 613-38
 
- | l'ordonnance n° 2020-1636 du 21 décembre 2020
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  |
 L. 613-39 à l'exception de son II
@@ -1978,7 +1998,12 @@ b) Le 2° du III est ainsi rédigé :
 
 18° Au b) du 2° du I de l'article L. 613-62-1, les mots : et que cet établissement de crédit ou entreprise d'investissement ne sera soumis dans un délai raisonnable dans le pays où il est établi à aucune des mesures mentionnées à l'article L. 613-31-2 sont supprimés.
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2025-391 du 30 avril 2025 - art. 2 (V) · Code monétaire et financier - art. L766-3 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L766-3 (Ab)
 
 #### Sous-section 4 : Institutions consultatives et les autres institutions
 
@@ -2214,13 +2239,13 @@ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus, à l'
 
 ##### Article L785-12
 
-I.-Sous réserve des adaptations prévues aux II et III, sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sous réserve des adaptations prévues aux II et III, sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
  | L. 631-1
- | l'ordonnance n° 2026-255 du 8 avril 2026
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  | L. 631-2
  | la loi n° 2013-672 du 26 juillet 2013
@@ -2234,9 +2259,9 @@ I.-Sous réserve des adaptations prévues aux II et III, sont applicables dans l
  | L. 631-2-3
  | la loi n° 2013-672 du 26 juillet 2013
 
-II.-Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
+II. - Pour l'application du I, les références aux fonds de garantie institués par les codes des assurances, de la sécurité sociale et de la mutualité ne sont pas applicables.
 
-III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° A l'article L. 631-1 :
 
@@ -2246,13 +2271,18 @@ a) Le deuxième alinéa du II est remplacé par les dispositions suivantes :
 
 "La Banque de France, l'Institut d'émission des départements d'outre-mer, l'Institut d'émission d'outre-mer, l'Autorité de contrôle prudentiel et de résolution et l'autorité administrative chargée de la concurrence compétente localement se communiquent les renseignements utiles à l'exercice de leurs missions respectives afin d'assurer le respect des opérations de virements et de prélèvements en euros définies à l'article L. 722-1."
 
-b) Les deux derniers alinéas du II sont supprimés ;
+b) Les cinquième et avant-dernier alinéas du II sont supprimés ;
 
 c) Au quatrième alinéa du III, les références aux procédures fiscales s'entendent des procédures engagées sur la base des dispositions en vigueur localement ayant le même effet ;
 
 2° Au premier alinéa de l'article L. 631-2-2, après le mot : "peut", sont insérés les mots : "faire appel à l'expertise de l'Institut d'émission d'outre-mer. Il peut également".
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 80 · Code monétaire et financier - art. L766-8 (Ab), en partie
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L766-8 (Ab), en partie
 
 #### Sous-section 2 : Coopération et échanges d'informations avec l'étranger
 

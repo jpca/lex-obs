@@ -494,30 +494,26 @@ I.-Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions prév
 
  |
 
-L. 511-54
-
+ L. 511-54
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-55
-
- | l'ordonnance n° 2026-255 du 8 avril 2026
+ L. 511-55
+ | la loi n° 2026-1234 du 23 décembre 2026
 
  |
 
-L. 511-56
-
+ L. 511-56
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-57
-
+ L. 511-57
  |
 
  l'ordonnance n° 2020-1635 du 21 décembre 2020
@@ -537,16 +533,14 @@ L. 511-57
 
  |
 
-L. 511-61
-
+ L. 511-61
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-62
-
+ L. 511-62
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
@@ -561,47 +555,42 @@ L. 511-62
 
  |
 
-L. 511-67
-
+ L. 511-67
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-68 à L. 511-70
+ L. 511-68 à L. 511-70
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-71
-
+ L. 511-71
  |
 
  l'ordonnance n° 2026-255 du 8 avril 2026
 
  |
 
-L. 511-72
-
+ L. 511-72
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-73
-
+ L. 511-73
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-74
-
+ L. 511-74
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
@@ -632,39 +621,35 @@ L. 511-74
 
  |
 
-L. 511-83
-
+ L. 511-83
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-84 et L. 511-84-1
-
+ L. 511-84 et L. 511-84-1
  |
 
  la loi n° 2019-486 du 22 mai 2019
 
  |
 
-L. 511-85 à L. 511-88
+ L. 511-85 à L. 511-88
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-89 et L. 511-90
-
+ L. 511-89 et L. 511-90
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-91 et L. 511-92
-
+ L. 511-91 et L. 511-92
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
@@ -689,8 +674,7 @@ L. 511-97
 
  |
 
-L. 511-98
-
+ L. 511-98
  |
 
  l'ordonnance n° 2020-1635 du 21 décembre 2020
@@ -709,8 +693,7 @@ L. 511-98
 
  |
 
-L. 511-103
-
+ L. 511-103
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
@@ -733,10 +716,10 @@ Il émet une recommandation sur les commissaires aux comptes proposés à la dé
 
 **Notes :**
 
-> Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L745-1-1 (Ab) en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L745-1-1 (Ab) en partie
 
 ##### Paragraphe 6 : Mission d'intérêt public et commercialisation de dépôts structurés
 
@@ -1495,7 +1478,7 @@ Les réclamations concernant les envois contre remboursement sont reçues dans l
 
 ##### Article L773-21
 
-I.-Sous réserve des dispositions d'adaptation prévues au II, sont applicables en Nouvelle-Calédonie les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sous réserve des dispositions d'adaptation prévues au II, sont applicables en Nouvelle-Calédonie les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  |
 
@@ -1574,9 +1557,9 @@ I.-Sous réserve des dispositions d'adaptation prévues au II, sont applicables 
  l'ordonnance n° 2024-936 du 15 octobre 2024
 
  | L. 521-9 et L. 521-10
- | l'ordonnance n° 2017-1252 du 9 août 2017
+ | la loi n° 2026-1234 du 23 décembre 2026
 
-II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+II. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° L'article L. 521-1 est complété par un alinéa ainsi rédigé :
 
@@ -1598,15 +1581,26 @@ b) Au deuxième alinéa du II, après le mot : “ France ”, sont insérés le
 
 c) Le V est ainsi modifié :
 
--au premier alinéa, après le mot : “ France ”, sont insérés les mots : “, à l'Institut d'émission d'outre-mer ” ;
+- au premier alinéa, après le mot : “ France ”, sont insérés les mots : “, à l'Institut d'émission d'outre-mer ” ;
 
--au second alinéa, les mots : “ est déliée ” sont remplacés par les mots : “ et l'Institut d'émission d'outre-mer sont déliés ” ;
+- au second alinéa, les mots : “ est déliée ” sont remplacés par les mots : “ et l'Institut d'émission d'outre-mer sont déliés ” ;
 
 d) La première phrase du VII est complétée par les mots : “ et de l'Institut d'émission d'outre-mer ” ;
 
 4° A l'article L. 521-8, les mots : " aux quatrième, cinquième et sixième alinéas du I de l'article L. 141-4 " sont remplacés par les mots : " aux trois derniers alinéas de l'article L. 721-24. "
 
-> LOI n°2026-534 du 25 juin 2026 - art. 29 · Code monétaire et financier - art. L745-7-12 (Ab) · Code monétaire et financier - art. L745-7-13 (Ab) · Code monétaire et financier - art. L745-7-14 (Ab) · Code monétaire et financier - art. L745-7-15 (Ab)
+ 5° L'article L. 521-10 est ainsi modifié :
+
+ a) A la fin du dernier alinéa du I, les mots : “la Banque de France aux fins de l'accomplissement par celle-ci de ses missions prévues à l'article L. 141-4” sont remplacés par les mots : “l'Institut d'émission d'outre-mer au titre de l'avant-dernier alinéa de l'article L. 721-24” ;
+
+ b) Au début de la première phrase du II, les mots : “La Banque de France” sont remplacés par les mots : “L'Institut d'émission d'outre-mer”.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L745-7-12 (Ab) · Code monétaire et financier - art. L745-7-13 (Ab) · Code monétaire et financier - art. L745-7-14 (Ab) · Code monétaire et financier - art. L745-7-15 (Ab)
 
 #### Sous-section 2 : Etablissements de paiement
 
@@ -2236,94 +2230,61 @@ I. - Sous réserve des dispositions prévues au II, sont applicables en Nouvelle
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 532-1
-
+ | L. 532-1
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 532-2
-
+ | L. 532-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 532-3, L. 532-3-1, L. 532-4
-
+ | L. 532-3, L. 532-3-1, L. 532-4
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-6
-
+ | L. 532-6
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 532-7 et L. 532-8
-
+ | L. 532-7 et L. 532-8
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-9 à l'exception des 4°, 5° et 6° de son V
+ | L. 532-9 à l'exception des 4°, 5° et 6° de son V
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-9-1
-
+ | L. 532-9-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-10 à L. 532-12
+ | L. 532-10 à L. 532-12
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 532-13
-
+ | L. 532-13
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 532-14 et L. 532-15
-
+ | L. 532-14 et L. 532-15
  | la loi n° 2013-672 du 26 juillet 2013
 
- |
-L. 532-28
-
+ | L. 532-28
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-29
-
+ | L. 532-29
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
+ | L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
  | l'ordonnance n° 2013-676 du 25 juillet 2013
 
- |
-L. 532-47 et L. 532-48
-
+ | L. 532-47 et L. 532-48
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-49
-
+ | L. 532-49
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 532-50
+ | L. 532-50
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2026-255 du 8 avril 2026
-
- |
-L. 532-51
-
+ | L. 532-51
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
  | L. 532-52
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-53
-
+ | L. 532-53
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
 II. - Pour l'application du I :
@@ -2372,7 +2333,12 @@ Le FIA établi dans un pays tiers, qui n'a pas globalement délégué sa gestion
 
 12° A l'article L. 532-50, au II, la référence : "L. 420-18 " est remplacée par la référence : "L. 420-17 .
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L745-9 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L745-9 (Ab)
 
 #### Sous-section 4 : Obligations des prestataires de services d'investissement
 
@@ -2384,84 +2350,61 @@ I. - Sous réserve des dispositions prévues au II et au III, sont applicables e
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 533-1
-
+ | L. 533-1
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-2
+ | L. 533-2
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 533-2-1 à L. 533-2-3
+ | L. 533-2-1 à L. 533-2-3
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-3,
+ | L. 533-3,
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-4 à l'exception de ses deuxième et cinquième alinéas
+ | L. 533-4 à l'exception de ses deuxième et cinquième alinéas
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-4-1
-
+ | L. 533-4-1
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-4-2 à l'exception de son IV, à L. 533-4-9
+ | L. 533-4-2 à l'exception de son IV, à L. 533-4-9
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-5
-
+ | L. 533-5
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-6
-
+ | L. 533-6
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-7
-
+ | L. 533-7
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-8
-
+ | L. 533-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-9
-
+ | L. 533-9
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-10
+ | L. 533-10
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2021-796 du 23 juin 2021
-
- |
-L. 533-10-1
-
+ | L. 533-10-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-10-2 à L. 533-10-8
+ |  L. 533-10-2 et L. 533-10-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-11
+ | L. 533-10-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 533-10-5 à L. 533-10-8
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 533-11
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12
-
+ | L. 533-12
  | la loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole
 
  | L. 533-12-1 à L. 533-12-3
@@ -2470,39 +2413,25 @@ L. 533-12
  | L. 533-12-4
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 533-12-4-1
-
+ | L. 533-12-4-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-12-5 et L. 533-12-6
-
+ | L. 533-12-5 et L. 533-12-6
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12-7
-
+ | L. 533-12-7
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 533-13
-
+ | L. 533-13
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-13-1
-
+ | L. 533-13-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-14
-
+ | L. 533-14
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-15
-
+ | L. 533-15
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-16 et L. 533-17
@@ -2514,62 +2443,40 @@ L. 533-15
  | L. 533-18-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-18-2
-
+ | L. 533-18-2
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-19
-
+ | L. 533-19
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-20
-
+ | L. 533-20
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-21
-
+ | L. 533-21
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-22
-
+ | L. 533-22
  | la loi n° 2019-486 du 22 mai 2019
 
  | L. 533-22-1
  | l'ordonnance n° 2023-1142 du 6 décembre 2023
 
- |
-L. 533-22-2
-
+ | L. 533-22-2
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 533-22-2-1 et L. 533-22-2-2
-
+ | L. 533-22-2-1 et L. 533-22-2-2
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 533-22-4
-
+ | L. 533-22-4
  | la loi n° 2019-1147 du 8 novembre 2019
 
- |
-L. 532-23
-
+ | L. 532-23
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-24 et à L. 533-24-1
-
+ | L. 533-24 et à L. 533-24-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-24-1-1
-
+ | L. 533-24-1-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-24-2 et L. 533-24-3
@@ -2578,9 +2485,7 @@ L. 533-24-1-1
  | L. 533-25 et L. 533-26 à l'exception du dernier alinéa de son II à L. 533-27-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-28
-
+ | L. 533-28
  | l'ordonnance n° 2014-158 du 20 février 2014
 
  | L. 533-29 à L. 533-29-2, L. 533-29-4 à L. 533-31-1
@@ -2595,14 +2500,10 @@ L. 533-28
  | L. 533-31-5 à L. 533-31-7
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-32
-
+ | L. 533-32
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-33
-
+ | L. 533-33
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
 II. - Pour l'application du I, les références aux unités mentionnées à l'article L. 229-7 du code de l'environnement ne sont pas applicables.
@@ -2657,7 +2558,12 @@ a) Au second alinéa du II, les mots : ", en cohérence avec la stratégie natio
 
 10° Au IV de l'article L. 533-22-2, les mots : ", par dérogation à l'article L. 1331-2 du code du travail, " sont supprimés .
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L745-10 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L745-10 (Ab)
 
 ### Section 6 : Autres prestataires de services
 
@@ -3934,28 +3840,24 @@ I.-Sont applicables en Polynésie française, sous réserve des dispositions pr�
 
  |
 
-L. 511-54
+ L. 511-54
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+ | L. 511-55
+ | la loi n° 2026-1234 du 23 décembre 2026
+
+ |
+
+ L. 511-56
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-55
- |
-
- l'ordonnance n° 2026-255 du 8 avril 2026
-
- |
-
-L. 511-56
- |
-
- l'ordonnance n° 2014-158 du 20 février 2014
-
- |
-
-L. 511-57
+ L. 511-57
  |
 
  l'ordonnance n° 2020-1635 du 21 décembre 2020
@@ -3975,14 +3877,14 @@ L. 511-57
 
  |
 
-L. 511-61
+ L. 511-61
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-62
+ L. 511-62
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
@@ -3995,42 +3897,42 @@ L. 511-62
 
  |
 
-L. 511-67
+ L. 511-67
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-68 à L. 511-70
+ L. 511-68 à L. 511-70
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-71
+ L. 511-71
  |
 
  l'ordonnance n° 2026-255 du 8 avril 2026
 
  |
 
-L. 511-72
+ L. 511-72
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-73
+ L. 511-73
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-74
+ L. 511-74
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
@@ -4055,35 +3957,35 @@ L. 511-74
 
  |
 
-L. 511-83
+ L. 511-83
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
 
  |
 
-L. 511-84 et L. 511-84-1
+ L. 511-84 et L. 511-84-1
  |
 
  la loi n° 2019-486 du 22 mai 2019
 
  |
 
-L. 511-85 à L. 511-88
+ L. 511-85 à L. 511-88
  |
 
  l'ordonnance n° 2014 158 du 20 février 2014
 
  |
 
-L. 511-89 et L. 511-90
+ L. 511-89 et L. 511-90
  |
 
  l'ordonnance n° 2015-558 du 21 mai 2015
 
  |
 
-L. 511-91 et L. 511-92
+ L. 511-91 et L. 511-92
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
@@ -4105,7 +4007,7 @@ L. 511-91 et L. 511-92
 
  |
 
-L. 511-98
+ L. 511-98
  |
 
  l'ordonnance n° 2020-1635 du 21 décembre 2020
@@ -4124,7 +4026,7 @@ L. 511-98
 
  |
 
-L. 511-103
+ L. 511-103
  |
 
  l'ordonnance n° 2014-158 du 20 février 2014
@@ -4147,10 +4049,10 @@ Il émet une recommandation sur les commissaires aux comptes proposés à la dé
 
 **Notes :**
 
-> Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L755-1-1 (Ab) en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L755-1-1 (Ab) en partie
 
 ##### Paragraphe 6 : Mission d'intérêt public et commercialisation de dépôts structurés
 
@@ -4957,70 +4859,46 @@ I. - Sous réserve des dispositions d'adaptation prévues au II, sont applicable
 
  |
 
-Articles applicables
+ Articles applicables
  |
 
-Dans leur rédaction résultant de
+ Dans leur rédaction résultant de
 
- |
-L. 521-1
-
+ | L. 521-1
  | l'ordonnance n° 2017-1252 du 9 août 2017
 
- |
-L. 521-2
-
+ | L. 521-2
  | l'ordonnance n° 2009-866 du 15 juillet 2009
 
- |
-L. 521-3
-
+ | L. 521-3
  | l'ordonnance n° 2017-1252 du 9 août 2017
 
- |
-L. 521-3-1
-
+ | L. 521-3-1
  | la loi n° 2018-727 du 10 août 2018
 
- |
-L. 521-3-2
-
+ | L. 521-3-2
  | la loi n° 2018-700 du 3 août 2018
 
- |
-L. 521-4
-
+ | L. 521-4
  | l'ordonnance n° 2009-866 du 15 juillet 2009
 
- |
-L. 521-5
-
+ | L. 521-5
  | l'ordonnance n° 2017-1252 du 9 août 2017
 
- |
-L. 521-6
-
+ | L. 521-6
  | l'ordonnance n° 2018-1125 du 12 décembre 2018
 
- |
-L. 521-6-1
-
+ | L. 521-6-1
  | la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales
 
- |
-L. 521-7
-
+ | L. 521-7
  | la loi n° 2025-1058 du 6 novembre 2025
 
- |
-L. 521-8
-
+ | L. 521-8
  | l'ordonnance n° 2024-936 du 15 octobre 2024
 
- |
-L. 521-9 et L. 521-10
-
- | l'ordonnance n° 2017-1252 du 9 août 2017
+ | L. 521-9 et L. 521-10
+ | la loi n° 2026-1234 du 23 décembre 2026
 
 II. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
@@ -5052,7 +4930,18 @@ d) La première phrase du VII est complétée par les mots : “ et de l'Institu
 
 4° A l'article L. 521-8, les mots : " aux quatrième, cinquième et sixième alinéas du I de l'article L. 141-4 " sont remplacés par les mots : " aux trois derniers alinéas de l'article L. 721-24. "
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-534 du 25 juin 2026 - art. 29 · Code monétaire et financier - art. L755-7-12 (Ab) · Code monétaire et financier - art. L755-7-13 (Ab) · Code monétaire et financier - art. L755-7-14 (Ab) · Code monétaire et financier - art. L755-7-15 (Ab)
+ 5° L'article L. 521-10 est ainsi modifié :
+
+ a) A la fin du dernier alinéa du I, les mots : “la Banque de France aux fins de l'accomplissement par celle-ci de ses missions prévues à l'article L. 141-4” sont remplacés par les mots : “l'Institut d'émission d'outre-mer au titre de l'avant-dernier alinéa de l'article L. 721-24” ;
+
+ b) Au début de la première phrase du II, les mots : “La Banque de France” sont remplacés par les mots : “L'Institut d'émission d'outre-mer”.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L755-7-12 (Ab) · Code monétaire et financier - art. L755-7-13 (Ab) · Code monétaire et financier - art. L755-7-14 (Ab) · Code monétaire et financier - art. L755-7-15 (Ab)
 
 #### Sous-section 2 : Etablissements de paiement
 
@@ -5681,96 +5570,61 @@ I. - Sous réserve des dispositions prévues au II, sont applicables en Polynés
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 532-1
-
+ | L. 532-1
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 532-2
-
+ | L. 532-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 532-3, L. 532-3-1, L. 532-4
-
+ | L. 532-3, L. 532-3-1, L. 532-4
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-6
-
+ | L. 532-6
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 532-7 et L. 532-8
-
+ | L. 532-7 et L. 532-8
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-9 à l'exception des 4°, 5° et 6° de son V
+ | L. 532-9 à l'exception des 4°, 5° et 6° de son V
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-9-1
-
+ | L. 532-9-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-10 à L. 532-12
+ | L. 532-10 à L. 532-12
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 532-13
-
+ | L. 532-13
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 532-14 et L. 532-15
-
+ | L. 532-14 et L. 532-15
  | la loi n° 2013-672 du 26 juillet 2013
 
- |
-L. 532-28
-
+ | L. 532-28
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-29
-
+ | L. 532-29
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
+ | L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
  | l'ordonnance n° 2013-676 du 25 juillet 2013
 
- |
-L. 532-47 et L. 532-48
-
+ | L. 532-47 et L. 532-48
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-49
-
+ | L. 532-49
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 532-50
+ | L. 532-50
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2026-255 du 8 avril 2026
-
- |
-L. 532-51
-
+ | L. 532-51
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 532-52
-
+ | L. 532-52
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-53
-
+ | L. 532-53
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
 II. - Pour l'application du I :
@@ -5819,7 +5673,12 @@ Tout litige survenant entre l'Autorité des marchés financiers et le gestionnai
 
 12° Au II de l'article L. 532-50, la référence : L. 420-18 est remplacée par la référence : L. 420-17 .
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L755-9 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L755-9 (Ab)
 
 #### Sous-section 4 : Obligations des prestataires de services d'investissement
 
@@ -5831,85 +5690,61 @@ I. - Sous réserve des dispositions prévues au II et au III, sont applicables e
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 533-1
-
+ | L. 533-1
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-2
+ | L. 533-2
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 533-2-1 à L. 533-2-3
+ | L. 533-2-1 à L. 533-2-3
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-3
-
+ | L. 533-3
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-4 à l'exception de ses deuxième et cinquième alinéas
+ | L. 533-4 à l'exception de ses deuxième et cinquième alinéas
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-4-1
-
+ | L. 533-4-1
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-4-2 à l'exception de son IV à L. 533-4-9
+ | L. 533-4-2 à l'exception de son IV à L. 533-4-9
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-5
-
+ | L. 533-5
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-6
-
+ | L. 533-6
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-7
-
+ | L. 533-7
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-8
-
+ | L. 533-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-9
-
+ | L. 533-9
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-10
+ | L. 533-10
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2021-796 du 23 juin 2021
-
- |
-L. 533-10-1
-
+ | L. 533-10-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-10-2 à L. 533-10-8
+ | L. 533-10-2 et L. 533-10-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-11
+ | L. 533-10-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 533-10-5 à L. 533-10-8
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 533-11
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12
-
+ | L. 533-12
  | la loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole
 
  | L. 533-12-1 à L. 533-12-3
@@ -5918,39 +5753,25 @@ L. 533-12
  | L. 533-12-4
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 533-12-4-1
-
+ | L. 533-12-4-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-12-5 et L. 533-12-6
-
+ | L. 533-12-5 et L. 533-12-6
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12-7
-
+ | L. 533-12-7
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 533-13
-
+ | L. 533-13
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-13-1
-
+ | L. 533-13-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-14
-
+ | L. 533-14
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-15
-
+ | L. 533-15
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-16 et L. 533-17
@@ -5962,62 +5783,40 @@ L. 533-15
  | L. 533-18-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-18-2
-
+ | L. 533-18-2
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-19
-
+ | L. 533-19
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-20
-
+ | L. 533-20
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-21
-
+ | L. 533-21
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-22
-
+ | L. 533-22
  | la loi n° 2019-486 du 22 mai 2019
 
  | L. 533-22-1
  | l'ordonnance n° 2023-1142 du 6 décembre 2023
 
- |
-L. 533-22-2
-
+ | L. 533-22-2
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 533-22-2-1 et L. 533-22-2-2
-
+ | L. 533-22-2-1 et L. 533-22-2-2
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 533-22-4
-
+ | L. 533-22-4
  | la loi n° 2019-1147 du 8 novembre 2019
 
- |
-L. 532-23
-
+ | L. 532-23
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-24 et L. 533-24-1
-
+ | L. 533-24 et L. 533-24-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-24-1-1
-
+ | L. 533-24-1-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-24-2 et L. 533-24-3
@@ -6026,9 +5825,7 @@ L. 533-24-1-1
  | L. 533-25 et L. 533-26 à l'exception du dernier alinéa de son II à L. 533-27-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-28
-
+ | L. 533-28
  | l'ordonnance n° 2014-158 du 20 février 2014
 
  | L. 533-29 à L. 533-29-2, L. 533-29-4 à L. 533-31-1
@@ -6043,14 +5840,10 @@ L. 533-28
  | L. 533-31-5 à L. 533-31-7
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-32
-
+ | L. 533-32
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-33
-
+ | L. 533-33
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
 II. - Pour l'application du I, les références aux unités mentionnées à l'article L. 229-7 du code de l'environnement ne sont pas applicables.
@@ -6105,7 +5898,12 @@ b) Au second alinéa du II, les mots : ", en cohérence avec la stratégie natio
 
 10° Au IV de l'article L. 533-22-2, les mots : ", par dérogation à l'article L. 1331-2 du code du travail, " sont supprimés.
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L755-10 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L755-10 (Ab)
 
 ### Section 6 : Autres prestataires de services
 
@@ -7422,24 +7220,16 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositi
  | L. 511-51 à L. 511-53-1
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-54
-
+ | L. 511-54
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-55
+ | L. 511-55
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2026-255 du 8 avril 2026
-
- |
-L. 511-56
-
+ | L. 511-56
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-57
-
+ | L. 511-57
  | l'ordonnance n° 2020-1635 du 21 décembre 2020
 
  | L. 511-58
@@ -7451,14 +7241,10 @@ L. 511-57
  | L. 511-60
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-61
-
+ | L. 511-61
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-62
-
+ | L. 511-62
  | l'ordonnance n° 2015-558 du 21 mai 2015
 
  | L. 511-63
@@ -7467,33 +7253,22 @@ L. 511-62
  | L. 511-64 à L. 511-66
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-67
-
+ | L. 511-67
  | l'ordonnance n° 2015-558 du 21 mai 2015
 
- |
-L. 511-68 à L. 511-70
+ | L. 511-68 à L. 511-70
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-71
-
+ | L. 511-71
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-72
-
+ | L. 511-72
  | l'ordonnance n° 2015-558 du 21 mai 2015
 
- |
-L. 511-73
-
+ | L. 511-73
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-74
-
+ | L. 511-74
  | l'ordonnance n° 2015-558 du 21 mai 2015
 
  | L. 511-75
@@ -7514,28 +7289,19 @@ L. 511-74
  | L. 511-82
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-83
-
+ | L. 511-83
  | l'ordonnance n° 2014-158 du 20 février 2014
 
- |
-L. 511-84 et L. 511-84-1
-
+ | L. 511-84 et L. 511-84-1
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 511-85 à L. 511-88
+ | L. 511-85 à L. 511-88
  | l'ordonnance n° 2014 158 du 20 février 2014
 
- |
-L. 511-89 et L. 511-90
-
+ | L. 511-89 et L. 511-90
  | l'ordonnance n° 2015-558 du 21 mai 2015
 
- |
-L. 511-91 et L. 511-92
-
+ | L. 511-91 et L. 511-92
  | l'ordonnance n° 2014-158 du 20 février 2014
 
  | L. 511-93
@@ -7553,9 +7319,7 @@ L. 511-91 et L. 511-92
  | L. 511-97
  | l'ordonnance n° 2023-1142 du 6 décembre 2023
 
- |
-L. 511-98
-
+ | L. 511-98
  | l'ordonnance n° 2020-1635 du 21 décembre 2020
 
  | L. 511-99
@@ -7570,9 +7334,7 @@ L. 511-98
  | L. 511-102 à l'exception du dernier alinéa de son I
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 511-103
-
+ | L. 511-103
  | l'ordonnance n° 2014-158 du 20 février 2014
 
 II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
@@ -7587,10 +7349,10 @@ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 **Notes :**
 
-> Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L765-1-1 (Ab) en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L765-1-1 (Ab) en partie
 
 ##### Paragraphe 6 : Mission d'intérêt public et commercialisation de dépôts structurés
 
@@ -8168,7 +7930,7 @@ L. 519-11, à l'exception du second alinéa du I, L. 519-12 à L. 519-17
 
 ##### Article L775-15
 
-I.-Sous réserve des dispositions d'adaptation prévues au II, sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sous réserve des dispositions d'adaptation prévues au II, sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  |
 
@@ -8196,7 +7958,7 @@ I.-Sous réserve des dispositions d'adaptation prévues au II, sont applicables 
  L. 521-3
  |
 
-l'ordonnance n° 2017-1252 du 9 août 2017
+ l'ordonnance n° 2017-1252 du 9 août 2017
 
  |
 
@@ -8217,14 +7979,14 @@ l'ordonnance n° 2017-1252 du 9 août 2017
  L. 521-4
  |
 
-l'ordonnance n° 2009-866 du 15 juillet 2009
+ l'ordonnance n° 2009-866 du 15 juillet 2009
 
  |
 
  L. 521-5
  |
 
-l'ordonnance n° 2017-1252 du 9 août 2017
+ l'ordonnance n° 2017-1252 du 9 août 2017
 
  |
 
@@ -8244,16 +8006,16 @@ l'ordonnance n° 2017-1252 du 9 août 2017
  L. 521-8
  |
 
-l'ordonnance n° 2024-936 du 15 octobre 2024
+ l'ordonnance n° 2024-936 du 15 octobre 2024
 
  |
 
  L. 521-9 et L. 521-10
  |
 
-l'ordonnance n° 2017-1252 du 9 août 2017
+ la loi n° 2026-1234 du 23 décembre 2026
 
-II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+II. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° Au deuxième alinéa du II de l'article L. 521-3, les mots : " de la Banque de France au titre du quatrième alinéa du I de l'article L. 141-4 " sont remplacés par les mots : " de l'Institut d'émission d'outre-mer au titre de l'avant-dernier alinéa de l'article L. 721-24 " ;
 
@@ -8271,15 +8033,26 @@ b) Au deuxième alinéa du II, après le mot : “ France ”, sont insérés le
 
 c) Le V est ainsi modifié :
 
--au premier alinéa, après le mot : “ France ”, sont insérés les mots : “, à l'Institut d'émission d'outre-mer ” ;
+- au premier alinéa, après le mot : “ France ”, sont insérés les mots : “, à l'Institut d'émission d'outre-mer ” ;
 
--au second alinéa, les mots : “ est déliée ” sont remplacés par les mots : “ et l'Institut d'émission d'outre-mer sont déliés ” ;
+- au second alinéa, les mots : “ est déliée ” sont remplacés par les mots : “ et l'Institut d'émission d'outre-mer sont déliés ” ;
 
 d) La première phrase du VII est complétée par les mots : “ et de l'Institut d'émission d'outre-mer ” ;
 
 4° A l'article L. 521-8, les mots : " aux quatrième, cinquième et sixième alinéas du I de l'article L. 141-4 " sont remplacés par les mots : " aux trois derniers alinéas de l'article L. 721-24. "
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-534 du 25 juin 2026 - art. 29 · Code monétaire et financier - art. L765-8 (Ab)
+ 5° L'article L. 521-10 est ainsi modifié :
+
+ a) A la fin du dernier alinéa du I, les mots : “la Banque de France aux fins de l'accomplissement par celle-ci de ses missions prévues à l'article L. 141-4” sont remplacés par les mots : “l'Institut d'émission d'outre-mer au titre de l'avant-dernier alinéa de l'article L. 721-24” ;
+
+ b) Au début de la première phrase du II, les mots : “La Banque de France” sont remplacés par les mots : “L'Institut d'émission d'outre-mer”.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L765-8 (Ab)
 
 #### Sous-section 2 : Etablissements de paiement
 
@@ -8906,96 +8679,61 @@ I. - Sous réserve des dispositions prévues au II, sont applicables dans les î
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 532-1
-
+ | L. 532-1
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 532-2
-
+ | L. 532-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 532-3, L. 532-3-1, L. 532-4
-
+ | L. 532-3, L. 532-3-1, L. 532-4
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-6
-
+ | L. 532-6
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 532-7 et L. 532-8
-
+ | L. 532-7 et L. 532-8
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-9 à l'exception des 4°, 5° et 6° de son V
+ | L. 532-9 à l'exception des 4°, 5° et 6° de son V
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-9-1
-
+ | L. 532-9-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 532-10 à L. 532-12
+ | L. 532-10 à L. 532-12
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 532-13
-
+ | L. 532-13
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 532-14 et L. 532-15
-
+ | L. 532-14 et L. 532-15
  | la loi n° 2013-672 du 26 juillet 2013
 
- |
-L. 532-28
-
+ | L. 532-28
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-29
-
+ | L. 532-29
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
+ | L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1°
  | l'ordonnance n° 2013-676 du 25 juillet 2013
 
- |
-L. 532-47 et L. 532-48
-
+ | L. 532-47 et L. 532-48
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-49
-
+ | L. 532-49
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 532-50
+ | L. 532-50
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2026-255 du 8 avril 2026
-
- |
-L. 532-51
-
+ | L. 532-51
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 532-52
-
+ | L. 532-52
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 532-53
-
+ | L. 532-53
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
 II. - Pour l'application du I :
@@ -9042,7 +8780,12 @@ Tout litige survenant entre l'Autorité des marchés financiers et le gestionnai
 
 11° Au II de l'article L. 532-50, la référence : L. 420-18 est remplacée par la référence : L. 420-17 .
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L765-10 (Ab)
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L765-10 (Ab)
 
 #### Sous-section 4 : Obligations des prestataires de services d'investissement
 
@@ -9054,85 +8797,61 @@ I.-Sous réserve des dispositions prévues au II et au III, sont applicables dan
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 533-1
-
+ | L. 533-1
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-2
+ | L. 533-2
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 533-2-1 à L. 533-2-3
+ | L. 533-2-1 à L. 533-2-3
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-3
-
+ | L. 533-3
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-4 à l'exception de ses deuxième et cinquième alinéas
+ | L. 533-4 à l'exception de ses deuxième et cinquième alinéas
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-4-1
-
+ | L. 533-4-1
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-4-2 à l'exception de son IV à L. 533-4-9
+ | L. 533-4-2 à l'exception de son IV à L. 533-4-9
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 533-5
-
+ | L. 533-5
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-6
-
+ | L. 533-6
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-7
-
+ | L. 533-7
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-8
-
+ | L. 533-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-9
-
+ | L. 533-9
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-10
+ | L. 533-10
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2021-796 du 23 juin 2021
-
- |
-L. 533-10-1
-
+ | L. 533-10-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-10-2 à L. 533-10-8
+ | L. 533-10-2 et L. 533-10-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-11
+ | L. 533-10-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 533-10-5 à L. 533-10-8
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 533-11
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12
-
+ | L. 533-12
  | la loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole
 
  | L. 533-12-1 à L. 533-12-3
@@ -9141,39 +8860,25 @@ L. 533-12
  | L. 533-12-4
  | la loi n° 2025-391 du 30 avril 2025
 
- |
-L. 533-12-4-1
-
+ | L. 533-12-4-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-12-5 et L. 533-12-6
-
+ | L. 533-12-5 et L. 533-12-6
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-12-7
-
+ | L. 533-12-7
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 533-13
-
+ | L. 533-13
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-13-1
-
+ | L. 533-13-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-14
-
+ | L. 533-14
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-15
-
+ | L. 533-15
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-16 et L. 533-17
@@ -9185,62 +8890,40 @@ L. 533-15
  | L. 533-18-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-18-2
-
+ | L. 533-18-2
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-19
-
+ | L. 533-19
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 533-20
-
+ | L. 533-20
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 533-21
-
+ | L. 533-21
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-22
-
+ | L. 533-22
  | la loi n° 2019-486 du 22 mai 2019
 
  | L. 533-22-1
  | l'ordonnance n° 2023-1142 du 6 décembre 2023
 
- |
-L. 533-22-2
-
+ | L. 533-22-2
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 533-22-2-1 et L. 533-22-2-2
-
+ | L. 533-22-2-1 et L. 533-22-2-2
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 533-22-4
-
+ | L. 533-22-4
  | la loi n° 2019-1147 du 8 novembre 2019
 
- |
-L. 532-23
-
+ | L. 532-23
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 533-24 et L. 533-24-1
-
+ | L. 533-24 et L. 533-24-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-24-1-1
-
+ | L. 533-24-1-1
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
  | L. 533-24-2 et L. 533-24-3
@@ -9249,9 +8932,7 @@ L. 533-24-1-1
  | L. 533-25 et L. 533-26 à l'exception du dernier alinéa de son II à L. 533-27-2
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-28
-
+ | L. 533-28
  | l'ordonnance n° 2014-158 du 20 février 2014
 
  | L. 533-29 à L. 533-29-2, L. 533-29-4 à L. 533-31-1
@@ -9266,14 +8947,10 @@ L. 533-28
  | L. 533-31-5 à L. 533-31-7
  | l'ordonnance n° 2026-255 du 8 avril 2026
 
- |
-L. 533-32
-
+ | L. 533-32
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 533-33
-
+ | L. 533-33
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
 II.-Pour l'application du I, les références aux unités mentionnées à l'article L. 229-7 du code de l'environnement ne sont pas applicables.
@@ -9330,7 +9007,12 @@ c) Au III, les mots : " dont la publication est prévue par le règlement du Par
 
 10° Au IV de l'article L. 533-22-2, les mots : ", par dérogation à l'article L. 1331-2 du code du travail, " sont supprimés.
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2026-255 du 8 avril 2026 - art. 79 · Code monétaire et financier - art. L765-11 (Ab) sauf articles L. 573-1 à L. 573-7
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L765-11 (Ab) sauf articles L. 573-1 à L. 573-7
 
 ### Section 5 : Autres prestataires de services
 

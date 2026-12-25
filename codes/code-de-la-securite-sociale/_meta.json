@@ -1,5 +1,5 @@
 {
- "articles": 7305,
+ "articles": 7306,
  "cid": "LEGITEXT000006073189",
  "etat": "VIGUEUR",
  "fichiers": 191,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de la sécurité sociale",
  "titrefull": "Code de la sécurité sociale",
- "version_du": "2026-12-23",
+ "version_du": "2026-12-25",
  "versions_a_venir": [
-  "2026-12-25",
   "2027-01-01",
   "2027-07-01",
   "2027-09-01",

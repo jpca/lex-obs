@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-6-dispositions-relatives-a-l-outr — livre-II-dispositions-applicables-a-sain — titre-IV-dispositions-particulieres-a-saint-pierre-et-miquel-2"
-version_du: 2026-10-29
+version_du: 2026-12-17
 articles: 22
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

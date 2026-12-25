@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-5-dispositions-administratives-et — livre-Ier-dispositions-domaniales — titre-Ier-servitudes"
-version_du: 2026-10-29
+version_du: 2026-12-17
 articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

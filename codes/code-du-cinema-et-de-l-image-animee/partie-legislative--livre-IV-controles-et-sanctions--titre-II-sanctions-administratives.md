@@ -26,9 +26,11 @@ Dans les conditions prévues par le présent titre, des sanctions administrative
 
 4° Des dispositions des articles L. 212-19 à L. 212-26 relatives à l'agrément des groupements et ententes de programmation cinématographique et aux engagements de programmation cinématographique ainsi que des textes et décisions pris pour leur application ;
 
-5° Des dispositions des articles L. 212-27 à L. 212-31 relatives à l'agrément des formules d'accès au cinéma donnant droit à des entrées multiples ainsi que des textes et décisions pris pour leur application ;
+5° Des dispositions des articles L. 212-27 à L. 212-31 relatives aux formules d'accès au cinéma donnant droit à des entrées multiples ainsi que des textes et décisions pris pour leur application ;
 
 6° Des dispositions de l'article L. 212-32, des deux premiers alinéas de l'article L. 212-33 et de l'article L. 212-34 relatives au contrôle des recettes des œuvres cinématographiques dans les établissements de spectacles cinématographiques ainsi que des textes et décisions pris pour leur application ;
+
+6° bis Des dispositions de l'article L. 212-36 encadrant la diffusion de certaines œuvres cinématographiques d'art et d'essai par les distributeurs ainsi que des textes et des décisions pris pour leur application ;
 
 7° Des dispositions des articles L. 213-9 à L. 213-13 relatives aux conditions de concession des droits de représentation cinématographique ;
 
@@ -50,7 +52,7 @@ Dans les conditions prévues par le présent titre, des sanctions administrative
 
 16° Des stipulations d'un accord professionnel rendu obligatoire dans les conditions prévues aux articles L. 251-2 et L. 251-6 ou des dispositions des décrets en Conseil d'Etat mentionnés aux mêmes articles L. 251-2 et L. 251-6 ainsi que des stipulations d'un accord professionnel rendu obligatoire mentionné à l'article L. 251-12.
 
-> Loi n°82-652 du 29 juillet 1982 - art. 90, alinéa 7 (Ab) · Ordonnance n°2017-762 du 4 mai 2017 - art. 34 · Code de l'industrie cinématographique - art. 13-1, alinéa 1 (Ab) · Code de l'industrie cinématographique - art. 30-8, alinéas 2 et 3 (Ab)
+> Loi n°82-652 du 29 juillet 1982 - art. 90, alinéa 7 (Ab) · LOI n°2026-1233 du 23 décembre 2026 - art. 5 · Code de l'industrie cinématographique - art. 13-1, alinéa 1 (Ab) · Code de l'industrie cinématographique - art. 30-8, alinéas 2 et 3 (Ab)
 
 ### Article L421-2
 

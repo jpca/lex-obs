@@ -113,67 +113,51 @@ II.-Pour l'application du I :
 
 ##### Article L762-3
 
-I.-Sont applicables en Nouvelle-Calédonie, sous réserve des adaptations mentionnées au II et au III, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables en Nouvelle-Calédonie, sous réserve des adaptations mentionnées au II et au III, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 420-1
-
+ | L. 420-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 420-2
-
+ | L. 420-2
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-3 à L. 420-5
+ | L. 420-3
+ | la loi n° 2026-1234 du 23 décembre 2026
+
+ | L. 420-4 et L. 420-5
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 420-6 et L. 420-7
-
+ | L. 420-6 et L. 420-7
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-8
-
+ | L. 420-8
  | l'ordonnance n° 2021-796 du 23 juin 2021
 
- |
-L. 420-9
-
+ | L. 420-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-10 à l'exception de son II
+ | L. 420-10 à l'exception de son II
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 420-11 à l'exception de son V
+ | L. 420-11 à l'exception de son V
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 420-12 à l'exception de ses deux derniers alinéas
+ | L. 420-12 à l'exception de ses deux derniers alinéas
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-14
-
+ | L. 420-14
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
- |
-L. 420-15 à l'exception de son dernier alinéa
+ | L. 420-15 à l'exception de son dernier alinéa
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
-
+ | L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° Les références aux unités mentionnées à l'article L. 229-7 du code de l'environnement ne sont pas applicables ;
 
@@ -183,7 +167,7 @@ a) Les opérations d'initiés, définies comme l'usage par une personne, pour so
 
 b) Les manipulations de marchés, définies comme le fait d'effectuer une transaction visant à donner des informations trompeuses ou fausses.
 
-III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° Au troisième alinéa du II de l'article L. 420-3, les mots : " par application des dispositions du règlement délégué (UE) 2017/570 de la Commission du 26 mai 2016 complétant la directive 2014/65/ UE du Parlement européen et du Conseil concernant les marchés d'instruments financiers " sont supprimés ;
 
@@ -195,10 +179,10 @@ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 **Notes :**
 
-> Conformément à l'article 16 de l'ordonnance n° 2021-1652 du 15 décembre 2021, ces dispositions entrent en vigueur le 28 février 2022.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2021-1652 du 15 décembre 2021 - art. 15 (V) · Ordonnance n°2022-230 du 15 février 2022 - art. 5 · Code monétaire et financier - art. L744-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L744-3 (Ab), en partie
 
 #### Sous-section 2 : Marchés réglementés français
 
@@ -210,82 +194,58 @@ I.-Sont applicables en Nouvelle-Calédonie, sous réserve des adaptations mentio
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 421-1
-
+ | L. 421-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-2
-
+ | L. 421-2
  | l'ordonnance n° 2024-936 du 15 octobre 2024
 
- |
-L. 421-3 à L. 421-7-2
-
+ | L. 421-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-7-3
+ | L. 421-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 421-5 à L. 421-7-2
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 421-7-3
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-7-4 et L. 421-7-5
-
+ | L. 421-7-4 et L. 421-7-5
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-8
-
+ | L. 421-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-9
-
+ | L. 421-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-10
-
+ | L. 421-10
  | la loi n° 2023-171 du 9 mars 2023 portant diverses dispositions d'adaptation au droit de l'Union européenne dans les domaines de l'économie, de la santé, du travail, des transports et de l'agriculture
 
- |
-L. 421-11
+ | L. 421-11
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 421-12
-
+ | L. 421-12
  | la loi n° 2021-1308 du 8 octobre 2021
 
- |
-L. 421-14 à l'exception de son II
+ | L. 421-14 à l'exception de son II
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 421-15
-
+ | L. 421-15
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-16
-
+ | L. 421-16
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-17 à l'exception de son dernier alinéa
+ | L. 421-17 à l'exception de son dernier alinéa
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-18
-
+ | L. 421-18
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-19
-
+ | L. 421-19
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
 II.-Pour l'application du I :
@@ -306,10 +266,10 @@ b) Au III, les mots : " prévues à l'article 23 du règlement (UE) n° 236/2012
 
 **Notes :**
 
-> Conformément au VII de l'article 52 de la loi n° 2025-797 du 11 août 2025, ces dispositions, dans leur rédaction résultant du titre VI de ladite loi, entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2026.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2025-797 du 11 août 2025 - art. 52 (V) · Code monétaire et financier - art. L744-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L744-3 (Ab), en partie
 
 #### Sous-section 3 : Systèmes multilatéraux de négociation
 
@@ -813,59 +773,43 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations ment
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 420-1
-
+ | L. 420-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 420-2
-
+ | L. 420-2
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-3 à L. 420-5
- | l'ordonnance n° 2017-1107 du 22 juin 2017
+ | L. 420-3
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- |
-L. 420-6 et L. 420-7
-
- | l'ordonnance n° 2016-827 du 23 juin 2016
-
- |
-L. 420-8
-
- | l'ordonnance n° 2021-796 du 23 juin 2021
-
- |
-L. 420-9
-
- | l'ordonnance n° 2016-827 du 23 juin 2016
-
- |
-L. 420-10 à l'exception de son II
+ | L. 420-4 et L. 420-5
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 420-11 à l'exception de son V
- | l'ordonnance n° 2021-1652 du 15 décembre 2021
-
- |
-L. 420-12 à l'exception de ses deux derniers alinéas
+ | L. 420-6 et L. 420-7
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-14
+ | L. 420-8
+ | l'ordonnance n° 2021-796 du 23 juin 2021
 
- | l'ordonnance n° 2021-1652 du 15 décembre 2021
-
- |
-L. 420-15 à l'exception de son dernier alinéa
+ | L. 420-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
+ | L. 420-10 à l'exception de son II
+ | l'ordonnance n° 2017 1107 du 22 juin 2017
 
+ | L. 420-11 à l'exception de son V
+ | l'ordonnance n° 2021-1652 du 15 décembre 2021
+
+ | L. 420-12 à l'exception de ses deux derniers alinéas
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 420-14
+ | l'ordonnance n° 2021-1652 du 15 décembre 2021
+
+ | L. 420-15 à l'exception de son dernier alinéa
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
 II.-Pour l'application du I :
@@ -890,10 +834,10 @@ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 **Notes :**
 
-> Conformément à l'article 16 de l'ordonnance n° 2021-1652 du 15 décembre 2021, ces dispositions entrent en vigueur le 28 février 2022.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2021-1652 du 15 décembre 2021 - art. 15 (V) · Ordonnance n°2022-230 du 15 février 2022 - art. 5 · Code monétaire et financier - art. L754-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L754-3 (Ab), en partie
 
 #### Sous-section 2 : Marchés réglementés français
 
@@ -905,83 +849,58 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations ment
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 421-1
-
+ | L. 421-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-2
+ | L. 421-2
+ | l'ordonnance n° 2024-936 du 15 octobre 2024
 
- |
-l'ordonnance n° 2024-936 du 15 octobre 2024
-
- |
-L. 421-3 à L. 421-7-2
-
+ | L. 421-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-7-3
+ | L. 421-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 421-5 à L. 421-7-2
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 421-7-3
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-7-4 et L. 421-7-5
-
+ | L. 421-7-4 et L. 421-7-5
  | L'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-8
-
+ | L. 421-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-9
-
+ | L. 421-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-10
-
+ | L. 421-10
  | la loi n° 2023-171 du 9 mars 2023 portant diverses dispositions d'adaptation au droit de l'Union européenne dans les domaines de l'économie, de la santé, du travail, des transports et de l'agriculture
 
- |
-L. 421-11
+ | L. 421-11
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 421-12
-
+ | L. 421-12
  | la loi n° 2021-1308 du 8 octobre 2021
 
- |
-L. 421-14 à l'exception de son II
+ | L. 421-14 à l'exception de son II
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 421-15
-
+ | L. 421-15
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-16
-
+ | L. 421-16
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-17 à l'exception de son dernier alinéa
+ | L. 421-17 à l'exception de son dernier alinéa
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-18
-
+ | L. 421-18
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-19
-
+ | L. 421-19
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
 II.-Pour l'application du I :
@@ -1002,10 +921,10 @@ b) Au III, les mots : " prévues à l'article 23 du règlement (UE) n° 236/2012
 
 **Notes :**
 
-> Conformément au VII de l'article 52 de la loi n° 2025-797 du 11 août 2025, ces dispositions, dans leur rédaction résultant du titre VI de ladite loi, entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2026.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2025-797 du 11 août 2025 - art. 52 (V) · Code monétaire et financier - art. L754-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L754-3 (Ab), en partie
 
 #### Sous-section 3 : Systèmes multilatéraux de négociation
 
@@ -1525,67 +1444,51 @@ II.-Pour l'application du I :
 
 ##### Article L764-3
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II et au III, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II et au III, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 420-1
-
+ | L. 420-1
  | l'ordonnance n° 2017-1107 du 22 juin 2017
 
- |
-L. 420-2
-
+ | L. 420-2
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-3 à L. 420-5
- | l'ordonnance n° 2017-1107 du 22 juin 2017
+ | L. 420-3
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- |
-L. 420-6 et L. 420-7
-
- | l'ordonnance n° 2016-827 du 23 juin 2016
-
- |
-L. 420-8
-
- | l'ordonnance n° 2021-796 du 23 juin 2021
-
- |
-L. 420-9
-
- | l'ordonnance n° 2016-827 du 23 juin 2016
-
- |
-L. 420-10 à l'exception de son II
+ | L. 420-4 et L. 420-5
  | l'ordonnance n° 2017 1107 du 22 juin 2017
 
- |
-L. 420-11 à l'exception de son V
- | l'ordonnance n° 2021-1652 du 15 décembre 2021
-
- |
-L. 420-12 à l'exception de ses deux derniers alinéas
+ | L. 420-6 et L. 420-7
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-14
+ | L. 420-8
+ | l'ordonnance n° 2021-796 du 23 juin 2021
 
- | l'ordonnance n° 2021-1652 du 15 décembre 2021
-
- |
-L. 420-15 à l'exception de son dernier alinéa
+ | L. 420-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
+ | L. 420-10 à l'exception de son II
+ | l'ordonnance n° 2017 1107 du 22 juin 2017
 
+ | L. 420-11 à l'exception de son V
  | l'ordonnance n° 2021-1652 du 15 décembre 2021
 
-II.-Pour l'application du I :
+ | L. 420-12 à l'exception de ses deux derniers alinéas
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 420-14
+ | l'ordonnance n° 2021-1652 du 15 décembre 2021
+
+ | L. 420-15 à l'exception de son dernier alinéa
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 420-16 à l'exception des 3° et 5° de son IV et L. 420-17
+ | l'ordonnance n° 2021-1652 du 15 décembre 2021
+
+II. - Pour l'application du I :
 
 1° Les références aux unités mentionnées à l'article L. 229-7 du code de l'environnement ne sont pas applicables ;
 
@@ -1595,7 +1498,7 @@ a) Les opérations d'initiés, définies comme l'usage par une personne, pour so
 
 b) Les manipulations de marchés, définies comme le fait d'effectuer une transaction visant à donner des informations trompeuses ou fausses.
 
-III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° Au troisième alinéa du II de l'article L. 420-3, les mots : " par application des dispositions du règlement délégué (UE) 2017/570 de la Commission du 26 mai 2016 complétant la directive 2014/65/ UE du Parlement européen et du Conseil concernant les marchés d'instruments financiers " sont supprimés ;
 
@@ -1607,100 +1510,76 @@ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 **Notes :**
 
-> Conformément à l'article 16 de l'ordonnance n° 2021-1652 du 15 décembre 2021, ces dispositions entrent en vigueur le 28 février 2022.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2021-1652 du 15 décembre 2021 - art. 15 (V) · Ordonnance n°2022-230 du 15 février 2022 - art. 5 · Code monétaire et financier - art. L764-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L764-3 (Ab), en partie
 
 #### Sous-section 2 : Marchés réglementés français
 
 
 ##### Article L764-4
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  | Articles applicables
  | Dans leur rédaction résultant de
 
- |
-L. 421-1
-
+ | L. 421-1
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-2
-
+ | L. 421-2
  | l'ordonnance n° 2024-936 du 15 octobre 2024
 
- |
-L. 421-3 à L. 421-7-2
-
+ | L. 421-3
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-7-3
+ | L. 421-4
+ | la loi n° 2026-1234 du 23 décembre 2026
 
+ | L. 421-5 à L. 421-7-2
+ | l'ordonnance n° 2016-827 du 23 juin 2016
+
+ | L. 421-7-3
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-7-4 et L. 421-7-5
-
+ | L. 421-7-4 et L. 421-7-5
  | L'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-8
-
+ | L. 421-8
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-9
-
+ | L. 421-9
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-10
-
+ | L. 421-10
  | la loi n° 2023-171 du 9 mars 2023 portant diverses dispositions d'adaptation au droit de l'Union européenne dans les domaines de l'économie, de la santé, du travail, des transports et de l'agriculture
 
- |
-L. 421-11
+ | L. 421-11
+ | la loi n° 2026-1234 du 23 décembre 2026
 
- | l'ordonnance n° 2017-1107 du 22 juin 2017
-
- |
-L. 421-12
-
+ | L. 421-12
  | la loi n° 2021-1308 du 8 octobre 2021
 
- |
-L. 421-14 à l'exception de son II
+ | L. 421-14 à l'exception de son II
  | la loi n° 2016-1691 du 9 décembre 2016
 
- |
-L. 421-15
-
+ | L. 421-15
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-16
-
+ | L. 421-16
  | la loi n° 2019-486 du 22 mai 2019
 
- |
-L. 421-17 à l'exception de son dernier alinéa
+ | L. 421-17 à l'exception de son dernier alinéa
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
- |
-L. 421-18
-
+ | L. 421-18
  | l'ordonnance n° 2007-544 du 12 avril 2007
 
- |
-L. 421-19
-
+ | L. 421-19
  | l'ordonnance n° 2016-827 du 23 juin 2016
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° A l'article L. 421-2, les mots : " sur le territoire de la France métropolitaine ou des départements d'outre-mer ou du Département-Région de Mayotte ou de Saint-Martin " sont remplacés par les mots : " en France " ;
 
@@ -1718,10 +1597,10 @@ b) Au III, les mots : " prévues à l'article 23 du règlement (UE) n° 236/2012
 
 **Notes :**
 
-> Conformément au VII de l'article 52 de la loi n° 2025-797 du 11 août 2025, ces dispositions, dans leur rédaction résultant du titre VI de ladite loi, entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2026.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2025-797 du 11 août 2025 - art. 52 (V) · Code monétaire et financier - art. L764-3 (Ab), en partie
+> Ordonnance n°2022-230 du 15 février 2022 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 62 · Code monétaire et financier - art. L764-3 (Ab), en partie
 
 #### Sous-section 3 : Systèmes multilatéraux de négociation
 

@@ -43,9 +43,11 @@ Un décret fixe les modalités d'application du présent article afin, notamment
 
 Le Centre national du cinéma et de l'image animée s'assure, notamment en ce qui concerne l'emploi dans le secteur de la production, du respect par les bénéficiaires des aides financières de leurs obligations sociales.
 
- A cette fin, le Centre national du cinéma et de l'image animée peut exiger des demandeurs des aides financières tout document justificatif du respect de ces obligations.
+A cette fin, le Centre national du cinéma et de l'image animée peut exiger des demandeurs des aides financières tout document justificatif du respect de ces obligations.
 
-> Ordonnance n°2017-762 du 4 mai 2017 - art. 21
+Lorsque des faits constitutifs d'une atteinte à l'intégrité physique ou psychique de la personne mentionnée aux articles 222-22 à 222-33-1 du code pénal se sont déroulés lors de la production d'une œuvre cinématographique, audiovisuelle ou multimédia et ont fait l'objet d'une condamnation pénale, le Centre national du cinéma et de l'image animée retire l'aide dont a bénéficié l'entreprise de production qui assume les fonctions d'entreprise de production déléguée pour la production de cette œuvre, lorsque cette entreprise n'a pas respecté les obligations résultant des articles L. 1153-1 à L. 1153-6 du code du travail.
+
+> LOI n°2026-1233 du 23 décembre 2026 - art. 6
 
 ### Article L311-4
 
@@ -59,7 +61,9 @@ L'attribution des aides financières du Centre national du cinéma et de l'image
 
 Par dérogation à l'alinéa précédent, le Centre national du cinéma et de l'image animée peut également attribuer une aide financière lorsque le demandeur établit que l'auteur avec qui est conclu le contrat remis à l'appui de la demande d'aide est un auteur de nationalité étrangère domicilié hors du territoire français et que cet auteur est impérativement soumis à une réglementation incompatible avec l'inclusion des clauses types assurant le respect des dispositions et principes mentionnés à l'alinéa précédent.
 
-> Ordonnance n°2020-1642 du 21 décembre 2020 - art. 26
+L'attribution des aides financières du Centre national du cinéma et de l'image animée est également subordonnée au respect, par les entreprises de production d'œuvres cinématographiques et audiovisuelles, des rémunérations minimales prévues par des accords étendus par arrêté du ministre chargé de la culture en application de l'article L. 132-25-2 du code de la propriété intellectuelle.
+
+> LOI n°2026-1233 du 23 décembre 2026 - art. 6
 
 ## Chapitre II : Droits des créanciers privilégiés de la production cinématographique
 
