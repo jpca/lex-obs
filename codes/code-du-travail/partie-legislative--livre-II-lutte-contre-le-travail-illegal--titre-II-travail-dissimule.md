@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-II-lutte-contre-le-travail-illegal — titre-II-travail-dissimule"
-version_du: 2026-11-06
-articles: 27
+version_du: 2026-12-26
+articles: 29
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -159,6 +159,38 @@ Toute personne vérifie lors de la conclusion d'un contrat dont l'objet porte su
 Les modalités selon lesquelles sont opérées les vérifications imposées par le présent article sont précisées par décret.
 
 > Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2011-672 du 16 juin 2011 - art. 73 · Code du travail - art. L324-14 (AbD) · Code du travail L324-14 alinéa 1 début et alinéa 6
+
+### Article L8222-1-1
+
+Le maître de l'ouvrage vérifie périodiquement, jusqu'à la fin de l'exécution du contrat de sous-traitance d'un montant minimal, que le sous-traitant qu'il accepte en application de l'article 3 de la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance ou de l'article L. 2193-4 du code de la commande publique s'acquitte des formalités mentionnées aux articles L. 8221-3 et L. 8221-5 du présent code.
+
+Le maître de l'ouvrage est réputé avoir procédé aux vérifications mentionnées au premier alinéa du présent article lorsqu'il se fait remettre les documents dont la liste et les conditions de remise sont déterminées par décret et qu'il s'assure de leur authenticité.
+
+Le présent article ne s'applique pas au particulier qui contracte pour son usage personnel ou pour celui de son conjoint, du partenaire auquel il est lié par un pacte civil de solidarité, de son concubin, de ses ascendants ou de ses descendants.
+
+**Notes :**
+
+> Conformément au III de l'article 95 de la 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur à une date fixée par décret, et au plus tard six mois après la promulgation de ladite loi.
+>
+
+> LOI n°2026-534 du 25 juin 2026 - art. 95 (V)
+
+### Article L8222-2
+
+Toute personne qui méconnaît les dispositions de l'article L. 8222-1 ou de l'article L. 8222-1-1, ainsi que toute personne condamnée pour avoir recouru directement ou par personne interposée aux services de celui qui exerce un travail dissimulé, est tenue solidairement avec celui qui a fait l'objet d'un procès-verbal pour délit de travail dissimulé :
+
+1° Au paiement des impôts, taxes et cotisations obligatoires ainsi que des pénalités et majorations dus par celui-ci au Trésor ou aux organismes de protection sociale ;
+
+2° Le cas échéant, au remboursement des sommes correspondant au montant des aides publiques dont il a bénéficié ;
+
+3° Au paiement des rémunérations, indemnités et charges dues par lui à raison de l'emploi de salariés n'ayant pas fait l'objet de l'une des formalités prévues aux articles L. 1221-10, relatif à la déclaration préalable à l'embauche et L. 3243-2, relatif à la délivrance du bulletin de paie.
+
+**Notes :**
+
+> Conformément au III de l'article 95 de la 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur à une date fixée par décret, et au plus tard six mois après la promulgation de ladite loi.
+>
+
+> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2026-534 du 25 juin 2026 - art. 95 (V) · Code du travail - art. L324-13-1 (AbD) · Code du travail - art. L324-14 (AbD) · Code du travail L324-14 alinéa 1 fin et alinéas 2 à 4, L324-13-1 alinéas 1 à 4
 
 ### Article L8222-3
 
