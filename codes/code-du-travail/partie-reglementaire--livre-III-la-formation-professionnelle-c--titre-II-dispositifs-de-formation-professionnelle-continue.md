@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-la-formation-professionnelle-c — titre-II-dispositifs-de-formation-professionnelle-continue"
 version_du: 2026-12-26
-articles: 173
+articles: 174
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -172,6 +172,14 @@ Le plafond de droits mobilisables, inscrits sur le compte personnel de formation
 3° Neuf cents euros pour les préparations aux épreuves théoriques et pratiques des catégories de véhicules terrestres à moteur du groupe léger.
 
 > Décret n°2026-127 du 24 février 2026 - art. 1
+
+#### Article D6323-1 B
+
+Justifie d'un motif légitime au sens du troisième alinéa de l'article L. 6323-6 du code du travail le titulaire du compte personnel de formation qui établit que son absence aux évaluations et épreuves d'examen prévues par le ministère ou l'organisme certificateur résulte de circonstances indépendantes de sa volonté et présentant un caractère imprévisible, irrésistible ou extérieur.
+
+La Caisse des dépôts et consignations apprécie le caractère légitime du motif invoqué au regard des circonstances de fait et des justificatifs apportés par le titulaire. Elle tient compte de la situation personnelle, familiale, professionnelle ou médicale du titulaire et des membres de son foyer, ainsi que de toute autre circonstance exceptionnelle de nature à justifier l'absence de l'intéressé aux évaluations et épreuves d'examen.
+
+> Décret n°2026-1250 du 22 décembre 2026 - art. 1
 
 ### Section 1 : Mise en œuvre du compte personnel de formation pour les salariés
 

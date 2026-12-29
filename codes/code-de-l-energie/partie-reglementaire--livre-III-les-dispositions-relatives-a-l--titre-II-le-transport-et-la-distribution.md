@@ -2,8 +2,8 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-III-les-dispositions-relatives-a-l — titre-II-le-transport-et-la-distribution"
-version_du: 2026-11-04
-articles: 114
+version_du: 2026-12-27
+articles: 123
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -877,6 +877,91 @@ Pour les gestionnaires de réseaux publics de distribution d'électricité menti
  Lorsque cela est pertinent, les gestionnaires de réseaux de distribution mentionnés dans la présente sous-section peuvent s'appuyer, sur les hypothèses et résultats retenus par la société mentionnée au 1° de l'article L. 111-52 afin de les décliner à l'échelle du territoire concerné, dans la mesure où ils sont cohérents avec les dynamiques locales.
 
 > Décret n°2026-805 du 20 août 2026 - art. 1
+
+### Section 7 : L'agrément et l'assermentation des agents des gestionnaires des réseaux publics de distribution d'électricité
+
+
+#### Article R322-25
+
+L'agrément mentionné au I de l'article L. 322-11-1 est délivré par le préfet du département du lieu d'affectation de l'agent, sur demande du gestionnaire du réseau de distribution d'électricité. Il est valable sur tout le territoire national.
+
+Cette demande comprend :
+
+1° L'identité et l'adresse du gestionnaire du réseau de distribution d'électricité ;
+
+2° L'identité et l'adresse de l'agent ;
+
+3° Une pièce justificative de l'identité de l'agent du gestionnaire du réseau de distribution d'électricité ;
+
+4° Une attestation du gestionnaire du réseau de distribution d'électricité établissant que le demandeur a réussi la formation prévue à l'article R. 322-26 et qu'il est autorisé à procéder à la constatation prévue à l'article L. 322-11-1 ;
+
+5° Le cas échéant, une copie des agréments délivrés antérieurement à l'agent du gestionnaire du réseau de distribution d'électricité.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-26
+
+Un arrêté conjoint du ministre de la justice et du ministre chargé de l'énergie définit le contenu et la durée de formation nécessaire aux fonctions d'agent chargé de constater les destructions, dégradations ou détériorations légères réprimées par l'article R. 635-1 du code pénal. Cette formation n'est pas requise pour le renouvellement d'un agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-27
+
+Le préfet accuse réception du dossier de demande d'agrément.
+
+Il s'assure que l'agent du gestionnaire du réseau de distribution d'électricité satisfait aux conditions de moralité et d'honorabilité requises par l'exercice de ses fonctions, au vu notamment des mentions portées au bulletin n° 2 de son casier judiciaire.
+
+Le silence gardé pendant deux mois par le préfet à compter de la réception de la demande d'agrément vaut décision de rejet.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-28
+
+L'agent du gestionnaire du réseau de distribution d'électricité est agréé par décision du préfet pour une durée de cinq ans, renouvelable. La décision d'agrément indique que l'agent du gestionnaire du réseau de distribution d'électricité est chargé de constater les destructions, dégradations ou détériorations légères réprimées par l'article R. 635-1 du code pénal, dans les limites des droits dont dispose le gestionnaire du réseau de distribution d'électricité et en application de l'article L. 322-11-1.
+
+Le gestionnaire du réseau de distribution d'électricité délivre à l'agent une carte d'agrément qui comporte les mentions prévues par arrêté du ministre chargé de l'énergie.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-29
+
+Le préfet se prononce sur la demande de renouvellement d'agrément selon la procédure prévue à l'article R. 322-25. Cette demande est accompagnée de la décision d'agrément antérieure mentionnée à l'article R. 322-28.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-30
+
+En cas de rejet de la demande de renouvellement, le gestionnaire du réseau de distribution d'électricité et l'agent en sont informés par décision motivée du préfet.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-31
+
+Les agents du gestionnaire du réseau de distribution d'électricité ne peuvent procéder à la constatation des destructions, dégradations ou détériorations légères prévue à l'article L. 322-11-1 qu'après avoir prêté serment devant le tribunal de police dans le ressort duquel ils ont déposé leur demande d'agrément.
+
+La formule du serment est la suivante : “Je jure et promets de bien et loyalement remplir mes fonctions et d'observer en tout les devoirs qu'elles m'imposent. Je jure également de ne rien révéler ou utiliser de ce qui sera porté à ma connaissance à l'occasion de l'exercice de mes fonctions.”
+
+La prestation de serment n'est pas requise à la suite du renouvellement d'un agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-32
+
+Dans l'exercice de ses fonctions, l'agent du gestionnaire du réseau de distribution d'électricité peut intervenir dans l'ensemble du territoire de desserte du gestionnaire qui l'emploie et il est tenu de détenir en permanence sa carte d'agrément et de la présenter à toute personne qui en fait la demande.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+#### Article R322-33
+
+Lorsque le détenteur de l'agrément ne remplit plus une des conditions prévues à l'article R. 322-27 ou lorsqu'il ne respecte pas les dispositions de l'article R. 322-32, le préfet peut retirer l'agrément après avoir mis l'agent et le gestionnaire du réseau de distribution d'électricité en mesure de présenter leurs observations écrites ou, sur leur demande, des observations orales. Ils peuvent se faire assister par un conseil ou représenter par un mandataire de leur choix.
+
+En cas d'urgence et pour des motifs d'ordre public, le préfet peut suspendre à titre conservatoire l'agrément de l'agent du gestionnaire du réseau de distribution d'électricité pour une durée maximale de trois mois, par décision motivée. Cette mesure de suspension peut être renouvelée une fois.
+
+Le gestionnaire du réseau de distribution d'électricité est tenu d'informer sans délai le préfet lorsque l'agent qu'il emploie ne respecte pas les dispositions de l'article R. 322-32.
+
+Le préfet informe sans délai le gestionnaire du réseau de distribution d'électricité et le président du tribunal de police auprès duquel l'agent a prêté serment de la décision de suspension ou de retrait de l'agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
 
 ## Chapitre III : Les ouvrages de transport et de distribution
 

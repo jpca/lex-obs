@@ -2,8 +2,8 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-legislative — livre-II-les-communications-electronique — titre-Ier-dispositions-generales"
-version_du: 2026-08-19
-articles: 115
+version_du: 2026-12-25
+articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -501,91 +501,6 @@ Ne sont pas concernées par la présente section :
 
 > Décret n°62-273 du 12 mars 1962 · Code des postes, télégraphes et téléphones L72 al. 1 et 4 · Décret-loi 1851-12-27 art. 1 · LOI n°2021-1382 du 25 octobre 2021 - art. 33 · Loi 1837-05-02 1837-05-06 art. unique · Loi 1923-06-30 art. 85
 
-#### Article L33-1
-
-I. – L'établissement et l'exploitation des réseaux ouverts au public et la fourniture au public de services de communications électroniques sont libres sous réserve du respect de règles portant sur :
-
-a) Les conditions de permanence, de qualité, de disponibilité, de sécurité et d'intégrité du réseau et du service qui incluent des obligations de notification à l'autorité compétente des incidents de sécurité ayant eu un impact significatif sur leur fonctionnement ;
-
-b) Les conditions de confidentialité et de neutralité au regard des messages transmis et des informations liées aux communications ;
-
-c) Les normes et spécifications du réseau et du service ;
-
-d) Les prescriptions exigées par la protection de la santé et de l'environnement et par les objectifs d'aménagement du territoire et d'urbanisme, comportant, le cas échéant, les conditions d'occupation du domaine public, les garanties financières ou techniques nécessaires à la bonne exécution des travaux d'infrastructures, les modalités de partage des infrastructures et des réseaux radioélectriques ouverts au public et d'itinérance locale ;
-
-e) Les prescriptions exigées par l'ordre public, la défense nationale et la sécurité publique, notamment celles qui sont nécessaires à la mise en oeuvre des interceptions justifiées par les nécessités de la sécurité publique, ainsi que les garanties d'une juste rémunération des prestations assurées à ce titre et celles qui sont nécessaires pour répondre, conformément aux orientations fixées par l'autorité nationale de défense des systèmes d'informations, aux menaces et aux atteintes à la sécurité des systèmes d'information des autorités publiques et des opérateurs mentionnés aux articles L. 1332-1 et L. 1332-2 du code de la défense ;
-
-f) L'acheminement gratuit des communications d'urgence. A ce titre, les opérateurs mettent en œuvre toute mesure permettant de garantir la continuité de l'acheminement de ces communications. Ils sont chargés de mettre en place une supervision technique permettant d'assurer, dans les meilleurs délais, une remontée d'alerte dans les conditions définies par décret. Ils fournissent également gratuitement aux services d'urgence l'information relative à la localisation de l'appelant ;
-
-f bis) L'acheminement gratuit des communications des pouvoirs publics pour alerter la population située dans les zones géographiques potentiellement affectées soit par un cas d'urgence, un accident, un sinistre ou une catastrophe au sens de l'article L. 112-1 du code de la sécurité intérieure, soit par une menace ou une agression au sens des articles L. 1111-1 et L. 1111-2 du code de la défense, imminents ou en cours, l'Etat contribuant aux frais d'équipement en matériels et logiciels acquis spécifiquement pour l'exécution de cette mission ;
-
-f ter) L'acheminement gratuit d'informations d'intérêt général à destination des utilisateurs finals ;
-
-g) Le financement du service universel et, le cas échéant, la fourniture du service universel et des services complémentaires au service universel, dans les conditions prévues aux articles L. 35-2 à L. 35-5 ;
-
-h) La fourniture des informations prévues à l'article L. 34 ;
-
-i) L'interconnexion et l'accès, dans les conditions prévues aux articles L. 34-8 et L. 38 ;
-
-j) Les conditions nécessaires pour assurer l'équivalence de traitement des opérateurs internationaux conformément aux dispositions du III du présent article ;
-
-k) Les conditions nécessaires pour assurer l'interopérabilité des services ;
-
-l) Les obligations qui s'imposent à l'opérateur pour permettre son contrôle par l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse et celles qui sont nécessaires pour l'application des articles L. 33-12-1 et L. 37-1 ;
-
-m) (Abrogé)
-
-n) L'information des utilisateurs, dans la mesure où cette information est nécessaire à la mise en œuvre des dispositions du présent code ou des décisions prises en application de celui-ci ;
-
-n bis) Les informations devant figurer dans le contrat conclu avec un utilisateur professionnel, à la demande de ce dernier, et comprenant celles mentionnées à l'article L. 224-30 du code de la consommation relatives aux prestations qu'il a souscrites ;
-
-n ter) L'obligation de mettre à disposition des utilisateurs professionnels les informations mentionnées à l'article L. 224-27 du code de la consommation, selon les modalités prévues à ce même article ;
-
-o) Un accès des utilisateurs finals handicapés à des services de communications électroniques à un tarif abordable et aux services d'urgence, équivalent à celui dont bénéficie la majorité des utilisateurs finals ;
-
-p) (1) Un accès des utilisateurs finals sourds, malentendants, sourdaveugles et aphasiques à une offre de services de communications électroniques proposée sans surcoût pour l'utilisateur final et incluant, pour les appels passés et reçus, la fourniture d'un service de traduction simultanée écrite et visuelle défini au IV de l'article 105 de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique, dans la limite d'un usage raisonnable, dans des conditions définies par décret et dans le respect des conditions de qualité définies par l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse.
-
-Cette offre répond également, pour les appels passés et reçus, aux exigences d'accessibilité prévues à l'article L. 412-13 du code de la consommation.
-
-Elle garantit les conditions de neutralité et de confidentialité mentionnées au b du présent I ainsi que la prévention de la violation des données à caractère personnel mentionnée à l'article 83 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ;
-
-q) La neutralité de l'internet, qui consiste à garantir l'accès à l'internet ouvert régi par le règlement (UE) 2015/2120 du Parlement européen et du Conseil du 25 novembre 2015 établissant des mesures relatives à l'accès à un internet ouvert et aux prix de détail pour les communications à l'intérieur de l'Union européenne réglementées et modifiant la directive 2002/22/ CE et le règlement (UE) n° 531/2012 ;
-
-Les fournisseurs de services de communications interpersonnelles non-fondés sur la numérotation ne sont concernés que par les règles énoncées aux a, b, c, e, f bis, g, k, l, n, n bis, n ter et o du présent I.
-
-Un décret fixe les modalités d'application du présent article, notamment les informations visées aux n bis et n ter, et précise, en tant que de besoin, selon les différentes catégories de réseaux et de services, les règles mentionnées aux a à q.
-
-II. – Les opérateurs réalisant un chiffre d'affaires annuel sur le marché des communications électroniques supérieur à un seuil fixé par arrêté des ministres chargés des communications électroniques et de l'économie sont tenus d'individualiser sur le plan comptable leur activité.
-
-En outre, lorsqu'ils disposent dans un secteur d'activité autre que les communications électroniques d'un monopole ou d'une position dominante appréciée après avis de l'Autorité de la concurrence, et que les infrastructures utilisées peuvent être séparées physiquement, ils sont tenus, dans l'intérêt d'un bon exercice de la concurrence, d'individualiser cette activité sur le plan juridique.
-
-III. – Sous réserve des engagements internationaux souscrits par la France, le ministre chargé des communications électroniques et l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse veillent à ce que soit assurée l'égalité de traitement des opérateurs acheminant du trafic international au départ ou à destination de réseaux ouverts au public français, notamment dans les conditions d'accès aux réseaux français et étrangers.
-
-Sous la même réserve, ils veillent également à ce que les opérateurs des pays tiers à l'Union européenne assurent aux opérateurs au sens du 15° de l'article L. 32 ayant une activité en France des droits comparables, notamment en matière d'interconnexion et d'accès à ceux dont ils bénéficient sur le territoire national, en application du présent code.
-
-IV. – Les installations mentionnées au 2° de l'article L. 33 doivent respecter les règles mentionnées aux i et l du I.
-
-V. – Les opérateurs de services de communications électroniques sont tenus de permettre l'accès par les autorités judiciaires, les services de la police et de la gendarmerie nationale, les services d'incendie et de secours et les services d'aide médicale d'urgence, agissant dans le cadre de missions judiciaires ou d'interventions de secours, à leurs listes d'abonnés et d'utilisateurs, complète, non expurgée et mise à jour.
-
-VI.-Les opérateurs n'apportent aucune limitation technique ou contractuelle à un service d'accès à internet, qui aurait pour objet ou effet d'interdire à un utilisateur de ce service qui en fait la demande :
-
-1° D'accéder, depuis un point d'accès à internet, à des données enregistrées sur un équipement connecté à internet, par l'intermédiaire du service d'accès auquel il a souscrit ou de donner à des tiers accès à ces données ;
-
-2° D'accéder au réseau local hertzien de son choix fourni par des tiers ou de permettre l'accès d'autres utilisateurs finals au réseau de ces opérateurs par l'intermédiaire de réseaux locaux hertziens.
-
-VII.-1° Les dispositions du e du I sont applicables en Polynésie française, dans les îles Wallis et Futuna et en Nouvelle-Calédonie dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 portant transposition de la directive (UE) 2018/1972 du Parlement européen et du Conseil du 11 décembre 2018 établissant le code des communications électroniques européen et relative aux mesures d'adaptation des pouvoirs de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse ;
-
-2° Les dispositions du f bis du I sont applicables en Polynésie française et dans les îles Wallis et Futuna dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 précitée ;
-
-3° Les dispositions du f bis du I sont applicables en Nouvelle-Calédonie dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 précitée, sous réserve des compétences exercées par cette collectivité en application du statut qui la régit.
-
-**Notes :**
-
-> Conformément au A du VIII de l’article 16 de la loi n° 2023-171 du 9 mars 2023, ces dispositions sont applicables aux produits mis sur le marché et aux services fournis après le 28 juin 2025. Se reporter aux B à E du même VIII.
->
-
-> LOI n°2016-1321 du 7 octobre 2016 - art. 105 (V) · LOI n°2023-171 du 9 mars 2023 - art. 16 (V)
-
 #### Article L33-1-1
 
 L'insuffisance de l'initiative privée pour déployer un réseau à très haut débit dans une commune est constatée par l'Etat au 1er juillet 2017 lorsqu'elle ne fait l'objet d'aucun projet de déploiement par un opérateur privé d'un réseau ouvert au public permettant de desservir les utilisateurs finals, défini dans une convention proposée avant cette date par l'opérateur à l'Etat et aux collectivités territoriales concernées ou leurs groupements, et précisant notamment le calendrier prévisionnel du déploiement.
@@ -793,28 +708,6 @@ Le ministre chargé des communications électroniques peut accepter, après avis
 L'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse contrôle le respect des engagements mentionnés au premier alinéa du présent article et sanctionne les manquements constatés dans les conditions prévues à l'article L. 36-11.
 
 > LOI n°2020-1508 du 3 décembre 2020 - art. 39
-
-#### Article L33-14
-
-Pour les besoins de la sécurité et de la défense des systèmes d'information, les opérateurs, mentionnés à l'article L. 1332-1 du code de la défense, ainsi désignés en vertu de leur activité d'exploitant d'un réseau de communications électroniques ouvert au public, recourent, sur les réseaux de communications électroniques qu'ils exploitent, à des dispositifs mettant en œuvre des marqueurs techniques fournis par l'autorité nationale de sécurité des systèmes d'information aux seules fins de détecter des événements susceptibles d'affecter la sécurité des systèmes d'information de leurs abonnés. Ces dispositifs sont mis en œuvre pour répondre aux demandes de l'autorité nationale de sécurité des systèmes d'information.
-
- Lorsqu'elle a connaissance d'une menace susceptible de porter atteinte à la sécurité des systèmes d'information, l'autorité nationale de sécurité des systèmes d'information demande aux opérateurs de communications électroniques d'exploiter les marqueurs techniques qu'elle fournit.
-
-Par dérogation au II de l'article L. 34-1, les opérateurs mentionnés au premier alinéa du présent article sont autorisés à conserver, pour une durée maximale de six mois, les données techniques strictement nécessaires à la caractérisation d'un évènement détecté par les dispositifs mentionnés au même premier alinéa. Les données recueillies dans le cadre de l'exploitation de ces dispositifs autres que celles directement utiles à la prévention et à la caractérisation des menaces sont immédiatement détruites.
-
-Lorsque sont détectés des événements susceptibles d'affecter la sécurité des systèmes d'information, les opérateurs mentionnés audit premier alinéa en informent sans délai l'autorité nationale de sécurité des systèmes d'information.
-
-A la demande de l'autorité nationale de sécurité des systèmes d'information, les opérateurs mentionnés au même premier alinéa informent leurs abonnés de la vulnérabilité de leurs systèmes d'information ou des atteintes qu'ils ont subies.
-
-Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat. Celui-ci détermine notamment les catégories de données pouvant être conservées par les opérateurs mentionnés au premier alinéa, les modalités de compensation des surcoûts identifiables et spécifiques des prestations assurées à ce titre par les opérateurs, à la demande de l'autorité nationale de sécurité des systèmes d'information, ainsi que les garanties d'une juste rémunération pour la mise en place des dispositifs mentionnés au même premier alinéa.
-
-> LOI n°2023-703 du 1er août 2023 - art. 67
-
-#### Article L33-15
-
-L'article L. 33-14 est applicable dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie dans sa rédaction résultant de la loi n n° 2023-703 du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense.
-
-> LOI n°2023-703 du 1er août 2023 - art. 71 (V)
 
 #### Article L33-16
 
@@ -1376,29 +1269,6 @@ En cas d'échec des négociations commerciales ou de désaccord sur la conclusio
 ### Section 7 : Régime d'autorisation préalable de l'exploitation des équipements de réseaux radioélectriques
 
 
-#### Article L34-11
-
-I.-Est soumise à une autorisation du Premier ministre, dans le but de préserver les intérêts de la défense et de la sécurité nationale, l'exploitation sur le territoire national des appareils, à savoir tous dispositifs matériels ou logiciels, permettant de connecter les terminaux des utilisateurs finaux au réseau radioélectrique mobile, à l'exception des réseaux de quatrième génération et des générations antérieures, qui, par leurs fonctions, présentent un risque pour la permanence, l'intégrité, la sécurité, la disponibilité du réseau, ou pour la confidentialité des messages transmis et des informations liées aux communications, à l'exclusion des appareils installés chez les utilisateurs finaux ou dédiés exclusivement à un réseau indépendant, des appareils électroniques passifs ou non configurables et des dispositifs matériels informatiques non spécialisés incorporés aux appareils.
-
- L'autorisation mentionnée au premier alinéa du présent I n'est requise que pour l'exploitation, directe ou par l'intermédiaire de tiers fournisseurs, d'appareils par les opérateurs mentionnés à l'article L. 1332-1 du code de la défense, ainsi désignés en vertu de leur activité d'exploitant d'un réseau de communications électroniques ouvert au public.
-
- La liste des appareils dont l'exploitation est soumise à l'autorisation mentionnée au premier alinéa du présent I est fixée par arrêté du Premier ministre, pris après avis de l'Autorité de régulation des communications électroniques et des postes. Cette liste énumère les différents appareils concernés en référence à la terminologie utilisée dans les standards internationaux associés aux réseaux radioélectriques mobiles de cinquième génération et des générations ultérieures.
-
- II.-L'autorisation d'exploitation d'un appareil peut être octroyée après examen d'un dossier de demande d'autorisation remis par l'opérateur. Le dossier précise les modèles et les versions des appareils pour lesquels l'autorisation est sollicitée.
-
- L'autorisation est octroyée, le cas échéant sous conditions, pour une durée maximale de huit ans. Le renouvellement de l'autorisation fait l'objet d'un dossier de demande de renouvellement, qui est remis au moins deux mois avant l'expiration de l'autorisation en vigueur.
-
- Les modalités d'octroi de l'autorisation, les conditions dont elle peut être assortie ainsi que la composition du dossier de demande d'autorisation et du dossier de demande de renouvellement sont fixées par décret en Conseil d'Etat, pris après avis de l'Autorité de régulation des communications électroniques et des postes et de la Commission supérieure du numérique et des postes, qui se prononcent dans un délai d'un mois à compter de leur saisine.
-
-**Notes :**
-
-> Conformément à l'article 3 de de la loi n° 2019-810 du 1er août 2019 : Le présent article est applicable à l'exploitation des appareils mentionnés au I de l'article L. 34-11 du code des postes et des communications électroniques installés depuis le 1er février 2019.
->
-> Les opérateurs qui, à la date de publication de la présente loi, exploitent des appareils soumis à autorisation en vertu du même article L. 34-11 disposent d'un délai de deux mois pour déposer la demande d'autorisation préalable prévue audit article L. 34-11. Ce délai court à compter de la date de publication la plus tardive de l'arrêté mentionné au I ou du décret mentionné au II du même article L. 34-11, et au plus tard à compter de la fin du deuxième mois suivant la publication de la présente loi.
->
-
-> LOI n°2019-810 du 1er août 2019 - art. 1
-
 #### Article L34-12
 
 Le Premier ministre refuse l'octroi de l'autorisation prévue à l'article L. 34-11 s'il estime qu'il existe un risque sérieux d'atteinte aux intérêts de la défense et de la sécurité nationale résultant du manque de garantie du respect des règles mentionnées aux a, b, e, f et f bis du I de l'article L. 33-1 relatives à la permanence, à l'intégrité, à la sécurité, à la disponibilité du réseau, ou à la confidentialité des messages transmis et des informations liées aux communications. Sa décision est motivée sauf lorsque la communication des motifs pourrait être de nature à porter atteinte à l'un des secrets ou intérêts protégés par les dispositions des a à f du 2° de l'article L. 311-5 du code des relations entre le public et l'administration.
@@ -1428,12 +1298,6 @@ II.-Est nul tout engagement, convention ou clause contractuelle prévoyant l'exp
 >
 > Les opérateurs qui, à la date de publication de la présente loi, exploitent des appareils soumis à autorisation en vertu du même article L. 34-11 disposent d'un délai de deux mois pour déposer la demande d'autorisation préalable prévue audit article L. 34-11. Ce délai court à compter de la date de publication la plus tardive de l'arrêté mentionné au I ou du décret mentionné au II du même article L. 34-11, et au plus tard à compter de la fin du deuxième mois suivant la publication de la présente loi.
 >
-
-> LOI n°2019-810 du 1er août 2019 - art. 1
-
-#### Article L34-14
-
-La présente section est applicable dans les îles Wallis et Futuna.
 
 > LOI n°2019-810 du 1er août 2019 - art. 1
 
@@ -2184,19 +2048,49 @@ Est puni d'un emprisonnement d'un an et d'une amende de 75 000 euros le fait :
 
 ### Article L39-1
 
-Est puni de six mois d'emprisonnement et de 30 000 euros d'amende le fait :
+I. - Est puni de six mois d'emprisonnement et de 30 000 euros d'amende le fait :
 
 1° De maintenir un réseau indépendant en violation d'une décision de suspension ou de retrait du droit d'établir un tel réseau ;
 
-2° De perturber, en utilisant une fréquence, un équipement ou une installation radioélectrique, dans des conditions non conformes aux dispositions de l'article L. 34-9 ou sans posséder l'autorisation prévue à l'article L. 41-1 ou en dehors des conditions de ladite autorisation lorsque celle-ci est requise ou sans posséder le certificat d'opérateur prévu à l'article L. 42-4 ou en dehors des conditions réglementaires générales prévues à l'article L. 33-3, les émissions hertziennes d'un service autorisé, sans préjudice de l'application de l'article 78 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication ;
+2° D'utiliser une fréquence, un équipement ou une installation radioélectrique :
 
-2° bis De perturber, en utilisant un appareil, un équipement ou une installation, dans des conditions non conformes aux dispositions applicables en matière de compatibilité électromagnétique des équipements électriques et électroniques fixées dans le code de la consommation, les émissions hertziennes d'un service autorisé, sans préjudice de l'application de l'article 78 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication ;
+ a) Dans des conditions non conformes à l'article L. 34-9 ;
 
-3° D'utiliser une fréquence, un équipement ou une installation radioélectrique dans des conditions non conformes aux dispositions de l'article L. 34-9 ou sans posséder l'autorisation prévue à l'article L. 41-1 ou en dehors des conditions de ladite autorisation lorsque celle-ci est requise ou sans posséder le certificat d'opérateur prévu à l'article L. 42-4 ou en dehors des conditions réglementaires générales prévues à l'article L. 33-3 ou sans l'accord mentionné au I de l'article L. 43 ;
+ b) Sans posséder l'autorisation prévue à l'article L. 41-1 ;
 
-4° D'avoir pratiqué l'une des activités prohibées par le I de l'article L. 33-3-1 en dehors des cas et conditions prévus au II de cet article.
+ c) Sans respecter les conditions de cette autorisation lorsque celle-ci est requise ;
 
-> LOI n° 2015-1267 du 14 octobre 2015 - art. 18 · Décret n°62-273 du 12 mars 1962
+ d) Sans posséder le certificat d'opérateur prévu à l'article L. 42-4 ;
+
+ e) Sans respecter les conditions réglementaires générales prévues à l'article L. 33-3 ;
+
+ f) Sans l'accord ou l'avis mentionné au I de l'article L. 43 ou sans respecter les caractéristiques déclarées lors de la demande de cet accord ou de cet avis.
+
+II. - Est puni de trois ans d'emprisonnement et de 75 000 euros d'amende, sous réserve de l'application de l'article 78 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, le fait :
+
+ 1° De perturber les émissions hertziennes d'un service autorisé en utilisant une fréquence, un équipement ou une installation radioélectrique :
+
+ a) Dans des conditions non conformes à l'article L. 34-9 du présent code ;
+
+ b) Sans posséder l'autorisation prévue à l'article L. 41-1 ;
+
+ c) Sans respecter les conditions de cette autorisation lorsque celle-ci est requise ;
+
+ d) Sans posséder le certificat d'opérateur prévu à l'article L. 42-4 ;
+
+ e) En dehors des conditions réglementaires générales prévues à l'article L. 33-3 ;
+
+ f) Sans l'accord ou l'avis mentionné au I de l'article L. 43 ou sans respecter les caractéristiques déclarées lors de la demande de cet accord ou de cet avis ;
+
+ 2° De perturber les émissions hertziennes d'un service autorisé en utilisant un appareil, un équipement ou une installation, électrique ou électronique, dans des conditions non conformes à la réglementation régissant la compatibilité électromagnétique des équipements électriques et électroniques.
+
+ III. - Est puni de cinq ans d'emprisonnement et de 150 000 euros d'amende le fait :
+
+ 1° D'avoir pratiqué l'une des activités prohibées par le I de l'article L. 33-3-1 en dehors des cas prévus au II du même article L. 33-3-1 ;
+
+ 2° D'utiliser, sans l'autorisation prévue au premier alinéa de l'article L. 41-1, des fréquences attribuées par le Premier ministre en application de l'article L. 41 pour les besoins de la défense nationale et de la sécurité publique ou d'utiliser une installation radioélectrique, en vue d'assurer la réception de signaux transmis sur ces mêmes fréquences, sans l'autorisation prévue au deuxième alinéa de l'article L. 41-1.
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 45 · Décret n°62-273 du 12 mars 1962
 
 ### Article L39-1-1
 

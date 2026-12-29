@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-1-principes-generaux-de-la-defens — livre-IV-mise-en-uvre-de-la-defense-mili — titre-Ier-la-dissuasion-nucleaire"
 version_du: 2026-12-17
-articles: 12
+articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -22,14 +22,6 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 Les opérateurs publics ou privés exploitant des installations fixes susceptibles de détenir des matières nucléaires mentionnées à l'article L. 1333-14 et dont l'activité est destinée à développer, créer, stocker, contenir, maintenir, mettre en œuvre ou démanteler des moyens nécessaires à la mise en œuvre de la politique de dissuasion participent, dans les conditions définies à la présente section, à la protection de ces installations contre les actes malveillants ou hostiles et contre les atteintes au secret de la défense nationale.
 
 Ces installations, dénommées installations nucléaires intéressant la dissuasion, sont désignées par décision de l'autorité administrative selon des modalités définies par décret en Conseil d'Etat. La décision désignant une installation comme installation nucléaire intéressant la dissuasion est notifiée à l'opérateur par l'autorité administrative.
-
-> ORDONNANCE n°2014-1567 du 22 décembre 2014 - art. 5
-
-#### Article L1411-2
-
-Pour garantir la protection de chaque installation nucléaire intéressant la dissuasion, les opérateurs mentionnés à l'article L. 1411-1 mettent en œuvre des mesures adaptées permettant de répondre en permanence à un référentiel de menaces qui leur est adressé par l'autorité administrative selon des modalités définies par décret en Conseil d'Etat.
-
-Pour les installations relevant du régime de protection des installations d'importance vitale défini par le chapitre II du titre III du livre III de la première partie du présent code, les plans particuliers de protection mentionnés à l'article L. 1332-3 intègrent les mesures de protection mentionnées au premier alinéa.
 
 > ORDONNANCE n°2014-1567 du 22 décembre 2014 - art. 5
 

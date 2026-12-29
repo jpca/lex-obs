@@ -3,7 +3,7 @@ code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-V-la-valorisation-des-resultats-de — titre-III-dispositions-relatives-aux-personnels-et-aux-etabl"
 version_du: 2026-09-01
-articles: 39
+articles: 38
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -50,13 +50,6 @@ La quotité du temps de travail que le fonctionnaire peut consacrer à son activ
 #### Article R531-6
 
 Le montant annuel des rémunérations qu'un fonctionnaire peut percevoir d'une société commerciale en application de l'article L. 531-12, à l'exception des revenus issus de la cession de parts sociales, ne peut excéder le traitement brut annuel soumis à retenue pour pension correspondant à l'indice brut 931.
-
-> Décret n°2023-1321 du 27 décembre 2023 - art
-
-#### Article R531-7
-
-Les autorisations mentionnées aux articles L. 531-1, L. 531-6, L. 531-8, L. 531-12 et L. 531-13 sont accordées aux fonctionnaires par période de trois ans maximum, dans la limite d'une durée totale de dix ans.
-L'autorité dont relève le fonctionnaire dispose d'un délai de quatre mois à compter de la réception de la demande pour se prononcer sur les autorisations mentionnées au premier alinéa.
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
 

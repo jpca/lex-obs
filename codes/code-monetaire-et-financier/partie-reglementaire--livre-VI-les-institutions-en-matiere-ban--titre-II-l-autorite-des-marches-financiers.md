@@ -348,13 +348,13 @@ Le droit fixe dû au titre du I de l'article L. 621-5-3 est fixé à :
 
 3° 5 000 euros par dépôt d'un document d'information sur un programme d'émission, une émission, une cession ou une admission de titres de créances ou de contrats financiers soumis au visa de l'Autorité des marchés financiers ;
 
-4° 2 000 euros pour toute notification ou autorisation de commercialisation en France d'un placement collectif de droit étranger ou d'un fonds d'investissement de droit étranger ou d'un compartiment d'un tel placement collectif ou fonds d'investissement. La première année, le droit fixe est exigible le jour de la transmission de la lettre de notification par l'autorité étrangère à l'Autorité des marchés financiers, ou au plus tard trente jours après l'autorisation. Le droit fixe est acquitté le 30 avril les années suivantes lorsque le placement collectif, le fonds d'investissement ou le compartiment bénéficie toujours de la notification ou de l'autorisation de commercialisation au 1er janvier . Dans tous les cas, le justificatif de règlement est transmis à l'Autorité des marchés financiers ;
+4° 2 300 euros pour toute notification ou autorisation de commercialisation en France d'un placement collectif de droit étranger ou d'un fonds d'investissement de droit étranger ou d'un compartiment d'un tel placement collectif ou fonds d'investissement. La première année, le droit fixe est exigible le jour de la transmission de la lettre de notification par l'autorité étrangère à l'Autorité des marchés financiers, ou au plus tard trente jours après l'autorisation. Le droit fixe est acquitté le 30 avril les années suivantes lorsque le placement collectif, le fonds d'investissement ou le compartiment bénéficie toujours de la notification ou de l'autorisation de commercialisation au 1er janvier . Dans tous les cas, le justificatif de règlement est transmis à l'Autorité des marchés financiers ;
 
 5° 8 000 euros par dépôt d'un dossier mentionné au 5°. Le droit fixe est exigible le jour où les communications à caractère promotionnel ou le démarchage sont autorisés dans les conditions prévues à l'article L. 551-3 ;
 
 6° 3 000 euros à l'occasion de la notification d'un livre blanc mentionnée au 6°.
 
-> Décret n°2003-1290 du 26 décembre 2003 - art. 1, v. init · Décret n°2003-1290 du 26 décembre 2003 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2025-169 du 21 février 2025 - art. 5
+> Décret n°2003-1290 du 26 décembre 2003 - art. 1, v. init · Décret n°2003-1290 du 26 décembre 2003 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1256 du 25 décembre 2026 - art. 1
 
 #### Article D621-28
 

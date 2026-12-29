@@ -2,8 +2,8 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-II-ordre-et-securite-publics — titre-VIII-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-12-17
-articles: 14
+version_du: 2026-12-25
+articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -101,30 +101,6 @@ Pour l'application du présent livre à Saint-Pierre-et-Miquelon :
 ## Chapitre V : Dispositions applicables en Polynésie française
 
 
-### Article L285-1
-
-Sont applicables en Polynésie française, dans leur rédaction résultant de la loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens, les dispositions suivantes :
-
-1° Au titre Ier : les articles L. 211-1 à L. 211-12, L. 211-15 à L. 211-18, L. 212-1, L. 212-1-1, L. 212-1-2, L. 213-1, L. 213-2, L. 214-1 à L. 214-4 ;
-
-2° Au titre II : les articles L. 221-1, L. 222-1, L. 222-3, L. 223-1 à L. 223-9, L. 224-1, L. 225-1 à L. 225-7 et L. 226-1 à L. 229-7 ;
-
-2° bis Le titre II bis ;
-
-3° Le titre III ;
-
-4° Le titre IV ;
-
-5° Le titre V ;
-
-5° bis Le titre V bis ;
-
-6° Au titre VI : l'article L. 262-1 ;
-
-7° Au titre VII : l'article L. 271-1.
-
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2023-380 du 19 mai 2023 - art. 29 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
-
 ### Article L285-2
 
 Pour l'application des dispositions énumérées à l'article L. 285-1 :
@@ -153,30 +129,6 @@ Pour l'application des dispositions énumérées à l'article L. 285-1 :
 
 ## Chapitre VI : Dispositions applicables en Nouvelle-Calédonie
 
-
-### Article L286-1
-
-Sont applicables en Nouvelle-Calédonie, dans leur rédaction résultant de la loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens, les dispositions suivantes :
-
-1° Au titre Ier : les articles L. 211-1 à L. 211-12, L. 211-15 à L. 211-18, L. 212-1, L. 212-1-1, L. 212-1-2, L. 213-1, L. 213-2, L. 214-1 à L. 214-4 ;
-
-2° Au titre II : les articles L. 221-1, L. 222-1, L. 222-3, L. 223-1 à L. 223-9, L. 224-1, L. 225-1 à L. 225-7 et L. 226-1 à L. 229-7 ;
-
-2° bis Le titre II bis ;
-
-3° Le titre III ;
-
-4° Le titre IV ;
-
-5° Le titre V ;
-
-5° bis Le titre V bis ;
-
-6° Au titre VI : l'article L. 262-1 ;
-
-7° Au titre VII : l'article L. 271-1.
-
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2023-380 du 19 mai 2023 - art. 29 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
 
 ### Article L286-2
 
@@ -208,30 +160,6 @@ Pour l'application des dispositions énumérées à l'article L. 286-1 :
 
 ## Chapitre VII : Dispositions applicables à Wallis-et-Futuna
 
-
-### Article L287-1
-
-Sont applicables dans les îles Wallis et Futuna, dans leur rédaction résultant de la loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens, les dispositions suivantes :
-
-1° Au titre Ier : les articles L. 211-1 à L. 211-9, L. 211-11, L. 211-11-2, L. 211-12, L. 211-15 à L. 211-18, L. 212-1, L. 212-1-1, L. 212-1-2, L. 213-1, L. 213-2, L. 214-1 à L. 214-4 ;
-
-2° Au titre II : les articles L. 221-1, L. 222-1, L. 222-3, L. 223-1 à L. 223-9, L. 224-1, L. 225-1 à L. 225-7 et L. 226-1 à L. 229-7 ;
-
-2° bis Le titre II bis ;
-
-3° Le titre III ;
-
-4° Le titre IV ;
-
-5° Le titre V ;
-
-5° bis Le titre V bis ;
-
-6° Au titre VI : l'article L. 262-1 ;
-
-7° Au titre VII : l'article L. 271-1.
-
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2023-380 du 19 mai 2023 - art. 29 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
 
 ### Article L287-2
 
@@ -273,20 +201,6 @@ b) Le dernier alinéa est supprimé.
 
 ## Chapitre VIII : Dispositions applicables dans les Terres australes et antarctiques françaises
 
-
-### Article L288-1
-
-Sont applicables dans les Terres australes et antarctiques françaises, dans leur rédaction résultant de la loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens, les dispositions suivantes :
-
-1° Au titre Ier : les articles L. 211-5 à L. 211-9, L. 211-11, L. 211-11-2, L. 211-12, L. 211-15 à L. 211-15-5, L. 211-16, L. 213-2, L. 214-1 et L. 214-2 ;
-
-2° Au titre II : les articles L. 222-1, L. 223-1 à L. 223-9, L. 224-1, L. 225-1 à L. 225-7, L. 226-1 et L. 228-1 à L. 229-7 ;
-
-3° Au titre III : les articles L. 232-1 à L. 232-9, L. 234-1 à L. 234-3 ;
-
-4° Le titre V.
-
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2023-380 du 19 mai 2023 - art. 29 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
 
 ### Article L288-2
 

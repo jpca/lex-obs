@@ -3,7 +3,7 @@ code: "Code de la mutualité"
 cid_texte: LEGITEXT000006074067
 section: "partie-reglementaire-decrets-simples — livre-II-mutuelles-et-unions-pratiquant — titre-II-operations-des-mutuelles-et-des-unions"
 version_du: 2026-08-20
-articles: 8
+articles: 9
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074067/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -144,5 +144,11 @@ Les situations exceptionnelles mentionnées au premier alinéa ne sont réunies 
 L'autorisation de l'Autorité de contrôle prudentiel et de résolution prévue au premier alinéa ne peut être délivrée que si un plan est remis par la mutuelle ou l'union et approuvé par l'Autorité de contrôle prudentiel et de résolution. Ce plan prévoit notamment la restitution à partir de résultats ultérieurs et sous un délai maximal de huit ans des montants repris sur la provision pour participation aux excédents. Il prévoit notamment que la mutuelle ou l'union ne rembourse pas et ne rémunère pas les certificats mutualistes tant que ces montants repris n'ont pas été restitués.
 
 > Décret n°2020-1156 du 21 septembre 2020 - art. 1
+
+#### Article D223-8
+
+La possibilité de rachat introduite au 3° bis de l'article L. 223-22 s'exerce dans les conditions définies au II de l'article D. 224-4 du code monétaire et financier.
+
+> Décret n°2026-1255 du 22 décembre 2026 - art. 3
 
 ## Livre IV : Relations avec l'Etat et les autres collectivités publiques

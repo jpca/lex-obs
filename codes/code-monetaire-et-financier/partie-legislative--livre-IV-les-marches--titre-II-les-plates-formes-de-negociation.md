@@ -53,7 +53,7 @@ Le gestionnaire d'une plate-forme de négociation n'engage pas ses propres capit
 
 #### Article L420-3
 
-I. – Le gestionnaire d'une plate-forme de négociation met en place des systèmes, des procédures et des mécanismes efficaces assurant que ses systèmes de négociation sont résilients, possèdent une capacité suffisante de gestion de volumes élevés d'ordres et de messages et permettent un processus de négociation ordonné en période de tension sur les marchés. Ces systèmes de négociation sont soumis à des tests afin de confirmer que ces conditions sont réunies dans des situations d'extrême volatilité des marchés. Le gestionnaire d'une plate-forme de négociation met en place des mécanismes assurant la continuité des activités en cas de défaillance imprévue de ses systèmes de négociation.
+I. – Le gestionnaire d'une plate-forme de négociation met en place et maintient sa résilience opérationnelle conformément aux exigences prévues au chapitre II du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011 pour garantir que ses systèmes de négociation sont résilients, possèdent une capacité suffisante de gestion de volumes élevés d'ordres et de messages et permettent un processus de négociation ordonné en période de graves tensions sur les marchés. Ces systèmes de négociation sont soumis à des tests exhaustifs afin de confirmer que ces conditions sont réunies. Le gestionnaire d'une plate-forme de négociation met en place des mécanismes assurant la continuité des activités, y compris une politique et des plans en matière de continuité des activités liées aux technologies de l'information et de la communication et des plans de réponse et de rétablissement des technologies de l'information et de la communication élaborés en application de l'article 11 du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 précitée afin d'assurer le maintien de ses services, en cas de défaillance imprévue de ses systèmes de négociation.
 
 II. – Le gestionnaire d'une plate-forme de négociation met en place des systèmes, des procédures et des mécanismes efficaces permettant de rejeter les ordres dépassant des seuils de volume et de prix qu'il a préalablement établis ou les ordres manifestement erronés, de suspendre ou de limiter temporairement la négociation en cas de fluctuation importante du prix d'un instrument financier sur le marché ou un marché lié et, dans des cas exceptionnels, d'annuler, de modifier ou de corriger des transactions. Le gestionnaire d'une plate-forme de négociation veille à ce que les paramètres de suspension de la négociation soient calibrés de façon à tenir compte de la liquidité des différentes catégories et sous-catégories d'actifs, de la nature du modèle de marché et des catégories d'utilisateurs et soient suffisants pour éviter des dysfonctionnements importants perturbant le bon fonctionnement de la négociation.
 
@@ -61,9 +61,9 @@ Le gestionnaire d'une plate-forme de négociation notifie à l'Autorité des mar
 
 Le gestionnaire d'une plate-forme de négociation significative en termes de liquidité pour un instrument financier donné qui suspend la négociation de cet instrument dispose des systèmes et procédures nécessaires pour en informer l'Autorité des marchés financiers. Une plate-forme de négociation est considérée comme étant le marché significatif en termes de liquidité pour un instrument donné par application des dispositions du règlement délégué (UE) 2017/570 de la Commission du 26 mai 2016 complétant la directive 2014/65/UE du Parlement européen et du Conseil concernant les marchés d'instruments financiers par des normes techniques de réglementation relatives à la détermination d'un marché significatif en termes de liquidité en lien avec les notifications des suspensions temporaires de négociation. L'Autorité des marchés financiers détermine, en coordination avec les autres autorités compétentes, s'il convient d'étendre la suspension sur d'autres plates-formes jusqu'à la reprise de la négociation sur la plate-forme de négociation significative en termes de liquidité pour l'instrument financier concerné.
 
-III. – Le gestionnaire d'une plate-forme de négociation met en place des systèmes, des procédures et des mécanismes efficaces, notamment en exigeant des personnes utilisant des systèmes de négociation algorithmique qu'elles procèdent à des tests appropriés d'algorithmes et disposent d'environnements de tests, afin de s'assurer que les systèmes de négociation algorithmique ne créent pas ou ne contribuent pas à des conditions de négociation de nature à perturber le bon ordre du marché, et afin de gérer les conditions de négociation de nature à perturber le bon ordre du marché qui découlent de ces systèmes de négociation algorithmique.
+III. – Le gestionnaire d'une plate-forme de négociation met en place des systèmes, des procédures et des mécanismes efficaces, notamment en exigeant des personnes utilisant des systèmes de négociation algorithmique qu'elles procèdent à des tests appropriés d'algorithmes et disposent d'environnements de tests conformément aux exigences fixées aux chapitres II et IV du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 précité, afin de garantir que les systèmes de négociation algorithmique ne créent pas ou ne contribuent pas à des conditions de négociation de nature à perturber le bon ordre du marché, et afin de gérer les conditions de négociation de nature à perturber le bon ordre du marché qui découlent de ces systèmes de négociation algorithmique.
 
-Ces systèmes permettent également de limiter la proportion d'ordres non exécutés par rapport aux transactions réalisées sur la plate-forme par un membre de la plate-forme de négociation, de ralentir le flux d'ordres si la plate-forme risque d'atteindre sa capacité maximale, d'établir un pas de cotation minimal sur le marché et de veiller à son respect.
+Ces systèmes permettent également de limiter la proportion d'ordres non exécutés par rapport aux transactions réalisées sur la plate-forme par un membre de la plate-forme de négociation, afin de ralentir le flux d'ordres si la plate-forme risque d'atteindre sa capacité maximale, d'établir un pas de cotation minimal sur le marché et de veiller à son respect.
 
 Le gestionnaire d'une plate-forme de négociation est en mesure d'identifier, au moyen d'un marquage effectué par ses membres, les ordres générés par des systèmes de négociation algorithmique à haute fréquence, les différents algorithmes utilisés pour la création d'ordres et les personnes initiant ces ordres.
 
@@ -85,7 +85,12 @@ c) Ses membres restent responsables des ordres soumis et des transactions exécu
 
 V. – Le gestionnaire d'une plate-forme de négociation qui effectue des déclarations pour le compte d'un prestataire de services d'investissement autre qu'une société de gestion de portefeuille dispose de mécanismes de sécurité efficaces pour garantir la sécurité et l'authentification des moyens de transfert d'informations, réduire au minimum le risque de altération des données et d'accès non autorisé et empêcher les fuites d'informations en préservant la confidentialité des données à tout moment. Pour effectuer ces déclarations, le gestionnaire d'une plate-forme de négociation doit disposer à tout moment des ressources et des mécanismes de sauvegarde suffisants.
 
-> Ordonnance n°2017-1107 du 22 juin 2017 - art. 4
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 49
 
 #### Article L420-4
 
@@ -400,11 +405,16 @@ Un décret précise en tant que de besoin les conditions d'application du prése
 
 La reconnaissance de la qualité de marché réglementé d'instruments financiers est décidée par arrêté du ministre chargé de l'économie sur proposition de l'Autorité des marchés financiers.
 
-L'Autorité des marchés financiers consulte l'Autorité de contrôle prudentiel et de résolution sur les mesures prévues par l'entreprise de marché pour se conformer aux obligations mentionnées aux alinéas 2 et 4 du I et au II de l'article L. 421-11.
+L'Autorité des marchés financiers consulte l'Autorité de contrôle prudentiel et de résolution sur les mesures prévues par l'entreprise de marché pour se conformer aux obligations mentionnées au 2 du I et au II de l'article L. 421-11.
 
 L'Autorité des marchés financiers propose, selon les mêmes modalités, la révision de la reconnaissance de la qualité de marché réglementé lorsqu'il lui apparaît que les conditions auxquelles a été subordonnée la proposition initiale ne sont plus remplies.
 
-> Loi 96-597 1996-07-02 art. 42 II · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 42 (Ab) · Ordonnance n°2016-827 du 23 juin 2016 - art. 4
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Loi 96-597 1996-07-02 art. 42 II · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 42 (Ab) · LOI n°2026-1234 du 23 décembre 2026 - art. 50
 
 #### Article L421-5
 
@@ -579,21 +589,26 @@ I. – L'entreprise de marché prend les dispositions nécessaires en vue de :
 
 1. Détecter, prévenir et gérer les effets potentiellement dommageables, pour le bon fonctionnement du marché réglementé ou pour les membres du marché, de tout conflit d'intérêts entre les exigences de bon fonctionnement du marché réglementé qu'elle gère et ses intérêts propres ou ceux de ses actionnaires ;
 
-2. Disposer en permanence des moyens, d'une organisation et de procédures de suivi adéquats permettant d'identifier les risques significatifs de nature à compromettre le bon fonctionnement du marché réglementé qu'elle gère et prendre les mesures appropriées pour atténuer ces risques ;
+2. Disposer en permanence des moyens, d'une organisation et de procédures de suivi adéquats permettant de gérer les risques auxquels elle est exposée, y compris les risques liés aux technologies de l'information et de la communication conformément au chapitre II du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) n° 2016/1011, d'identifier les risques significatifs de nature à compromettre le bon fonctionnement du marché réglementé qu'elle gère et prendre les mesures appropriées pour atténuer ces risques ;
 
 3. Adopter des règles de déontologie applicables aux membres des organes d'administration, de direction et de surveillance, aux dirigeants, salariés et préposés et en vérifier le respect ;
 
-4. Garantir le bon fonctionnement des systèmes techniques de négociation et disposer notamment de procédures d'urgence destinées à faire face aux éventuels dysfonctionnements ;
+4. (Abrogé) ;
 
 5. Mettre en oeuvre des mécanismes visant à faciliter le dénouement efficace et en temps voulu des transactions exécutées dans le cadre de leurs systèmes.
 
 II. – L'entreprise de marché est tenue de disposer, au moment de la reconnaissance du marché réglementé et en permanence, des ressources financières suffisantes pour permettre le bon fonctionnement du marché.
 
-III. – Le règlement général de l'Autorité des marchés financiers détermine les règles relatives aux 1, 3, et 5 du I. Un arrêté du ministre chargé de l'économie, pris conformément à l'article L. 611-3, détermine les règles relatives aux 2 et 4 du I et au II.
+III. – Le règlement général de l'Autorité des marchés financiers détermine les règles relatives aux 1, 3, et 5 du I. Un arrêté du ministre chargé de l'économie, pris conformément à l'article L. 611-3, détermine les règles relatives au 2 du I et au II du présent article.
 
-L'Autorité des marchés financiers s'assure de la bonne application des dispositions des I et II dans les conditions prévues à l'article L. 621-9. Pour les règles relatives aux 2 et 4 du I et au II, elle peut s'appuyer sur les contrôles effectués par l'Autorité de contrôle prudentiel et de résolution dans les conditions prévues pour les personnes mentionnées au 2° du A du I de l'article L. 612-2 et les recommandations qui s'ensuivent.
+L'Autorité des marchés financiers s'assure de la bonne application des dispositions des I et II dans les conditions prévues à l'article L. 621-9. Pour les règles relatives au 2 du I et au II du présent article, elle peut s'appuyer sur les contrôles effectués par l'Autorité de contrôle prudentiel et de résolution dans les conditions prévues pour les personnes mentionnées au 2° du A du I de l'article L. 612-2 et les recommandations qui s'ensuivent.
 
-> Loi 96-597 1996-07-02 art. 44 IV · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 44 (Ab) · Ordonnance n°2017-1107 du 22 juin 2017 - art. 4
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Loi 96-597 1996-07-02 art. 44 IV · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 44 (Ab) · LOI n°2026-1234 du 23 décembre 2026 - art. 50
 
 ##### Article L421-12
 

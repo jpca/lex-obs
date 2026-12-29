@@ -1579,7 +1579,7 @@ Landes
 
  |
 
- Mont-de-Marsan
+Mont-de-Marsan
 
  | Biscarrosse
 
@@ -1737,17 +1737,6 @@ Landes
 
  |
 
- Haute-Garonne
-
- |
-
- Toulouse
- |
-
- Toulouse (Lalande), Toulouse (La Reynerie).
-
- |
-
  Tarn
 
  |
@@ -1805,7 +1794,7 @@ Landes
 
  Les Mureaux, Trappes.
 
-> Arrêté du 13 novembre 2026 - art
+> Arrêté du 22 décembre 2026 - art
 
 ## Article Annexe Tableau IV
 

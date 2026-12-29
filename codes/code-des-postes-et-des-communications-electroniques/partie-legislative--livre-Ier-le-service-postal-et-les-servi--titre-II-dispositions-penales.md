@@ -2,7 +2,7 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-legislative — livre-Ier-le-service-postal-et-les-servi — titre-II-dispositions-penales"
-version_du: 2026-08-19
+version_du: 2026-12-25
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

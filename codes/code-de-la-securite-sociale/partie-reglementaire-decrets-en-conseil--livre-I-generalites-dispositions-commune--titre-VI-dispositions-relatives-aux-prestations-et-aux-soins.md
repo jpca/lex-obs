@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-12-25
-articles: 702
+articles: 712
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -4187,11 +4187,136 @@ Pour l'application de l'article L. 162-16-3-2, l'entité légale gérant le rép
 
 > Décret n°2023-1127 du 30 novembre 2023 - art. 1
 
-#### Article R162-21
+#### Article R162-20-9-1
 
 Les tarifs des activités de télésoin réalisées par les pharmaciens ne peuvent être supérieurs à ceux fixés pour les mêmes activités mettant physiquement en présence le professionnel de santé et le patient.
 
-> Décret n°2021-707 du 3 juin 2021 - art. 2
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1 · Code de la sécurité sociale. - art. R162-21 (T)
+
+### Section 4 bis : Représentativité des syndicats professionnels des entreprises du médicament et conditions de conclusion de l'accord-cadre
+
+
+#### Article R162-20-10
+
+La représentativité d'un syndicat professionnel en vue de la négociation et de la conclusion de l'accord cadre mentionné au premier alinéa de l'article L. 162-17-4, ainsi que de ses éventuels avenants, est appréciée selon les critères cumulatifs suivants :
+
+1° L'indépendance financière ;
+
+2° La transparence financière appréciée à partir de la publication de données comptables certifiées par un commissaire aux comptes ;
+
+3° Une ancienneté minimale de deux ans à compter de la date du dépôt légal des statuts ;
+
+4° L'audience mesurée dans les conditions définies aux articles R. 162-20-11 à R. 162-20-14.
+
+Un syndicat professionnel constitué à partir de la fusion de plusieurs syndicats, dont l'un d'entre eux remplit la condition d'ancienneté mentionnée au 3°, est réputé également la remplir. Son audience est considérée comme la somme des audiences des syndicats représentatifs dont il est issu, telles que définies par l'arrêté mentionnée au R. 162-20-17.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-11
+
+La base de calcul de l'audience est constituée par le volume et la dépense, tels que définis à l'article R. 162-20-12, des médicaments dont les entreprises adhérentes assurent l'exploitation, l'importation ou la distribution parallèle, et pris en charge par l'assurance maladie obligatoire au cours de l'année de référence fixée par l'avis mentionné à l'article R. 162-20-15, qui appartiennent à l'une de catégories suivantes :
+
+1° Ceux inscrits sur les listes mentionnées aux deux premiers alinéas de l'article L. 162-17 ;
+
+2° Ceux inscrits sur la liste prévue à l'article L. 162-22-7 ou sur la liste prévue à l'article L. 162-23-6, ou certaines de leurs indications seulement ;
+
+3° Ceux pris en charge par l'assurance maladie au titre de l'article L. 162-18-1, ou certaines de leurs indications seulement ;
+
+4° Ceux prescrits en application de l'article L. 5121-12-1-2 du code de la santé publique et pris en charge par l'assurance maladie ;
+
+5° Ceux bénéficiant d'une autorisation ou d'un cadre de prescription compassionnelle prévus aux articles L. 5121-12 et L. 5121-12-1 du code de la santé publique et de la prise en charge correspondant ;
+
+6° Ceux bénéficiant d'une prise en charge au titre de l'article L. 162-16-5-1-2 ;
+
+7° Ceux bénéficiant d'une autorisation d'importation délivrée en application du premier alinéa de l'article L. 5124-13 du code de la santé publique et pris en charge par l'assurance maladie ;
+
+8° Ceux bénéficiant du dispositif de prise en charge d'accès direct prévu à l'article 62 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022 ;
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-12
+
+L'audience d'un syndicat professionnel est appréciée séparément au regard des deux critères suivants :
+
+1° Le pourcentage de la dépense remboursée nette annuelle, correspondant au montant remboursé par l'assurance maladie obligatoire au titre des médicaments énumérés à l'article R. 162-20-11, minoré des remises mentionnées aux articles L. 162-16-5-1-1, L. 162-16-5-2, L. 162-17-5, L. 162-18 à L. 162-18-2 et L. 162-22-7-1 et à l'article 62 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, à l'exclusion de toutes autres remises mentionnées à l'article L. 138-9.
+
+2° Le pourcentage de volumes remboursés, correspondant au nombre d'unités prises en charge par l'assurance maladie obligatoire au titre des médicaments mentionnés au 1°, rapporté au volume remboursé total du même ensemble.
+
+Ces pourcentages sont calculés, pour chaque syndicat candidat, sur la base des données transmises aux ministres chargés de la sécurité sociale par la Caisse nationale de l'assurance maladie, l'Agence technique de l'information sur l'hospitalisation et le Comité économique des produits de santé.
+
+Si un médicament est exploité par plusieurs entreprises au cours d'une même année, la dépense remboursée et le volume associés sont comptabilisés au bénéfice de l'entreprise exploitant le médicament au 31 décembre de l'année de référence fixée dans l'avis mentionné à l'article R. 162-20-15.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-13
+
+Est représentatif le syndicat qui satisfait aux critères mentionnés à l'article R. 162-20 10 et atteint, pour au moins l'un des deux pourcentages mentionnés à l'article R. 162-20-12, un seuil supérieur ou égal à 8 %.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-14
+
+Lorsqu'une même entreprise adhère, directement ou par l'intermédiaire de plusieurs de ses établissements, à un ou plusieurs syndicats professionnels des entreprises concernées, les données de dépenses et de volumes remboursés afférentes à cette entreprise ne peuvent être prises en compte qu'une seule fois pour la mesure de l'audience.
+
+Lorsqu'elle adhère à plusieurs syndicats professionnels des entreprises concernées, le syndicat au titre duquel ces données sont prises en compte est désigné par l'entreprise, au moyen d'une déclaration écrite établie avant la date mentionnée au quatrième alinéa.
+
+A défaut d'une telle désignation, les données afférentes à cette entreprise ne sont prises en compte au titre d'aucun des syndicats auxquels elle adhère.
+
+Pour l'établissement de la liste des entreprises adhérentes, sont prises en compte les adhésions, retraits d'adhésion ou changements de désignation intervenus avant le 1er janvier de l'année de publication de l'avis d'ouverture de la procédure de mesure mentionné à l'article R. 162-20-15.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-15
+
+Il est procédé au moins tous les cinq ans à une mesure de la représentativité. Une nouvelle mesure de la représentativité est entreprise si le délai prévisible entre la date de parution de l'arrêté mentionné à l'article R. 162-20-17, et l'échéance de l'accord-cadre est supérieur à dix-huit mois.
+
+La procédure de mesure est ouverte par un avis du ministre chargé de la sécurité sociale, publié au Journal officiel de la République française. Cet avis précise :
+
+1° La date d'ouverture de la procédure et le délai de dépôt des dossiers de candidature, qui ne peut être inférieur à un mois ;
+
+2° La liste des pièces composant le dossier de candidature ;
+
+3° Les modalités de transmission des dossiers au ministre chargé de la sécurité sociale ;
+
+4° Le calendrier prévisionnel d'instruction des candidatures et de publication de la liste des syndicats reconnus représentatifs ;
+
+5° L'année de référence retenue pour l'appréciation des données de dépenses et de volumes remboursés.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-16
+
+Le ministre chargé de la sécurité sociale vérifie la complétude des dossiers mentionnés à l'article R. 162-20-15. Il peut demander aux organisations candidates tout élément complémentaire utile à l'appréciation des critères de représentativité et fixe le délai dans lequel elles sont tenues de répondre, sous peine de voir leur candidature rejetée.
+
+Il établit le résultat du calcul des critères mentionnés à l'article R. 162-20-12 à partir des données transmises en application du quatrième alinéa du même article.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-17
+
+Un arrêté du ministre de la sécurité sociale publié au Journal officiel de la République française fixe la liste des syndicats reconnus représentatifs.
+
+Il indique, pour chacun d'eux, les pourcentages constatés au titre des critères mentionnés à l'article R. 162 20 12.
+
+Il indique, en dépense remboursée nette et en volume, l'audience cumulée totale des syndicats représentatifs par rapport à la base de calcul mentionnée à l'article R. 162-20-11, et pour chaque syndicat, la part de chaque indicateur par rapport à cette audience cumulée totale.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-18
+
+Négocie et peut signer l'accord-cadre prévu à l'article L. 162-17-4 et ses éventuels avenants tout syndicat reconnu représentatif au moment de la négociation du texte en discussion.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
+
+#### Article R162-20-19
+
+L'accord-cadre mentionné à l'article L. 162-17-4 est valablement conclu s'il est signé par un ou plusieurs syndicats représentatifs dont l'audience cumulée en dépense remboursée nette et en volumes remboursés atteint au moins 30 % de l'audience cumulée totale de l'ensemble des syndicats représentatifs. Il en est de même pour les avenants.
+
+L'accord-cadre ne peut entrer en vigueur si, dans un délai de quinze jours à compter de sa notification aux syndicats représentatifs par tout moyen permettant d'établir une date certaine, un ou plusieurs syndicats représentatifs non-signataires notifient au Comité économique des produits de santé une opposition motivée et si leur audience cumulée en dépense remboursée nette et en volumes remboursés atteint au moins 50 % de l'audience cumulée totale de l'ensemble des syndicats représentatifs. Il en est de même pour les avenants.
+
+Cette opposition fait obstacle à l'entrée en vigueur de l'accord-cadre ou de l'avenant.
+
+> Décret n°2026-1252 du 22 décembre 2026 - art. 1
 
 ### Section 5 : Etablissements de santé
 

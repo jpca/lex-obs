@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-2-regimes-juridiques-de-defense — livre-Ier-regimes-d-application-exceptio — titre-IV-bis-etat-d-alerte-de-securite-nationale"
 version_du: 2026-12-17
-articles: 8
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -23,22 +23,6 @@ L'état d'alerte de sécurité nationale peut être déclaré, sur tout ou parti
 2° Ou de nature à justifier la mise en œuvre des engagements internationaux de l'Etat en matière de défense ;
 
 3° Ou de nature à justifier le déploiement à bref délai sur le territoire national de forces armées et de formations rattachées françaises ou de forces alliées en vue de leur mise en condition d'emploi ou de leur emploi.
-
-> LOI n°2026-791 du 16 août 2026 - art. 35
-
-### Article L2143-2
-
-Lorsque cela est nécessaire pour répondre à la menace ayant justifié la déclaration de l'état d'alerte de sécurité nationale et durant celui-ci, un décret en conseil des ministres peut décider de :
-
-1° Rendre applicable l'article L. 226-1 du code de la sécurité intérieure sur tout ou partie du territoire national, afin d'assurer la sécurité des opérateurs d'importance vitale mentionnés aux articles L. 1332-1 et L. 1332-2 du présent code ;
-
-2° Rendre applicables aux opérateurs désignés par l'autorité administrative exerçant une activité dont la perturbation pourrait gravement compromettre le fonctionnement de l'économie ou de la société ainsi que la défense ou la sécurité de la Nation :
-
-a) La possibilité de soumettre à une autorisation, délivrée après avis de l'autorité administrative compétente à la suite d'une enquête administrative conduite dans les conditions prévues à l'article L. 114-1 du code de la sécurité intérieure, l'accès physique ou à distance à tout ou partie d'un bien, d'une installation, d'un équipement, d'un réseau ou d'un système nécessaire à leur activité. La personne faisant l'objet d'une enquête administrative en est informée ;
-
-b) L'obligation pour les opérateurs de notifier à l'autorité administrative, sans délai, tout incident porté à leur connaissance susceptible de compromettre la continuité de leur activité. La méconnaissance de cette obligation est punie de la peine prévue au premier alinéa de l'article L. 1332-7 du présent code.
-
-Un décret en Conseil d'Etat détermine les modalités d'application du présent article.
 
 > LOI n°2026-791 du 16 août 2026 - art. 35
 

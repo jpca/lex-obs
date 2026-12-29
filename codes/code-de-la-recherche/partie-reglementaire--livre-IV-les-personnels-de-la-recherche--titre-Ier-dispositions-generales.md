@@ -3,7 +3,7 @@ code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-IV-les-personnels-de-la-recherche — titre-Ier-dispositions-generales"
 version_du: 2026-09-01
-articles: 34
+articles: 32
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -24,27 +24,9 @@ Cette activité doit être compatible avec les fonctions qui leur sont confiées
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
 
-#### Article R411-2
-
-L'agent qui envisage d'exercer une activité accessoire présente une déclaration écrite à l'autorité hiérarchique dont il relève, au plus tard quinze jours avant le début de cette activité.
-Cette déclaration comporte les informations suivantes :
-1° Identité de l'employeur ou nature de l'organisme pour le compte duquel s'exercera l'activité accessoire envisagée ;
-2° Nature, durée, périodicité et conditions de rémunération de cette activité accessoire.
-L'intéressé accompagne sa demande de toute autre information de nature à éclairer l'autorité compétente sur l'activité accessoire envisagée.
-Lorsque l'autorité compétente estime qu'elle ne dispose pas des informations nécessaires, elle invite l'agent à compléter sa déclaration.
-
-> Décret n°2023-1321 du 27 décembre 2023 - art
-
 #### Article R411-3
 
 Tout changement substantiel intervenant dans les conditions d'exercice ou de rémunération d'une activité exercée à titre accessoire est assimilé à l'exercice d'une nouvelle activité et soumis à une nouvelle déclaration, dans les conditions prévues à l'article R. 411-2.
-
-> Décret n°2023-1321 du 27 décembre 2023 - art
-
-#### Article R411-4
-
-L'autorité compétente peut faire part à l'agent de recommandations visant à assurer le respect de ses obligations déontologiques et le fonctionnement normal du service.
-Elle peut s'opposer à l'exercice de l'activité accessoire ou à sa poursuite, si l'intérêt du service le justifie, si l'activité déclarée n'entre pas dans le champ de la dérogation prévue par l'article L. 411-3-1 du présent code et par l'article L. 951-5 du code de l'éducation, si les informations communiquées dans la déclaration sont incomplètes ou inexactes ou si ce cumul est incompatible avec les fonctions exercées par l'agent ou l'emploi qu'il occupe au regard des obligations déontologiques mentionnées au titre II du livre Ier du code général de la fonction publique ou des dispositions de l'article 432-12 du code pénal.
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
 

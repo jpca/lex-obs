@@ -87,6 +87,8 @@ La liste des quartiers pour mineurs prévue à l'article R. 124-9 est fixée com
 
 -quartier des mineurs du centre de semi-liberté de Maxéville (Meurthe-et-Moselle) ;
 
+- quartier des mineurs du centre pénitentiaire de Meaux-Chauconin-Neufmontiers (Seine-et-Marne) ;
+
 -quartier des mineurs du centre pénitentiaire de Metz (Moselle) ;
 
 -quartier des mineurs du centre pénitentiaire de Moulins-Yzeure (Allier) ;
@@ -139,7 +141,7 @@ La liste des unités affectées à la prise en charge des mineures prévue à l'
 
 -unité du centre pénitentiaire de Rennes (Ille-et-Vilaine).
 
-> Arrêté du 23 juillet 2024 - art. 1 · Arrêté du 23 juillet 2024 - art. 2
+> Arrêté du 23 décembre 2026 - art. 1
 
 ## Article Annexe 2
 

@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-2-regimes-juridiques-de-defense — livre-Ier-regimes-d-application-exceptio — titre-VII-dispositif-de-reserve-de-securite-nationale"
 version_du: 2026-12-17
-articles: 8
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -51,16 +51,6 @@ Lorsqu'ils exercent des activités au titre du dispositif de réserve de sécuri
 ### Article L2171-5
 
 Aucun établissement ou organisme de formation public ou privé ne peut prendre de mesure préjudiciable à l'accomplissement normal du cursus de formation entrepris par un étudiant ou un stagiaire en raison des absences résultant de l'application du présent chapitre.
-
-> LOI n°2011-892 du 28 juillet 2011 - art. 1
-
-### Article L2171-6
-
-Lors du recours au dispositif de réserve de sécurité nationale, les réservistes sont tenus de rejoindre leur affectation, dans les conditions fixées par les autorités civiles ou militaires dont ils relèvent au titre de leur engagement.
-
-En cas de nécessité inhérente à la poursuite de la production de biens ou de services ou à la continuité du service public, les réservistes employés par un des opérateurs publics et privés ou des gestionnaires d'établissements désignés par l'autorité administrative conformément aux articles L. 1332-1 et L. 1332-2 peuvent être dégagés de ces obligations.
-
-Les conditions de convocation des réservistes sont fixées par décret en Conseil d'Etat. Ce décret détermine notamment le délai minimal de préavis de convocation.
 
 > LOI n°2011-892 du 28 juillet 2011 - art. 1
 

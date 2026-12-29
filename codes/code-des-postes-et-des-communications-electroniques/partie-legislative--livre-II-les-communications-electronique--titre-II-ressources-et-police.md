@@ -2,7 +2,7 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-legislative — livre-II-les-communications-electronique — titre-II-ressources-et-police"
-version_du: 2026-08-19
+version_du: 2026-12-25
 articles: 61
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -512,11 +512,13 @@ L'attribution et la gestion des noms de domaine rattachés à chaque domaine de 
 
 Le ministre chargé des communications électroniques désigne, par arrêté, l'office d'enregistrement de chaque domaine, après consultation publique, pour une durée fixée par voie réglementaire.
 
+Chaque office d'enregistrement est responsable du fonctionnement technique du domaine de premier niveau qui lui est attribué, dont l'exploitation de ses serveurs de noms de domaine, la maintenance de ses bases de données d'enregistrement et la distribution des fichiers de zone du domaine de premier niveau sur les serveurs de noms de domaine, qu'il effectue lui-même ces opérations ou qu'elles soient sous-traitées.
+
 Chaque office d'enregistrement établit chaque année un rapport d'activité, qu'il transmet au ministre chargé des communications électroniques.
 
 Le ministre chargé des communications électroniques veille au respect par les offices d'enregistrement des principes énoncés aux articles L. 45-1 à L. 45-6. En cas de méconnaissance par un office de ces dispositions ou d'incapacité financière ou technique à mener à bien ses missions, le ministre peut procéder au retrait de la désignation de cet office, après l'avoir mis à même de présenter ses observations.
 
-> Ordonnance n°2014-329 du 12 mars 2014 - art. 1 · Décret n°62-273 du 12 mars 1962 · Code des postes et des communications électronique - art. L39-9 (V) · Code des postes, télégraphes et téléphones L83 · Loi 1938-06-15 art. 4
+> LOI n°2026-1234 du 23 décembre 2026 - art. 43 · Décret n°62-273 du 12 mars 1962 · Code des postes et des communications électronique - art. L39-9 (V) · Code des postes, télégraphes et téléphones L83 · Loi 1938-06-15 art. 4
 
 ### Article L45-1
 
@@ -552,33 +554,39 @@ En outre, l'office d'enregistrement supprime ou transfère sans délai à l'auto
 
 Peuvent demander l'enregistrement d'un nom de domaine, dans chacun des domaines de premier niveau :
 
- - les personnes physiques résidant sur le territoire de l'Union européenne ;
+- les personnes physiques résidant sur le territoire de l'un des Etats membres de l'Union européenne ;
 
- - les personnes morales ayant leur siège social ou leur établissement principal sur le territoire de l'un des Etats membres de l'Union européenne.
+- les personnes morales ayant leur siège social ou leur établissement principal sur le territoire de l'un des Etats membres de l'Union européenne.
 
-> Ordonnance n°2014-329 du 12 mars 2014 - art. 1
+> LOI n°2026-1234 du 23 décembre 2026 - art. 43
 
 ### Article L45-4
 
-L'attribution des noms de domaine est assurée par les offices d'enregistrement, par l'intermédiaire des bureaux d'enregistrement. L'exercice de leur mission ne confère ni aux offices ni aux bureaux d'enregistrement de droits de propriété intellectuelle sur les noms de domaine.
+L'attribution des noms de domaine est assurée par les offices d'enregistrement, par l'intermédiaire des bureaux d'enregistrement ainsi que par les agents agissant pour le compte de ces derniers définis au 3° de l'article 8 de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité. L'exercice de leur mission ne confère ni aux offices ni aux bureaux d'enregistrement ni aux agents agissant pour le compte de ces derniers de droits de propriété intellectuelle sur les noms de domaine.
 
 Les bureaux d'enregistrement sont accrédités, selon des règles non discriminatoires et transparentes, par chacun des offices d'enregistrement, pour chaque domaine de premier niveau concerné.
 
-Les bureaux d'enregistrement exercent leur activité sous le contrôle de l'office d'enregistrement qui les a accrédités. Le non-respect des règles fixées aux articles L. 45-1 à L. 45-3 et L. 45-5 peut entraîner la suppression de l'accréditation.
+Les bureaux d'enregistrement exercent leur activité sous le contrôle de l'office d'enregistrement qui les a accrédités. Le non-respect des règles fixées aux articles L. 45-1 à L. 45-3 et L. 45-5 peut entraîner la suppression de l'accréditation. Les bureaux d'enregistrement sont responsables vis-à-vis de l'office d'enregistrement du respect de ces règles par les agents agissant pour leur compte.
 
-> Ordonnance n°2014-329 du 12 mars 2014 - art. 1
+> LOI n°2026-1234 du 23 décembre 2026 - art. 43
 
 ### Article L45-5
 
 Les offices d'enregistrement et les bureaux d'enregistrement rendent publics les prix de leurs prestations d'attribution et de gestion des noms de domaine. Les offices d'enregistrement publient quotidiennement les noms de domaine qu'ils ont enregistrés.
 
-Ils collectent les données nécessaires à l'identification des personnes physiques ou morales titulaires de noms et sont responsables du traitement de ces données au regard de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+Les offices d'enregistrement, par l'intermédiaire des bureaux d'enregistrement ainsi que des agents agissant pour le compte de ces derniers, collectent les données nécessaires à l'enregistrement des noms de domaine, notamment celles relatives à l'identification des personnes physiques ou morales titulaires de ces noms de domaine et des personnes chargées de leur gestion. Après l'enregistrement, et sans retard injustifié, les offices et les bureaux d'enregistrement rendent publiques, au moins quotidiennement, ces données si elles n'ont pas de caractère personnel. Ils tiennent ces bases de données à jour, en maintenant les données exactes et complètes, sans redondance de collecte, et sont responsables du traitement de ces données dans le respect de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
 
 L'Etat est titulaire de l'ensemble des droits sur la base de données ainsi constituée. Pour remplir leur mission et pendant la durée de celle-ci, les offices d'enregistrement disposent du droit d'usage de cette base de données.
 
-La fourniture de données inexactes par le titulaire peut emporter la suppression de l'enregistrement du nom de domaine correspondant. Celle-ci ne peut intervenir qu'après que l'office d'enregistrement a mis le titulaire en mesure de régulariser la situation.
+La fourniture de données inexactes ou incomplètes par le titulaire peut emporter la suppression de l'enregistrement du nom de domaine correspondant. Celle-ci ne peut intervenir qu'après que l'office d'enregistrement a mis le titulaire en mesure de régulariser la situation.
 
-> Ordonnance n°2014-329 du 12 mars 2014 - art. 1
+Pour les besoins des procédures pénales et de la sécurité des systèmes d'information, les agents habilités à cet effet par l'autorité judiciaire ou par l'autorité nationale de sécurité des systèmes d'information peuvent obtenir les données d'enregistrement mentionnées au deuxième alinéa du présent article des offices et bureaux d'enregistrement ainsi que des agents agissant pour le compte de ces derniers.
+
+ Les offices d'enregistrement, les bureaux d'enregistrement et les agents agissant pour le compte de ces derniers répondent aux demandes d'accès aux données d'enregistrement dans un délai de soixante-douze heures à compter de la réception de la demande.
+
+ Le décret en Conseil d'Etat prévu à l'article L. 45-7 détermine la liste des données d'enregistrement devant être collectées.
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 43
 
 ### Article L45-6
 
@@ -600,9 +608,9 @@ Les modalités d'application des articles L. 45 à L. 45-6 sont déterminées pa
 
 ### Article L45-8
 
-Les articles L. 45 à L. 45-7 sont applicables dans les îles Wallis et Futuna et dans les Terres australes et antarctiques françaises.
+Les articles L. 45 à L. 45-7 sont applicables dans les îles Wallis et Futuna et dans les Terres australes et antarctiques françaises dans leur rédaction résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité.
 
-> Ordonnance n°2014-329 du 12 mars 2014 - art. 1
+> LOI n°2026-1234 du 23 décembre 2026 - art. 43
 
 ## Chapitre III : Droits de passage et servitudes
 

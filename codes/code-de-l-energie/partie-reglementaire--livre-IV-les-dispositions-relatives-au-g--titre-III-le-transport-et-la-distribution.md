@@ -2,8 +2,8 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-IV-les-dispositions-relatives-au-g — titre-III-le-transport-et-la-distribution"
-version_du: 2026-11-04
-articles: 51
+version_du: 2026-12-27
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -210,6 +210,91 @@ Les autorités administratives mentionnées à l'article L. 432-12 sont le minis
 Les gestionnaires de réseaux de distribution rattachent tout client final raccordé à leur réseau à un profil de consommation, en fonction des caractéristiques de sa consommation. Ils communiquent à chaque fournisseur le profil de consommation de ses clients. Ce dernier fait connaître à ses clients qui le demandent le profil de consommation auquel ils se rattachent. Les gestionnaires de réseaux de distribution rendent publique la méthode d'attribution des profils de consommation aux clients finals.
 
 > Décret n°2018-276 du 18 avril 2018 - art. 6
+
+#### Section 3 : L'agrément et l'assermentation des agents des gestionnaires des réseaux publics de distribution de gaz naturel
+
+
+##### Article R432-14
+
+L'agrément mentionné au I de l'article L. 432-15-1 est délivré par le préfet du département du lieu d'affectation de l'agent, sur demande du gestionnaire du réseau de distribution de gaz naturel. Il est valable sur tout le territoire national.
+
+Cette demande comprend :
+
+1° L'identité et l'adresse du gestionnaire du réseau de distribution de gaz naturel ;
+
+2° L'identité et l'adresse de l'agent ;
+
+3° Une pièce justificative de l'identité de l'agent du gestionnaire du réseau de distribution de gaz naturel ;
+
+4° Une attestation du gestionnaire du réseau de distribution de gaz naturel établissant que le demandeur a réussi la formation prévue à l'article R. 432-15 et qu'il est autorisé à procéder à la constatation prévue à l'article L. 432-15-1 ;
+
+5° Le cas échéant, une copie des agréments délivrés antérieurement à l'agent du gestionnaire du réseau de distribution de gaz naturel.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-15
+
+Un arrêté conjoint du ministre de la justice et du ministre chargé de l'énergie définit le contenu et la durée de la formation nécessaire aux fonctions d'agent chargé de constater les destructions, dégradations ou détériorations légères réprimées par l'article R. 635-1 du code pénal. Cette formation n'est pas requise pour le renouvellement d'un agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-16
+
+Le préfet accuse réception du dossier de demande d'agrément.
+
+Il s'assure que l'agent du gestionnaire du réseau de distribution de gaz naturel satisfait aux conditions de moralité et d'honorabilité requises par l'exercice de ses fonctions, au vu notamment des mentions portées au bulletin n° 2 de son casier judiciaire.
+
+Le silence gardé pendant deux mois par le préfet à compter de la réception de la demande d'agrément vaut décision de rejet.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-17
+
+L'agent du gestionnaire du réseau de distribution de gaz naturel est agréé par décision du préfet pour une durée de cinq ans, renouvelable. La décision d'agrément indique que l'agent du gestionnaire du réseau de distribution de gaz naturel est chargé de constater les destructions, dégradations ou détériorations légères réprimées par l'article R. 635-1 du code pénal, dans les limites des droits dont dispose le gestionnaire du réseau de distribution de gaz naturel et en application de l'article L. 432-15-1.
+
+Le gestionnaire du réseau de distribution de gaz naturel délivre à l'agent une carte d'agrément qui comporte les mentions prévues par arrêté du ministère de l'énergie.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-18
+
+Le préfet se prononce sur la demande de renouvellement d'agrément selon la procédure prévue à l'article R. 432-14. Cette demande est accompagnée de la précédente décision d'agrément mentionnée à l'article R. 432-17.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-19
+
+En cas de rejet de la demande de renouvellement, le gestionnaire du réseau de distribution de gaz naturel et l'agent en sont informés par décision motivée du préfet.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-20
+
+Les agents du gestionnaire du réseau de distribution de gaz naturel ne peuvent procéder à la constatation des destructions, dégradations ou détériorations légères prévue à l'article L. 432-15-1 qu'après avoir prêté serment devant le tribunal de police dans le ressort duquel ils ont déposé leur demande d'agrément.
+
+La formule du serment est la suivante : “Je jure et promets de bien et loyalement remplir mes fonctions et d'observer en tout les devoirs qu'elles m'imposent. Je jure également de ne rien révéler ou utiliser de ce qui sera porté à ma connaissance à l'occasion de l'exercice de mes fonctions.”
+
+La prestation de serment n'est pas requise à la suite du renouvellement d'un agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-21
+
+Dans l'exercice de ses fonctions, l'agent du gestionnaire du réseau de distribution de gaz naturel peut intervenir dans l'ensemble du territoire de desserte du gestionnaire qui l'emploie et il est tenu de détenir en permanence sa carte d'agrément et de la présenter à toute personne qui en fait la demande.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
+
+##### Article R432-22
+
+Lorsque le détenteur de l'agrément ne remplit plus une des conditions prévues à l'article R. 432-16 ou lorsqu'il ne respecte pas les dispositions de l'article R. 432-21, le préfet peut retirer l'agrément après avoir mis l'agent et le gestionnaire du réseau de distribution de gaz naturel en mesure de présenter leurs observations écrites ou, sur leur demande, des observations orales. Ils peuvent se faire assister par un conseil ou représenter par un mandataire de leur choix.
+
+En cas d'urgence et pour des motifs d'ordre public, le préfet peut suspendre à titre conservatoire l'agrément de l'agent du gestionnaire du réseau de distribution de gaz naturel, pour une durée maximale de trois mois, par décision motivée. Cette mesure de suspension peut être renouvelée une fois.
+
+Le gestionnaire du réseau de distribution de gaz naturel est tenu d'informer sans délai le préfet lorsque l'agent qu'il emploie ne respecte pas les dispositions de l'article R. 432-21.
+
+Le préfet informe sans délai le gestionnaire du réseau de distribution de gaz naturel et le président du tribunal de police auprès duquel l'agent a prêté serment de la décision de suspension ou de retrait de l'agrément.
+
+> Décret n°2026-1251 du 22 décembre 2026 - art. 1
 
 ### Chapitre III : Les ouvrages de transport et de distribution
 

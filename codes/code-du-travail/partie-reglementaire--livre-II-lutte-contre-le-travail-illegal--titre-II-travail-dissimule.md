@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-lutte-contre-le-travail-illegal — titre-II-travail-dissimule"
 version_du: 2026-12-26
-articles: 17
+articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -65,6 +65,17 @@ Le montant minimal mentionné au premier alinéa de l'article L. 8222-1-1 est fi
 >
 
 > Décret n°2026-1213 du 18 décembre 2026 - art. 4
+
+#### Article D8222-1-2
+
+Le maître de l'ouvrage est réputé avoir procédé aux vérifications mentionnées à l'article L. 8222-1-1 lorsqu'il se fait remettre, lors de la conclusion du contrat de sous-traitance et tous les six mois jusqu'à la fin de son exécution, les documents prévus à l'article D. 8222-5 lorsque le sous-traitant est établi en France ou à l'article D. 8222-7 lorsque le sous-traitant est établi ou domicilié à l'étranger, et qu'il s'assure de l'authenticité de ces documents dans les conditions prévues aux mêmes articles.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1253 du 25 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 26 décembre 2026
+>
+
+> Décret n°2026-1253 du 25 décembre 2026 - art. 1
 
 #### Article R8222-2
 

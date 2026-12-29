@@ -82,16 +82,9 @@ L'attribution des aides aux auteurs émergents est subordonnée au respect du r�
 
 La décision d'attribution d'une aide est prise après avis de la commission des aides à la création et à la promotion d'œuvres pour les plateformes sociales.
 
- Pour l'attribution d'une aide aux auteurs émergents ainsi que d'une aide au développement ou d'une aide à la production, la commission est saisie après consultation de lecteurs selon les modalités prévues au 1° de l'article 122-5.
+Pour l'attribution d'une aide aux auteurs émergents ainsi que d'une aide au développement ou d'une aide à la production, la commission est saisie après consultation de lecteurs selon les modalités prévues au 2° de l'article 122-5. Lorsque le nombre de dossiers présentés ne justifie pas cette consultation, le président du Centre national du cinéma et de l'image animée peut décider de ne pas y procéder.
 
-**Notes :**
-
-> Conformément à l'article 5 de la délibération n° 2025/CA/15 du 26 juin 2025 (MICK2520159X), ces dispositions s'appliquent aux demandes d'aides adressées au Centre national du cinéma et de l'image animée à compter de 1er janvier 2026.
->
-> Il est mis fin, à compter du 31 décembre 2025, au mandat en cours des membres de la commission des aides à la création et à la diffusion sur les plateformes numériques prévue à l'article 434-1 du règlement général des aides financières susvisé dans sa rédaction antérieure à la présente délibération.
->
-
-> Délibération n°2025/CA/15 du 26 juin 2025 - art. 3
+> Délibération n°2026/CA/37 du 2 décembre 2026 - art. 2
 
 #### Article 431-6
 
@@ -523,28 +516,27 @@ Les aides aux opérations à caractère collectif font l'objet de deux versement
 
 ### Article 435-1
 
-La commission des aides à la création et à la promotion d'œuvres pour les plateformes sociales est composée de douze membres, dont un président et un vice-président, nommés pour une durée de deux ans renouvelable.
+La commission des aides à la création et à la promotion d'œuvres pour les plateformes sociales est composée de vingt-trois membres, dont un président et deux vice-présidents, nommés pour une durée de deux ans renouvelable.
+
+Elle est formée de deux collèges siégeant séparément.
+
+ Le premier collège comprend le président, un vice-président et dix autres membres. Il est compétent pour examiner les demandes d'aides aux auteurs émergents.
+
+ Le second collège comprend le président, un vice-président et dix autres membres. Il est compétent pour examiner les demandes d'aides au développement, d'aides à la production et d'aides aux opérations à caractère collectif.
+
+ En cas d'absence du président et du vice-président, les membres du collège compétent désignent un président de séance. Celui-ci n'a pas voix prépondérante en cas de partage égal des voix.
 
 **Notes :**
 
-> Conformément à l'article 5 de la délibération n° 2025/CA/15 du 26 juin 2025 (MICK2520159X), ces dispositions s'appliquent aux demandes d'aides adressées au Centre national du cinéma et de l'image animée à compter de 1er janvier 2026.
->
-> Il est mis fin, à compter du 31 décembre 2025, au mandat en cours des membres de la commission des aides à la création et à la diffusion sur les plateformes numériques prévue à l'article 434-1 du règlement général des aides financières susvisé dans sa rédaction antérieure à la présente délibération.
+> Conformément à l'article 5 de la délibération n° 2026/CA/37 du 2 décembre 2026 (NOR : MICK2634346X), il est mis fin, à compter de l'entrée en vigueur de ladite délibération, au mandat en cours des membres de la commission des aides à la création et à la promotion d'œuvres pour les plateformes sociales prévue à l'article 435-1 du règlement général des aides financières dans sa rédaction antérieure à ladite délibération.
 >
 
-> Délibération n°2025/CA/15 du 26 juin 2025 - art. 3
+> Délibération n°2026/CA/37 du 2 décembre 2026 - art. 3
 
 ### Article 435-2
 
-Les comités de lecture sont constitués de deux à cinq lecteurs, membres suppléants de la commission.
+Les comités de lecture sont constitués de trois à cinq lecteurs, membres titulaires ou suppléants de la commission.
 
- L'ordre du jour des réunions, la désignation des lecteurs ainsi que la répartition des projets, sont fixés par le secrétariat de la commission.
+L'ordre du jour des réunions, la désignation des lecteurs ainsi que la répartition des projets, sont fixés par le secrétariat de la commission.
 
-**Notes :**
-
-> Conformément à l'article 5 de la délibération n° 2025/CA/15 du 26 juin 2025 (MICK2520159X), ces dispositions s'appliquent aux demandes d'aides adressées au Centre national du cinéma et de l'image animée à compter de 1er janvier 2026.
->
-> Il est mis fin, à compter du 31 décembre 2025, au mandat en cours des membres de la commission des aides à la création et à la diffusion sur les plateformes numériques prévue à l'article 434-1 du règlement général des aides financières susvisé dans sa rédaction antérieure à la présente délibération.
->
-
-> Délibération n°2025/CA/15 du 26 juin 2025 - art. 3
+> Délibération n°2026/CA/37 du 2 décembre 2026 - art. 4

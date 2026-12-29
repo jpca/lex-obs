@@ -2170,94 +2170,45 @@ La prestation figurant au numéro 137 du tableau mentionné à l'article A. 743-
 
 Les prestations figurant aux numéros 138 à 142 du tableau mentionné à l'article A. 743-8 donnent lieu à la perception des émoluments suivants :
 
- |
+ | Numéro de la prestation (tableau 2 de l'article annexe 4-7)
+ | Désignation de la prestation
+ | Émolument
 
- Numéro de la prestation (tableau 2 de l'article annexe 4-7)
- |
+ | 138
+ | Séquestre judiciaire :
 
- Désignation de la prestation
- |
+ | a) Montant de la somme inscrite dans l'acte inférieur à 20 800,00 €
+ | 14,09 €
 
- Émolument
+ | b) Montant de la somme inscrite dans l'acte supérieur ou égal à 20 800,00 €
+ | 62,38 €
 
- |
+ | 139
+ | Rapport de mer
+ | 3,04 €
 
- 138
- |
+ | 140
+ | Avis concernant une déclaration afférente à la vente, à la cession, à l'apport en société, à l'attribution par partage ou par licitation d'un fonds de commerce prévus par l'art. R. 123-211, y inclus la délivrance du certificat
+ | 7,05 €
 
- Séquestre judiciaire :
+ | 141
+ | Rédaction des avis d'insertion au Bulletin officiel des annonces civiles et commerciales des certificats de dépôt au greffe de comptes annuels et rapport de l'exercice clos.
+ | 4,03 €
 
- |
+ | 141-1
+ | Rédaction des avis d'insertion au Bulletin officiel des annonces civiles et commerciales des rapports relatifs à l'impôt sur les bénéfices et aux enjeux de durabilité
+ | 4,03 €
 
- a) Montant de la somme inscrite dans l'acte inférieur à 20 800,00 €
- |
+ | 142
+ | Assistance, prévue au premier alinéa du II de l'art. R. 713-1-1, du juge commis à la surveillance du registre du commerce et des sociétés pour l'élaboration de la liste des personnes physiques et morales immatriculées relevant de la circonscription et remplissant les conditions fixées au II de l'art. L. 713-1 :
 
- 14,09 €
+ | a) Par personne physique
+ | 0,31 €
 
- |
+ | b) Par personne morale
+ | 0,31 €
 
- b) Montant de la somme inscrite dans l'acte supérieur ou égal à 20 800,00 €
- |
-
- 62,38 €
-
- |
-
- 139
- |
-
- Rapport de mer
- |
-
- 3,04 €
-
- |
-
- 140
- |
-
- Avis concernant une déclaration afférente à la vente, à la cession, à l'apport en société, à l'attribution par partage ou par licitation d'un fonds de commerce prévus par l'art. R. 123-211, y inclus la délivrance du certificat
- |
-
- 7,05 €
-
- |
-
- 141
- |
-
- Rédaction des avis d'insertion au Bulletin officiel des annonces civiles et commerciales des certificats de dépôt au greffe de comptes annuels et rapport de l'exercice clos.
- |
-
- 4,03 €
-
- |
-
- 142
- |
-
- Assistance, prévue au premier alinéa du II de l'art. R. 713-1-1, du juge commis à la surveillance du registre du commerce et des sociétés pour l'élaboration de la liste des personnes physiques et morales immatriculées relevant de la circonscription et remplissant les conditions fixées au II de l'art. L. 713-1 :
-
- |
-
- a) Par personne physique
- |
-
- 0,31 €
-
- |
-
- b) Par personne morale
- |
-
- 0,31 €
-
-**Notes :**
-
-> Conformément à l'article 13 de l’arrêté du 25 février 2026 (NOR : ECOC2604870A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er mars 2026.
->
-
-> Arrêté du 25 février 2026 - art. 9
+> Arrêté du 22 décembre 2026 - art. 1
 
 #### Sous-section 7 : Procédures de liquidation hors sauvegarde et redressement judiciaires
 

@@ -75,7 +75,7 @@ L. 112-1 à L. 112-3
  |
 L. 112-6 à L. 112-15
 
- | Résultant de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique
+ | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité
 
  |
 L. 113-4
@@ -193,7 +193,7 @@ L. 134-35
 
  | Résultant de la loi n° 2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique
 
-> ORDONNANCE n°2015-1341 du 23 octobre 2015 - art · LOI n°2026-403 du 26 mai 2026 - art. 11
+> ORDONNANCE n°2015-1341 du 23 octobre 2015 - art · LOI n°2026-1234 du 23 décembre 2026 - art. 44 (V)
 
 ##### Article R*552-4
 
@@ -349,13 +349,13 @@ L. 212-1
  |
 L. 212-2
 
- | Résultant de la loi n° 2018-778 du 10 septembre 2018 pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie
+ | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité
 
  |
 
 L. 212-3
 
- | Résultant de l'ordonnance n° 2015-1341
+ | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité
 
  | Titre II
  |
@@ -421,7 +421,7 @@ L. 243-1 à L. 243-4
 
  | Résultant de l'ordonnance n° 2015-1341
 
-> ORDONNANCE n°2015-1341 du 23 octobre 2015 - art · LOI n°2018-778 du 10 septembre 2018 - art. 68
+> ORDONNANCE n°2015-1341 du 23 octobre 2015 - art · LOI n°2018-727 du 10 août 2018 - art. 42 (V) · LOI n°2026-1234 du 23 décembre 2026 - art. 44 (V)
 
 ##### Article D552-7
 

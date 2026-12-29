@@ -3,7 +3,7 @@ code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-Ier-le-contrat — titre-III-regles-relatives-aux-assurances-de-personnes-et-au"
 version_du: 2026-12-13
-articles: 47
+articles: 48
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -536,6 +536,12 @@ L'entreprise d'assurance ou de capitalisation communique chaque année au souscr
 >
 
 > Décret n°2024-551 du 18 juin 2024 - art. 1
+
+#### Article D132-5-9
+
+La faculté de rachat introduite au sixième alinéa de l'article L. 132-23 est ouverte dans les conditions définies au II de l'article D. 224-4 du code monétaire et financier.
+
+> Décret n°2026-1255 du 22 décembre 2026 - art. 2
 
 ### Section II : Les assurances populaires
 

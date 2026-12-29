@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-III-polices-administratives-specia — titre-IV-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-12-17
+version_du: 2026-12-25
 articles: 25
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -213,7 +213,7 @@ Sont applicables en Polynésie française, dans leur rédaction résultant de la
 
 3° Au titre III : les articles L. 332-1, L. 333-1 à L. 333-4 et L. 334-1 à L. 334-3.
 
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2026-798 du 18 août 2026 - art. 57
+> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2018-133 du 26 février 2018 - art. 24 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
 
 ### Article L344-2
 
@@ -238,7 +238,7 @@ Pour l'application des dispositions énumérées à l'article L. 344-1 :
 > Conformément à l'article 50 de l’ordonnance n° 2019-1015 du 2 octobre 2019, ces dispositions entrent en vigueur le 1er janvier 2020.
 >
 
-> Ordonnance n°2019-1015 du 2 octobre 2019 - art. 41
+> LOI n°2018-133 du 26 février 2018 - art. 24 (V) · Ordonnance n°2019-1015 du 2 octobre 2019 - art. 41
 
 ### Article L344-3
 
@@ -283,7 +283,7 @@ Sont applicables en Nouvelle-Calédonie, dans leur rédaction résultant de la l
 
 3° Au titre III : les articles L. 333-2 à L. 333-4, L. 334-2 et L. 334-3.
 
-> LOI n°2026-798 du 18 août 2026 - art. 57 · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2018-133 du 26 février 2018 - art. 24 (V) · LOI n°2026-798 du 18 août 2026 - art. 57 · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ### Article L345-2
 
@@ -305,7 +305,7 @@ Pour l'application des dispositions énumérées à l'article L. 345-1 :
 
 5° A l'article L. 334-3, les références : “L. 332-1, L. 333-1,” sont supprimées.
 
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2026-798 du 18 août 2026 - art. 57
+> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2018-133 du 26 février 2018 - art. 24 (V) · LOI n°2026-798 du 18 août 2026 - art. 57
 
 ### Article L345-2-1
 
@@ -355,7 +355,7 @@ Sont applicables à Wallis-et-Futuna, dans leur rédaction résultant de la loi 
 
 2° Au titre II : les articles L. 320-1 à L. 320-18, L. 321-3, L. 322-3 à L. 322-17 et L. 323-1 à L. 324-14.
 
-> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2026-725 du 3 août 2026 - art. 44 (V)
+> Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · LOI n°2018-133 du 26 février 2018 - art. 24 (V) · LOI n°2026-725 du 3 août 2026 - art. 44 (V)
 
 ### Article L346-2
 
@@ -407,7 +407,7 @@ Les articles L. 320-1 à L. 320-9, L. 320-10 et L. 320-12 à L. 320-18, L. 321-5
 
 Les articles L. 320-9-1 et L. 320-11 sont applicables dans leur rédaction résultant de la loi n° 2026-725 du 3 août 2026 relative à l'organisation, à la gestion et au financement du sport professionnel.
 
-> LOI n°2026-725 du 3 août 2026 - art. 44 (V)
+> LOI n°2018-133 du 26 février 2018 - art. 24 (V) · LOI n°2026-725 du 3 août 2026 - art. 44 (V)
 
 ### Article L347-2
 

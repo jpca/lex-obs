@@ -2,8 +2,8 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-II-ordre-et-securite-publics — titre-II-lutte-contre-le-terrorisme-et-les-atteintes-aux-int"
-version_du: 2026-12-17
-articles: 38
+version_du: 2026-12-25
+articles: 36
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -65,15 +65,6 @@ La vidéoprotection de la voie publique ou de lieux ou établissements ouverts a
 
 > Loi n° 95-73 du 21 janvier 1995 - art. 10 II, al. 1 à 12 ecqc les actes de terrorisme (VT) · LOI n°2023-380 du 19 mai 2023 - art. 9 · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
-### Article L223-2
-
-Aux fins de prévention d'actes de terrorisme, le représentant de l'Etat dans le département et, à Paris, le préfet de police peuvent prescrire la mise en œuvre, dans un délai qu'ils fixent, de systèmes de vidéoprotection, aux personnes suivantes :
-1° Les exploitants des établissements, installations ou ouvrages mentionnés aux articles L. 1332-1 et L. 1332-2 du code de la défense ;
-2° Les gestionnaires d'infrastructures, les autorités et personnes exploitant des transports collectifs, relevant de l'activité de transports terrestres régie par l'article L. 1000-1 du code des transports ;
-3° Les exploitants d'aéroports qui, n'étant pas mentionnés aux deux alinéas précédents, sont ouverts au trafic international.
-
-> Loi n° 95-73 du 21 janvier 1995 - art. 10-1 I, v. 2.1 (VT) · Ordonnance n°2012-351 du 12 mars 2012 - Annexe, v. init · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
-
 ### Article L223-3
 
 Sauf en matière de défense nationale, la décision mentionnée à l'article L. 223-2 doit être précédée d'une consultation de la commission départementale de vidéoprotection si elle porte sur une installation de vidéoprotection filmant la voie publique ou des lieux et établissements ouverts au public.
@@ -107,14 +98,6 @@ Si les personnes mentionnées à l'article L. 223-2 refusent de mettre en œuvre
 Est puni d'une amende de 150 000 euros le fait, pour les personnes mentionnées à l'article L. 223-2, de ne pas avoir pris les mesures d'installation du système de vidéoprotection prescrit à l'expiration du délai défini par la mise en demeure mentionnée à l'article L. 223-6.
 
 > Loi n° 95-73 du 21 janvier 1995 - art. 10-1 V, v. 2.1 (VT) · Ordonnance n°2012-351 du 12 mars 2012 - Annexe, v. init · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
-
-### Article L223-8
-
-Aux fins de prévention d'actes de terrorisme, de protection des abords des établissements, installations ou ouvrages mentionnés aux articles L. 1332-1 et L. 1332-2 du code de la défense ou de protection des intérêts fondamentaux de la Nation, le représentant de l'Etat dans le département ou, à Paris, le préfet de police, peut demander à une commune la mise en œuvre de systèmes de vidéoprotection. Le conseil municipal doit en délibérer dans un délai de trois mois.
-Les conditions de financement du fonctionnement et de la maintenance du système de vidéoprotection font l'objet d'une convention conclue entre la commune de son lieu d'implantation et le représentant de l'Etat dans le département ou, à Paris, le préfet de police.
-Les articles L. 223-3 et L. 223-5 sont applicables.
-
-> Loi n° 95-73 du 21 janvier 1995 - art. 10-1 VI, v. 2.1 (VT) · Ordonnance n°2012-351 du 12 mars 2012 - Annexe, v. init · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ### Article L223-9
 

@@ -2,7 +2,7 @@
 code: "Code pénal"
 cid_texte: LEGITEXT000006070719
 section: "partie-legislative — livre-V-des-autres-crimes-et-delits — titre-II-autres-dispositions"
-version_du: 2026-08-26
+version_du: 2026-12-18
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

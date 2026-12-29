@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-1-principes-generaux-de-la-defens — livre-III-mise-en-uvre-de-la-defense-non — titre-III-defense-economique"
 version_du: 2026-12-17
-articles: 51
+articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,16 +32,6 @@ Les organisations syndicales représentatives du patronat et des salariés y son
 
 #### Sous-section 1 : Champ d'application
 
-
-##### Article L1333-1
-
-Sont soumises aux dispositions de la présente section les matières nucléaires fusibles, fissiles ou fertiles, ainsi que toute matière, à l'exception des minerais, contenant un ou plusieurs éléments fusibles, fissiles ou fertiles dont la liste est précisée par décret en Conseil d'Etat.
-
-Les conditions particulières d'application de la présente section aux matières nucléaires affectées aux moyens nécessaires à la mise en oeuvre de la politique de dissuasion sont définies par décret en Conseil d'Etat.
-
-Sont également soumises aux dispositions de la présente section, pour ce qui concerne la protection contre les actes de malveillance, les sources de rayonnements ionisants mises en œuvre par les activités nucléaires réalisées dans certains établissements, installations ou ouvrages, relevant de l'article L. 1332-1, définies par voie réglementaire.
-
-> Loi n°80-572 du 25 juillet 1980 - art. 1, v. init · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · Ordonnance n°2016-128 du 10 février 2016 - art. 45
 
 #### Sous-section 2 : Dispositions générales
 

@@ -2,7 +2,7 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-legislative — livre-II-les-communications-electronique — titre-VIII-assignations-de-frequence-relatives-aux-systemes"
-version_du: 2026-08-19
+version_du: 2026-12-25
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -15,23 +15,39 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 I. – 1. Toute demande d'assignation de fréquence relative à un système satellitaire est adressée à l'Agence nationale des fréquences.
 
-Sauf si l'assignation demandée n'est pas conforme au tableau national de répartition des bandes de fréquences ou aux stipulations des instruments de l'Union internationale des télécommunications, l'Agence nationale des fréquences déclare, au nom de la France, l'assignation de fréquence correspondante à l'Union internationale des télécommunications et engage la procédure prévue par le règlement des radiocommunications.
+L'Agence nationale des fréquences déclare, au nom de la France, l'assignation de fréquence correspondante à l'Union internationale des télécommunications et engage la procédure prévue par le règlement des radiocommunications.
+
+ Cette déclaration est effectuée sous réserve :
+
+ a) De la conformité de l'assignation demandée au tableau national de répartition des bandes de fréquences et aux stipulations des instruments de l'Union internationale des télécommunications ;
+
+ b) De l'existence d'un intérêt économique ou d'un intérêt pour la défense nationale justifiant que la déclaration soit effectuée au nom de la France ;
+
+ c) Que l'assignation soumise ne soit pas de nature à compromettre les intérêts de la sécurité nationale et le respect par la France de ses engagements internationaux.
 
 2. L'exploitation d'une assignation de fréquence à un système satellitaire, déclarée par la France à l'Union internationale des télécommunications, est soumise à l'autorisation du ministre chargé des communications électroniques, après avis des autorités affectataires des fréquences radioélectriques concernées.
 
 L'octroi de l'autorisation est subordonné à la justification par le demandeur de sa capacité à contrôler l'émission de l'ensemble des stations radioélectriques, y compris les stations terriennes, utilisant l'assignation de fréquence, ainsi qu'au versement à l'Agence nationale des fréquences d'une redevance correspondant aux coûts de traitement du dossier déclaré à l'Union internationale des télécommunications.
 
+L'autorisation est octroyée à une entité de droit français ou à un établissement immatriculé au registre du commerce et des sociétés en France.
+
 L'autorisation peut être refusée dans les cas suivants :
 
-1° Pour la sauvegarde de l'ordre public, les besoins de la défense ou ceux de la sécurité publique ;
+1° Pour la sauvegarde de l'ordre public, les besoins de la défense nationale ou ceux de la sécurité publique ainsi que le respect par la France de ses engagements internationaux ;
 
 2° Lorsque la demande n'est pas compatible, soit avec les engagements souscrits par la France dans le domaine des radiocommunications, soit avec les utilisations existantes ou prévisibles de bandes de fréquences, soit avec d'autres demandes d'autorisation permettant une meilleure gestion du spectre des fréquences ;
 
 3° Lorsque la demande a des incidences sur les droits attachés aux assignations de fréquence antérieurement déclarées par la France à l'Union internationale des télécommunications ;
 
-4° Lorsque le demandeur a fait l'objet d'une des sanctions prévues au III du présent article ou à l'article L. 97-3.
+4° Lorsque le demandeur a fait l'objet d'une des sanctions prévues au III du présent article ou à l'article L. 97-3 ;
+
+5° Lorsque le demandeur ne peut démontrer que l'autorisation présente un intérêt économique pour la France ;
+
+6° Lorsque le demandeur serait dans l'incapacité technique ou financière de faire face durablement à ses obligations une fois l'autorisation obtenue.
 
 L'autorisation devient caduque si l'exploitation se révèle incompatible avec les accords de coordination postérieurs à la délivrance de l'autorisation.
+
+Elle peut être assortie de conditions visant à assurer que les activités prévues dans le cadre de l'exploitation de l'assignation autorisée ne porteront pas atteinte aux intérêts de la sécurité et de la défense nationale ou au respect par la France de ses engagements internationaux.
 
 II. – Le titulaire d'une autorisation doit respecter les spécifications techniques notifiées par la France à l'Union internationale des télécommunications ainsi que, le cas échéant, les accords de coordination conclus avec d'autres Etats membres de l'Union internationale des télécommunications ou avec d'autres exploitants d'assignations de fréquence déclarées par la France à l'Union internationale des télécommunications, y compris les accords postérieurs à la délivrance de l'autorisation.
 
@@ -47,7 +63,27 @@ L'autorisation est accordée à titre personnel et ne peut être cédée à un t
 
 III. – Lorsque le titulaire de l'autorisation prévue au I ne respecte pas les obligations qui lui sont imposées par les textes législatifs ou réglementaires, le ministre chargé des communications électroniques le met en demeure de s'y conformer dans un délai déterminé.
 
-Si le titulaire ne donne pas suite à la mise en demeure qui lui a été adressée, le ministre chargé des communications électroniques peut prononcer à son encontre l'une des sanctions prévues au 2° de l'article L. 36-11. La procédure prévue aux 2° et 5° de l'article L. 36-11 est applicable. Il peut, en outre, décider d'interrompre la procédure engagée par la France auprès de l'Union internationale des télécommunications.
+Lorsque le titulaire de l'autorisation ne se conforme pas, dans le délai imparti, à la mise en demeure qui lui a été adressée, le ministre chargé des communications électroniques peut lui notifier des griefs.
+
+ Après que l'intéressé a reçu la notification des griefs et a été mis à même de consulter le dossier et de présenter ses observations écrites, le ministre chargé des communications électroniques procède, avant de prononcer une sanction, à son audition selon une procédure contradictoire.
+
+ Le ministre chargé des communications électroniques peut, en outre, entendre toute personne dont l'audition lui paraît utile.
+
+ Le ministre chargé des communications électroniques peut prononcer à l'encontre du titulaire de l'autorisation l'une des sanctions suivantes :
+
+ 1° La suspension totale ou partielle, pour un mois au plus, de l'autorisation, la réduction de sa durée, dans la limite d'une année, ou son retrait ;
+
+ 2° Une sanction pécuniaire dont le montant est proportionné à la gravité du manquement et aux avantages qui en sont retirés, sans pouvoir excéder 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou 5 % de celui-ci en cas de nouvelle violation de la même obligation. A défaut d'activité permettant de déterminer ce plafond, le montant de la sanction ne peut excéder 150 000 euros, ou 375 000 euros en cas de nouvelle violation de la même obligation ;
+
+ 3° L'interruption de la procédure engagée par la France auprès de l'Union internationale des télécommunications.
+
+ Lorsque le manquement est constitutif d'une infraction pénale, le montant total des sanctions pécuniaires prononcées ne peut excéder le montant de la sanction encourue le plus élevé.
+
+ Lorsque le ministre chargé des communications électroniques a prononcé une sanction pécuniaire devenue définitive avant que le juge pénal ait statué sur les mêmes faits ou des faits connexes, ce dernier peut ordonner que la sanction pécuniaire s'impute sur l'amende qu'il prononce.
+
+ Les sanctions pécuniaires sont recouvrées comme les créances de l'Etat étrangères à l'impôt et au domaine.
+
+ Les décisions du ministre chargé des communications électroniques sont motivées et notifiées à l'intéressé. Elles peuvent être rendues publiques dans les publications, les journaux ou les services de communication au public par voie électronique choisis par le ministre, dans un format et pour une durée proportionnés à la sanction infligée. Elles peuvent faire l'objet d'un recours de pleine juridiction.
 
 IV. – L'obtention de l'autorisation prévue au I ne dispense pas, le cas échéant, des autres autorisations prévues par les lois et règlements en vigueur, notamment de celles prévues au titre Ier du présent livre et de celles concernant la fourniture de services de radio ou de télévision sur le territoire français prévues par la loi n° 86-1067 du 30 septembre 1986 précitée.
 
@@ -59,15 +95,26 @@ V. – Le présent article n'est pas applicable :
 
 VI. – Un décret en Conseil d'Etat fixe les modalités d'application du présent article. Il précise :
 
-1° La procédure selon laquelle les autorisations sont délivrées ou retirées et selon laquelle leur caducité est constatée ;
+1° Les conditions dans lesquelles l'Agence nationale des fréquences déclare, au nom de la France, les assignations de fréquence à l'Union internationale des télécommunications ;
 
-2° La durée et les conditions de modification et de renouvellement de l'autorisation ;
+ 2° La procédure selon laquelle les autorisations sont délivrées ou retirées et selon laquelle leur caducité est constatée ;
 
-3° Les conditions de mise en service du système satellitaire ;
+ 3° Les conditions dont les autorisations d'exploitation peuvent être assorties ;
 
-4° Les modalités d'établissement et de recouvrement de la redevance prévue au deuxième alinéa du 2 du I.
+ 4° La durée et les conditions de modification et de renouvellement de l'autorisation ;
 
-> Loi n°2004-669 du 9 juillet 2004 - art. 1 (V) JORF 10 juillet 2004 · Décret 62-273 1962-03-12
+ 5° Les conditions de mise en service du système satellitaire ;
+
+ 6° Les modalités d'établissement et de recouvrement de la redevance prévue au deuxième alinéa du 2 du I ;
+
+ 7° Les modalités des procédures de mise en demeure et de sanction prévues au III.
+
+**Notes :**
+
+> Conformément au III de l'article 46 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article précité, s'appliquent à compter de l'entrée en vigueur du décret prévu au VI de l'article L. 97-2 du code des postes et des communications électroniques, dans sa rédaction résultant de ladite loi, et au plus tard à l'expiration d'un délai d'un an à compter de la promulgation de la même loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 46 (V) · Décret n°62-273 du 12 mars 1962
 
 ## Article L97-3
 
@@ -81,8 +128,13 @@ Les fonctionnaires et agents de l'administration des communications électroniqu
 
 ## Article L97-4
 
-Sans préjudice de leur application de plein droit à Mayotte en vertu du 8° du I de l'article 3 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte, les articles L. 97-2 et L. 97-3 sont applicables en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et dans les Terres australes et antarctiques françaises.
+Sans préjudice de leur application de plein droit à Mayotte en vertu du 8° du I de l'article 3 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte, les articles L. 97-2, dans sa rédaction résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité, et L. 97-3 sont applicables en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et dans les Terres australes et antarctiques françaises.
 
-> Loi n°2004-575 du 21 juin 2004 - art. 48 () JORF 22 juin 2004 · Décret 62-273 1962-03-12 · Loi 2004-575 du 21 juin 2004 art. 57 I : Champ d'application
+**Notes :**
+
+> Conformément au III de l'article 46 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article précité, s'appliquent à compter de l'entrée en vigueur du décret prévu au VI de l'article L. 97-2 du code des postes et des communications électroniques, dans sa rédaction résultant de ladite loi, et au plus tard à l'expiration d'un délai d'un an à compter de la promulgation de la même loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 46 (V) · Décret n°62-273 du 12 mars 1962
 
 ## LIVRE III : Autres services, dispositions communes et finales

@@ -2,7 +2,7 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-legislative — livre-III-autres-services-dispositions-c — titre-Ier-autres-services"
-version_du: 2026-08-19
+version_du: 2026-12-25
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -81,13 +81,6 @@ Un service de coffre-fort numérique est un service qui a pour objet :
 
 Le service de coffre-fort numérique peut également proposer des services de confiance au sens du règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE.
 
-Ce service de coffre-fort numérique peut bénéficier d'une certification établie selon un cahier des charges proposé par l'autorité nationale de la sécurité des systèmes d'information après avis de la Commission nationale de l'informatique et des libertés et approuvé par arrêté du ministre chargé du numérique.
+Les modalités de mise en œuvre du service de coffre-fort numérique sont définies par décret en Conseil d'Etat pris après avis de la Commission nationale de l'informatique et des libertés.
 
-Les modalités de mise en œuvre du service de coffre-fort numérique et de sa certification par l'Etat sont définies par décret en Conseil d'Etat pris après avis de la Commission nationale de l'informatique et des libertés.
-
-**Notes :**
-
-> Conformément à l'article 29 de l’ordonnance n° 2018-1125 du 12 décembre 2018, ces dispositions entrent en vigueur en même temps que le décret n° 2019-536 du 29 mai 2019 pris pour l'application de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés au 1er juin 2019.
->
-
-> Loi n°55-1551 du 28 novembre 1955 - art. 1, v. init · Ordonnance n°2018-1125 du 12 décembre 2018 - art. 14 · Décret n°62-273 du 12 mars 1962 · Code des postes et des communications électroni... - art. L137 (T) · Code des postes, télégraphes et téléphones L172-4
+> Loi n°55-1551 du 28 novembre 1955 - art. 1, v. init · LOI n°2026-1234 du 23 décembre 2026 - art. 28 · Décret n°62-273 du 12 mars 1962 · Code des postes et des communications électroni... - art. L137 (T) · Code des postes, télégraphes et téléphones L172-4

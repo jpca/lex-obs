@@ -958,7 +958,7 @@ I.-Sont applicables en Nouvelle-Calédonie les dispositions des articles mention
  | Dans leur rédaction résultant du décret
 
  | D. 621-27
- | n° 2025-169 du 21 février 2025
+ | n° 2026-1256 du 25 décembre 2026
 
  | D. 621-28
  | n° 2018-1327 du 28 décembre 2018
@@ -974,7 +974,7 @@ I.-Sont applicables en Nouvelle-Calédonie les dispositions des articles mention
 
 II.-Pour l'application du I, les références au règlement (UE) n° 2017/1129 du 14 juin 2017 sont remplacées par la référence aux articles L. 712-7 et L. 712-9.
 
-> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2025-169 du 21 février 2025 - art. 8 · Code monétaire et financier - art. D746-10 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1256 du 25 décembre 2026 - art. 2 · Code monétaire et financier - art. D746-10 (Ab)
 
 #### Sous-section 2 : Pouvoirs et sanctions
 
@@ -2110,7 +2110,7 @@ I.-Sont applicables en Polynésie française les dispositions des articles menti
  | Dans leur rédaction résultant du décret
 
  | D. 621-27
- | n° 2025-169 du 21 février 2025
+ | n° 2026-1256 du 25 décembre 2026
 
  | D. 621-28
  | n° 2018-1327 du 28 décembre 2018
@@ -2126,7 +2126,7 @@ I.-Sont applicables en Polynésie française les dispositions des articles menti
 
 II.-Pour l'application du I, les références au règlement (UE) n° 2017/1129 du 14 juin 2017 sont remplacées par la référence aux articles L. 712-7 et L. 712-9.
 
-> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2025-169 du 21 février 2025 - art. 8 · Code monétaire et financier - art. D756-5 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1256 du 25 décembre 2026 - art. 2 · Code monétaire et financier - art. D756-5 (Ab)
 
 #### Sous-section 2 : Pouvoirs et sanctions
 
@@ -3236,7 +3236,7 @@ I.-Sont applicables dans les îles Wallis et Futuna les dispositions des article
  | Dans leur rédaction résultant du décret
 
  | D. 621-27
- | n° 2025-169 du 21 février 2025
+ | n° 2026-1256 du 25 décembre 2026
 
  | D. 621-28
  | n° 2018-1327 du 28 décembre 2018
@@ -3252,7 +3252,7 @@ I.-Sont applicables dans les îles Wallis et Futuna les dispositions des article
 
 II.-Pour l'application du I, les références au règlement (UE) n° 2017/1129 du 14 juin 2017 sont remplacées par la référence aux articles L. 712-7 et L. 712-9.
 
-> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2025-169 du 21 février 2025 - art. 8 · Code monétaire et financier - art. D766-5 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1256 du 25 décembre 2026 - art. 2 · Code monétaire et financier - art. D766-5 (Ab)
 
 #### Sous-section 2 : Pouvoirs et sanctions
 

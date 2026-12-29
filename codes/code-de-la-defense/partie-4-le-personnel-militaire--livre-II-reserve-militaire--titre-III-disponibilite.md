@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-II-reserve-militaire — titre-III-disponibilite"
 version_du: 2026-12-17
-articles: 6
+articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -57,9 +57,3 @@ Lorsqu'il n'est pas fait application des articles L. 2171-1 et L. 4231-4, l'appe
  Cet arrêté précise la durée de l'appel ou du maintien en activité, qui ne peut excéder quinze jours. Cette durée est prise en compte pour l'application du deuxième alinéa de l'article L. 4221-4.
 
 > Ordonnance n° 2007-465 du 29 mars 2007 - art. Annexe (V) · Loi n°99-894 du 22 octobre 1999 - art. 18 (Ab) · LOI n°2023-703 du 1er août 2023 - art. 29
-
-### Article L4231-6
-
-En cas de nécessité inhérente à la poursuite de la production de biens ou de services ou à la continuité du service public, les personnes soumises à l'obligation de disponibilité employées par des opérateurs publics ou privés ou par des gestionnaires d'établissements désignés par l'autorité administrative conformément aux articles L. 1332-1 et L. 1332-2 peuvent être dégagées des obligations prévues aux articles L. 4231-4 et L. 4231-5, dans des conditions fixées par décret en Conseil d'Etat.
-
-> LOI n°2023-703 du 1er août 2023 - art. 29

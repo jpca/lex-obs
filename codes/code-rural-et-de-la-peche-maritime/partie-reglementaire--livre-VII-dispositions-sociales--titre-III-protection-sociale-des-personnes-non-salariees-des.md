@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-VII-dispositions-sociales — titre-III-protection-sociale-des-personnes-non-salariees-des"
 version_du: 2026-12-24
-articles: 259
+articles: 260
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2952,6 +2952,12 @@ Les pensions de retraite du régime institué par le présent chapitre ainsi que
 >
 
 > Décret n°2026-346 du 7 mai 2026 - art. 1 (V)
+
+##### Article D732-94-1
+
+Les dispositions de l'article L. 355-3 du code de la sécurité sociale sont applicables aux prestations d'assurance vieillesse de base et de veuvage dont bénéficient les personnes non salariées des professions agricoles.
+
+> Décret n°2026-1241 du 22 décembre 2026 - art. 1
 
 #### Sous-section 3 : Ouverture du droit, liquidation et calcul des pensions de réversion
 

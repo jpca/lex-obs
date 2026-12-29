@@ -3,7 +3,7 @@ code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-reglementaire — livre-III-aides-diverses-a-la-constructi — titre-II-amelioration-de-l-habitat"
 version_du: 2026-10-09
-articles: 78
+articles: 79
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -26,9 +26,9 @@ L'Agence nationale de l'habitat est un établissement public administratif de l'
 
 Elle est placée sous la tutelle des ministres chargés du logement, de l'énergie, du budget et de l'économie.
 
-Elle comprend, outre un conseil d'administration, une commission nationale pour la lutte contre l'habitat indigne, une commission des sanctions et une commission des recours.
+Elle comprend, outre un conseil d'administration, un comité d'audit et de maîtrise des risques, une commission nationale pour la lutte contre l'habitat indigne, une commission des sanctions et une commission des recours.
 
-> Décret 71-806 1971-09-29 art. 1 · Décret n°2025-1107 du 21 novembre 2025 - art. 1
+> Décret 71-806 1971-09-29 art. 1 · Décret n°2026-1248 du 21 décembre 2026 - art. 1
 
 ##### Article R321-2
 
@@ -62,7 +62,7 @@ IV.-L'Agence nationale de l'habitat et l'Agence de l'environnement et de la maî
 
 L'agence est gérée par un conseil d'administration.
 
-I.-Le conseil d'administration comprend trois collèges composés chacun des dix membres suivants :
+I. - Le conseil d'administration comprend trois collèges composés chacun des dix membres suivants :
 
 1) Collège des représentants de l'Etat et de ses établissements publics :
 
@@ -124,7 +124,9 @@ Des vice-présidents, au moins un par collège, sont élus pour la durée de leu
 
 Aucune délégation de pouvoir ni de signature ne peut être attribuée aux vice-présidents.
 
-II.-Le conseil d'administration est réuni, sur convocation de son président, au moins deux fois par an et, de plein droit, à la demande de la majorité des membres du conseil ou de l'un des ministres de tutelle, dans le mois suivant la demande.
+Les membres du conseil d'administration siègent valablement jusqu'à la désignation de leurs successeurs, qui intervient dans les six mois, à l'exclusion des membres du collège des représentants de l'Etat et de ses établissements publics mentionnés au 1).
+
+II. - Le conseil d'administration est réuni, sur convocation de son président, au moins deux fois par an et, de plein droit, à la demande de la majorité des membres du conseil ou de l'un des ministres de tutelle, dans le mois suivant la demande.
 
 L'ordre du jour des réunions est défini par l'autorité qui les convoque.
 
@@ -132,7 +134,7 @@ Le directeur général de l'agence, le représentant du contrôleur budgétaire 
 
 Sauf urgence, l'ordre du jour est communiqué aux membres du conseil d'administration au moins douze jours avant la réunion.
 
-> Décret 71-806 1971-09-29 art. 2 · Décret n°2023-126 du 22 février 2023 - art. 1
+> Décret 71-806 1971-09-29 art. 2 · Décret n°2026-1248 du 21 décembre 2026 - art. 2
 
 ##### Article R321-5
 
@@ -140,7 +142,7 @@ I. - Le conseil d'administration exerce notamment les attributions suivantes :
 
 1° Il vote le budget et approuve les comptes de l'agence ;
 
-2° Il arrête son règlement intérieur et délibère sur les moyens de fonctionnement que l'agence met à la disposition des commissions mentionnées à la présente sous-section ;
+2° Il arrête son règlement intérieur et délibère sur les moyens de fonctionnement que l'agence met à la disposition du comité et des commissions mentionnés à la présente sous-section ;
 
 3° Il établit le règlement général de l'agence, qui, une fois exécutoire, est publié au Journal officiel de la République française ;
 
@@ -182,7 +184,7 @@ Les délibérations en application des 4°, 7° et 8° ci-dessus lorsqu'elles po
 
 Les délibérations relatives aux 4°, 5° et 12° du présent article sont publiées sur le site internet de l'agence.
 
-> Décret 71-806 1971-09-29 art. 3 · Décret n°2025-1107 du 21 novembre 2025 - art. 1
+> Décret 71-806 1971-09-29 art. 3 · Décret n°2026-1248 du 21 décembre 2026 - art. 3
 
 ##### Article R321-6
 
@@ -208,6 +210,38 @@ La commission adopte un règlement intérieur, qui définit ses modalités de fo
 
 > Décret n°2025-1107 du 21 novembre 2025 - art. 1
 
+##### Article R321-6-2
+
+I. - Le comité d'audit et de maîtrise des risques mentionné à l'article R. 321-1 comprend huit membres :
+
+ 1° Un représentant du ministre chargé du logement ;
+
+ 2° Un représentant du ministre chargé de l'économie ;
+
+ 3° Un représentant du ministre chargé du budget ;
+
+ 4° Un représentant du ministre chargé de l'énergie ;
+
+ 5° Un membre de l'inspection générale des finances, désigné par le chef du service de l'inspection générale des finances ;
+
+ 6° Un membre de l'inspection générale de l'environnement et du développement durable, désigné par le chef du service de l'inspection générale de l'environnement et du développement durable ;
+
+ 7° Une personnalité qualifiée nommée parmi les membres du collège mentionné au 3 du I de l'article R. 321-4.
+
+ L'autorité chargée du contrôle budgétaire est membre de droit du comité.
+
+ Pour chaque membre titulaire nommé pour un mandat de trois ans renouvelable, un membre suppléant peut être nommé pour la même durée.
+
+ Les membres du comité sont nommés par arrêté du ministre chargé du logement et du ministre chargé du budget. La présidence et la vice-présidence du comité sont respectivement assurées par les membres mentionnés aux 5° et 6°.
+
+ Le directeur général ou son représentant, ainsi que l'agent comptable de l'agence assistent aux séances du comité. Ils ne peuvent pas prendre part au vote.
+
+ II. - Le comité assiste le conseil d'administration de l'agence. Il est chargé d'évaluer la qualité du dispositif de contrôle interne budgétaire et comptable et de la maîtrise des risques.
+
+ Le comité adopte son règlement intérieur, qui définit ses modalités de fonctionnement et d'organisation. Il est transmis pour information au conseil d'administration de l'agence.
+
+> Décret n°2026-1248 du 21 décembre 2026 - art. 4
+
 ##### Article R321-6-3
 
 La commission des recours mentionnée à l'article R. 321-1 est composée d'un représentant du ministre chargé du logement, d'un représentant du ministre chargé de l'économie, d'un représentant d'établissements publics de coopération intercommunale, d'un représentant de conseils départementaux, d'un représentant des propriétaires et d'un représentant des locataires ainsi que d'un représentant de l'Union d'économie sociale du logement. Les membres de la commission sont nommés par décision du ministre chargé du logement. Pour chaque membre titulaire, il est nommé un membre suppléant.
@@ -232,47 +266,47 @@ La commission est présidée par le membre nommé en tant que personnalité qual
 
 ##### Article R321-6-5
 
-Les membres du conseil d'administration et des commissions mentionnés à la présente sous-section exercent leurs fonctions à titre gratuit. Ils peuvent bénéficier, pour leur participation aux séances du conseil ou de la commission dont ils sont membres, du remboursement de leurs frais dans les conditions prévues par la réglementation applicable aux fonctionnaires de l'Etat.
+Les membres du conseil d'administration, du comité et des commissions mentionnés à la présente sous-section exercent leurs fonctions à titre gratuit. Ils peuvent bénéficier, pour leur participation aux séances du conseil, du comité ou de la commission dont ils sont membres, du remboursement de leurs frais dans les conditions prévues par la réglementation applicable aux fonctionnaires de l'Etat.
 
 Ils ne peuvent en aucun cas prêter leur concours à l'agence à titre onéreux.
 
 Ils ne peuvent prendre part aux délibérations portant sur une affaire dans laquelle ils ont un intérêt personnel direct ou indirect.
 
-Ils sont, ainsi que toute personne assistant aux séances du conseil d'administration ou des commissions visés à la présente sous-section, tenus au secret des délibérations et débats auxquels ils participent ou assistent.
+Ils sont, ainsi que toute personne assistant aux séances du conseil d'administration, du comité ou des commissions visés à la présente sous-section, tenus au secret des délibérations et débats auxquels ils participent ou assistent.
 
 Ils déclarent les fonctions qu'ils occupent et les intérêts qu'ils détiennent dans les organismes, sociétés et associations qui bénéficient ou ont vocation à bénéficier des concours financiers accordés par l'agence. Ces déclarations sont faites aux ministres de tutelle et communiquées au président du conseil d'administration.
 
-> Décret n°2017-831 du 5 mai 2017 - art. 2
+> Décret n°2026-1248 du 21 décembre 2026 - art. 5
 
 ##### Article R321-7
 
-Le directeur général de l'agence est nommé par le ministre chargé du logement.
+Le directeur général de l'agence est nommé par le ministre chargé du logement et le ministre chargé de l'économie.
 
-I.-Il prépare les délibérations du conseil d'administration ainsi que les travaux des commissions prévues aux articles R. 321-6-1 à R. 321-6-4. Il assure l'exécution des délibérations, en particulier par les instructions qu'il transmet à cet effet aux délégués de l'agence mentionnés à l'article R. 321-11 et aux présidents des établissements publics de coopération intercommunale et des conseils départementaux des départements ayant conclu la convention mentionnée à l'article L. 321-1-1.
+I. - Il prépare les délibérations du conseil d'administration ainsi que les travaux des commissions prévues aux articles R. 321-6-1 à R. 321-6-4. Il assure l'exécution des délibérations, en particulier par les instructions qu'il transmet à cet effet aux délégués de l'agence mentionnés à l'article R. 321-11 et aux présidents des établissements publics de coopération intercommunale et des conseils départementaux des départements ayant conclu la convention mentionnée à l'article L. 321-1-1.
 
-II.-Il conclut les conventions mentionnées aux articles L. 312-2-1 et L. 321-1-1. Il établit le rapport annuel d'activités prévu au 13° de l'article R. 321-5 et le transmet, après approbation du conseil d'administration, aux ministres de tutelle.
+II. - Il conclut les conventions mentionnées aux articles L. 312-2-1 et L. 321-1-1. Il établit le rapport annuel d'activités prévu au 13° de l'article R. 321-5 et le transmet, après approbation du conseil d'administration, aux ministres de tutelle.
 
-III.-Il peut recevoir délégation du conseil d'administration pour exercer les pouvoirs mentionnés aux a et b du 9° de l'article R. 321-5.
+III. - Il peut recevoir délégation du conseil d'administration pour exercer les pouvoirs mentionnés aux a et b du 9° de l'article R. 321-5.
 
-IV.-Il est l'ordonnateur des recettes et des dépenses de l'agence, y compris des dépenses réalisées en application des conventions prévues aux articles L. 312-2-1 et L. 321-1-1.
+IV. - Il est l'ordonnateur des recettes et des dépenses de l'agence, y compris des dépenses réalisées en application des conventions prévues aux articles L. 312-2-1 et L. 321-1-1.
 
 Il attribue les subventions aux bénéficiaires mentionnés aux IV et V de l'article R. 321-12, dans la limite du montant maximal mentionné au 8° du I de l'article R. 321-5. Dans les cas prévus au premier alinéa de l'article R. 522-6 et à l'article R. 523-3, il décide du versement du solde de l'aide de l'agence et, le cas échéant, du reversement total ou partiel des sommes déjà perçues par le bénéficiaire. Ces décisions sont prises, le cas échéant, après avis de la Commission nationale pour la lutte contre l'habitat indigne selon les modalités prévues à l'article R. 321-6-4.
 
-V.-Il représente l'agence dans tous les actes de la vie civile et en justice, y compris pour les décisions prises au nom de l'agence par les présidents des établissements publics de coopération intercommunale et des conseils départementaux des départements ayant conclu la convention mentionnée à l'article L. 321-1-1.
+V. - Il représente l'agence dans tous les actes de la vie civile et en justice, y compris pour les décisions prises au nom de l'agence par les présidents des établissements publics de coopération intercommunale et des conseils départementaux des départements ayant conclu la convention mentionnée à l'article L. 321-1-1.
 
-VI.-Il nomme aux emplois de l'agence et a autorité sur le personnel.
+VI. - Il nomme aux emplois de l'agence et a autorité sur le personnel.
 
-VII.-Il passe les contrats et conventions ainsi que les marchés n'excédant pas un seuil fixé par délibération du conseil d'administration. Il signe les contrats, les conventions et les marchés dépassant ce seuil par autorisation expresse du conseil d'administration. Il est la personne représentant le pouvoir adjudicateur.
+VII. - Il passe les contrats et conventions ainsi que les marchés n'excédant pas un seuil fixé par délibération du conseil d'administration. Il signe les contrats, les conventions et les marchés dépassant ce seuil par autorisation expresse du conseil d'administration. Il est la personne représentant le pouvoir adjudicateur.
 
-VIII.-Il peut déléguer sa signature à des agents de l'agence. Ces décisions font l'objet d'une publication sur le site internet de l'agence. Il peut déléguer ses pouvoirs aux délégués mentionnés à l'article R. 321-11, notamment ses pouvoirs d'ordonnateur et ses pouvoirs de représentant du pouvoir adjudicateur, pour prendre les actes nécessaires à l'exercice de leurs attributions dans des limites qu'il détermine.
+VIII. - Il peut déléguer sa signature à des agents de l'agence. Ces décisions font l'objet d'une publication sur le site internet de l'agence. Il peut déléguer ses pouvoirs aux délégués mentionnés à l'article R. 321-11, notamment ses pouvoirs d'ordonnateur et ses pouvoirs de représentant du pouvoir adjudicateur, pour prendre les actes nécessaires à l'exercice de leurs attributions dans des limites qu'il détermine.
 
-IX.-Il mène les évaluations relatives à la mise en œuvre par l'agence des missions définies à l'article L. 321-1 et rend compte au moins une fois par an au conseil d'administration des évaluations menées par l'agence. Il informe chaque année le conseil d'administration du programme des évaluations qui seront menées l'année suivante.
+IX. - Il mène les évaluations relatives à la mise en œuvre par l'agence des missions définies à l'article L. 321-1 et rend compte au moins une fois par an au conseil d'administration des évaluations menées par l'agence. Il informe chaque année le conseil d'administration du programme des évaluations qui seront menées l'année suivante.
 
-X.-Il délivre l'agrément aux opérateurs chargés de la mission d'accompagnement du service public de la performance énergétique de l'habitat prévue à l'article L. 232-3 du code de l'énergie, dans les conditions prévues à cet article. Il peut déléguer ce pouvoir d'agrément au délégué de l'agence dans la région ou le département, ainsi qu'à des agents de l'agence. Le délégué de l'agence dans la région ou dans le département peut déléguer sa signature aux personnes placées sous son autorité pour l'exercice de ce pouvoir ;
+X. - Il délivre l'agrément aux opérateurs chargés de la mission d'accompagnement du service public de la performance énergétique de l'habitat prévue à l'article L. 232-3 du code de l'énergie, dans les conditions prévues à cet article. Il peut déléguer ce pouvoir d'agrément au délégué de l'agence dans la région ou le département, ainsi qu'à des agents de l'agence. Le délégué de l'agence dans la région ou dans le département peut déléguer sa signature aux personnes placées sous son autorité pour l'exercice de ce pouvoir ;
 
 XI. - Il peut suspendre, dans les conditions prévues à l'article L. 321-1-5, le label ou le signe de qualité délivré à une entreprise. Il peut déléguer ce pouvoir de suspension à des agents de l'agence. Ces délégations font l'objet d'une publication sur le site internet de l'agence.
 
-> Décret 71-806 1971-09-29 art. 5 · Décret n°2026-181 du 12 mars 2026 - art. 2
+> Décret 71-806 1971-09-29 art. 5 · Décret n°2026-1248 du 21 décembre 2026 - art. 6
 
 ##### Article R321-8
 

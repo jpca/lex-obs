@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-II-mobilites"
 version_du: 2026-10-10
-articles: 155
+articles: 156
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,6 +32,12 @@ Les véhicules de catégorie M1 qui ne sont pas des véhicules de tourisme en ap
 2° Les véhicules faisant l'objet d'une adaptation réversible, dans les conditions prévues par arrêté du ministre chargé de l'environnement, en vue d'un usage utilitaire.
 
 > Décret n°2025-749 du 1er août 2025 - art. 1
+
+###### Article A421-0-1
+
+Les conditions dans lesquelles les véhicules de catégorie M1 font l'objet d'une adaptation réversible en vue d'un usage utilitaire sont, en application du 2° de l'article D. 421-0, précisées par l'arrêté du 7 novembre 2014 modifié relatif à l'adaptation réversible de série de certains types de véhicules.
+
+> Arrêté du 26 novembre 2026 - art. 1
 
 ###### Article D421-2
 

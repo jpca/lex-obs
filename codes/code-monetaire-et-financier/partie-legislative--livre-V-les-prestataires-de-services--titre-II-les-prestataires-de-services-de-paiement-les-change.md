@@ -178,13 +178,26 @@ La Banque de France s'assure de la sécurité de l'accès aux comptes de paiemen
 
 Les prestataires de services de paiement mettent en place des procédures prévoyant des mesures d'atténuation et des mécanismes de contrôle appropriés en vue de gérer les risques opérationnels et de sécurité, liés aux services de paiement qu'ils fournissent. Un arrêté du ministre en charge de l'économie et des finances précise le contenu de ces procédures.
 
-> Ordonnance n°2017-1252 du 9 août 2017 - art. 12
+Ils respectent en outre les exigences du chapitre II du règlement (UE) n° 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) n° 2016/1011 applicables aux prestataires de services de paiement définis au I de l'article L. 521-1.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 54
 
 ### Article L521-10
 
-I. – Les prestataires de services de paiement informent sans retard injustifié l'Autorité de contrôle prudentiel et de résolution de tout incident opérationnel majeur.
+I. - Les prestataires de services de paiement déclarent à l'Autorité de contrôle prudentiel et de résolution tout incident majeur, opérationnel ou de sécurité, lié au paiement. Les prestataires de services de paiement mentionnés au I de l'article L. 521-1 réalisent cette déclaration conformément à l'article 23 du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011.
 
-II. – Les prestataires de services de paiement informent sans retard injustifié la Banque de France de tout incident de sécurité majeur. La Banque de France évalue l'incident et prend au besoin des mesures appropriées et si elle l'estime nécessaire, elle en informe l'Autorité de contrôle prudentiel et de résolution en application de l'article L. 631-1.
+ Lorsque les prestataires de services de paiement déclarent ces incidents à l'Autorité de contrôle prudentiel et de résolution, ils le font dans les conditions prévues à l'article 19 du même règlement, à l'exception des entités mentionnées au II de l'article L. 521-1.
+
+ L'Autorité de contrôle prudentiel et de résolution prend, au besoin, des mesures appropriées, conformément à l'article 22 dudit règlement, à l'exception des mesures relatives aux entités mentionnées au II de l'article L. 521-1 du présent code.
+
+ En application de l'article L. 631-1, l'Autorité de contrôle prudentiel et de résolution communique ces incidents et, le cas échéant, les mesures prises à la Banque de France aux fins de l'accomplissement par celle-ci de ses missions prévues à l'article L. 141-4.
+
+ II. - La Banque de France évalue les incidents opérationnels ou de sécurité majeurs liés au paiement. En application de l'article L. 631-1, elle prend, au besoin, des mesures appropriées et en informe l'Autorité de contrôle prudentiel et de résolution.
 
 III. – Lorsque l'incident a ou est susceptible d'avoir des répercussions sur les intérêts financiers de ses utilisateurs de services de paiement, le prestataire de services de paiement informe sans retard injustifié ses utilisateurs de services de paiement de l'incident et de toutes les mesures disponibles qu'ils peuvent prendre pour atténuer les effets dommageables de l'incident.
 
@@ -192,7 +205,14 @@ IV. – Dès réception de la notification visée au I ou au II, l'Autorité de 
 
 V. – Les modalités des notifications prévues aux I à III sont précisées par arrêté du ministre de l'économie et des finances.
 
-> Ordonnance n°2017-1252 du 9 août 2017 - art. 12
+VI. - La Caisse des dépôts et consignations réalise les déclarations mentionnées au I dans les conditions prévues par le décret en Conseil d'Etat mentionné à l'article L. 518-15-1.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 55
 
 ## Chapitre II : Les établissements de paiement
 

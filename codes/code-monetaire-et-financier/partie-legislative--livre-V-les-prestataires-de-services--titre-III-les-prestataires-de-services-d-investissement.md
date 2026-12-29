@@ -1205,7 +1205,7 @@ L'entreprise de pays tiers qui souhaite ouvrir une succursale sur le territoire 
 
 #### Article L532-50
 
-I.-L'Autorité de contrôle prudentiel et de résolution ne délivre l'agrément à la succursale de l'entreprise de pays tiers pétitionnaire que si l'entreprise de pays tiers dont dépend la succursale s'engage à exercer à l'égard de cette succursale des missions équivalentes à celles qui sont confiées par les articles L. 533-29 à L. 533-31-7 au conseil d'administration, au conseil de surveillance ou à tout autre organe exerçant des fonctions de surveillance équivalentes, ainsi qu'à l'assemblée générale et après s'être assurée que :
+I. - L'Autorité de contrôle prudentiel et de résolution ne délivre l'agrément à la succursale de l'entreprise de pays tiers pétitionnaire que si l'entreprise de pays tiers dont dépend la succursale s'engage à exercer à l'égard de cette succursale des missions équivalentes à celles qui sont confiées par les articles L. 533-29 à L. 533-31-7 au conseil d'administration, au conseil de surveillance ou à tout autre organe exerçant des fonctions de surveillance équivalentes, ainsi qu'à l'assemblée générale et après s'être assurée que :
 
 1° Les conditions prévues au II de l'article L. 532-48 sont remplies ;
 
@@ -1213,18 +1213,25 @@ I.-L'Autorité de contrôle prudentiel et de résolution ne délivre l'agrément
 
 L'Autorité de contrôle prudentiel et de résolution ne peut agréer la succursale que dans la limite des services que l'entreprise de pays tiers dont elle dépend est autorisée à fournir.
 
-II.-Les articles L. 420-1 à L. 420-18, L. 421-10, L. 424-1 à L. 424-8, L. 425-1 à L. 425-8, L. 533-2, L. 533-9, L. 533-10, L. 533-10-1, L. 533-10-3 à L. 533-10-8, L. 533-11 à L. 533-16, L. 533-18 à L. 533-20, L. 533-24, L. 533-24-1 et L. 533-25 à L. 533-31-7 du présent code, ainsi que les articles 3 à 26 du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d'instruments financiers et modifiant le règlement (UE) n° 648/2012, s'appliquent aux succursales agréées conformément au I du présent article.
+II. - Les articles L. 420-1 à L. 420-18, L. 421-10, L. 424-1 à L. 424-8, L. 425-1 à L. 425-8, L. 533-2, L. 533-9, L. 533-10, L. 533-10-1, L. 533-10-3 à L. 533-10-8, L. 533-11 à L. 533-16, L. 533-18 à L. 533-20, L. 533-24, L. 533-24-1 et L. 533-25 à L. 533-31-7 du présent code, ainsi que les articles 3 à 26 du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d'instruments financiers et modifiant le règlement (UE) n° 648/2012, s'appliquent aux succursales agréées conformément au I du présent article.
 
-III.-Les dispositions du règlement (UE) 2019/2033 et les articles L. 533-2-2 à L. 533-3 et L. 533-4-3 à L. 533-4-8 s'appliquent aux succursales agréées conformément au I du présent article.
+III. - Les dispositions du règlement (UE) 2019/2033 et les articles L. 533-2-2 à L. 533-3 et L. 533-4-3 à L. 533-4-8 s'appliquent aux succursales agréées conformément au I du présent article.
 
 Le V de l'article L. 613-62 et l'article L. 613-62-1 s'appliquent aux succursales agréées conformément au I du présent article dans les conditions prévues pour les succursales d'établissement de crédit agréées conformément à l'article L. 532-48.
 
-IV.-Les articles L. 211-36 à L. 211-40, L. 213-3, L. 341-1 à L. 341-7, L. 440-6 à L. 440-10, L. 500-1, L. 511-37, L. 511-38, L. 531-8, L. 531-12, L. 533-5,
+Le règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011 s'applique aux succursales agréées dans les conditions prévues au I du présent article dans les conditions prévues pour les succursales d'établissement de crédit agréées en application de l'article L. 511-10.
+
+IV. - Les articles L. 211-36 à L. 211-40, L. 213-3, L. 341-1 à L. 341-7, L. 440-6 à L. 440-10, L. 500-1, L. 511-37, L. 511-38, L. 531-8, L. 531-12, L. 533-5,
 L. 533-23, L. 542-1, L. 561-2, L. 561-10-3, L. 561-32, L. 561-36-1, L. 573-1-1 et L. 573-2-1 à L. 573-6 s'appliquent aux succursales agréées conformément au I du présent article.
 
 Le 1° du II de l'article L. 330-1, le 1 de l'article L. 440-2 ainsi que les articles L. 511-35 et L. 511-39 s'appliquent aux succursales agréées conformément au I du présent article dans les conditions prévues pour les succursales d'établissement de crédit agréées conformément à l'article L. 532-48.
 
-> Ordonnance n°2026-255 du 8 avril 2026 - art. 43
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 56
 
 #### Article L532-51
 
@@ -1277,7 +1284,7 @@ Les prestataires de services d'investissement agissent d'une manière honnête, 
 
 #### Article L533-2
 
-Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille disposent de procédures administratives saines, de mécanismes de contrôle interne, de techniques efficaces d'évaluation des risques, de dispositifs efficaces de contrôle et de sauvegarde de leurs systèmes informatiques et de techniques d'atténuation des risques pour les contrats dérivés de gré à gré non compensés par une contrepartie centrale conformes à l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux.
+Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille disposent de procédures administratives saines, de mécanismes de contrôle interne, de techniques efficaces d'évaluation des risques, de dispositifs efficaces de contrôle et de sauvegarde de leurs systèmes informatiques, y compris des réseaux et des systèmes d'information mis en place et gérés conformément au règlement (UE) n° 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) n° 2016/1011, et de techniques d'atténuation des risques pour les contrats dérivés de gré à gré non compensés par une contrepartie centrale conformes à l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux.
 
 Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille sont tenus, pour ce qui concerne leurs activités de services d'investissement, de respecter les normes de gestion destinées à garantir leur liquidité, leur solvabilité et l'équilibre de leur structure financière définies par le ministre chargé de l'économie en application de l'article L. 611-3.
 
@@ -1285,7 +1292,12 @@ Ils doivent en particulier respecter des ratios de couverture et de division des
 
 Le non-respect de ces obligations entraîne l'application de la procédure prévue aux articles L. 612-39 , L. 612-40 et L. 621-15.
 
-> Loi n°96-597 du 2 juillet 1996 - art. 57 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2017-1107 du 22 juin 2017 - art. 8
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> Loi n°96-597 du 2 juillet 1996 - art. 57 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · LOI n°2026-1234 du 23 décembre 2026 - art. 57
 
 #### Article L533-2-1
 
@@ -1575,7 +1587,7 @@ Lorsque les prestataires de services d'investissement autres que les sociétés 
 
 ##### Article L533-10
 
-I.-Les sociétés de gestion de portefeuille :
+I. - Les sociétés de gestion de portefeuille :
 
 1° Mettent en place des règles et procédures permettant de garantir le respect des dispositions qui leur sont applicables, y compris celles prévues par l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux ;
 
@@ -1585,9 +1597,11 @@ I.-Les sociétés de gestion de portefeuille :
 
 4° Prennent des mesures raisonnables en utilisant des ressources et des procédures appropriées et proportionnées pour garantir la continuité et la régularité de la fourniture des services d'investissement, notamment lorsqu'elles confient à des tiers des fonctions opérationnelles importantes ;
 
-5° Conservent un enregistrement de tout service qu'elles fournissent et de toute transaction qu'elles effectuent, permettant à l'Autorité des marchés financiers de contrôler le respect de leurs obligations et, en particulier, de toutes leurs obligations à l'égard des clients, notamment des clients potentiels.
+5° Conservent un enregistrement de tout service qu'elles fournissent et de toute transaction qu'elles effectuent, permettant à l'Autorité des marchés financiers de contrôler le respect de leurs obligations et, en particulier, de toutes leurs obligations à l'égard des clients, notamment des clients potentiels ;
 
-II.-Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille :
+6° Mettent en place des procédures administratives et comptables saines, des dispositifs de contrôle et de sauvegarde dans le domaine du traitement électronique des données, y compris des réseaux et des systèmes d'information mis en place et gérés conformément au règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011. Le présent 6° n'est pas applicable aux sociétés de gestion de portefeuille qui gèrent des fonds d'investissement alternatifs relevant du IV de l'article L. 532-9 ou du I de l'article L. 214-167.
+
+II. - Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille :
 
 1° Mettent en place des règles et procédures permettant de garantir le respect des dispositions qui leur sont applicables, y compris celles prévues à l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux ;
 
@@ -1597,9 +1611,9 @@ II.-Les prestataires de services d'investissement autres que les sociétés de g
 
 Lorsque ces mesures ne suffisent pas à garantir, avec une certitude raisonnable, que le risque de porter atteinte aux intérêts des clients sera évité, les prestataires informent clairement ceux-ci, avant d'agir pour leur compte, de la nature générale et de la source de ces conflits d'intérêts, ainsi que des mesures prises pour atténuer ces risques. Cette information est effectuée sur un support durable et comporte des détails suffisants, compte tenu de la nature du client, pour lui permettre de prendre en connaissance de cause une décision relative au service dans le cadre duquel apparaît le conflit d'intérêts ;
 
-4° Prennent des mesures raisonnables, en utilisant des systèmes, des ressources et des procédures appropriées et proportionnées, pour garantir la continuité, la régularité et le caractère satisfaisant de la fourniture des services d'investissement, notamment lorsqu'ils confient à des tiers des fonctions ou d'autres tâches opérationnelles essentielles ou importantes. Dans ce cas, ils prennent des mesures raisonnables pour éviter une aggravation indue du risque opérationnel ;
+4° Prennent des mesures raisonnables, en utilisant des systèmes appropriés et proportionnés, y compris des systèmes de technologies de l'information et de la communication mis en place et gérés conformément à l'article 7 du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 précité, des ressources et des procédures appropriées et proportionnées, pour garantir la continuité, la régularité et le caractère satisfaisant de la fourniture des services d'investissement, notamment lorsqu'ils confient à des tiers des fonctions ou d'autres tâches opérationnelles essentielles ou importantes. Dans ce cas, ils prennent des mesures raisonnables pour éviter une aggravation indue du risque opérationnel ;
 
-5° Disposent de mécanismes de sécurité solides pour garantir la sécurité et l'authentification des moyens de transfert de l'information, réduire au minimum le risque d'altération de données et d'accès non autorisé et empêcher les fuites d'informations afin de maintenir en permanence la confidentialité des données ;
+5° Disposent de mécanismes de sécurité solides pour garantir, conformément au même règlement, la sécurité et l'authentification des moyens de transfert de l'information, pour réduire au minimum le risque d'altération de données et d'accès non autorisé et pour empêcher les fuites d'informations afin de maintenir en permanence la confidentialité des données ;
 
 6° Conservent un enregistrement de tout service qu'ils fournissent et de toute transaction qu'ils effectuent, permettant à l'Autorité des marchés financiers d'exercer ses missions de surveillance et de contrôler le respect par les prestataires de toutes leurs obligations professionnelles, y compris à l'égard de leurs clients ou clients potentiels et concernant l'intégrité du marché ;
 
@@ -1611,7 +1625,7 @@ Lorsque ces mesures ne suffisent pas à garantir, avec une certitude raisonnable
 
 Un arrêté du ministre chargé de l'économie pris conformément à l'article L. 611-3 précise les conditions d'application des 4° et 8°.
 
-III.-Les enregistrements mentionnés au 6° du II incluent l'enregistrement des conversations téléphoniques ou des communications électroniques en rapport, au moins, avec les transactions conclues dans le cadre d'une négociation pour compte propre et la prestation de services relatifs aux ordres de clients qui concernent la réception, la transmission et l'exécution d'ordres de clients. Ils incluent également l'enregistrement des conversations téléphoniques ou des communications électroniques destinées à donner lieu à des transactions conclues dans le cadre d'une négociation pour compte propre ou la fourniture de services relatifs aux ordres de clients concernant la réception, la transmission et l'exécution d'ordres de clients, même si ces conversations et communications ne donnent pas lieu à la conclusion de telles transactions ou à la fourniture de services relatifs aux ordres de clients.
+III. - Les enregistrements mentionnés au 6° du II incluent l'enregistrement des conversations téléphoniques ou des communications électroniques en rapport, au moins, avec les transactions conclues dans le cadre d'une négociation pour compte propre et la prestation de services relatifs aux ordres de clients qui concernent la réception, la transmission et l'exécution d'ordres de clients. Ils incluent également l'enregistrement des conversations téléphoniques ou des communications électroniques destinées à donner lieu à des transactions conclues dans le cadre d'une négociation pour compte propre ou la fourniture de services relatifs aux ordres de clients concernant la réception, la transmission et l'exécution d'ordres de clients, même si ces conversations et communications ne donnent pas lieu à la conclusion de telles transactions ou à la fourniture de services relatifs aux ordres de clients.
 
 Ces enregistrements sont transmis aux clients concernés à leur demande. Ils sont conservés pendant une durée de cinq ans et, lorsque l'Autorité de contrôle prudentiel et de résolution ou l'Autorité des marchés financiers l'estime utile, pendant une durée pouvant aller jusqu'à sept ans.
 
@@ -1629,10 +1643,10 @@ Les clients peuvent passer des ordres par d'autres voies, à condition que ces c
 
 **Notes :**
 
-> Conformément à l’article 10 de l’ordonnance n° 2021-796 du 23 juin 2021, ces dispositions entrent en vigueur le 26 juin 2021.
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
 >
 
-> Loi 96-597 1996-07-02 art. 64 I · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 64 (Ab) · Ordonnance n°2021-796 du 23 juin 2021 - art. 7
+> Loi 96-597 1996-07-02 art. 64 I · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°96-597 du 2 juillet 1996 - art. 64 (Ab) · LOI n°2026-1234 du 23 décembre 2026 - art. 58
 
 ##### Article L533-10-1
 
@@ -1685,19 +1699,24 @@ Dans la présente sous-section et pour l'application des dispositions relatives 
 
 Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille qui ont recours à la négociation algorithmique :
 
- 1° Disposent de systèmes et contrôles des risques efficaces et adaptés à leur activité pour garantir que leurs systèmes de négociation :
+1° Disposent de systèmes et contrôles des risques efficaces et adaptés à leur activité pour garantir que leurs systèmes de négociation :
 
- a) Sont résilients et ont une capacité suffisante ;
+a) Sont résilients et ont une capacité suffisante, conformément aux exigences prévues au chapitre II du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011 ;
 
- b) Sont soumis à des seuils et limites de négociation appropriés ;
+b) Sont soumis à des seuils et limites de négociation appropriés ;
 
- c) Préviennent l'envoi d'ordres erronés ou tout autre fonctionnement des systèmes susceptible de donner naissance ou de contribuer à une perturbation du marché ;
+c) Préviennent l'envoi d'ordres erronés ou tout autre fonctionnement des systèmes susceptible de donner naissance ou de contribuer à une perturbation du marché ;
 
- d) Ne peuvent être utilisés à aucune fin contraire au règlement (UE) n° 596/2014 du Parlement européen et du Conseil du 16 avril 2014 sur les abus de marché, ou aux règles d'une plate-forme de négociation à laquelle ces prestataires sont connectés ;
+d) Ne peuvent être utilisés à aucune fin contraire au règlement (UE) n° 596/2014 du Parlement européen et du Conseil du 16 avril 2014 sur les abus de marché, ou aux règles d'une plate-forme de négociation à laquelle ces prestataires sont connectés ;
 
- 2° Disposent de plans de continuité des activités efficaces pour faire face à toute défaillance de leurs systèmes de négociation, et veillent à ce que ces derniers soient entièrement testés et convenablement suivis de manière à garantir leur conformité aux exigences du présent article.
+2° Disposent de mécanismes de continuité des activités efficaces pour faire face à toute défaillance de leurs systèmes de négociation, y compris d'une politique et de plans en matière de continuité des activités liées aux technologies de l'information et de la communication et de plans de réponse et de rétablissement des technologies de l'information et de la communication mis en place en application de l'article 11 du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 précité et veillent à ce que ces derniers soient entièrement testés et convenablement suivis de manière à garantir leur conformité aux exigences du présent article et aux chapitres II et IV du même règlement.
 
-> Ordonnance n°2016-827 du 23 juin 2016 - art. 11
+**Notes :**
+
+> Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.
+>
+
+> LOI n°2026-1234 du 23 décembre 2026 - art. 59
 
 ##### Article L533-10-5
 
