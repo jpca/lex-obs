@@ -1352,7 +1352,7 @@ II.-La taille des haies et des arbres est interdite pendant la période de nidif
 
 ###### Article D614-53
 
-I.-La conversion et le labour des prairies permanentes qui présentent un caractère sensible d'un point de vue environnemental sont interdits.
+I. - La conversion et le labour des prairies permanentes qui présentent un caractère sensible d'un point de vue environnemental sont interdits.
 
 Sont exemptés de cette interdiction :
 
@@ -1362,13 +1362,13 @@ Sont exemptés de cette interdiction :
 
 Lorsque les prairies sensibles représentent moins de 75 % de la surface agricole utile d'une exploitation agricole, l'exemption mentionnée au 2° est subordonnée à l'obtention d'une autorisation individuelle préalable.
 
-Les prairies permanentes qui présentent un caractère sensible d'un point de vue environnemental sont situées en zone Natura 2000. Un arrêté du ministre chargé de l'agriculture désigne ces prairies sensibles, détermine la surface maximale exemptée en application du 2° et fixe les critères et conditions auxquels est subordonnée l'obtention de l'autorisation individuelle mentionnée à l'alinéa précédent.
+ Un arrêté du ministre chargé de l'agriculture désigne, sur des sites Natura 2000 mentionnés à l'article L. 414-1 du code de l'environnement, les prairies permanentes qui présentent un caractère sensible d'un point de vue environnemental. Cette désignation repose sur des critères tenant à l'intérêt de ces surfaces pour la conservation des habitats naturels et des espèces d'intérêt communautaire liés aux milieux prairiaux et pastoraux, appréciés au regard de la nature de leur couvert ou de leur localisation dans un secteur présentant une richesse élevée en biodiversité. Les prairies converties vers un autre usage avant le 15 mai 2022 et conduites en agriculture biologique au 15 mai 2022 ne sont pas considérées comme sensibles. Ce même arrêté détermine la surface maximale exemptée en application du 2° et fixe les critères et conditions auxquels est subordonnée l'obtention de l'autorisation individuelle mentionnée à l'alinéa précédent.
 
-II.-Tout bénéficiaire mentionné à l'article D. 614-44 qui a converti ou labouré une prairie permanente qui présente un caractère sensible d'un point de vue environnemental est tenu de la reconvertir en prairie permanente.
+II. - Tout bénéficiaire mentionné à l'article D. 614-44 qui a converti ou labouré une prairie permanente qui présente un caractère sensible d'un point de vue environnemental est tenu de la reconvertir en prairie permanente.
 
 Un arrêté du ministre chargé de l'agriculture précise les conditions dans lesquelles la reconversion permet de compenser le retournement ou le labour de la prairie sensible.
 
-> Décret n°2024-1146 du 4 décembre 2024 - art. 1
+> Décret n°2026-1279 du 28 décembre 2026 - art. 1
 
 ###### Article D614-54
 

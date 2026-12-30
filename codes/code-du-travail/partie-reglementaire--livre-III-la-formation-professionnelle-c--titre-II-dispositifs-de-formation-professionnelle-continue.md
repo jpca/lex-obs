@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-la-formation-professionnelle-c — titre-II-dispositifs-de-formation-professionnelle-continue"
 version_du: 2026-12-26
-articles: 174
+articles: 176
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1814,6 +1814,20 @@ Le compte personnel de formation peut être mobilisé par son titulaire en compl
 
 > Décret n°2021-1708 du 17 décembre 2021 - art. 18
 
+### Section 10 : Reversement de sommes inscrites sur le compte personnel de formation et non susceptibles d'être utilisées
+
+
+#### Article R6323-46
+
+Lorsque le titulaire d'un compte remplit l'une des conditions mentionnées aux 1° à 3° de l'article L. 5421-4 ou lorsqu'il décède, les sommes inscrites sur son compte à la suite des abondements mentionnés à l'article L. 6333-2, à l'exception de ceux financés par le titulaire lui-même ou un tiers au titre du II de l'article L. 6323-4, à l'article L. 6333-3, à l'article L. 7342-3 et au II de l'article 12 de la loi n° 2016-1691 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique sont reversées, le cas échéant, dans la réserve de précaution de la Caisse des dépôts et des consignations prévue à l'article L. 6333-6. Toutefois, les sommes versées par un financeur tiers au titre du III de l'article L. 6323-4 sont reversées à ce financeur lorsque celui-ci a demandé le remboursement des sommes non utilisées dans les conditions prévues à l'article R. 6323-42-1.
+
+**Notes :**
+
+> Conformément au second alinéa de l'article 3 du décret n° 2026-1263 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, s'appliquent à l'ensemble des comptes personnels de formation, y compris ceux clôturés avant la date de publication dudit décret et ceux dont les titulaires ont rempli l'une des conditions mentionnées aux 1° à 3° de l'article L. 5421-4 avant cette date.
+>
+
+> Décret n°2026-1263 du 21 décembre 2026 - art. 2
+
 ## Chapitre IV : Période de reconversion
 
 
@@ -1912,6 +1926,12 @@ Ces décisions sont également adressées au directeur régional de l'économie,
 >
 
 > Décret n°2024-631 du 28 juin 2024 - art. 1 · Code du travail - art. R981-2 al 1 et 2 (Ab)
+
+#### Article D6325-1-1
+
+Lorsque le contrat de professionnalisation a pour objet l'acquisition d'un ou plusieurs blocs de compétences d'une certification professionnelle mentionnés au dernier alinéa de l'article L. 6113-1, l'action de professionnalisation est organisée sous la forme d'un parcours permettant l'acquisition des compétences correspondant aux seuls blocs de compétences visés.
+
+> Décret n°2026-1267 du 26 décembre 2026 - art. 1
 
 #### Article D6325-2
 
@@ -2195,19 +2215,19 @@ Lorsque l'activité exercée par le salarié en entreprise d'accueil nécessite 
 
 L'accueil du salarié dans d'autres entreprises que celles qui l'emploie fait l'objet d'une convention conclue entre l'employeur, les entreprises d'accueil et le salarié.
 
- La convention précise notamment :
+La convention précise notamment :
 
- 1° Le titre, le diplôme ou le certificat de qualification professionnel préparé, la durée de la période d'accueil et la nature des tâches confiées au salarié ;
+1° Le titre, le diplôme, le ou les blocs de compétences de certification professionnelle ou le certificat de qualification professionnel préparé, la durée de la période d'accueil et la nature des tâches confiées au salarié ;
 
- 2° Les horaires et les lieux de travail ;
+2° Les horaires et les lieux de travail ;
 
- 3° Les modalités de partage, entre l'employeur et chaque entreprise d'accueil, des charges, rémunérations et avantages liés à l'emploi du salarié ;
+3° Les modalités de partage, entre l'employeur et chaque entreprise d'accueil, des charges, rémunérations et avantages liés à l'emploi du salarié ;
 
- 4° Les modalités de partage, entre l'employeur et chaque entreprise d'accueil, des frais de transport et d'hébergement ;
+4° Les modalités de partage, entre l'employeur et chaque entreprise d'accueil, des frais de transport et d'hébergement ;
 
- 5° L'obligation pour chaque entreprise d'accueil de se garantir en matière de responsabilité civile.
+5° L'obligation pour chaque entreprise d'accueil de se garantir en matière de responsabilité civile.
 
-> Décret n°2016-95 du 1er février 2016 - art. 1
+> Décret n°2026-1267 du 26 décembre 2026 - art. 1
 
 #### Article D6325-32
 

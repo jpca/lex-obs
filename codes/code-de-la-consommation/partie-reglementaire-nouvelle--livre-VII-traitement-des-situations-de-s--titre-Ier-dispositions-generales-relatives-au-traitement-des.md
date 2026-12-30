@@ -3,7 +3,7 @@ code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-reglementaire-nouvelle — livre-VII-traitement-des-situations-de-s — titre-Ier-dispositions-generales-relatives-au-traitement-des"
 version_du: 2026-11-20
-articles: 33
+articles: 34
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -93,9 +93,9 @@ La commission ne peut valablement se réunir que si au moins quatre de ses sept 
 
 #### Article R712-9
 
-En l'absence du préfet et du directeur départemental des finances publiques, la commission est présidée par le délégué du préfet. En l'absence de ce dernier, elle est présidée par le délégué du directeur départemental des finances publiques.
+En l'absence du préfet et du directeur départemental des finances publiques, la commission est présidée par le délégué du préfet. En l'absence de ce dernier, elle est présidée par le délégué du directeur départemental des finances publiques. En l'absence de ces derniers, elle peut être présidée par l'un des représentants du préfet ou, à défaut, l'un des représentants du directeur départemental des finances publiques.
 
-> Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R331-7-1 (Ab)
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-1272 du 26 décembre 2026 - art. 1 · Code de la consommation - art. R331-7-1 (Ab)
 
 #### Article R712-10
 
@@ -147,6 +147,20 @@ La commission dispose d'un délai de trois mois à compter du dépôt du dossier
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. L331-3, 1ère phrase de l’alinéa 2 - délai (Ab) · Code de la consommation - art. R331-8-1, alinéa 5 - délai (Ab)
 
+#### Article R712-15-1
+
+Afin de recueillir l'accord de la commission prévu au 3° de l'article L. 761-1, le débiteur adresse une demande au secrétariat de cette dernière par courrier simple ou par voie électronique.
+
+Pour les demandes présentant un caractère urgent, la commission peut déléguer ses pouvoirs à son président, au délégué de ce dernier ou au représentant local de la Banque de France. Cette délégation peut porter sur les demandes suivantes :
+
+1° De souscription d'un microcrédit social accompagné d'un prêt octroyé par le fonds de solidarité logement, les caisses d'allocations familiales ou la mutuelle sociale agricole, concourant à l'amélioration de la situation professionnelle du débiteur ou permettant le financement d'équipements nécessaires à la vie courante ;
+
+2° D'autorisation d'un acte de disposition du patrimoine du débiteur, de nature à remédier à la situation de surendettement ou à faciliter l'exécution du plan ou des mesures adoptées par la commission.
+
+Le délégataire rend compte à la prochaine séance de la commission des avis rendus sous sa signature.
+
+> Décret n°2026-1272 du 26 décembre 2026 - art. 2
+
 #### Article R712-16
 
 Les parties peuvent être assistées devant la commission par toute personne de leur choix.
@@ -163,18 +177,25 @@ La convocation adressée au débiteur et aux créanciers leur indique qu'ils peu
 
 #### Article R712-18
 
-Les notifications effectuées par le secrétariat de la commission au débiteur et aux créanciers par lettre recommandée avec demande d'avis de réception sont régulièrement faites à l'adresse préalablement indiquée par le destinataire. Dans ce cas, la date de la notification est celle de la signature de l'avis de réception.
-Lorsque l'avis de réception n'a pas été signé par son destinataire ou par une personne munie d'un pouvoir à cet effet, la date de la notification est celle de la présentation de la lettre recommandée.
+Le secrétariat de la commission notifie au débiteur et aux créanciers les décisions de la commission par lettre recommandée avec demande d'avis de réception ou par voie électronique dans les conditions prévues à l'article R. 712-19. Ces notifications sont régulièrement faites à l'adresse postale ou électronique préalablement indiquée par le destinataire.
 
-> Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R331-8-3 (Ab)
+ Pour les notifications par voie postale, la date de la notification est celle de la signature de l'avis de réception. Lorsque l'avis de réception n'a pas été signé par son destinataire ou par une personne munie d'un pouvoir à cet effet, la date de la notification est celle de la présentation de la lettre recommandée.
+
+ Pour les notifications par voie électronique, la date de la notification est celle de la réception du message par le destinataire, attestée par le procédé technique prévu à l'article R. 712-19.
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-1272 du 26 décembre 2026 - art. 3 · Code de la consommation - art. R331-8-3 (Ab)
 
 #### Article R712-19
 
-Lorsqu'il est prévu que la commission de surendettement envoie un courrier par lettre simple, celle-ci peut également le transmettre par télécopie ou par voie électronique. Dans ce cas, le procédé technique utilisé doit assurer l'authentification de l'émetteur ainsi que l'intégrité du message.
-Lorsqu'il est prévu que la commission de surendettement envoie un courrier par lettre recommandée avec demande d'avis de réception, celle-ci peut également le transmettre par télécopie ou par voie électronique. Dans ce cas, le procédé technique utilisé doit assurer l'authentification de l'émetteur ainsi que l'intégrité du message et permettre de vérifier la réception du message par son destinataire à une date certaine.
-L'usage de la transmission par télécopie ou par voie électronique est ouvert de plein droit à la commission pour ses envois aux établissements de crédit, aux sociétés de financement ou aux comptables publics de l'Etat. Il est subordonné à l'accord préalable écrit de ses autres correspondants.
+Lorsqu'il est prévu que la commission de surendettement envoie un courrier par lettre simple, celle-ci peut également le transmettre par voie électronique. Dans ce cas, le procédé technique utilisé doit assurer l'authentification de l'émetteur ainsi que l'intégrité du message.
 
-> Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R331-8-4 (Ab)
+Lorsqu'il est prévu que la commission de surendettement envoie un courrier par lettre recommandée avec demande d'avis de réception, celle-ci peut également le transmettre par voie électronique. Dans ce cas, le procédé technique utilisé doit assurer l'authentification de l'émetteur ainsi que l'intégrité du message et permettre de vérifier la réception du message par son destinataire à une date certaine.
+
+ La commission informe le débiteur de la possibilité d'opter pour une notification par voie électronique dans les conditions prévues au dernier alinéa de l'article R. 721-2.
+
+L'usage de la transmission par voie électronique est ouvert de plein droit à la commission pour ses envois aux créanciers personnes morales ou aux comptables publics de l'Etat. Il est subordonné à l'accord préalable écrit de ses autres correspondants.
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-1272 du 26 décembre 2026 - art. 4 · Code de la consommation - art. R331-8-4 (Ab)
 
 #### Article R712-20
 

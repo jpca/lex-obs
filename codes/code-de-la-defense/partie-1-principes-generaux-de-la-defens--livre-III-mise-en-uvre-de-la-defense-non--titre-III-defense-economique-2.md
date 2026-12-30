@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-1-principes-generaux-de-la-defens — livre-III-mise-en-uvre-de-la-defense-non — titre-III-defense-economique-2"
 version_du: 2026-12-17
-articles: 251
+articles: 263
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -79,7 +79,9 @@ Le ministre coordonnateur ou le préfet de département, selon le cas, notifie �
 
 Les arrêtés mentionnés au présent article ne sont pas publiés. Ils sont notifiés aux opérateurs d'importance vitale intéressés ainsi qu'à toutes les autorités administratives qui ont à en connaître. En application des articles L311-5 et suivants du code des relations entre le public et l'administration, ils ne sont pas communicables.
 
-> Décret 2006-212 2006-02-23 art. 3 · Décret n°2006-212 du 23 février 2006 - art. 3 (Ab) · ORDONNANCE n°2015-1341 du 23 octobre 2015 - art. 3 (V)
+ Dans le cas prévu au dernier alinéa de l'article L. 1332-1, le ministre coordonnateur ou le préfet de département, selon le cas, informe sans délai la personne publique par tout moyen permettant de conférer date certaine à sa réception et dans le respect du secret de la défense nationale.
+
+> Décret 2006-212 2006-02-23 art. 3 · Décret n°2006-212 du 23 février 2006 - art. 3 (Ab) · Décret n°2026-1258 du 26 décembre 2026 - art. 1
 
 #### Article R1332-4
 
@@ -305,12 +307,9 @@ Dès réception de l'avis mentionné à l'article R. 1332-21, le ministre coordo
 
 La décision de l'autorité administrative n'est pas publiée. Elle est notifiée à l'opérateur d'importance vitale et est protégée dans les conditions prévues par les articles R. 2311-1 et suivants du code de la défense relatifs à la protection du secret de la défense nationale.
 
-**Notes :**
+ Dans le cas prévu au dernier alinéa de l'article L. 1332-1, le ministre coordonnateur ou le préfet de département, selon le cas, informe sans délai la personne publique par tout moyen permettant de conférer date certaine à sa réception et dans le respect du secret de la défense nationale.
 
-> Conformément aux articles 13 et 14 du décret n° 2021-713 du 3 juin 2021, ces dispositions entrent en vigueur à la date prévue par leurs arrêtés d'application et, au plus tard, le 1er janvier 2023, sous réserve des dispositions transitoires prévues par le titre III du décret précité. Ces dispositions s'appliquent aux déclarations comptables relatives aux opérations physiques qui sont réalisées sur des matières nucléaires à partir du 1er janvier 2023. Se reporter aux conditions prévues à l'article 15.
->
-
-> Décret 2006-212 2006-02-23 art. 16 · Décret n°2006-212 du 23 février 2006 - art. 16 (Ab) · Décret n°2021-713 du 3 juin 2021 - art. 1
+> Décret 2006-212 2006-02-23 art. 16 · Décret n°2006-212 du 23 février 2006 - art. 16 (Ab) · Décret n°2026-1258 du 26 décembre 2026 - art. 1
 
 #### Sous-section 1 bis : Accès aux points d'importance vitale
 
@@ -452,6 +451,125 @@ Pour chaque point d'importance vitale doté d'un plan particulier de protection,
 Le plan de protection externe qui précise les mesures planifiées de vigilance, de prévention, de protection et de réaction prévues par les pouvoirs publics est protégé dans les conditions prévues par les articles R. 2311-1 et suivants du code de la défense relatifs à la protection du secret de la défense nationale. Il comporte un rapport de présentation qui ne contient aucune information classifiée.
 
 > Décret 2006-212 2006-02-23 art. 26 · Décret n°2006-212 du 23 février 2006 - art. 26 (Ab) · Décret n°2009-254 du 4 mars 2009 - art. 2 (V)
+
+#### Sous-section 5 bis : Constitution de stock minimal indispensable à la continuité de l'activité d'importance vitale
+
+
+##### Article R1332-32-1
+
+L'autorité administrative compétente pour prendre l'arrêté prévu au premier alinéa de l'article L. 1332-6-1 AA, sur proposition du ministre coordonnateur du secteur d'activité d'importance vitale dont relève l'opérateur concerné, est le Premier ministre.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-2
+
+Cet arrêté détermine la matière, le composant, le rechange ou le produit fini ou semi-fini stratégique qui doit faire l'objet d'un stock et d'un réapprovisionnement continu au fur et à mesure de son utilisation, la durée de l'activité d'importance vitale qui doit être couverte par ce stock et, en tant que de besoin, le volume de ce stock. Il détermine également le délai dont dispose l'opérateur pour constituer ce stock. Sauf urgence dûment constatée par le Premier ministre dans ce même arrêté, ce délai ne peut être inférieur à trois mois.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-3
+
+Préalablement à la signature de l'arrêté mentionné à l'article R. 1332-32-1, le ministre coordonnateur notifie à l'opérateur concerné, par tout moyen permettant de conférer date certaine à sa réception, la matière, le composant, le rechange ou le produit fini ou semi-fini stratégique dont il est envisagé de lui imposer la constitution d'un stock, ainsi que le volume envisagé de celui-ci et le délai dont il disposerait pour le constituer. Cette notification indique le délai, qui ne peut être inférieur à deux semaines, imparti à l'opérateur pour faire valoir ses éventuelles observations.
+
+Le ministre coordonnateur peut également solliciter de l'opérateur concerné la communication de tout élément complémentaire qu'il juge nécessaire à l'instruction du dossier.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-4
+
+I. - La situation économique de l'opérateur et les contraintes logistiques mentionnées au 4° de l'article L. 1332-6-1 AA sont appréciées, notamment, en fonction :
+
+1° Du bilan comptable de l'opérateur ;
+
+2° Des modalités particulières de conservation des stocks tenant compte notamment des capacités de stockage, de la situation géographique et de la répartition des locaux de l'opérateur ;
+
+3° De tous autres éléments identifiés par l'opérateur ainsi que le ministre coordonnateur et de nature à affecter son activité, parmi lesquels les éléments financiers, opérationnels, réglementaires et sociaux ;
+
+4° Des contraintes technologiques, notamment d'obsolescence, et de la dangerosité des matières, composants, rechanges ou produits stockés.
+
+II. - Les conditions générales d'approvisionnement et de conservation mentionnées au 5° de l'article L. 1332-6-1 AA sont appréciées en fonction :
+
+1° Lorsque le stock mentionné au premier alinéa du même article porte sur une matière, un composant, un produit fini ou semi-fini :
+
+a) Du volume des commandes en cours ou prévisibles auprès de l'entreprise concernée ;
+
+b) Des sources d'approvisionnement effectivement disponibles ;
+
+c) Le cas échéant, de la durée nécessaire à l'identification de telles sources ainsi qu'à la mise en œuvre opérationnelle d'un nouveau circuit d'approvisionnement ;
+
+2° Lorsque ce stock porte sur une pièce de rechange :
+
+a) Du délai de production de cette pièce par l'entreprise concernée ;
+
+b) Des sources d'approvisionnement effectivement disponibles ;
+
+c) Des tensions constatées sur le marché des matériels susceptibles d'intégrer le même type de pièces.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-5
+
+Le ministre coordonnateur peut à tout moment, le cas échéant sur demande des opérateurs concernés, proposer à des opérateurs d'importance vitale la constitution conjointe de stocks minimaux prévue au premier alinéa de l'article L. 1332-6-1 AA, lorsqu'ils relèvent du même secteur d'activité et que le ministre envisage de les soumettre aux mêmes règles.
+
+Le ministre coordonnateur apprécie si la convention permet de répondre aux mêmes objectifs que ceux prévus pour chaque opérateur.
+
+Il s'assure, notamment, que la mutualisation des stocks n'a pas pour effet d'en réduire le volume ou la disponibilité et prévoit, compte tenu des conditions dans lesquelles les biens concernés sont stockés qu'il détermine, que les conditions de prélèvement sont réparties équitablement.
+
+Les opérateurs concernés peuvent, dans ce cas, par convention soumise à l'approbation du Premier ministre, mutualiser la constitution et la gestion des stocks prescrits en application de la présente sous-section.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-6
+
+L'arrêté mentionné à l'article R. 1332-32-1 est notifié à l'opérateur concerné et communiqué aux autorités administratives ayant à en connaître.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-7
+
+Au plus tard un an après la notification de l'arrêté mentionné à l'article R. 1332-32-1 puis chaque année, le ministre coordonnateur procède à son réexamen.
+
+Par tout moyen permettant de conférer date certaine à sa réception, il informe l'opérateur concerné des modifications qu'il propose d'apporter à l'arrêté et l'invite à lui présenter ses observations sur ces modifications et sur les conditions d'application de l'arrêté, dans un délai qui ne peut être inférieur à deux semaines.
+
+L'arrêté modifié est notifié à l'opérateur concerné et communiqué aux autorités administratives ayant à en connaître.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-8
+
+Les demandes tendant à la modification ou à l'abrogation de l'arrêté prévu à l'article R. 1332-32-1, ou à l'autorisation de dérogation à l'obligation de réapprovisionnement continu mentionnée au onzième alinéa de l'article L. 1332-6-1 AA, sont transmises au ministre coordonnateur qui en délivre récépissé. Elles précisent toutes les informations de nature à permettre d'en apprécier le bien-fondé ainsi que, lorsqu'il s'agit d'une demande de dérogation à l'obligation de réapprovisionnement continu, celles permettant de déterminer, le cas échéant, le volume maximal d'utilisation du stock et les modalités de son recomplètement ultérieur.
+
+Le ministre coordonnateur peut solliciter des opérateurs concernés la communication de tout élément complémentaire qu'il juge nécessaire à l'instruction de ces demandes.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-9
+
+En cas de modification substantielle des éléments contenus dans la convention prévue à l'article R. 1332-32-6, les opérateurs la soumettent à l'approbation du Premier ministre.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-10
+
+En application des dispositions du 4° de l'article L. 231-4 du code des relations entre le public et l'administration, le silence gardé pendant deux mois sur les demandes prévues à la présente sous-section vaut décision de rejet.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-11
+
+Dans le délai lui étant imparti à cette fin, l'opérateur concerné informe le ministre coordonnateur de l'achèvement de la constitution de son stock et, le cas échéant, de la réalisation des modifications qu'il a été autorisé à lui apporter. Il fournit à cette fin toute pièce justificative utile ou de nature à permettre d'apprécier la conformité du stock constitué aux prescriptions prévues à l'arrêté mentionné à l'article R. 1332-32-1.
+
+Les informations relatives à ce stock sont tenues à la disposition du ministre coordonnateur et lui sont transmises, à tout moment, à sa demande.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
+
+##### Article R1332-32-12
+
+Lorsque, à l'échéance du délai mentionné à l'article R. 1332-32-11, l'opérateur n'a pas procédé aux diligences prévues au même article, le Premier ministre, sur proposition du ministre coordonnateur, le met en demeure, par arrêté notifié et protégé dans les conditions prévues à l'article R. 1332-32-3, de se conformer à ses obligations dans un délai qui ne peut être inférieur à un mois.
+
+Lorsque, à l'échéance de ce délai, il est constaté que l'opérateur ne s'est pas mis en conformité, le ministre coordonnateur saisit l'autorité judiciaire aux fins de poursuite des dirigeants de l'opérateur en application des dispositions du troisième alinéa de l'article L. 1332-7.
+
+> Décret n°2026-1258 du 26 décembre 2026 - art. 1
 
 #### Sous-section 6 : Contestation des actes pris par l'autorité administrative
 
@@ -3530,33 +3648,19 @@ Au plus tard un an après la notification de l'arrêté prévu au I de l'article
 
 #### Article R1339-5
 
-Tout changement dans les conditions d'exécution des conventions de mutualisation prévues au septième alinéa du I de l'article L. 1339-1 est porté sans délai à la connaissance du ministre de la défense.
+Tout changement dans les conditions d'exécution des conventions de mutualisation prévues au huitième alinéa du I de l'article L. 1339-1 est porté sans délai à la connaissance du ministre de la défense.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2024-278 du 28 mars 2024, ces dispositions entrent en vigueur le 1er avril 2024.
->
-> Elles sont applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie.
->
-
-> Décret n°2024-278 du 28 mars 2024 - art. 1
+> Décret n°2026-1258 du 26 décembre 2026 - art. 2
 
 #### Article R1339-6
 
-Les demandes tendant à l'abrogation ou à la modification de l'arrêté prévu au premier alinéa du I de l'article L. 1339-1 ainsi que celles tendant à l'approbation des conventions de mutualisation et à l'autorisation de dérogation à l'obligation de réapprovisionnement continu mentionnées aux septième et huitième alinéas du même I sont adressées au ministre de la défense, qui en délivre récépissé. Elles précisent toutes les informations de nature à permettre d'en apprécier le bien-fondé.
+Les demandes tendant à l'abrogation ou à la modification de l'arrêté prévu au premier alinéa du I de l'article L. 1339-1 ainsi que celles tendant à l'approbation des conventions de mutualisation et à l'autorisation de dérogation à l'obligation de réapprovisionnement continu mentionnées aux huitième et neuvième alinéas du même I sont adressées au ministre de la défense, qui en délivre récépissé. Elles précisent toutes les informations de nature à permettre d'en apprécier le bien-fondé.
 
 Le ministre de la défense peut solliciter des entreprises concernées la communication de tout élément complémentaire qu'il juge nécessaire à l'instruction de ces demandes.
 
 En application des dispositions du 4° de l'article L. 231-4 du code des relations entre le public et l'administration, le silence gardé sur ces demandes pendant deux mois vaut décision de rejet.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2024-278 du 28 mars 2024, ces dispositions entrent en vigueur le 1er avril 2024.
->
-> Elles sont applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie.
->
-
-> Décret n°2024-278 du 28 mars 2024 - art. 1
+> Décret n°2026-1258 du 26 décembre 2026 - art. 2
 
 #### Article R1339-7
 
@@ -3584,24 +3688,17 @@ En cas de récidive constatée dans un délai de trois ans à compter du prononc
 
 #### Article R1339-8
 
-L'autorité administrative mentionnée à l'article L. 1339-2 est le ministre de la défense.
+Sans préjudice du 10° de l'article R. 3421-14, l'autorité administrative mentionnée à l'article L. 1339-2 est le ministre de la défense.
 
 Pour l'application du I du même article, il peut ordonner à l'entreprise concernée :
 
-1° La réalisation des prestations faisant l'objet d'un marché de défense ou de sécurité par priorité sur tout engagement contractuel autre que ceux, en cours, liés à l'exportation ou au transfert du même matériel ;
+1° La réalisation des prestations faisant l'objet d'un marché de défense ou de sécurité ou d'un marché mentionné aux articles L. 1111-2 à L. 1111-5 du code de la commande publique par priorité sur tout engagement contractuel autre que ceux, en cours, liés à l'exportation ou au transfert du même matériel lorsqu'il s'agit d'un marché de défense ou de sécurité ;
 
-2° La réalisation des prestations faisant l'objet d'un contrat passé avec une organisation internationale ou avec un Etat tiers par priorité sur tout marché de défense ou de sécurité autre que ceux, en cours, ayant pour objet la même prestation.
+2° La réalisation des prestations faisant l'objet d'un contrat passé avec une organisation internationale ou avec un Etat tiers par priorité sur tout engagement contractuel autre que ceux qu'il a passés avec elle, en cours, ayant pour objet la même prestation.
 
 Pour la mise en œuvre du dernier alinéa du même I, l'entreprise titulaire du marché ou du contrat en cause communique au ministre, à sa demande, la liste des sous-contractants concernés. Dans les mêmes conditions, ceux-ci communiquent au ministre la liste de leurs propres sous-contractants.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2024-278 du 28 mars 2024, ces dispositions entrent en vigueur le 1er avril 2024.
->
-> Elles sont applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie.
->
-
-> Décret n°2024-278 du 28 mars 2024 - art. 1
+> Décret n°2026-1258 du 26 décembre 2026 - art. 2
 
 #### Article R1339-9
 
@@ -3609,16 +3706,9 @@ Préalablement à la signature de l'arrêté prévu au I de l'article L. 1339-2,
 
 Cette information est communiquée à l'entreprise concernée par tout moyen permettant de conférer date certaine à sa réception.
 
-Le cas échéant, l'entreprise informe le ministre de ses autres engagements contractuels portant sur l'exportation ou le transfert des matériels équivalents relevant du 2° ou du 3° de l'article L. 2331-2 ou des marchés de défense et de sécurité dont elle est bénéficiaire portant sur des prestations équivalentes.
+Le cas échéant, l'entreprise informe le ministre de ses autres engagements contractuels portant sur l'exportation ou le transfert des matériels équivalents relevant du 2° ou du 3° de l'article L. 2331-2 ou des engagements contractuels qu'elle a passés avec lui portant sur des prestations équivalentes.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2024-278 du 28 mars 2024, ces dispositions entrent en vigueur le 1er avril 2024.
->
-> Elles sont applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie.
->
-
-> Décret n°2024-278 du 28 mars 2024 - art. 1
+> Décret n°2026-1258 du 26 décembre 2026 - art. 2
 
 #### Article R1339-10
 

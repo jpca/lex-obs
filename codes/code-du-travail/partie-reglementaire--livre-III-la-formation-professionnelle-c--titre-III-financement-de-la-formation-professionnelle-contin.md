@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-la-formation-professionnelle-c — titre-III-financement-de-la-formation-professionnelle-contin"
 version_du: 2026-12-26
-articles: 137
+articles: 138
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1526,6 +1526,20 @@ Les agents mentionnés au premier alinéa de l'article L. 6361-5 sont habilités
 
 > Décret n°2023-1350 du 28 décembre 2023 - art. 3
 
+##### Article R6333-6-7
+
+Lorsqu'un manquement mentionné au premier alinéa de l'article R. 6333-6 est constaté, lors d'un contrôle mené par un agent de la Caisse des dépôts et consignations, à l'occasion de la consultation ou de l'utilisation de services en ligne dans les conditions prévues à l'article L. 6333-7-3, il est fait mention des modalités de consultation et d'utilisation de ces services lors de l'ouverture de la procédure contradictoire et, le cas échéant, sur la décision mentionnées à l'article R. 6333-6, notamment :
+
+1° Les noms, qualité et résidence administrative de l'agent habilité ayant conduit le contrôle ;
+
+2° L'identité d'emprunt sous laquelle l'agent habilité a conduit le contrôle ;
+
+3° La date et l'heure du contrôle ;
+
+4° Les modalités de connexion au site internet, d'utilisation des services en ligne et de recueil des informations.
+
+> Décret n°2026-1266 du 26 décembre 2026 - art. 1
+
 #### Sous-section 4 : Dispositions applicables aux titulaires du compte personnel de formation
 
 
@@ -1619,11 +1633,18 @@ La réserve de précaution mentionnée au dernier alinéa de l'article L. 6333-6
 
 1° D'une réserve de trésorerie affectée à la correction des déséquilibres financiers du fonds mentionné au premier alinéa de l'article L. 6333-6 et constituée des ressources mentionnées aux articles L. 6333-1 à L. 6333-3 dont dispose la Caisse des dépôts et consignations au 31 décembre de chaque année ;
 
-2° Des sommes recouvrées par la Caisse des dépôts et consignations au titre de la part des ressources versées par France compétences pour le financement d'actions de formation éligibles au compte personnel de formation. Ces sommes sont mobilisées en déduction du plus proche versement mensuel prévu à l'article R. 6333-1.
+2° Des sommes recouvrées par la Caisse des dépôts et consignations au titre de la part des ressources versées par France compétences pour le financement d'actions de formation éligibles au compte personnel de formation. Ces sommes sont mobilisées en déduction du plus proche versement mensuel prévu à l'article R. 6333-1 ;
+
+ 3° Des sommes reversées en application de l'article R. 6323-46. Ces sommes sont mobilisées en déduction du plus proche versement mensuel prévu à l'article R. 6333-1.
 
 Si elle constate que la couverture des engagements n'est pas assurée de manière durable, la Caisse des dépôts et consignations en informe le directeur général de France compétences. Ce dernier propose au ministre chargé de la formation professionnelle un programme de rétablissement destiné à assurer la couverture intégrale des engagements.
 
-> Décret n°2024-587 du 25 juin 2024 - art. 2
+**Notes :**
+
+> Conformément au second alinéa de l'article 3 du décret n° 2026-1263 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, s'appliquent à l'ensemble des comptes personnels de formation, y compris ceux clôturés avant la date de publication dudit décret et ceux dont les titulaires ont rempli l'une des conditions mentionnées aux 1° à 3° de l'article L. 5421-4 avant cette date.
+>
+
+> Décret n°2026-1263 du 21 décembre 2026 - art. 2
 
 #### Article R6333-11
 

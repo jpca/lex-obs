@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-auxiliaires-medicaux-aides-soi — titre-Ier-profession-d-infirmier-ou-d-infirmiere"
 version_du: 2026-12-24
-articles: 187
+articles: 194
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1254,9 +1254,9 @@ Les infractions à ces dispositions sont passibles de sanctions disciplinaires, 
 
 #### Article R4312-2
 
-Tout infirmier, lors de son inscription au tableau, doit affirmer devant le conseil départemental de l'ordre qu'il a eu connaissance du présent code de déontologie et s'engager sous serment et par écrit à le respecter.
+Tout infirmier, lors de son inscription au tableau, déclare sous serment et par écrit devant le conseil départemental ou interdépartemental dont il relève qu'il a pris connaissance du présent code de déontologie et qu'il s'engage à le respecter.
 
-> Décret 93-221 1993-02-16 art. 2 · Décret n°93-221 du 16 février 1993 - art. 2 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret 93-221 1993-02-16 art. 2 · Décret n°93-221 du 16 février 1993 - art. 2 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-3
 
@@ -1272,19 +1272,33 @@ L'infirmier, au service de la personne et de la santé publique, exerce sa missi
 
 > Décret 93-221 1993-02-16 art. 4 · Décret n°93-221 du 16 février 1993 - art. 4 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
 
+#### Article R4312-4-1
+
+L'infirmier ne doit pas intervenir sans raison professionnelle dans les affaires de famille ni dans la vie privée de ses patients.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
 #### Article R4312-5
 
 Le secret professionnel s'impose à tout infirmier, dans les conditions établies par la loi.
 
- L'infirmier instruit les personnes qui l'assistent de leurs obligations en matière de secret professionnel.
+L'infirmier informe les personnes qui l'assistent de leurs obligations en matière de secret professionnel.
 
-> Décret 93-221 1993-02-16 art. 5 · Décret n°93-221 du 16 février 1993 - art. 5 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ Le secret couvre tout ce qui est venu à la connaissance de l'infirmier dans l'exercice de sa profession, c'est-à-dire non seulement ce qui lui a été confié, mais aussi ce qu'il a vu, entendu ou compris.
+
+> Décret 93-221 1993-02-16 art. 5 · Décret n°93-221 du 16 février 1993 - art. 5 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-6
 
 L'infirmier ne peut aliéner son indépendance professionnelle sous quelque forme que ce soit.
 
 > Décret 93-221 1993-02-16 art. 6 · Décret n°93-221 du 16 février 1993 - art. 6 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+
+#### Article R4312-6-1
+
+Est interdite toute facilité accordée à quiconque se livre à l'exercice illégal de la profession d'infirmier.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-7
 
@@ -1294,11 +1308,11 @@ L'infirmier ne peut aliéner son indépendance professionnelle sous quelque form
 
 #### Article R4312-8
 
-L'infirmier apporte son concours à l'action entreprise par les autorités compétentes en vue de la protection de la santé et de l'éducation sanitaire.
+L'infirmier participe aux actions de prévention, d'éducation, de promotion et de protection de la santé.
 
- L'infirmier auquel une autorité qualifiée fait appel soit pour collaborer à un dispositif de secours mis en place pour répondre à une situation d'urgence, soit en cas de sinistre ou de calamité, répond à cet appel et apporte son concours.
+L'infirmier auquel une autorité qualifiée fait appel soit pour collaborer à un dispositif de secours mis en place pour répondre à une situation d'urgence, soit en cas de sinistre ou de calamité, répond à cet appel et apporte son concours.
 
-> Décret 93-221 1993-02-16 art. 8 · Décret n°93-221 du 16 février 1993 - art. 8 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret 93-221 1993-02-16 art. 8 · Décret n°93-221 du 16 février 1993 - art. 8 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-9
 
@@ -1323,6 +1337,12 @@ Ses soins sont consciencieux, attentifs et fondés sur les données acquises de 
 
 > Décret 93-221 1993-02-16 art. 10 · Décret n°93-221 du 16 février 1993 - art. 10 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
 
+#### Article R4312-10-1
+
+L'infirmier élabore toujours son diagnostic avec le plus grand soin en y consacrant le temps nécessaire, en s'aidant dans toute la mesure du possible des méthodes scientifiques et professionnelles les mieux adaptées et, s'il y a lieu, en s'entourant des concours appropriés.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
 #### Article R4312-11
 
 L'infirmier doit écouter, examiner, conseiller, éduquer ou soigner avec la même conscience toutes les personnes quels que soient, notamment, leur origine, leurs mœurs, leur situation sociale ou de famille, leur croyance ou leur religion, leur handicap, leur état de santé, leur âge, leur sexe, leur réputation, les sentiments qu'il peut éprouver à leur égard ou leur situation vis-à-vis du système de protection sociale.
@@ -1337,11 +1357,21 @@ L'infirmier doit écouter, examiner, conseiller, éduquer ou soigner avec la mê
 
 Dès lors qu'il a accepté d'effectuer des soins, l'infirmier est tenu d'en assurer la continuité.
 
- Hors le cas d'urgence et celui où il manquerait à ses devoirs d'humanité, un infirmier a le droit de refuser ses soins pour une raison professionnelle ou personnelle.
+Hors le cas d'urgence et celui où il manquerait à ses devoirs d'humanité, un infirmier a le droit de refuser ses soins pour une raison professionnelle ou personnelle, notamment s'il est confronté à des violences ou des menaces de violences.
 
- Si l'infirmier se trouve dans l'obligation d'interrompre ou décide de ne pas effectuer des soins, il doit, sous réserve de ne pas nuire au patient, lui en expliquer les raisons, l'orienter vers un confrère ou une structure adaptée et transmettre les informations utiles à la poursuite des soins.
+Si l'infirmier se trouve dans l'obligation d'interrompre ou décide de ne pas effectuer des soins pour des raisons étrangères à des violences ou des menaces de violences, il doit, sous réserve de ne pas nuire au patient, lui en expliquer les raisons, l'orienter vers un confrère ou une structure adaptée et transmettre les informations utiles à la poursuite des soins.
 
-> Décret 93-221 1993-02-16 art. 12 · Décret n°93-221 du 16 février 1993 - art. 12 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ Si l'infirmier refuse ou interrompt ses soins en raison de menaces ou de violences commises par son patient ou par un tiers présent lors des soins, il en avertit le patient, informe le prescripteur le cas échant, et transmet au confrère désigné par le patient ou, à défaut, au patient lui-même les informations ou documents utiles à la continuité des soins. ;
+
+ L'infirmier tient compte des recommandations émises en la matière par le conseil national de l'ordre.
+
+> Décret 93-221 1993-02-16 art. 12 · Décret n°93-221 du 16 février 1993 - art. 12 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
+#### Article R4312-12-1
+
+L'infirmier respecte le droit que possède toute personne de choisir librement son praticien. Il lui facilite l'exercice de ce droit.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-13
 
@@ -1351,21 +1381,21 @@ Cette information est relative aux soins, moyens et techniques mis en œuvre, à
 
 L'information donnée par l'infirmier est loyale, adaptée et intelligible. Il tient compte de la personnalité du patient et veille à la compréhension des informations communiquées.
 
+ L'information est délivrée dans les conditions de l'article L. 1111-2.
+
 Seules l'urgence ou l'impossibilité peuvent dispenser l'infirmier de son devoir d'information.
 
 La volonté de la personne de ne pas être informée doit être respectée.
 
-> Décret 93-221 1993-02-16 art. 13 · Décret n°93-221 du 16 février 1993 - art. 13 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret 93-221 1993-02-16 art. 13 · Décret n°93-221 du 16 février 1993 - art. 13 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-14
 
-Le consentement libre et éclairé de la personne examinée ou soignée est recherché dans tous les cas. Lorsque le patient, en état d'exprimer sa volonté, refuse le traitement proposé, l'infirmier respecte ce refus après l'avoir informé de ses conséquences et, avec son accord, le médecin prescripteur.
+Le consentement libre et éclairé de la personne examinée ou soignée est recherché dans tous les cas. Lorsque le patient, en état d'exprimer sa volonté, refuse le traitement proposé, l'infirmier respecte ce refus après l'avoir informé de ses conséquences et, avec son accord, le prescripteur.
 
-Si le patient est hors d'état d'exprimer sa volonté, l'infirmier ne peut intervenir sans que la personne de confiance prévue à l'article L. 1111-6, ou la famille, ou à défaut, un de ses proches ait été consulté.
+Si le patient est hors d'état d'exprimer sa volonté, l'infirmier ne peut intervenir, sauf urgence ou impossibilité, sans que la personne de confiance prévue à l'article L. 1111-6, ou la famille, ou à défaut, un de ses proches ait été consulté.
 
-L'infirmier appelé à donner des soins à un mineur ou à un majeur faisant l'objet d'une mesure de protection juridique avec représentation relative à la personne qui n'est pas apte à exprimer sa volonté s'efforce, sous réserve des dispositions de l'article L. 1111-5, de prévenir ses parents ou son représentant légal ou la personne chargée de la mesure de protection juridique et d'obtenir, selon le cas, leur consentement ou autorisation. La personne en charge de la mesure de représentation relative à la personne tient compte de l'avis du patient qu'elle représente. Sauf urgence, en cas de désaccord entre le majeur protégé et la personne chargée de sa protection, le juge autorise l'une ou l'autre à prendre la décision. En cas d'urgence, même si ceux-ci ne peuvent être joints, l'infirmier donne les soins nécessaires. Si l'avis de l'intéressé peut être recueilli, l'infirmier en tient compte dans toute la mesure du possible.
-
-> Décret 93-221 1993-02-16 art. 14 · Décret n°93-221 du 16 février 1993 - art. 14 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-684 du 28 mai 2021 - art. 16
+> Décret 93-221 1993-02-16 art. 14 · Décret n°93-221 du 16 février 1993 - art. 14 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-15
 
@@ -1375,23 +1405,29 @@ L'infirmier informe le patient de son engagement dans un protocole associant d'a
 
 #### Article R4312-16
 
+L'infirmier appelé à donner des soins à un mineur ou à un majeur faisant l'objet d'une mesure de protection juridique avec représentation relative à la personne s'efforce, sous réserve des dispositions de l'article L. 1111-5-1, de prévenir ses parents ou son représentant légal ou la personne chargée de la mesure de protection juridique et d'obtenir, selon le cas, leur consentement ou autorisation. La personne en charge de la mesure de représentation relative à la personne tient compte de l'avis du patient qu'elle représente. Sauf urgence, en cas de désaccord entre le majeur protégé et la personne chargée de sa protection, le juge autorise l'une ou l'autre à prendre la décision. En cas d'urgence, même lorsque les personnes mentionnées à la première phrase ne peuvent être jointes, l'infirmier donne les soins nécessaires.
+
 Le consentement du mineur ou du majeur faisant l'objet d'une mesure de protection juridique avec représentation relative à la personne doit être obtenu s'il est apte à exprimer sa volonté et à participer à la décision, au besoin avec l'assistance de la personne chargée de la mesure.
 
-> Décret 93-221 1993-02-16 art. 16 · Décret n°93-221 du 16 février 1993 - art. 16 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-684 du 28 mai 2021 - art. 16
+> Décret 93-221 1993-02-16 art. 16 · Décret n°93-221 du 16 février 1993 - art. 16 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-17
 
-S'il constate que cette personne a subi des sévices ou des mauvais traitements, sous réserve de l'accord de l'intéressé, il en informe l'autorité judiciaire. S'il s'agit d'un mineur ou d'une personne qui n'est pas en mesure de se protéger en raison de son âge ou de son état physique ou psychique, l'accord de l'intéressé n'est pas nécessaire.
+L'infirmier amené à examiner une personne privée de liberté ou à lui donner des soins ne peut, directement ou indirectement, ne serait-ce que par sa seule présence, favoriser ou cautionner une atteinte à l'intégrité physique ou mentale de cette personne ou à sa dignité.
 
-> Décret 93-221 1993-02-16 art. 17 · Décret n°93-221 du 16 février 1993 - art. 17 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret 93-221 1993-02-16 art. 17 · Décret n°93-221 du 16 février 1993 - art. 17 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-18
 
-Lorsque l'infirmier discerne qu'une personne auprès de laquelle il est amené à intervenir est victime de sévices, de privations, de mauvais traitements ou d'atteintes sexuelles, il doit mettre en œuvre, en faisant preuve de prudence et de circonspection, les moyens les plus adéquats pour la protéger.
+Lorsque l'infirmier présume qu'une personne auprès de laquelle il intervient est victime de violences, de sévices, de privations, ou de mauvais traitements, il est dans l'obligation d'agir par tout moyen. Il choisit en conscience, et selon les circonstances de l'espèce, les moyens qu'il met en œuvre pour protéger la victime.
 
- S'il s'agit d'un mineur ou d'une personne qui n'est pas en mesure de se protéger en raison de son âge, d'une maladie ou de son état physique ou psychique, l'infirmier doit, sauf circonstances particulières qu'il apprécie en conscience, alerter les autorités judiciaires, médicales ou administratives.
+ L'infirmier peut notamment, dans les conditions prévues aux 2° à 3° de l'article 226-14 du code pénal, procéder à un signalement au procureur de la République à la cellule mentionnée à l'article L. 119-2 du code de l'action sociale et des familles, ou à la cellule de recueil, de traitement et d'évaluation des informations préoccupantes relatives aux mineurs en danger ou qui risquent de l'être, mentionnée au deuxième alinéa de l'article L. 226-3 du code de l'action sociale et des familles.
 
-> Décret 93-221 1993-02-16 art. 18 · Décret n°93-221 du 16 février 1993 - art. 18 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ L'infirmier recueille, lorsque la loi l'exige, le consentement de la personne avant de procéder au signalement. Lorsqu'il s'agit d'un mineur ou d'une personne qui n'est pas en mesure de se protéger en raison de son âge ou de son incapacité physique ou psychique, son accord n'est pas nécessaire. Lorsque l'infirmier signale une information relative à des violences exercées au sein du couple relevant de l'article 132-80 du code pénal, il s'efforce d'obtenir l'accord de la personne majeure et, en cas d'impossibilité d'obtenir son accord, il l'informe du signalement fait au procureur de la République.
+
+ Le signalement fait aux autorités compétentes par l'infirmier dans les conditions prévues à l'article 226-14 du code pénal ne peut engager sa responsabilité disciplinaire, sauf s'il est établi qu'il n'a pas agi de bonne foi.
+
+> Décret 93-221 1993-02-16 art. 18 · Décret n°93-221 du 16 février 1993 - art. 18 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-19
 
@@ -1401,11 +1437,17 @@ L'infirmier a le devoir, dans le cadre de ses compétences propres et sur prescr
 
 #### Article R4312-20
 
+L'infirmier a le devoir de mettre en œuvre tous les moyens à sa disposition pour assurer à chacun une vie digne jusqu'à la mort.
+
 Il a notamment le devoir d'aider le patient dont l'état le requiert à accéder à des soins palliatifs et à un accompagnement.
 
- Il s'efforce également, dans les circonstances mentionnées aux alinéas précédents, d'accompagner l'entourage du patient.
+Il s'efforce également, dans les circonstances mentionnées aux alinéas précédents, d'accompagner l'entourage du patient.
 
-> Décret 93-221 1993-02-16 art. 20 · Décret n°93-221 du 16 février 1993 - art. 20 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ Il informe le patient de son droit de rédiger ou réviser ses directives anticipées ainsi que de leur caractère confidentiel.
+
+ Dans le cas où une demande d'information excède son champ de compétences, l'infirmier invite le patient à solliciter l'information auprès du médecin.
+
+> Décret 93-221 1993-02-16 art. 20 · Décret n°93-221 du 16 février 1993 - art. 20 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-21
 
@@ -1446,13 +1488,15 @@ Sont interdits tout acte de nature à procurer à un patient un avantage matéri
 
 Les infirmiers doivent entretenir entre eux des rapports de bonne confraternité.
 
- Ils se doivent assistance dans l'adversité.
+Ils se doivent assistance dans l'adversité.
 
- Il est interdit à un infirmier, quel que soit le moyen ou le support de communication utilisé, d'en calomnier un autre, de médire de lui ou de se faire l'écho de propos capables de lui nuire dans l'exercice de sa profession.
+Il est interdit à un infirmier, quel que soit le moyen ou le support de communication utilisé, d'en calomnier un autre, de médire de lui ou de se faire l'écho de propos capables de lui nuire dans l'exercice de sa profession.
 
- Un infirmier en conflit avec un confrère doit rechercher la conciliation, au besoin par l'intermédiaire du conseil départemental de l'ordre.
+Un infirmier en conflit avec un confrère doit rechercher la conciliation, au besoin par l'intermédiaire du conseil départemental ou interdépartemental de l'ordre.
 
-> Décret 93-221 1993-02-16 art. 25 · Décret n°93-221 du 16 février 1993 - art. 25 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ Les infirmiers ne doivent pas opérer entre eux de distinction constituant une discrimination au sens des dispositions des articles 225-1, 225-1-1 et 225-1-2 du code pénal.
+
+> Décret 93-221 1993-02-16 art. 25 · Décret n°93-221 du 16 février 1993 - art. 25 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-26
 
@@ -1484,11 +1528,11 @@ Est interdite à l'infirmier toute forme de compérage avec d'autres professionn
 
 #### Article R4312-30
 
-Hormis les cas prévus dans les contrats validés par le conseil départemental de l'ordre et sous réserve des dispositions de l'article L. 4312-15, le partage d'honoraires entre infirmiers ou entre un infirmier et un autre professionnel de santé est interdit. L'acceptation, la sollicitation ou l'offre d'un partage d'honoraires, même non suivies d'effet, sont interdites.
+Hormis les cas prévus dans les contrats validés par le conseil départemental ou interdépartemental de l'ordre et sous réserve des dispositions de l'article L. 4312-15, le partage d'honoraires entre infirmiers ou entre un infirmier et un autre professionnel de santé est interdit. L'acceptation, la sollicitation ou l'offre d'un partage d'honoraires, même non suivies d'effet, sont interdites.
 
- La distribution des dividendes entre les membres d'une société d'exercice ne constitue pas un partage d'honoraires prohibé. Les rétrocessions d'honoraires prévues par les contrats d'exercice ne sont pas considérées comme des partages d'honoraires.
+La distribution des dividendes entre les membres d'une société d'exercice ne constitue pas un partage d'honoraires prohibé. Les rétrocessions d'honoraires prévues par les contrats d'exercice ne sont pas considérées comme des partages d'honoraires.
 
-> Décret 93-221 1993-02-16 art. 30 · Décret n°93-221 du 16 février 1993 - art. 30 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2020-1660 du 22 décembre 2020 - art. 1
+> Décret 93-221 1993-02-16 art. 30 · Décret n°93-221 du 16 février 1993 - art. 30 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-31
 
@@ -1525,13 +1569,15 @@ L'infirmier répond, dans la mesure de ses connaissances, à toute demande d'inf
 
 #### Article R4312-35
 
-L'infirmier établit pour chaque patient un dossier de soins infirmiers contenant les éléments pertinents et actualisés relatifs à la prise en charge et au suivi.
+L'infirmier établit pour chaque patient un dossier de soins infirmiers contenant les éléments pertinents et actualisés relatifs à la prise en charge et au suivi. Ces documents sont conservés sous la responsabilité de l'infirmier.
 
- L'infirmier veille, quel que soit son mode d'exercice, à la protection du dossier de soins infirmiers contre toute indiscrétion.
+L'infirmier veille, quel que soit son mode d'exercice, à la protection du dossier de soins infirmiers contre toute indiscrétion.
 
- Lorsqu'il a recours à des procédés informatiques, il prend toutes les mesures de son ressort afin d'assurer la protection de ces données.
+L'infirmier assure la protection des données personnelles qu'il détient ou qui concernent les personnes qu'il a prises en charge, quels que soient le contenu et le support de ces données.
 
-> Décret 93-221 1993-02-16 art. 35 · Décret n°93-221 du 16 février 1993 - art. 35 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ L'infirmier transmet, avec le consentement du patient, aux autres infirmiers et professionnels de santé qu'il entend consulter, les informations et documents utiles à la continuité des soins.
+
+> Décret 93-221 1993-02-16 art. 35 · Décret n°93-221 du 16 février 1993 - art. 35 (Ab) · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-36
 
@@ -1623,19 +1669,19 @@ Lors des stages cliniques des étudiants, l'infirmier veille à obtenir le conse
 
 #### Article R4312-49
 
-*(article sans texte consolidé)*
+Lorsqu'il utilise son expérience ou des documents à des fins d'enseignement ou de publication scientifique, l'infirmier fait en sorte que l'identification des personnes ne soit pas possible. A défaut, il ne peut en faire état sans avoir obtenu leur accord écrit.
 
-> Décret 93-1302 1993-12-14 art. 45 · Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret 93-1302 1993-12-14 art. 45 · Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-50
 
 Il est interdit d'exercer la profession d'infirmier sous un pseudonyme.
 
- Un infirmier qui se sert d'un pseudonyme pour des activités se rattachant à sa profession est tenu d'en faire la déclaration au conseil départemental de l'ordre.
+Un infirmier qui se sert d'un pseudonyme pour des activités se rattachant à sa profession est tenu d'en faire la déclaration au conseil départemental ou interdépartemental de l'ordre.
 
- Il est interdit, pour un professionnel agissant à titre privé sous couvert d'un pseudonyme, et quel que soit le moyen de communication utilisé, d'arguer de sa qualité de professionnel sans dévoiler son identité.
+Il est interdit, pour un infirmier agissant à titre privé sous couvert d'un pseudonyme, et quel que soit le moyen de communication utilisé, d'user de sa qualité d'infirmier de manière expresse ou détournée pour dispenser des soins ou émettre des recommandations de soins.
 
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-51
 
@@ -1657,9 +1703,11 @@ L'infirmier veille, notamment lorsqu'il participe en tant qu'expert à une insta
 
 #### Article R4312-54
 
-L'infirmier ne doit pas user de sa situation professionnelle pour tenter d'obtenir pour lui-même ou pour autrui un avantage ou un profit injustifié ou pour commettre un acte contraire à la probité.
+L'infirmier qui a prodigué des soins à une personne pendant la maladie dont elle est décédée ne peut profiter des dispositions entre vifs et testamentaires faites en sa faveur par celle-ci pendant le cours de cette maladie que dans les cas et conditions prévus par l'article 909 du code civil.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ Il ne doit pas davantage abuser de son influence pour obtenir un mandat ou contracter à titre onéreux dans des conditions qui lui seraient anormalement favorables.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-55
 
@@ -1673,17 +1721,19 @@ L'infirmier ne peut exercer en dehors d'activités de soins, de prévention, d'�
 
 L'infirmier mentionne sur ses feuilles d'ordonnance et sur ses autres documents professionnels :
 
- 1° Ses nom, prénoms, adresse professionnelle postale et électronique, numéro de téléphone et numéro d'identification au répertoire partagé des professionnels intervenant dans le système de santé ou, à défaut, numéro ordinal ;
+1° Ses nom, prénoms, adresse professionnelle postale et électronique, numéro de téléphone et numéro d'identification au répertoire partagé des professionnels intervenant dans le système de santé ou, à défaut, numéro ordinal ;
 
- 2° S'il exerce en association ou en société, les noms des confrères associés et l'indication du type de société ;
+2° S'il exerce en association ou en société, les noms des confrères associés et l'indication du type de société ;
 
- 3° Sa situation vis-à-vis des organismes d'assurance-maladie ;
+3° Sa situation vis-à-vis des organismes d'assurance-maladie ;
 
- 4° Son adhésion à une association agréée prévue à l'article 371M du code général des impôts.
+ 4° S'il exerce en pratique avancée, sa qualité d'infirmier en pratique avancée ainsi que son ou ses domaines d'intervention ;
 
- Il peut également mentionner ses titres, diplômes et fonctions lorsqu'ils ont été reconnus par le conseil national de l'ordre, les distinctions honorifiques reconnues par la République français ainsi que toute autre indication en tenant compte des recommandations émises en la matière par le conseil national.
+5° Son adhésion à une association agréée prévue à l'article 371M du code général des impôts, le cas échéant.
 
-> Décret n°2020-1660 du 22 décembre 2020 - art. 2
+Il peut également mentionner ses titres, diplômes et fonctions lorsqu'ils ont été reconnus par le conseil national de l'ordre, les distinctions honorifiques reconnues par la République français ainsi que toute autre indication en tenant compte des recommandations émises en la matière par le conseil national.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Article R4312-57
 
@@ -1735,18 +1785,18 @@ L'infirmier est libre de dispenser gratuitement ses soins.
 
 ##### Article R4312-61
 
-Le détournement et la tentative de détournement de clientèle sont interdits.
+Le détournement et la tentative de détournement de patientèle sont interdits.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Sous-section 2 : Exercice salarié
 
 
 ##### Article R4312-62
 
-L'infirmier salarié, lié à son employeur par un contrat, ou employé dans un cadre public, ne doit pas profiter de ses fonctions pour augmenter sa clientèle personnelle.
+L'infirmier salarié, lié à son employeur par un contrat, ou employé dans un cadre public, ne doit pas profiter de ses fonctions pour augmenter sa patientèle personnelle.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Article R4312-63
 
@@ -1764,27 +1814,27 @@ L'infirmier salarié ne peut, en aucun cas, accepter que sa rémunération ou la
 
 ##### Article R4312-65
 
-I.-Conformément aux dispositions de l'article L. 4113-9, l'exercice de la profession d'infirmier sous quelque forme que ce soit, au sein d'une entreprise, d'une collectivité ou d'une institution ressortissant du droit privé fait l'objet d'un contrat écrit.
+I. - Conformément aux dispositions de l'article L. 4113-9, l'exercice de la profession d'infirmier sous quelque forme que ce soit, au sein d'une entreprise, d'une collectivité ou d'une institution ressortissant du droit privé fait l'objet d'un contrat écrit.
 
 Ce contrat définit les obligations respectives des parties et précise les moyens permettant au professionnel de respecter les dispositions du présent code de déontologie.
 
-II.-Tout contrat, renouvellement de contrat ou avenant avec l'un des organismes prévus au premier alinéa est communiqué au conseil départemental intéressé. Celui-ci vérifie sa conformité avec les prescriptions du présent code de déontologie ainsi que, s'il en existe, avec les clauses essentielles des contrats types établis soit par un accord entre le conseil national de l'ordre et les collectivités ou institutions intéressées, soit conformément aux dispositions législatives ou réglementaires.
+II. - Tout contrat, renouvellement de contrat ou avenant avec l'un des organismes prévus au premier alinéa est communiqué au conseil départemental ou interdépartemental intéressé. Celui-ci vérifie sa conformité avec les prescriptions du présent code de déontologie ainsi que, s'il en existe, avec les clauses essentielles des contrats types établis soit par un accord entre le conseil national de l'ordre et les collectivités ou institutions intéressées, soit conformément aux dispositions législatives ou réglementaires.
 
-III.-Tout projet de contrat peut être communiqué au conseil départemental qui fait connaître ses observations dans le délai d'un mois. Passé ce délai, son avis est réputé rendu.
+III. - Tout projet de contrat peut être communiqué au conseil départemental ou interdépartemental qui fait connaître ses observations dans le délai d'un mois. Passé ce délai, son avis est réputé rendu.
 
-IV.-Le conseil départemental de l'ordre peut, s'il le juge utile, transmettre pour avis les contrats, projets de contrats, ou avenants au conseil national.
+IV. - Le conseil départemental ou interdépartemental de l'ordre peut, s'il le juge utile, transmettre pour avis les contrats, projets de contrats, ou avenants au conseil national.
 
-V.-L'infirmier signe et remet au conseil départemental une déclaration aux termes de laquelle il affirme sur l'honneur qu'il n'a passé aucune contre-lettre relative au contrat, à son renouvellement, ou à un avenant soumis à l'examen du conseil.
+V. - L'infirmier signe et remet au conseil départemental ou interdépartemental une déclaration aux termes de laquelle il affirme sur l'honneur qu'il n'a passé aucune contre-lettre relative au contrat, à son renouvellement, ou à un avenant soumis à l'examen du conseil.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Article R4312-66
 
 L'exercice habituel de la profession d'infirmier, sous quelque forme que ce soit, au sein d'une administration de l'Etat, d'une collectivité territoriale ou d'un établissement public fait l'objet d'un contrat écrit, hormis les cas où le professionnel a la qualité d'agent titulaire de l'Etat, d'une collectivité territoriale ou d'un établissement public ainsi que dans les cas où il est régi par des dispositions législatives ou réglementaires qui ne prévoient pas la conclusion d'un contrat.
 
- L'infirmier est tenu de communiquer ce contrat au conseil départemental de l'ordre. Ce conseil peut, s'il le juge utile, transmettre pour avis les contrats ou avenants au conseil national. Les observations que cette instance aurait à formuler sont adressées par elle à l'autorité administrative intéressée et au professionnel concerné.
+L'infirmier est tenu de communiquer ce contrat au conseil départemental ou interdépartemental de l'ordre. Ce conseil peut, s'il le juge utile, transmettre pour avis les contrats ou avenants au conseil national. Les observations que cette instance aurait à formuler sont adressées par elle à l'autorité administrative intéressée et au professionnel concerné.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Sous-section 3 : Exercice libéral
 
@@ -1804,11 +1854,11 @@ L'infirmier dispose, au lieu de son exercice professionnel, d'une installation a
 
 ###### Article R4312-68
 
-Un infirmier ne doit pas s'installer dans un immeuble où exerce un autre infirmier sans l'accord de celui-ci ou, à défaut, sans l'autorisation du conseil départemental de l'ordre. Cette autorisation ne peut être refusée que pour des motifs tirés d'un risque de confusion pour le public.
+Un infirmier ne doit pas s'installer dans un immeuble où exerce un autre infirmier sans l'accord de celui-ci ou, à défaut, sans l'autorisation du conseil départemental ou interdépartemental de l'ordre. Cette autorisation ne peut être refusée que pour des motifs tirés d'un risque de confusion pour le public.
 
- Le silence gardé par le conseil départemental vaut autorisation tacite à l'expiration d'un délai de deux mois à compter de la réception de la demande.
+Le silence gardé par le conseil départemental ou interdépartemental vaut autorisation tacite à l'expiration d'un délai de deux mois à compter de la réception de la demande.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-68-1
 
@@ -1862,57 +1912,73 @@ Lors de son installation ou d'une modification de son exercice, l'infirmier peut
 
 ###### Article R4312-72
 
-I. - Le lieu d'exercice de l'infirmier est celui de la résidence professionnelle au titre de laquelle il est inscrit au tableau du conseil départemental de l'ordre.
+I. - Le lieu d'exercice de l'infirmier est celui de la résidence professionnelle au titre de laquelle il est inscrit au tableau du conseil départemental ou interdépartemental de l'ordre.
 
- II. - Si les besoins de la population l'exigent, un infirmier peut exercer son activité professionnelle sur un ou plusieurs sites distincts de sa résidence professionnelle habituelle, lorsqu'il existe dans le secteur géographique considéré une carence ou une insuffisance de l'offre de soins préjudiciable aux besoins des patients ou à la continuité des soins.
+II. - Si les besoins de la population l'exigent, un infirmier peut exercer son activité professionnelle sur un ou plusieurs sites distincts de sa résidence professionnelle habituelle, lorsqu'il existe dans le secteur géographique considéré une carence ou une insuffisance de l'offre de soins préjudiciable aux besoins des patients ou à la continuité des soins.
 
- L'infirmier prend toutes dispositions pour que soient assurées sur tous ces sites d'exercice, la qualité, la sécurité et la continuité des soins.
+L'infirmier prend toutes dispositions pour que soient assurées sur tous ces sites d'exercice, la qualité, la sécurité et la continuité des soins.
 
- III. - La demande d'ouverture d'un lieu d'exercice distinct est adressée au conseil départemental dans le ressort duquel se situe l'activité envisagée par tout moyen lui conférant date certaine. Elle est accompagnée de toutes informations utiles sur les besoins de la population et les conditions d'exercice. Si celles-ci sont insuffisantes, le conseil départemental demande des précisions complémentaires.
+III. - La demande d'ouverture d'un lieu d'exercice distinct est adressée au conseil départemental ou interdépartemental dans le ressort duquel se situe l'activité envisagée par tout moyen lui conférant date certaine. Elle est accompagnée de toutes informations utiles sur les besoins de la population et les conditions d'exercice. Si celles-ci sont insuffisantes, le conseil départemental ou interdépartemental demande des précisions complémentaires.
 
- Le conseil départemental au tableau duquel l'infirmier est inscrit est informé de la demande lorsque le site distinct se trouve dans un autre département.
+Le conseil départemental ou interdépartemental au tableau duquel l'infirmier est inscrit est informé de la demande lorsque le site distinct se trouve dans un autre département.
 
- Le silence gardé par le conseil départemental sollicité vaut autorisation implicite à l'expiration d'un délai de trois mois à compter de la date de réception de la demande ou de la réponse au supplément d'information demandé.
+Le silence gardé par le conseil départemental ou interdépartemental sollicité vaut autorisation implicite à l'expiration d'un délai de trois mois à compter de la date de réception de la demande ou de la réponse au supplément d'information demandé.
 
- IV. - L'autorisation est personnelle et incessible. Il peut y être mis fin si les conditions fixées aux alinéas précédents ne sont plus réunies.
+IV. - L'autorisation est personnelle et incessible. Il peut y être mis fin si les conditions fixées aux alinéas précédents ne sont plus réunies.
 
- V. - Les recours contentieux contre les décisions de refus, de retrait ou d'abrogation d'autorisation ainsi que ceux dirigés contre les décisions explicites ou implicites d'autorisation ne sont recevables qu'à la condition d'avoir été précédés d'un recours administratif devant le conseil national de l'ordre.
+V. - Les recours contentieux contre les décisions de refus, de retrait ou d'abrogation d'autorisation ainsi que ceux dirigés contre les décisions explicites ou implicites d'autorisation ne sont recevables qu'à la condition d'avoir été précédés d'un recours administratif devant le conseil national de l'ordre.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ VI. - Les dispositions du présent article s'appliquent aux sociétés d'exercice inscrites au tableau de l'ordre.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-73
 
 I. - Tout contrat ou avenant ayant pour objet l'exercice de la profession est établi par écrit. Toute association ou société à objet professionnel fait l'objet d'un contrat écrit.
 
- Ces contrats doivent respecter l'indépendance de chaque infirmier.
+Ces contrats doivent respecter l'indépendance de chaque infirmier.
 
- II. - Les contrats et avenants mentionnés au I sont communiqués au conseil départemental de l'ordre dont l'infirmier relève. Ce conseil vérifie leur conformité avec les principes du présent code de déontologie ainsi que, s'il en existe, avec les clauses essentielles des contrats types établis par le conseil national.
+II. - Les contrats et avenants mentionnés au I sont communiqués au conseil départemental ou interdépartemental de l'ordre dont l'infirmier relève. Ce conseil vérifie leur conformité avec les principes du présent code de déontologie ainsi que, s'il en existe, avec les clauses essentielles des contrats types établis par le conseil national.
 
- Le conseil départemental de l'ordre peut, s'il le juge utile, transmettre pour avis les contrats ou avenants, statuts d'association ou de société, au conseil national.
+Le conseil départemental ou interdépartemental de l'ordre peut, s'il le juge utile, transmettre pour avis les contrats ou avenants, statuts d'association ou de société, au conseil national.
 
- III. - Tout contrat d'association ou de société ayant un objet professionnel entre un ou plusieurs infirmiers d'une part, et un ou plusieurs membres de professions de santé ou toute autre personne, d'autre part, est communiqué au conseil départemental de l'ordre. Celui-ci le transmet avec son avis au conseil national qui examine si le contrat est compatible avec les lois en vigueur, avec le code de déontologie et notamment avec l'indépendance des infirmiers.
+III. - Tout contrat d'association ou de société ayant un objet professionnel entre un ou plusieurs infirmiers d'une part, et un ou plusieurs membres de professions de santé ou toute autre personne, d'autre part, est communiqué au conseil départemental ou interdépartemental de l'ordre. Celui-ci le transmet avec son avis au conseil national qui examine si le contrat est compatible avec les lois en vigueur, avec le code de déontologie et notamment avec l'indépendance des infirmiers.
 
- IV. - Les projets de convention ou de contrat établis en vue de l'application du présent article peuvent être communiqués au conseil départemental de l'ordre, qui fait connaître ses observations dans le délai d'un mois.
+IV. - Les projets de convention ou de contrat établis en vue de l'application du présent article peuvent être communiqués au conseil départemental ou interdépartemental de l'ordre, qui fait connaître ses observations dans le délai d'un mois.
 
- V. - L'infirmier signe et remet au conseil départemental une déclaration aux termes de laquelle il affirme sur l'honneur qu'il n'a passé aucune contre-lettre relative au contrat ou à l'avenant soumis à l'examen du conseil.
+V. - L'infirmier signe et remet au conseil départemental ou interdépartemental une déclaration aux termes de laquelle il affirme sur l'honneur qu'il n'a passé aucune contre-lettre relative au contrat ou à l'avenant soumis à l'examen du conseil.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
+###### Article R4312-73-1
+
+Sans préjudice des règles relatives à l'assurance maladie, un infirmier peut salarier un confrère.
+
+Un contrat écrit est conclu. Il définit les obligations respectives des parties et précise les moyens permettant à l'infirmer de respecter les dispositions du présent code de déontologie.
+
+Le Conseil national de l'ordre peut établir des contrats-types comportant des clauses essentielles permettant de garantir le respect des dispositions du présent code de déontologie.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-74
 
-Dans les cabinets regroupant plusieurs infirmiers exerçant en commun, quel qu'en soit le statut juridique, l'exercice de la profession doit rester personnel. Chaque infirmier garde son indépendance professionnelle.
+Tout exercice en commun doit faire l'objet d'un contrat écrit qui respecte l'indépendance professionnelle de chaque infirmier. Les infirmiers communiquent le contrat et ses avenants au conseil départemental ou interdépartemental de l'ordre.
 
- L'infirmier respecte le droit que possède toute personne de choisir librement son infirmier.
+Dans les cabinets regroupant plusieurs infirmiers exerçant en commun, quel qu'en soit le statut juridique, l'exercice de la profession doit rester personnel et effectif. Chaque infirmier garde son indépendance professionnelle.
 
- L'infirmier peut utiliser des documents à en-tête commun de l'association ou de la société dont il est membre. Le signataire doit être identifiable et son adresse mentionnée.
+L'infirmier respecte le droit que possède toute personne de choisir librement son infirmier.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+L'infirmier peut utiliser des documents à en-tête commun de l'association ou de la société dont il est membre. Le signataire doit être identifiable et son adresse mentionnée.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-75
 
-L'exercice forain de la profession d'infirmier est interdit. Toutefois des dérogations peuvent être accordées par le conseil départemental de l'ordre dans l'intérêt de la santé publique.
+L'exercice forain de la profession d'infirmier est interdit. Toutefois des dérogations peuvent être accordées par le conseil départemental ou interdépartemental de l'ordre dans l'intérêt de la santé publique.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+ L'autorisation de déroger est personnelle et incessible.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-76
 
@@ -1928,9 +1994,9 @@ Il est interdit à un infirmier d'exercer sa profession dans un local commercial
 
 ###### Article R4312-78
 
-Il est interdit à un infirmier qui remplit un mandat électif ou une fonction administrative d'en user pour accroître sa clientèle.
+Il est interdit à un infirmier qui remplit un mandat électif ou une fonction administrative d'en user pour accroître sa patientèle.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Paragraphe 2 : Devoirs envers les patients
 
@@ -1970,19 +2036,25 @@ Sont interdits toute fraude, tout abus de cotation ou indication inexacte portan
 
 ###### Article R4312-82
 
-Tous procédés de concurrence déloyale et notamment tout compérage, commission, partage d'honoraires et détournement de clientèle sont interdits à l'infirmier, sous réserve des dispositions de l'article L. 4312-15 relatives aux infirmiers exerçant en commun leur activité et percevant, de ce fait, une rémunération forfaitaire par patient.
+Tous procédés de concurrence déloyale et notamment tout compérage, commission, partage d'honoraires et détournement de patientèle sont interdits à l'infirmier, sous réserve des dispositions de l'article L. 4312-15 relatives aux infirmiers exerçant en commun leur activité et percevant, de ce fait, une rémunération forfaitaire par patient.
 
-> Décret n°2020-1660 du 22 décembre 2020 - art. 3
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
+###### Article R4312-82-1
+
+L'infirmier est tenu de se conformer à l'obligation d'assurance prévue à l'article L. 1142-2.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-83
 
-Un infirmier ne peut se faire remplacer que temporairement par un confrère avec ou sans installation professionnelle. Dans ce dernier cas, et sans préjudice des règles relatives à l'assurance-maladie, le remplaçant doit être titulaire d'une autorisation de remplacement, pour une durée d'un an renouvelable, délivrée par le conseil départemental de l'ordre auquel il est inscrit.
+Un infirmier ne peut se faire remplacer que temporairement par un confrère inscrit au tableau de l'ordre avec ou sans installation professionnelle. Dans ce dernier cas, et sans préjudice des règles relatives à l'assurance-maladie, le remplaçant doit être titulaire d'une autorisation de remplacement, pour une durée d'un an renouvelable, délivrée par le conseil départemental ou interdépartemental de l'ordre auquel il est inscrit. Le remplacement est personnel.
 
- L'infirmier remplaçant ne peut remplacer plus de deux infirmiers en même temps, y compris dans une association d'infirmiers ou un cabinet de groupe.
+L'infirmier remplaçant ne peut remplacer plus de deux infirmiers en même temps, y compris dans une association d'infirmiers ou un cabinet de groupe.
 
- Tout contrat de remplacement est transmis, par l'infirmier remplaçant et l'infirmier remplacé, au conseil départemental ou aux conseils départementaux auxquels ils sont inscrits.
+ L'infirmier remplacé doit cesser toute activité d'infirmier pendant la durée du remplacement. Toutefois, des dérogations à cette règle peuvent être accordées par le conseil départemental ou interdépartemental de l'ordre dans le ressort duquel se situe l'activité professionnelle envisagée, dans l'intérêt de la population lorsqu'il constate une carence ou une insuffisance de l'offre de soins.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-84
 
@@ -1996,9 +2068,11 @@ Lorsque l'infirmier remplacé exerce dans le cadre d'une association ou d'une so
 
 Le remplacement d'un infirmier est possible pour une durée correspondant à son indisponibilité. Toutefois, un infirmier interdit d'exercice par décision disciplinaire ne peut se faire remplacer pendant la durée de la sanction.
 
- Au-delà d'une durée de vingt-quatre heures, ou en cas de remplacement d'une durée inférieure à vingt-quatre heures mais répété, un contrat de remplacement doit être établi par écrit entre les deux parties et être communiqué au conseil départemental de l'ordre.
+Au-delà d'une durée de vingt-quatre heures, ou en cas de remplacement d'une durée inférieure à vingt-quatre heures mais répété, un contrat de remplacement doit être établi par écrit entre les deux parties. Le contrat de remplacement est conclu pour une durée déterminée qui peut être prolongée par avenant si l'indisponibilité de l'infirmier remplacé se poursuit.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+Tout contrat de remplacement et tout avenant à ce contrat est transmis, par l'infirmier remplaçant et l'infirmier remplacé, au conseil départemental ou interdépartemental ou aux conseils départementaux ou interdépartementaux auxquels ils sont inscrits dans un délai d'un mois à compter de sa signature.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-86
 
@@ -2010,44 +2084,52 @@ L'infirmier remplaçant qui n'est pas installé assure le remplacement au lieu d
 
 ###### Article R4312-87
 
-Lorsqu'il a terminé sa mission et assuré la continuité des soins, l'infirmier remplaçant abandonne l'ensemble de ses activités de remplacement auprès de la clientèle de l'infirmier remplacé.
+Lorsqu'il a terminé sa mission et assuré la continuité des soins, l'infirmier remplaçant abandonne l'ensemble de ses activités de remplacement auprès de la patientèle de l'infirmier remplacé.
 
- L'infirmier qui remplace un de ses collègues pendant une période supérieure à trois mois, consécutifs ou non, ne doit pas, pendant une période de deux ans, s'installer dans un cabinet où il puisse entrer en concurrence directe avec le confrère remplacé et, éventuellement, avec les infirmiers exerçant en association ou en société avec celui-ci, à moins qu'il n'y ait entre les intéressés un accord, lequel doit être notifié au conseil départemental de l'ordre. Lorsqu'un tel accord n'a pu être obtenu, l'affaire doit être soumise audit conseil qui apprécie l'opportunité et décide de l'installation.
+En l'absence de stipulations contractuelles, l'infirmier qui remplace un de ses collègues pendant une période supérieure à trois mois, consécutifs ou non, ne doit pas, pendant une période de deux ans, s'installer dans un cabinet où il puisse entrer en concurrence directe avec le confrère remplacé et, éventuellement, avec les infirmiers exerçant en association ou en société avec celui-ci, à moins qu'il n'y ait entre les intéressés un accord, lequel doit être notifié au conseil départemental ou interdépartemental de l'ordre. Lorsqu'un tel accord n'a pu être obtenu, l'affaire doit être soumise audit conseil qui apprécie l'opportunité et décide de l'installation.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ###### Article R4312-88
 
-L'infirmier peut s'attacher le concours d'un ou plusieurs confrères collaborateurs libéraux, dans les conditions prévues par l'article 18 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
+L'infirmier en exercice ou la société d'exercice peut s'attacher le concours d'un ou plusieurs confrères collaborateurs libéraux, dans les conditions prévues par l'article 18 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
 
 Chacun d'entre eux exerce son activité en toute indépendance, sans lien de subordination, et dans le respect des règles de la profession, notamment le libre choix de l'infirmier par les patients, l'interdiction du compérage et la prohibition de la concurrence déloyale.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
+
+###### Article R4312-88-1
+
+Il est interdit à l'infirmier de mettre en gérance son cabinet.
+
+Toutefois, en cas d'empêchement pour des motifs sérieux et légitimes, le conseil départemental ou interdépartemental de l'ordre peut autoriser, pendant une période de six mois, renouvelable une fois, la tenue de son cabinet par un autre infirmier.
+
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 #### Sous-section 4 : Dispositions diverses et finales
 
 
 ##### Article R4312-89
 
-Tout infirmier qui modifie ses conditions d'exercice y compris son adresse professionnelle ou cesse d'exercer est tenu d'avertir sans délai le conseil départemental. Celui-ci prend acte de ces modifications et en informe le conseil national.
+Tout infirmier qui modifie ses conditions d'exercice y compris son adresse professionnelle, son adresse de correspondance ou son adresse électronique, ou qui cesse d'exercer, est tenu d'avertir sans délai le conseil départemental ou interdépartemental de l'ordre. Celui-ci met à jour le tableau en tenant compte de ces modifications.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Article R4312-90
 
-Toute déclaration volontairement inexacte ou incomplète faite au conseil départemental de l'ordre par un infirmier peut donner lieu à des poursuites disciplinaires. Il en est de même de la dissimulation de contrats professionnels.
+Toute déclaration volontairement inexacte ou incomplète faite au conseil départemental ou interdépartemental de l'ordre par un infirmier peut donner lieu à des poursuites disciplinaires. Il en est de même de la dissimulation de contrats professionnels.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Article R4312-91
 
 Toutes les décisions prises par l'ordre des infirmiers en application du présent code de déontologie sont motivées.
 
- Les décisions des conseils départementaux peuvent être réformées ou annulées par le conseil national de l'ordre soit d'office, soit à la demande des intéressés. Dans ce dernier cas, le recours doit être présenté dans les deux mois de la notification de la décision.
+Les décisions des conseils départementaux ou interdépartementaux peuvent être réformées ou annulées par le conseil national de l'ordre soit d'office, soit à la demande des intéressés. Dans ce dernier cas, le recours doit être présenté dans les deux mois de la notification de la décision.
 
- Les recours contentieux contre les décisions des conseils départementaux ne sont recevables qu'à la condition d'avoir été précédés d'un recours administratif devant le conseil national de l'ordre.
+Les recours contentieux contre les décisions des conseils départementaux ou interdépartementaux ne sont recevables qu'à la condition d'avoir été précédés d'un recours administratif devant le conseil national de l'ordre.
 
-> Décret n°2016-1605 du 25 novembre 2016 - art. 1
+> Décret n°2026-1281 du 26 décembre 2026 - art. 1
 
 ##### Article R4312-92
 

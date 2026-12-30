@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-IV-le-demandeur-d-emploi — titre-II-indemnisation-des-travailleurs-prives-d-emploi"
 version_du: 2026-12-26
-articles: 152
+articles: 154
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1400,6 +1400,15 @@ Les revenus procurés par les activités professionnelles mentionnées à l'arti
 
 > Décret n°2017-826 du 5 mai 2017 - art. 3 · Code du travail - art. R351-35-1 al 3 et 4 (Ab)
 
+#### Sous-section 3 : Revenus illicites
+
+
+#### Article R5425-11
+
+En l'absence d'éléments permettant d'établir la période exacte de perception des sommes, mentionnées à l'article 1649 quater-0 B bis du code général des impôts, ne pouvant être cumulées avec le bénéfice d'allocations de solidarité spécifique, lesdites sommes sont réputées, pour l'application des dispositions de l'article L. 5425-1-1, avoir été acquises uniformément sur les douze mois précédant la date de la constatation de leur perception.
+
+> Décret n°2026-1264 du 26 décembre 2026 - art. 1 · Code du travail - art. R351-35-1 al 5 (Ab)
+
 ### Section 3 : Exercice d'une activité d'intérêt général
 
 
@@ -1588,6 +1597,18 @@ Les allocations, aides et autres prestations mentionnées à l'article L. 5426-8
 >
 
 > Décret n°2024-606 du 26 juin 2024 - art. 8
+
+#### Article R5426-25
+
+Le directeur général de l'opérateur France Travail désigne les agents, placés sous son autorité, chargés de la délivrance des contraintes mentionnées à l'article L. 5426-8-2 et de la mise en œuvre des mesures conservatoires ou d'exécution forcée qui s'y rattachent, dont les saisies administratives à tiers détenteur.
+
+Ces agents sont désignés parmi ceux mentionnés au 3° de l'article L. 5312-13-2.
+
+La décision de désignation mentionne le nom, le prénom et la fonction de l'agent, le service dans lequel il est affecté, ainsi que le ressort territorial au sein duquel il exerce les compétences mentionnées au premier alinéa.
+
+La désignation prend effet à la date de la publication de la décision mentionnée aux alinéas précédents. Elle demeure valable, sauf abrogation, tant que l'agent concerné reste affecté dans le service mentionné dans cette décision.
+
+> Décret n°2026-1264 du 26 décembre 2026 - art. 1
 
 ## Chapitre VII : Organisme gestionnaire du régime d'assurance chômage
 

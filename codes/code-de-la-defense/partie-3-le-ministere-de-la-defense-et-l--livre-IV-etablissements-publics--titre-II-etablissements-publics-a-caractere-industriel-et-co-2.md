@@ -212,7 +212,9 @@ Le directeur général dirige l'établissement dans le cadre des orientations d�
 
 8° Il pourvoit aux emplois et gère le personnel de l'établissement ;
 
-9° Il prépare le rapport annuel d'activité de l'établissement.
+9° Il prépare le rapport annuel d'activité de l'établissement ;
+
+ 10° Il peut, en qualité d'autorité administrative au sens de l'article L. 1339-2, faire usage de la mesure prévue au I du même article après accord du ministre de la défense, dans les conditions mentionnées aux articles R. 1339-8 à R. 1339-12.
 
 Par délégation du conseil d'administration, le directeur général peut conclure des transactions.
 
@@ -222,7 +224,7 @@ Le directeur général peut déléguer sa signature. Toutefois, pour l'exercice 
 
 Le directeur général est assisté par un directeur général adjoint, nommé par arrêté du ministre de la défense, et qui le le supplée en cas de besoin.
 
-> Décret n°2013-779 du 27 août 2013 - art. 9
+> Décret n°2026-1258 du 26 décembre 2026 - art. 2
 
 ## Chapitre II : L'Institution de gestion sociale des armées
 

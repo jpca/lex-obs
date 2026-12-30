@@ -412,9 +412,9 @@ c) La gestion des marchés et des commandes avec les organismes mentionnés à l
 
 ##### Article R20-44-12
 
-L'agence est administrée par un conseil d'administration de dix-huit membres :
+L'agence est administrée par un conseil d'administration de vingt membres :
 
--six personnalités choisies en raison de leur compétence, dont le président ;
+-sept personnalités choisies en raison de leur compétence, dont le président ;
 
 -un représentant du ministre de la défense ;
 
@@ -436,19 +436,21 @@ L'agence est administrée par un conseil d'administration de dix-huit membres :
 
 -un représentant du ministre chargé de la communication ;
 
+-un représentant de l'Agence nationale de la sécurité des systèmes d'information ;
+
 -un représentant de l'Autorité de régulation de la communication audiovisuelle et numérique ;
 
 -un représentant de l' Autorité de régulation des communications électroniques, des postes et de la distribution de la presse.
 
-> Décret n°2022-779 du 2 mai 2022 - art. 17 · Décret n°62-274 du 12 mars 1962 · Code des postes et des communications électronique - art. R*52-2-2 (T) · Code des postes et des communications électroniques R52-2-2
+> Décret n°2026-1273 du 26 décembre 2026 - art. 1 · Décret n°62-274 du 12 mars 1962 · Code des postes et des communications électronique - art. R*52-2-2 (T) · Code des postes et des communications électroniques R52-2-2
 
 ##### Article R20-44-13
 
-Le président du conseil d'administration et les personnalités choisies en raison de leur compétence sont nommés par décret. Les représentants des ministres au conseil d'administration sont désignés par arrêté du ministre chargé des communications électroniques sur proposition de chacun des ministres intéressés. L'Autorité de régulation de la communication audiovisuelle et numérique et l' Autorité de régulation des communications électroniques, des postes et de la distribution de la presse désignent chacun leur représentant.
+Le président du conseil d'administration et les personnalités choisies en raison de leur compétence sont nommés par décret. Les représentants des ministres au conseil d'administration sont désignés par arrêté du ministre chargé des communications électroniques sur proposition de chacun des ministres intéressés. L'Autorité de régulation de la communication audiovisuelle et numérique et l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse désignent chacun leur représentant. Le représentant de l'Agence nationale de la sécurité des systèmes d'information est désigné par le Premier ministre.
 
 Les membres du conseil d'administration sont nommés pour une durée de cinq ans. En cas d'interruption de leur mandat, ils sont remplacés pour la durée restant à courir jusqu'au terme de celui-ci.
 
-> Décret n°2022-779 du 2 mai 2022 - art. 17 · Décret n°62-274 du 12 mars 1962 · Code des postes et des communications électronique - art. R*52-2-3 (T) · Code des postes et des communications électroniques R52-2-3
+> Décret n°2026-1273 du 26 décembre 2026 - art. 2 · Décret n°62-274 du 12 mars 1962 · Code des postes et des communications électronique - art. R*52-2-3 (T) · Code des postes et des communications électroniques R52-2-3
 
 ##### Article R20-44-14
 

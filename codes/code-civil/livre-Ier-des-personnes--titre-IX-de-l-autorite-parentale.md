@@ -96,7 +96,7 @@ Les parents protègent en commun le droit à l'image de leur enfant mineur, dans
 
 A l'égard des tiers de bonne foi, chacun des parents est réputé agir avec l'accord de l'autre, quand il fait seul un acte usuel de l'autorité parentale relativement à la personne de l'enfant.
 
-> Loi 1803-03-14 · Loi n°2002-305 du 4 mars 2002 - art. 5 () JORF 5 mars 2002
+> Loi n°2002-305 du 4 mars 2002 - art. 5 () JORF 5 mars 2002 · Loi 1803-03-14
 
 ##### Article 373
 

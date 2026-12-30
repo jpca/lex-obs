@@ -40,15 +40,14 @@ Sous réserve des dispositions statutaires propres aux membres des corps juridic
 ###### Article R412-2
 
 Ne relèvent pas des dispositions du deuxième alinéa de l'article L. 412-1 les dirigeants exerçant la plus haute fonction exécutive des établissements publics suivants :
+
 1° Etablissements mentionnés à l'article L. 5 ;
-2° Etablissements publics relevant des livres IV et VII du code de l'éducation ou du livre III du code de la recherche.
 
-**Notes :**
+2° Etablissements publics relevant des livres IV et VII du code de l'éducation ou du livre III du code de la recherche ;
 
-> Conformément au premier alinéa de l'article 65 du décret n° 2026-366 du 7 mai 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication.
->
+3° Cercles et foyers, relevant du livre IV de la troisième partie du code de la défense et foyer d'entraide de la légion étrangère relevant de l'article L. 3418-1 du même code.
 
-> Décret n°2022-760 du 29 avril 2022 - art. 3, al. 1, 2 et 4 (VT) · Décret n°2026-366 du 7 mai 2026 - art
+> Décret n°2022-760 du 29 avril 2022 - art. 3, al. 1, 2 et 4 (VT) · Décret n°2026-366 du 7 mai 2026 - art · Décret n°2026-1262 du 26 décembre 2026 - art. 27
 
 ###### Article R412-3
 

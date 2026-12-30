@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-V-organismes-professionnels-agrico — titre-VII-dispositions-relatives-a-l-outre-mer"
 version_du: 2026-12-24
-articles: 61
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -62,16 +62,6 @@ Pour l'application du présent livre (partie réglementaire) à Mayotte :
 6° Les références aux sociétés d'aménagement foncier et d'établissement rural sont remplacées par la référence à l'opérateur foncier mentionné à l'article L. 181-49.
 
 > Décret n°2016-781 du 10 juin 2016 - art. 6
-
-#### Article R571-6
-
-1° L'article D. 511-4 ;
-
-2° A l'article R. 511-11, l'avant-dernière phrase du troisième alinéa et les quatrième et cinquième alinéas ;
-
-3° Les articles R. 511-47 et R. 511-48.
-
-> Décret n°81-277 du 18 mars 1981 · Décret n°2016-781 du 10 juin 2016 - art. 6
 
 ### Section 2 : Dispositions relatives aux chambres d'agriculture de Guadeloupe, Guyane, Martinique et La Réunion
 

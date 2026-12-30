@@ -185,7 +185,7 @@ Les membres des professions médicales et de la pharmacie, ainsi que les auxilia
 
  Les mêmes règles seront observées à l'égard du ministre du culte.
 
-> Loi 1803-05-03 · Loi n°2007-308 du 5 mars 2007 - art. 9 () JORF 7 mars 2007 en vigueur le 1er janvier 2009
+> Loi n°2007-308 du 5 mars 2007 - art. 9 () JORF 7 mars 2007 en vigueur le 1er janvier 2009 · Loi 1803-05-03
 
 ### Article 910
 

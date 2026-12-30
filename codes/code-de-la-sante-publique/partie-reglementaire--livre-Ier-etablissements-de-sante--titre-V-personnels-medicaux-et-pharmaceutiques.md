@@ -8610,27 +8610,29 @@ Les conventions prévues au présent chapitre concernant les élèves médecins,
 
 #### Article R6153-98
 
-Les étudiants hospitaliers en maïeutique, en formation approfondie pendant les deux années du second cycle, participent, dans les conditions définies par la présente section, à l'activité hospitalière et extrahospitalière. A ce titre, ils ont la qualité d'agent public.
+Les étudiants hospitaliers en maïeutique, qu'ils soient étudiants en formation en deuxième ou en troisième cycle, participent, dans les conditions définies par la présente section, à l'activité hospitalière et extrahospitalière. A ce titre, ils ont la qualité d'agent public.
 
- Ils sont notamment soumis au secret professionnel et à l'obligation de discrétion professionnelle pour tous les faits, informations ou documents dont ils ont connaissance à l'occasion de l'exercice de leur activité hospitalière et extrahospitalière.
+Ils sont notamment soumis au secret professionnel et à l'obligation de discrétion professionnelle pour tous les faits, informations ou documents dont ils ont connaissance à l'occasion de l'exercice de leur activité hospitalière et extrahospitalière.
 
-> Décret n°2016-1335 du 7 octobre 2016 - art. 3
+> Décret n°2026-1283 du 26 décembre 2026 - art. 2
 
 #### Article D6153-99
 
-Au cours du second cycle, y inclus les congés annuels prévus à l'article R. 6153-106, les étudiants hospitaliers en maïeutique accomplissent une formation pratique, comportant plusieurs stages.
+Au cours des second et troisième cycles de formation, y inclus les congés annuels prévus à l'article R. 6153-106, les étudiants hospitaliers en maïeutique accomplissent une formation pratique, comportant plusieurs stages.
 
 Les étudiants hospitaliers en maïeutique ont la possibilité d'accomplir une période d'études à l'étranger dans le cadre de conventions conclues par la structure de formation ainsi qu'un stage de recherche dans le cadre d'un parcours personnalisé.
 
-En cas de redoublement au cours du second cycle, ils accomplissent à nouveau douze mois de stage incluant les congés annuels et les stages dont la validation n'a pas été obtenue.
+En cas de redoublement au cours du deuxième ou du troisième cycle, ils accomplissent à nouveau les stages non validés afférents à l'année redoublée.
 
-> Décret n°2016-1335 du 7 octobre 2016 - art. 3
+> Décret n°2026-1288 du 26 décembre 2026 - art. 2
 
 #### Article D6153-100
 
-Les étudiants hospitaliers en maïeutique sont présents en formation pratique au moins à mi-temps en moyenne sur la durée du second cycle. Ils prennent part aux cours, contrôles et examens sur leur temps de présence en formation théorique.
+Les étudiants hospitaliers en maïeutique sont présents en formation pratique au moins à mi-temps, en moyenne sur la durée des deuxième et troisième cycles. Ils prennent part aux cours, contrôles et examens sur leur temps de présence en formation théorique.
 
-> Décret n°2016-1335 du 7 octobre 2016 - art. 3
+ Les étudiants hospitaliers en maïeutique participent, le cas échéant, au travail de nuit et les dimanches et jours fériés, lequel revêt un caractère formateur. Ils bénéficient d'un repos de sécurité d'une durée de onze heures intervenant immédiatement à l'issue de chaque période de travail de nuit et entraînant une interruption totale de toute activité hospitalière et extrahospitalière.
+
+> Décret n°2026-1288 du 26 décembre 2026 - art. 2
 
 #### Article R6153-101
 
@@ -8660,11 +8662,13 @@ Les étudiants hospitaliers en maïeutique sont soumis au régime disciplinaire 
 
 #### Article R6153-105
 
-Les étudiants hospitaliers en maïeutique perçoivent une rémunération annuelle dont le montant est fixé par arrêté des ministres chargés du budget, de l'enseignement supérieur et de la santé et revalorisé suivant l'évolution des traitements de la fonction publique par arrêté du ministre chargé de la santé.
+A compter de leur inscription en première année de deuxième cycle, les étudiants hospitaliers en maïeutique perçoivent une rémunération annuelle dont le montant est fixé par arrêté des ministres chargés du budget, de l'enseignement supérieur et de la santé et revalorisé suivant l'évolution des traitements de la fonction publique par arrêté du ministre chargé de la santé.
 
 Cette rémunération est versée mensuellement après service fait, à l'exception de la période d'études à l'étranger prévue à l'article R. 6153-99. Elle est versée par l'établissement support lié par convention à la structure de formation dans laquelle les intéressés sont inscrits.
 
-> Décret n°2016-1335 du 7 octobre 2016 - art. 3
+Les étudiants redoublants ou triplants perçoivent la rémunération prévue par les dispositions de la présente section pour toute période de stage accomplie, à l'exception de la période d'études à l'étranger.
+
+> Décret n°2026-1283 du 26 décembre 2026 - art. 2
 
 #### Article R6153-106
 
@@ -8717,9 +8721,11 @@ Les stages mentionnés à l'article R. 6153-99, à l'exception de la période d'
 
 #### Article R6153-109
 
-Pour l'exercice du droit syndical, des autorisations spéciales d'absence sont accordées par le directeur de l'établissement support et le directeur de la structure de formation en maïeutique, dans les conditions et limites fixées par arrêté du ministre chargé de la santé, aux représentants syndicaux élus des étudiants en maïeutique à l'occasion de la participation de ceux-ci à des réunions syndicales.
+Pour l'exercice du droit syndical, qui leur est reconnu en leur qualité d'agents publics, les étudiants en maïeutique peuvent créer des organisations syndicales, y adhérer et y exercer des mandats. Ils ne peuvent subir aucun préjudice ou bénéficier d'avantages en raison de leurs engagements syndicaux.
 
-> Décret n°2016-1335 du 7 octobre 2016 - art. 3
+Des autorisations spéciales d'absence sont accordées par le directeur de l'établissement support et le directeur de la structure de formation en maïeutique, dans les conditions et limites fixées par arrêté du ministre chargé de la santé, aux représentants syndicaux élus des étudiants en maïeutique à l'occasion de la participation de ceux-ci à des réunions syndicales.
+
+> Décret n°2026-1283 du 26 décembre 2026 - art. 2
 
 #### Article R6153-110
 

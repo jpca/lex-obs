@@ -1080,12 +1080,11 @@ R. 313-55
 
  Résultant du décret n° 2017-909 du 9 mai 2017
 
- |
+ | R. 314-4
+ | Résultant du décret n° 2018-542 du 29 juin 2018
 
- R. 314-4 et R. 314-5
- |
-
- Résultant du décret n° 2018-542 du 29 juin 2018
+ | R. 314-5
+ | Résultant du décret n° 2026-1259 du 26 décembre 2026 relatif à la mise en œuvre, par les opérateurs d'importance vitale, de dispositifs de protection contre les menaces résultant d'aéronefs circulant sans personne à bord
 
  |
 
@@ -1529,7 +1528,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
  Résultant du décret n° 2014-1253 du 27 octobre 2014
 
-> Décret n°2026-1175 du 14 décembre 2026 - art. 46
+> Décret n°2026-1259 du 26 décembre 2026 - art. 4
 
 ### Article D344-1-1
 
@@ -3346,12 +3345,11 @@ R. 313-55
 
  Résultant du décret n° 2017-909 du 9 mai 2017
 
- |
+ | R. 314-4
+ | Résultant du décret n° 2018-542 du 29 juin 2018
 
- R. 314-4 et R. 314-5
- |
-
- Résultant du décret n° 2018-542 du 29 juin 2018
+ | R. 314-5
+ | Résultant du décret n° 2026-1259 du 26 décembre 2026 relatif à la mise en œuvre, par les opérateurs d'importance vitale, de dispositifs de protection contre les menaces résultant d'aéronefs circulant sans personne à bord
 
  |
 
@@ -3767,7 +3765,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
 ;
 
-> Décret n°2026-1175 du 14 décembre 2026 - art. 46
+> Décret n°2026-1259 du 26 décembre 2026 - art. 4
 
 ### Article D345-2
 

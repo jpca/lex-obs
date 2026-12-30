@@ -1724,9 +1724,9 @@ Le bureau de la chambre interdépartementale d'agriculture d'Alsace est composé
 
 ##### Article D511-100-1
 
-La chambre interdépartementale d'agriculture du Nord - Pas-de-Calais a pour circonscription les départements du Nord et du Pas-de-Calais. Son siège est situé à Lille.
+La chambre interdépartementale d'agriculture du Nord - Pas-de-Calais a pour circonscription les départements du Nord et du Pas-de-Calais. Son siège est situé à Sars et Rosières (Nord).
 
-> Décret n°2018-1067 du 30 novembre 2018 - art. 1
+> Décret n°2026-1278 du 26 décembre 2026 - art. 2
 
 ##### Article R511-100-2
 

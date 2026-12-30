@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-3-le-ministere-de-la-defense-et-l — livre-IV-etablissements-publics — titre-Ier-etablissements-publics-a-caractere-administratif-2"
 version_du: 2026-12-17
-articles: 375
+articles: 385
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2301,111 +2301,153 @@ Les délibérations sont prises au scrutin secret et à la majorité des présen
 
 #### Article R3412-1
 
-Les cercles et les foyers dans les armées, établissements publics à caractère administratif à vocation sociale et culturelle, procurent aux militaires membres de droit et aux membres adhérents des possibilités de relations, d'entraide, d'information et de loisirs. Ils peuvent également dispenser certaines prestations pour faciliter l'accomplissement du service des cadres et accroître le bien-être des militaires du rang et, sur décision du conseil d'administration, apporter un concours aux manifestations organisées à l'initiative des associations agréées d'anciens combattants. Ils n'ont pas de but lucratif.
+Les cercles et les foyers, établissements publics à caractère administratif à vocation sociale et culturelle, procurent aux militaires membres de droit et aux membres adhérents des possibilités de relations, d'entraide, d'information et de loisirs. Ils peuvent également dispenser certaines prestations pour faciliter l'accomplissement du service des cadres et accroître le bien-être des militaires du rang et, sur décision du conseil d'administration, apporter un concours aux manifestations organisées à l'initiative des associations agréées d'anciens combattants. Ils n'ont pas de but lucratif.
+
 Ces établissements publics sont placés sous la tutelle du ministre de la défense.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 2
 
 #### Article R3412-2
 
-Les cercles ont pour objet de créer et d'organiser les activités sociales et culturelles au profit d'officiers, de sous-officiers ou d'officiers mariniers, éventuellement de militaires du rang dans les conditions définies à l'article R. 3412-5, et de leurs familles.A ce titre, ils peuvent comprendre, notamment, des salles d'étude ou de réunion, une bibliothèque et des installations sportives et ils peuvent assurer des prestations d'hébergement, de restauration et de consommation. Ils peuvent disposer d'un comptoir de vente permettant aux usagers de se procurer divers articles et effets d'usage personnel.
-Les cercles mixtes peuvent également conclure avec d'autres administrations des conventions fixant les modalités selon lesquelles ils pourront délivrer à des agents en activité relevant de ces administrations un service de restauration collective.
+Les cercles ont pour objet de créer et d'organiser les activités sociales et culturelles au profit d'officiers, de sous-officiers ou d'officiers mariniers ou de militaires du rang dans les conditions définies à l'article R. 3412-5, et de leurs familles.A ce titre, ils peuvent comprendre, notamment, des salles d'étude ou de réunion, une bibliothèque et des installations sportives et ils peuvent assurer des prestations d'hébergement, de restauration et de consommation. Ils peuvent disposer d'un comptoir de vente permettant aux usagers de se procurer divers articles et effets d'usage personnel.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+Les cercles sont mixtes lorsqu'ils sont ouverts à plusieurs catégories de personnel militaire en raison d'effectifs ne justifiant pas la création de cercles ou de foyers distincts. Ils peuvent conclure avec d'autres administrations des conventions fixant les modalités selon lesquelles ils pourront délivrer à des agents en activité relevant de ces administrations un service de restauration collective.
+
+ Les cercles sont interarmées lorsqu'ils ont vocation à couvrir les besoins de plusieurs armées, directions, services de soutien ou organismes interarmées.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 3
 
 #### Article R3412-3
 
-Sur décision de l'autorité exerçant les pouvoirs de tutelle, les cercles mixtes peuvent être chargés, en plus des activités mentionnées à l'article R. 3412-2, de dispenser pour le compte de l'Etat des prestations d'alimentation au profit des militaires bénéficiant de la gratuité d'alimentation ou d'une contribution de l'Etat à ce titre. La convention qui les lie à l'Etat détermine les conditions dans lesquelles cette mission s'exécute, notamment la fixation et le contrôle des prix ainsi que la politique d'approvisionnement.
+Sur décision de l'autorité de tutelle, les cercles mixtes peuvent être chargés, en plus des activités mentionnées à l'article R. 3412-2, de dispenser pour le compte de l'Etat des prestations d'alimentation au profit des militaires bénéficiant de la gratuité d'alimentation ou d'une contribution de l'Etat à ce titre. La convention qui les lie à l'Etat détermine les conditions dans lesquelles cette mission s'exécute, notamment la fixation et le contrôle des prix ainsi que la politique d'approvisionnement.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 4
 
 #### Article R3412-4
 
 Les foyers regroupent les activités sociales, culturelles et de loisirs organisées dans les garnisons ou à l'intérieur des unités, formations ou établissements militaires pour les militaires du rang.
-Ils comprennent un ensemble de locaux destinés à l'accueil et aux loisirs, une salle de consommation et un comptoir de vente où les usagers peuvent se procurer divers articles et effets d'usage personnel.
-Les foyers peuvent gérer des services de restauration et d'hébergement.
-La décision de création définit les prestations obligatoirement assurées par les foyers et les conditions d'accès des bénéficiaires de ces prestations.
-L'autorité exerçant les pouvoirs de tutelle fixe la liste des organismes rattachés à un foyer.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+Ils peuvent comprendre un ensemble de locaux destinés à l'accueil et aux loisirs, une salle de consommation et un comptoir de vente où les usagers peuvent se procurer divers articles et effets d'usage personnel.
+
+Les foyers peuvent gérer des services de restauration et d'hébergement.
+
+La décision de création définit les prestations obligatoirement assurées par les foyers et les conditions d'accès des bénéficiaires de ces prestations.
+
+L'autorité de tutelle fixe la liste des organismes rattachés à un foyer.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 5
 
 #### Article R3412-5
 
 Les cercles et les foyers sont créés par décret.
-Peuvent également être créés :
-1° Des cercles mixtes ouverts à l'ensemble du personnel militaire lorsque les effectifs ne justifient pas la création de cercles ou de foyers distincts ;
-2° Des cercles ou des foyers interarmées ainsi que des cercles mixtes interarmées, placés sous la tutelle des autorités citées à l'article R. 3412-17 lorsque existent des besoins communs à plusieurs armées.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 6
 
 #### Article R3412-6
 
 Par dérogation à l'article R. 3412-5, des cercles et des foyers peuvent être créés par arrêté du ministre de la défense lorsqu'ils ont vocation à couvrir les besoins d'une garnison, d'une base de défense, de formations administratives ou d'éléments français déployés à l'étranger.
-Les statuts des cercles et foyers créés par arrêté ne peuvent déroger aux dispositions du présent chapitre.
 
-> DÉCRET n°2015-211 du 25 février 2015 - art. 18
+Un arrêté du ministre de la défense précise les modalités d'organisation et de fonctionnement de ces cercles et foyers.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 7
 
 #### Article R3412-7
 
-Les militaires officiers, sous-officiers ou officiers mariniers et, dans les cercles mixtes, les militaires du rang, ainsi que les personnels assimilés, en activité de service, sont membres de droit du cercle auquel est rattaché leur organisme d'affectation.
-Les personnels civils du ministère de la défense de rang équivalent, en activité de service, sont membres adhérents du cercle auquel est rattaché leur organisme d'affectation.
-Les personnels mentionnés aux deux alinéas précédents ont aussi accès à l'ensemble des autres cercles en priorité, dans la limite de la capacité d'accueil de chacun d'eux.
-Les militaires de rang équivalent des armées étrangères en mission en France ont accès à l'ensemble des cercles dans la limite de la capacité d'accueil de chacun d'eux.
-L'autorité exerçant les pouvoirs de tutelle fixe la liste des organismes rattachés à un cercle.
+Les militaires officiers, sous-officiers ou officiers mariniers et, dans les cercles mixtes, les militaires du rang, ainsi que les personnels assimilés, placés en position d'activité, sont membres de droit du cercle auquel est rattaché leur organisme d'affectation.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+Les personnels civils du ministère de la défense de rang équivalent, en position d'activité, ou situation équivalente pour les agents n'ayant pas la qualité de fonctionnaire, sont membres adhérents du cercle auquel est rattaché leur organisme d'affectation.
+
+Les personnels mentionnés aux deux alinéas précédents ont aussi accès à l'ensemble des autres cercles en priorité, dans la limite de la capacité d'accueil de chacun d'eux.
+
+Les militaires de rang équivalent des armées étrangères en mission en France ont accès à l'ensemble des cercles dans la limite de la capacité d'accueil de chacun d'eux.
+
+L'autorité de tutelle fixe la liste des organismes rattachés à un cercle.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 8
 
 #### Article R3412-8
 
 Peuvent, sur leur demande, faire partie d'un cercle en qualité de membre adhérent :
-1° Les officiers, les sous-officiers ou officiers mariniers, les membres des catégories de personnel assimilé, ainsi que les personnels civils du ministère de la défense de rang équivalent, placés dans une position autre que l'activité, en retraite, ou appartenant aux cadres de réserve, ou admis à l'honorariat de leur grade ;
-2° Les agents civils de rang équivalent, relevant des établissements publics placés sous la tutelle du ministre de la défense ;
-3° Les conjoints des officiers, sous-officiers ou officiers mariniers décédés ainsi que les conjoints des personnels civils du ministère de la défense décédés, de rang équivalent ;
-4° Les militaires du rang, placés dans une position autre que l'activité, ou en retraite ou titulaires d'un engagement dans la réserve opérationnelle, ainsi que leurs conjoints si les militaires du rang sont décédés.
-Ces personnes peuvent avoir accès à l'ensemble des autres cercles dans la limite de la capacité d'accueil de chacun d'eux.
-Dans les cercles de la légion étrangère, les anciens légionnaires peuvent être membres adhérents sur leur demande.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+ 1° Les officiers, les sous-officiers ou officiers mariniers, les militaires du rang, d'active et de réserve, les membres des catégories de personnel assimilé dans une position autre que l'activité, en retraite, ou admis à l'honorariat de leur grade ;
+
+ 2° Les agents civils du ministère de la défense de rang équivalent placés dans une position autre que l'activité ;
+
+ 3° Les agents civils de rang équivalent, relevant des établissements publics placés sous la tutelle du ministre de la défense ;
+
+ 4° Les conjoints, partenaires liés par un pacte civil de solidarité et concubins des officiers, sous-officiers, officiers mariniers ou de militaires du rang décédés ainsi que ceux des agents civils du ministère de la défense décédés, de rang équivalent.
+
+ Ces personnes peuvent avoir accès à l'ensemble des autres cercles dans la limite de la capacité d'accueil de chacun d'eux.
+
+ Dans le cercle mixte de la légion étrangère, les anciens légionnaires peuvent être membres adhérents sur leur demande.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 9
 
 #### Article R3412-9
 
-Lorsque des foyers sont institués dans des villes de garnison, les militaires du rang en activité de service sont membres de droit du foyer auquel est rattaché leur organisme d'affectation. Les personnels civils du ministère de la défense de rang équivalent en activité de service sont membres adhérents de ces foyers.
+Lorsque des foyers sont institués dans des villes de garnison, les militaires du rang en position d'activité sont membres de droit du foyer auquel est rattaché leur organisme d'affectation. Les personnels civils du ministère de la défense de rang équivalent en position d'activité ou situation équivalente pour les agents n'ayant pas la qualité de fonctionnaire sont membres adhérents de ces foyers.
+
 Dans les foyers de la légion étrangère, les anciens légionnaires peuvent être membres adhérents sur leur demande.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 10
 
 #### Article R3412-10
 
-Les cercles et les foyers sont administrés par un conseil d'administration composé d'un président, éventuellement d'un vice-président, de cinq membres au moins et de dix membres au plus. Les membres du conseil sont élus par les membres de droit et les membres adhérents.
-Les membres du conseil d'administration sont choisis pour les deux tiers au moins parmi les membres de droit et pour un tiers au plus parmi les membres adhérents.
-Dans les cercles mixtes, le nombre des membres du conseil d'administration est de cinq au moins et de dix au plus, la représentation de chacune des catégories, mentionnées aux deux premiers alinéas de l'article R. 3412-7 et aux trois premiers alinéas de l'article R. 3412-8, est proportionnelle au nombre des membres.
-Le conseil d'administration est présidé par un officier ou un sous-officier ou officier marinier en activité de service désigné par l'autorité exerçant les pouvoirs de tutelle.
-Un vice-président peut être désigné dans les mêmes conditions.
-Sous réserve des dispositions relatives aux limites d'âge, le mandat des membres des conseils d'administration des cercles est de trois ans et peut être renouvelé. Il cesse en cas de mutation de l'intéressé hors de la zone à l'intérieur de laquelle le cercle exerce ses activités.
-Les fonctions de membre du conseil d'administration sont exercées à titre gratuit.
+Les cercles et les foyers sont administrés par un conseil d'administration composé d'un président, éventuellement d'un vice-président, de cinq membres au moins et de dix membres au plus. Les membres du conseil sont élus par les membres de droit et les membres adhérents. Des membres suppléants sont élus dans les mêmes conditions.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+Les membres du conseil d'administration sont choisis pour les deux tiers au moins parmi les membres de droit et pour un tiers au plus parmi les membres adhérents.
+
+Dans les cercles mixtes, le nombre des membres du conseil d'administration est de cinq au moins et de dix au plus, la représentation de chacune des catégories, mentionnées aux deux premiers alinéas de l'article R. 3412-7 et aux 1°, 2° et 3° de l'article R. 3412-8, est proportionnelle au nombre des membres.
+
+Le conseil d'administration est présidé par un officier ou un sous-officier ou officier marinier en position d'activité désigné par l'autorité de tutelle.
+
+Un vice-président peut être désigné dans les mêmes conditions.
+
+Sous réserve des dispositions relatives aux limites d'âge, le mandat des membres des conseils d'administration des cercles est de trois ans et peut être renouvelé. Il cesse en cas de mutation de l'intéressé hors de la zone à l'intérieur de laquelle le cercle exerce ses activités ou de démission, de changement de catégorie au sens du I de l'article L. 4131-1, à l'exception des membres des cercles mixtes, de nomination en qualité de directeur ou directeur adjoint du cercle ou du foyer, ou de toute autre situation pouvant entrainer la perte de la qualité de membre de droit ou de membre adhérent.
+
+Les fonctions de membre du conseil d'administration sont exercées à titre gratuit. Leurs frais de séjours et de déplacements sont indemnisés dans les conditions prévues par la réglementation relative aux déplacements temporaires du personnel civil et militaire de l'Etat.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 11
 
 #### Article R3412-11
 
-Le conseil d'administration se réunit sur convocation de son président au minimum tous les six mois ou sur demande d'un tiers au moins de ses membres. Il délibère obligatoirement sur les questions suivantes :
+Le conseil d'administration se réunit sur convocation de son président au minimum tous les six mois ou sur demande d'un tiers au moins de ses membres. Il délibère sur les questions suivantes :
+
 1° Les états prévisionnels des recettes et des dépenses et décisions modificatives ;
+
 2° Le compte financier ;
+
 3° L'acquisition ou aliénation des biens propres de l'établissement ;
+
 4° La fixation des tarifs appliqués aux usagers et des cotisations des membres adhérents ;
+
 5° Les demandes d'avances ou de prêts aux fonds d'entraide dans les conditions prévues par instruction ministérielle ;
+
 6° Le règlement intérieur de l'établissement ;
+
 7° L'acceptation des dons et legs ;
+
 8° La décision d'ester en justice ;
+
 9° Les transactions ;
+
 10° La politique du personnel contractuel : embauche, emploi et rémunération.
-Les décisions du conseil d'administration deviennent définitives un mois après leur transmission à l'autorité exerçant les pouvoirs de tutelle à moins que celle-ci n'y ait fait opposition. Ce délai peut être prolongé d'un mois supplémentaire par décision de cette même autorité.
+
+Les décisions du conseil d'administration deviennent définitives un mois après leur transmission à l'autorité de tutelle à moins que celle-ci n'y ait fait opposition. Ce délai peut être prolongé d'un mois supplémentaire par décision de cette même autorité.
+
 Le conseil d'administration ne peut valablement délibérer ou donner un avis que si, outre le président et le vice-président, la moitié au moins des membres sont présents.
+
+Le président peut décider, après consultation du conseil d'administration, de recourir aux formes de délibération collégiale à distance prévues par l'ordonnance n° 2014-1329 du 6 novembre 2014 relative aux délibérations à distance des instances administratives à caractère collégial et le décret n° 2014-1627 du 26 décembre 2014 relatif aux modalités d'organisation des délibérations à distance des instances administratives à caractère collégial.
+
+ Il peut décider de recourir à une procédure exceptionnelle de consultation écrite lorsqu'il est nécessaire que le conseil d'administration délibère dans les délais les plus brefs. Les décisions sont prises dans les conditions de quorum et de majorité prévues par le présent article. Il est rendu compte aux membres de la décision prise dans les meilleurs délais et au plus tard lors de la réunion suivante du conseil d'administration.
+
 Les délibérations ou avis sont adoptés à la majorité relative des voix, le président ayant voix prépondérante en cas de partage.
+
 Le vice-président assiste avec voix consultative aux délibérations du conseil d'administration et supplée le président en cas d'absence ou d'empêchement de ce dernier.
+
 Le directeur du cercle ou du foyer, ou à défaut le directeur adjoint, assiste avec voix consultative aux délibérations du conseil d'administration.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 12
 
 #### Article R3412-12
 
@@ -2415,15 +2457,21 @@ En cas de faute grave, de déséquilibre ou de carence dans la gestion, le minis
 
 #### Article R3412-13
 
-Les cercles et les foyers sont dirigés par un directeur nommé par l'autorité exerçant les pouvoirs de tutelle. Cette fonction est incompatible avec la qualité de président, de vice-président ou de membre du conseil d'administration.
- Le directeur peut déléguer sa signature pour les actes de gestion courante.
- Il prépare les décisions à soumettre au conseil d'administration, et notamment le budget et les programmes d'activité et d'aménagement.
- Il assure le fonctionnement de l'organisme ainsi que l'exécution des délibérations du conseil d'administration.
- Il représente l'organisme dans les actes de la vie civile.
- Il a autorité sur l'ensemble du personnel.
- Un directeur adjoint nommé par l'autorité exerçant les pouvoirs de tutelle le remplace en cas d'absence ou d'empêchement et assure l'intérim des fonctions de directeur en cas de vacance du poste.
+Les cercles et les foyers sont dirigés par un directeur nommé par l'autorité de tutelle. Cette fonction est incompatible avec la qualité de président, de vice-président ou de membre du conseil d'administration.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+Le directeur peut déléguer sa signature pour les actes de gestion courante.
+
+Il prépare les décisions à soumettre au conseil d'administration, et notamment le budget et les programmes d'activité et d'aménagement.
+
+Il assure le fonctionnement de l'organisme ainsi que l'exécution des délibérations du conseil d'administration. A ce titre, il conclut au nom de l'établissement les contrats et marchés publics.
+
+Il représente l'organisme dans les actes de la vie civile.
+
+Il a autorité sur l'ensemble du personnel.
+
+Un directeur adjoint nommé par l'autorité de tutelle le remplace en cas d'absence ou d'empêchement et assure l'intérim des fonctions de directeur en cas de vacance du poste.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 13
 
 ### Section 2 : Organisation administrative et financière
 
@@ -2444,6 +2492,8 @@ I. ― Les cercles et les foyers couvrent l'ensemble de leurs dépenses par des 
 
 6° La contribution de l'Etat à l'alimentation des cadres et des militaires du rang dans les cercles mixtes.
 
+I bis ―Les dépenses des cercles et foyers comprennent notamment les frais de personnel, de fonctionnement et d'équipement et, de manière générale, toutes les dépenses nécessaires à leur activité qui ne sont pas prises en charge par l'Etat.
+
 II. ― Les fonds excédant leurs dépenses de fonctionnement ne peuvent être employés qu'à :
 
 1° L'amélioration de la qualité des services ;
@@ -2456,9 +2506,11 @@ II. ― Les fonds excédant leurs dépenses de fonctionnement ne peuvent être e
 
 5° La constitution de fonds d'entraide au profit des autres cercles et foyers pour le financement d'actions au profit direct de l'ensemble des membres, à l'exception de dépenses de prestige ou de représentation ;
 
-6° L'octroi de dons à des établissements publics ou à des fondations œuvrant au profit de la communauté militaire avec l'accord de l'autorité exerçant le pouvoir de tutelle et dans les limites qu'elle aura fixées.
+6° L'octroi de dons à des établissements publics ou à des fondations œuvrant au profit de la communauté militaire avec l'accord de l'autorité de tutelle et dans les limites qu'elle aura fixées.
 
-> Décret n°2014-562 du 30 mai 2014 - art. 2
+III. ― Pour ce qui concerne les moyens de fonctionnement, l'entretien des matériels et des infrastructures et les moyens de prévention des risques professionnels, les cercles et foyers sont soumis aux textes en vigueur au sein du ministère de la défense et peuvent bénéficier des procédures en vigueur au sein de ce même ministère dans les conditions prévues par arrêté du ministre de la défense.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 14
 
 #### Article R3412-15
 
@@ -2476,15 +2528,15 @@ III. – Les fonds d'entraide sont destinés à :
 
 1° Couvrir les besoins occasionnels des cercles et des foyers sous la forme de prêt, d'avance de trésorerie ou d'allocation exceptionnelle ;
 
-2° Constituer les fonds propres initiaux lors de la création d'un organisme ;
+2° Constituer les fonds propres initiaux lors de la création d'un cercle ou foyer ;
 
-3° Financer les dépenses d'intérêt général de cohésion, à caractère socioculturel et de loisirs ainsi que les programmes communs d'investissement des organismes.
+3° Financer les dépenses d'intérêt général de cohésion, à caractère socioculturel et de loisirs ainsi que les programmes communs d'investissement des cercles et foyers.
 
 IV. – Les règles relatives à la constitution et au fonctionnement des fonds d'entraide sont fixées par instructions ministérielles.
 
-V. – Un cercle peut être désigné par l'autorité de tutelle pour recevoir et gérer les fonds d'entraide pour l'ensemble des cercles et des foyers d'une armée, des cercles et foyers interarmées ou des cercles et foyers de la gendarmerie.
+V. – Un cercle peut être désigné par l'autorité de tutelle pour recevoir et gérer les fonds d'entraide pour l'ensemble des cercles et des foyers d'une armée ou des cercles et foyers interarmées.
 
-> Décret n°2017-744 du 4 mai 2017 - art. 3
+> Décret n°2026-1262 du 26 décembre 2026 - art. 15
 
 #### Article R3412-16
 
@@ -2497,44 +2549,45 @@ Les cercles et les foyers peuvent, avec l'accord de l'autorité de tutelle, appo
 
 Le ministre de la défense peut déléguer, dans des conditions fixées par arrêté, certains des pouvoirs que lui confère le présent chapitre, à l'exception de ceux qui sont prévus aux articles R. 3412-5 et R. 3412-16, premier alinéa, aux autorités suivantes :
 
-1° Directeurs et chefs de service relevant du secrétaire général pour l'administration ;
+1° (Abrogé) ;
 
-2° Commandants de zone terre et de région de gendarmerie et commandant territorial de l'armée de l'air et de l'espace ;
+2° Commandants de zone terre et commandant territorial de l'armée de l'air et de l'espace ;
 
 3° Commandants d'arrondissement maritime, commandant de la marine à Paris ;
 
-4° Commandants supérieurs outre-mer ;
+4° Commandants supérieurs outre-mer et commandants de forces françaises stationnées à l'étranger ;
 
 5° Commandants des forces françaises et de l'élément civil stationnés en Allemagne ;
 
-6° Commandants d'écoles de formation et de centres d'instruction de la gendarmerie nationale ;
+6° (Abrogé) ;
 
 7° Commandants de formations administratives au sein desquelles il a été créé un cercle ou un foyer ;
 
-8° Directeur d'établissements de services ou de centres de la direction générale de l'armement ;
+8° Les chefs des organismes de la direction générale de l'armement au sein desquels il a été créé un cercle ou un foyer ;
 
-9° Autorité désignée par le chef d'état-major des armées pour assurer le contrôle administratif des éléments français déployés à l'étranger.
+9° Autorité désignée par le chef d'état-major des armées pour les éléments français déployés à l'étranger ;
+
+10° Directeur d'organisme du service du commissariat des armées, pour les cercles et foyers interarmées.
 
 Les autorités énumérées ci-dessus peuvent déléguer leur signature à l'un de leurs adjoints.
 
-> Décret n°2024-133 du 21 février 2024 - art. 12
+> Décret n°2026-1262 du 26 décembre 2026 - art. 16
 
 #### Article R3412-18
 
-Les cercles et foyers des armées ne sont pas soumis aux dispositions du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
+Les cercles et foyers ne sont pas soumis aux dispositions du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
+
 Des instructions ministérielles définissent les conditions et modalités de présentation de la comptabilité des cercles et foyers ainsi que les modalités d'exercice de leur contrôle interne.
 
-> Décret n°2012-1247 du 7 novembre 2012 - art. 7
+> Décret n°2026-1262 du 26 décembre 2026 - art. 17
 
 #### Article R3412-19
 
-Chaque cercle ou foyer transmet au chef d'état-major dont il relève, au directeur général de la gendarmerie nationale, au directeur de service commun ou au directeur central dans le cas de la direction générale de l'armement un rapport annuel relatif à sa gestion et à son activité ainsi qu'un compte de résultat et un bilan dans leur forme simplifiée.
-Une synthèse de ces rapports est adressée :
-― au chef d'état-major des armées par chaque chef d'état-major ;
-― au délégué général pour l'armement par le directeur central dans le cas de la direction générale de l'armement ;
-― au ministre de la défense par le chef d'état-major des armées, le directeur général de la gendarmerie nationale et le délégué général pour l'armement.
+Le directeur du cercle ou du foyer adresse chaque année au chef d'état-major de l'armée d'appartenance de l'organisme au sein duquel le cercle ou le foyer a été créé et au directeur central du service du commissariat des armées, pour les cercles et foyers interarmées, un rapport sur leur activité et leur fonctionnement.
 
-> Décret n°2009-1180 du 5 octobre 2009 - art. 11 (V)
+ Une synthèse de ce rapport est adressée au ministre de la défense par ces autorités.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 18
 
 ### Section 3 : Dispositions spécifiques aux foyers
 
@@ -2551,28 +2604,31 @@ Le président du conseil d'administration est assisté d'une commission consulta
 
 #### Article R3412-21
 
-Le Cercle national des armées est un cercle interarmées, situé à Paris, et dont sont membres de droit les militaires officiers et assimilés, en activité de service.
-Les fonctionnaires de catégorie A, ainsi que les personnels civils de rang équivalent, relevant du ministère de la défense, sont membres adhérents du Cercle national des armées.
+Le Cercle national des armées est un cercle interarmées, situé à Paris, et dont sont membres de droit les militaires officiers et assimilés, en position d'activité.
+
+Les fonctionnaires de catégorie A, ainsi que les personnels civils de rang équivalent, relevant du ministère de la défense, en position d'activité ou situation équivalente pour les agents n'ayant pas la qualité de fonctionnaire, sont membres adhérents du Cercle national des armées.
+
 D'autres personnes peuvent être admises sur leur demande, et sur décision du conseil d'administration, comme membres adhérents.
+
 Les officiers des armées étrangères en mission en France ont accès au Cercle national des armées.
 
-> Décret n°2008-1219 du 25 novembre 2008 - art. (V)
+> Décret n°2026-1262 du 26 décembre 2026 - art. 19
 
 #### Article R3412-22
 
 Le conseil d'administration comprend, outre son président :
 
- 1° Deux représentants de l'Etat :
+1° Deux représentants de l'Etat :
 
- a) Le directeur central du service du commissariat des armées ou son représentant ;
+a) Le directeur central du service du commissariat des armées ou son représentant ;
 
- b) Le chef du service de l'action sociale des armées ou son représentant ;
+b) Le chef du service de l'action sociale des armées ou son représentant ;
 
- 2° Dix membres élus dans les conditions fixées par arrêté du ministre de la défense, dont sept par et parmi les membres de droit et trois par et parmi les membres adhérents mentionnés aux deux premiers alinéas de l'article R. 3412-21.
+2° Onze membres élus dans les conditions fixées par arrêté du ministre de la défense, dont sept par et parmi les membres de droit et quatre par et parmi les membres adhérents mentionnés aux deux premiers alinéas de l'article R. 3412-21.
 
- Le président est un officier général de la première section, désigné pour un mandat de trois ans non renouvelable par le ministre de la défense sur proposition du gouverneur militaire de Paris. Le président est assisté d'un vice-président, désigné dans les mêmes conditions pour un mandat de trois ans, renouvelable une fois, et choisi parmi les officiers généraux de la première section d'une autre armée que celle du président.
+Le président est un officier général de la première section, désigné pour un mandat de trois ans non renouvelable par le ministre de la défense sur proposition du gouverneur militaire de Paris. Le président est assisté d'un vice-président, désigné dans les mêmes conditions pour un mandat de trois ans, renouvelable une fois, et choisi parmi les officiers généraux de la première section d'une autre armée que celle du président.
 
-> Décret n°2022-898 du 15 juin 2022 - art. 2
+> Décret n°2026-1262 du 26 décembre 2026 - art. 20
 
 #### Article R3412-23
 
@@ -2585,6 +2641,161 @@ Le ministre de la défense peut déléguer sa signature, par arrêté, au chef d
 Le Cercle national des armées est dirigé par un directeur, officier en position d'activité, désigné pour une période maximale de sept ans.
 
 > Décret n°2022-898 du 15 juin 2022 - art. 3
+
+### Section 5 : Dispositions spécifiques aux cercles et foyers de la gendarmerie nationale
+
+
+#### Article R3412-24
+
+Les cercles et foyers institués au sein de la gendarmerie nationale sont soumis aux dispositions des sections 1 et 2 du présent chapitre, sous réserve des dispositions de la présente section.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-25
+
+Le ministre de l'intérieur exerce les attributions confiées au ministre de la défense.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-26
+
+I. - Les dispositions des articles R. 3412-7 à R. 3412-9 sont applicables :
+
+1° Aux agents civils du ministère de l'intérieur affectés dans une formation de la gendarmerie nationale et de rang équivalent au personnel militaire mentionné aux mêmes articles ;
+
+2° A leurs conjoints, partenaires liés par un pacte civil de solidarité et concubins.
+
+II. - Sans préjudice des dispositions des articles R. 3412-7 à R. 3412-9 :
+
+1° Les agents civils du ministère de l'intérieur affectés dans une formation de la gendarmerie nationale sont membres adhérents du cercle ou du foyer auquel est rattaché leur organisme d'affectation ;
+
+2° Peuvent, sur leur demande, faire partie d'un cercle en qualité de membre adhérent :
+
+a) Les agents civils du ministère de l'intérieur placés dans l'une des positions mentionnées à l'article L. 511-1 du code général de la fonction publique ou situation équivalente pour les agents n'ayant pas la qualité de fonctionnaire, en retraite, ou appartenant à la réserve opérationnelle de la police nationale ou admis à l'honorariat de leur grade ;
+
+b) Les agents civils relevant des établissements publics placés sous la tutelle du ministre de l'intérieur ;
+
+c) Les conjoints, partenaires liés par un pacte civil de solidarité et concubins des agents civils du ministère de l'intérieur décédés.
+
+Les personnes mentionnées au II peuvent avoir accès à l'ensemble des autres cercles de la gendarmerie nationale dans la limite de la capacité d'accueil de chacun d'entre eux.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-27
+
+Dans les foyers institués auprès de la gendarmerie nationale, seuls les militaires de la gendarmerie nationale en position d'activité sont membres de droit du foyer rattaché à leur organisme d'affectation.
+
+Les militaires et les agents civils en position d'activité, ou situation équivalente pour ceux n'ayant pas la qualité de fonctionnaire, en fonction au sein d'autres unités et formations de la gendarmerie nationale peuvent, sur leur demande, être autorisés à bénéficier des activités mises en place par ledit foyer en qualité de membres adhérents.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-28
+
+I. - Les foyers sont administrés par un conseil d'administration composé :
+
+1° D'un président désigné par l'autorité de tutelle, pour un mandat de deux ans, parmi les sous-officiers de grades de maréchal des logis-chef, adjudant, adjudant-chef et major non titulaires d'un commandement au sein de l'organisme auquel le foyer est rattaché ;
+
+2° De quatre membres titulaires désignés par l'autorité de tutelle, pour un mandat de deux ans, parmi les officiers et les sous-officiers de l'organisme auquel le foyer est rattaché. Des suppléants sont désignés dans les mêmes conditions ;
+
+3° D'un représentant du personnel militaire en fonction dans l'organisme de rattachement du foyer, choisi parmi les militaires désignés pour représenter le personnel militaire auprès du commandement.
+
+Un vice-président est désigné par l'autorité de tutelle parmi les membres du conseil d'administration.
+
+Le nombre de gendarmes ne peut être inférieur à la moitié du nombre total des membres du conseil d'administration.
+
+II. - Le conseil d'administration du foyer se réunit au moins une fois par trimestre, sur convocation de son président. Il délibère sur :
+
+1° La détermination des activités sociales, culturelles et de loisirs proposées par le foyer ;
+
+2° L'état prévisionnel des dépenses et des recettes du foyer ;
+
+3° Les bilans d'activité du foyer ;
+
+4° L'affectation des fonds excédant les dépenses de fonctionnement ;
+
+5° L'acquisition ou aliénation des biens propres de l'établissement ;
+
+6° La fixation des tarifs appliqués aux usagers et des cotisations des membres adhérents ;
+
+7° Le règlement intérieur de l'établissement ;
+
+8° L'acceptation des dons et legs ;
+
+9° La décision d'ester en justice ;
+
+10° Les transactions.
+
+Les décisions du conseil d'administration sont exécutoires dès leur transmission à l'autorité de tutelle.
+
+III. - Le président du conseil d'administration du foyer exerce les attributions de directeur. En cas d'absence ou d'empêchement du président du conseil d'administration, le vice-président exerce les attributions de directeur.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-29
+
+I. - Les foyers couvrent l'ensemble de leurs dépenses par des ressources qui comprennent :
+
+1° Les participations de l'Etat aux frais de fonctionnement ;
+
+2° Les recettes relatives aux prestations ;
+
+3° Les dons et legs ;
+
+4° Les produits des aliénations de leurs biens propres.
+
+II. - Les dépenses des foyers comprennent notamment les frais de personnel, de fonctionnement et d'équipement et, de manière générale, toutes les dépenses nécessaires à leur activité qui ne sont pas prises en charge par l'Etat.
+
+III. - Les fonds excédant les dépenses de fonctionnement des foyers ne peuvent être employés qu'à :
+
+1° L'amélioration de la qualité des services ;
+
+2° L'équipement des locaux d'accueil ;
+
+3° La constitution de fonds de secours et au financement de mesures sociales au profit de leurs membres ;
+
+4° La constitution de réserves dans les limites fixées par l'autorité de tutelle.
+
+IV. - Les modalités d'organisation et de fonctionnement des foyers sont fixées par arrêté du ministre de l'intérieur.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-30
+
+Pour les cercles et foyers mentionnés à l'article R. 3412-24, les présidents et éventuellement les vice-présidents du conseil d'administration sont désignés par l'autorité de tutelle pour un mandat de trois ans renouvelable.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-31
+
+Pour ce qui concerne les moyens de fonctionnement, l'entretien des matériels et des infrastructures et les moyens de prévention des risques professionnels, les cercles et foyers mentionnés à l'article R. 3412-24 sont soumis aux textes en vigueur au sein du ministère de l'intérieur et peuvent bénéficier des procédures en vigueur au sein de ce même ministère dans les conditions prévues par arrêté du ministre de l'intérieur.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-32
+
+Le ministre de l'intérieur peut déléguer, dans des conditions fixées par arrêté, certains des pouvoirs qui lui sont confiés par les articles R. 3412-25 et R. 3412-27, à l'exception de ceux qui sont prévus à l'article R. 3412-5 et au premier alinéa de l'article R. 3412-16, aux autorités suivantes :
+
+1° Directeur général de la gendarmerie nationale ;
+
+2° Major général de la gendarmerie nationale ;
+
+3° Directeurs et chefs de service relevant de la direction générale de la gendarmerie nationale ;
+
+4° Commandants de formation administrative de la gendarmerie nationale ;
+
+5° Commandants de centre d'instruction de la gendarmerie nationale.
+
+Les autorités énumérées aux 1° à 5° peuvent déléguer leur signature à l'un de leurs subordonnés.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
+
+#### Article R3412-33
+
+Les cercles et foyers adressent chaque année au directeur général de la gendarmerie nationale et, le cas échéant, à l'autorité mentionnée à l'article R. 3412-30 concernée un rapport sur leur activité et leur fonctionnement.
+
+Une synthèse de ces rapports est adressée au ministre de l'intérieur par le directeur général de la gendarmerie nationale.
+
+> Décret n°2026-1262 du 26 décembre 2026 - art. 21
 
 ## Chapitre III : Organismes scientifiques et culturels
 

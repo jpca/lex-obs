@@ -23,9 +23,12 @@ Le débiteur adresse ou remet la demande de traitement de sa situation de surend
 ### Article R721-2
 
 La demande est signée par le débiteur. Elle précise ses noms, prénoms et adresse et mentionne sa situation familiale.
+
 Elle fournit un état détaillé de ses revenus et des éléments actifs et passifs de son patrimoine et indique le nom et l'adresse des créanciers.
 
-> Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R331-8-1, 2ème phrase de l’alinéa 1 – sauf sanction (Ab)
+ Le secrétariat de la commission de surendettement met à disposition du débiteur un téléservice permettant la transmission de sa demande par voie électronique. Lorsque la demande est transmise par cette voie dématérialisée, la signature du débiteur n'est pas requise. Dans ce cas, l'identité du débiteur est vérifiée par un procédé conforme aux modalités d'utilisation de ce téléservice.
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-1272 du 26 décembre 2026 - art. 5 · Code de la consommation - art. R331-8-1, 2ème phrase de l’alinéa 1 – sauf sanction (Ab)
 
 ### Article R721-3
 

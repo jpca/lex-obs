@@ -3,7 +3,7 @@ code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-II-ordre-et-securite-publics — titre-Ier-ordre-public"
 version_du: 2026-12-25
-articles: 46
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -478,13 +478,16 @@ Les missions de police administrative dévolues au représentant de l'Etat dans 
 ## Chapitre III bis : Protection contre les menaces résultant d'aéronefs circulant sans personne à bord
 
 
-### Article R213-2
+### Section 1 : Dispositions applicables aux services de l'Etat ainsi qu'à ses établissements publics concourant à la défense nationale
+
+
+#### Article R213-2
 
 Les services de l'Etat, ainsi que ses établissements publics concourant à la défense nationale désignés par arrêté du ministre de la défense, peuvent utiliser des dispositifs destinés à rendre inopérant ou à neutraliser un aéronef circulant sans personne à bord, en cas de menace imminente, pour les besoins de l'ordre public, de la défense et de la sécurité nationale ou du service public de la justice ou afin de prévenir le survol d'une zone mentionnée à l'article L. 6211-4 du code des transports.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
-### Article R213-3
+#### Article R213-3
 
 L'utilisation d'un dispositif désigné par l'arrêté mentionné au premier alinéa de l'article L. 213-2 est subordonnée à une autorisation délivrée par :
 
@@ -496,9 +499,9 @@ L'utilisation d'un dispositif désigné par l'arrêté mentionné au premier ali
 
 L'autorisation précise le périmètre géographique concerné, le dispositif pouvant être utilisé et sa durée.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
-### Article R213-4
+#### Article R213-4
 
 La demande d'autorisation précise :
 
@@ -518,9 +521,9 @@ L'autorité compétente apprécie la demande compte tenu de l'ensemble de ces é
 
 L'autorisation ne peut être délivrée pour une durée excédant trois ans.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
-### Article R213-5
+#### Article R213-5
 
 Pour la mise en œuvre d'un dispositif de brouillage, l'autorisation est en outre délivrée au vu d'une étude d'impact.
 
@@ -532,9 +535,9 @@ L'Agence nationale des fréquences coordonne, après consultation des administra
 
 Par dérogation au quatrième alinéa, lorsque la demande d'autorisation intervient dans le cadre d'une opération ne pouvant être planifiée, l'étude d'impact peut être limitée à l'évaluation des effets du dispositif utilisé sur les affectataires et assignataires de fréquences identifiés dans le périmètre géographique concerné au regard de ses seules caractéristiques techniques.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
-### Article R213-6
+#### Article R213-6
 
 Au titre de l'autorisation délivrée sur le fondement de l'article R. 213-3, peuvent utiliser les dispositifs désignés par l'arrêté mentionné au premier alinéa de l'article L. 213-2, lorsqu'ils sont expressément désignés à cet effet et sur décision de l'autorité hiérarchique :
 
@@ -544,13 +547,274 @@ Au titre de l'autorisation délivrée sur le fondement de l'article R. 213-3, pe
 
 3° Les agents civils placés sous l'autorité du ministre de la défense et les agents des établissements publics de l'Etat mentionnés à l'article R. 213-2 du présent code, lorsque ces dispositifs leur sont confiés dans les conditions définies aux articles R. 312-22 et R. 312-25 du même code.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
-### Article R213-7
+#### Article R213-7
 
 Un arrêté du Premier ministre précise la nature des caractéristiques techniques mentionnées au 3° de l'article R. 213-4, les conditions de réalisation de l'étude d'impact mentionnée à l'article R. 213-5, le contenu et les modalités de la formation des agents mentionnés à l'article R. 213-6 ainsi que les conditions dans lesquelles il est rendu compte à l'autorité compétente de l'utilisation des dispositifs désignés par l'arrêté mentionné au premier alinéa de l'article L. 213-2.
 
-> Décret n°2024-221 du 12 mars 2024 - art. 2
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+### Section 2 : Dispositions relatives à la protection des opérateurs d'importance vitale
+
+
+#### Sous-section 1 : Désignation et autorisation des opérateurs
+
+
+##### Article R213-8
+
+L'arrêté du Premier ministre mentionné au deuxième alinéa du II de l'article L. 213-2, qui désigne les opérateurs pouvant être autorisés à utiliser les dispositifs mentionnés au I du même article, est pris après avis du ministre coordonnateur du secteur d'activités d'importance vitale dont relève chacun d'eux.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-9
+
+I. − La demande de l'autorisation mentionnée au deuxième alinéa du II de l'article L. 213-2 est adressée par l'opérateur à l'autorité mentionnée au I de l'article R. 213-10. Elle précise :
+
+1° Le service, au sein de l'opérateur, responsable de la mise en œuvre du dispositif choisi et, le cas échéant, le prestataire ou le sous-traitant auquel il est recouru ainsi que l'autorisation d'exercice dont celui-ci dispose en application de l'article L. 612-9 et son engagement de ne pas sous-traiter à un tiers, directement ou indirectement, l'exécution des missions impliquant l'utilisation des dispositifs ;
+
+2° Les éléments circonstanciés relatifs à la nature de la menace ou à la nécessité de prévenir le survol d'une zone mentionnée à l'article L. 6211-4 du code des transports comprenant l'un des points d'importance vitale à protéger, qui rendent nécessaire le recours au dispositif choisi, ainsi qu'une analyse des risques que son utilisation fait peser sur les personnes et les biens, notamment sur les usagers de l'espace aérien, et des mesures prises pour les limiter ;
+
+3° Les dispositifs susceptibles d'être utilisés ainsi que leurs caractéristiques techniques ;
+
+4° La localisation et la délimitation des emprises relevant de la responsabilité de l'opérateur, des points d'importance vitale à protéger et, le cas échéant, de la zone mentionnée à l'article L. 6211-4 du code des transports ;
+
+5° La durée souhaitée de l'autorisation ;
+
+6° Le plan particulier de lutte contre les drones aériens mentionné au II.
+
+II. - Le contenu du plan particulier de lutte contre les drones aériens, annexé au plan mentionné à l'article L. 1332-3 du code de la défense relatif au point d'importance vitale concerné, et, par dérogation aux articles R. 1332-23 à R. 1332-27 du même code, ses modalités d'élaboration et d'approbation sont fixés par arrêté du Premier ministre.
+
+Le plan comprend notamment la description des modalités d'échange d'informations avec les agents de la force publique, l'analyse des risques, notamment pour les usagers de l'espace aérien, les mesures prises par l'opérateur pour s'assurer du respect, par les agents désignés, des conditions d'utilisation des dispositifs, notamment de celles qui permettent de limiter ces risques, et la doctrine d'emploi du dispositif retenu, la définition des fonctions des personnes chargées de décider de l'utilisation des dispositifs, la gradation éventuelle des moyens employés, une carte délimitant le périmètre mentionné au 3° du II de l'article R. 213-10, les modalités de coordination avec le directeur des opérations et le commandant des opérations de secours et, le cas échéant, d'identification des aéronefs circulant sans personne à bord mis en œuvre par les services de l'Etat et par les acteurs de la sécurité civile, la description des moyens de protection prévus contre les intrusions et les modalités de conservation des dispositifs mentionnés à l'article R. 213-21.
+
+III. - La demande de renouvellement de l'autorisation est présentée dans les mêmes conditions, au plus tard six mois avant l'échéance de celle-ci.
+
+Le silence gardé pendant deux mois par l'autorité compétente sur une demande d'autorisation ou de renouvellement vaut décision de rejet.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-10
+
+I. − L'autorisation motivée mentionnée au deuxième alinéa du II de l'article L. 213-2 est délivrée par :
+
+1° Le ministre de la défense lorsque l'opérateur relève de ce ministre coordonnateur ;
+
+2° Dans les autres cas, le préfet de département ou, dans le ressort territorial de l'exercice de ses compétences, le préfet de police, ou le représentant de l'Etat en mer, dans le ressort duquel sont situés les points d'importance vitale que l'opérateur envisage de protéger. Lorsque ces points sont situés dans le ressort de plusieurs de ces autorités, chacune d'elles statue pour les points situés dans son ressort.
+
+L'autorité compétente apprécie la demande au vu de l'ensemble des éléments mentionnés à l'article R. 213-9, au regard des besoins de protection des points d'importance vitale, compte tenu de la nature et du niveau de la menace à laquelle ils sont exposés et, le cas échéant, de l'existence d'une zone mentionnée à l'article L. 6211-4 du code des transports comprenant l'un de ces points.
+
+L'autorisation ne peut être délivrée que si le plan mentionné à l'article L. 1332-3 du code de la défense relatif au point d'importance vitale concerné a été approuvé, notamment aux fins mentionnées au premier alinéa du II de l'article L. 213-2, par l'autorité compétente pour l'approuver.
+
+Lorsque l'autorisation est délivrée en application du 1°, l'autorité qui la délivre en informe le représentant de l'Etat mentionné au 2°.
+
+II. − L'autorisation précise :
+
+1° L'opérateur concerné et, le cas échéant, le prestataire ou le sous-traitant auquel il recourt ;
+
+2° Les dispositifs mentionnés au I de l'article L. 213-2, que l'opérateur ou, le cas échéant, son prestataire ou sous-traitant est autorisé à utiliser ;
+
+3° Le périmètre géographique au sein duquel ces dispositifs peuvent être mis en œuvre, défini en tenant compte de la topographie des lieux et des risques pour les personnes et les biens au regard des caractéristiques techniques de chaque dispositif ;
+
+Ce périmètre ne peut excéder l'emprise des points d'importance vitale concernés et leurs abords immédiats, y compris l'espace aérien situé au-dessus de ceux-ci. Les dispositifs sont installés dans les emprises relevant de la responsabilité de l'opérateur et employés depuis celles-ci ; leur emploi peut être commandé à distance ;
+
+4° La durée de l'autorisation, qui ne peut excéder trois ans ;
+
+5° Celui ou ceux des cas mentionnés au premier alinéa du II de l'article L. 213-2 dans lesquels les dispositifs peuvent être utilisés.
+
+L'autorisation vaut, pour l'opérateur et, le cas échéant, pour le prestataire ou le sous-traitant qu'elle désigne, autorisation d'acquisition et de détention des matériels de guerre, armes, munitions et leurs éléments qu'elle mentionne. Lorsqu'elle porte sur des matériels de guerre de la catégorie A2 mentionnée à l'article R. 311-2 et qu'elle est délivrée par l'une des autorités mentionnées au 2° du I, elle l'est après avis du ministre de la défense.
+
+III. - En cas d'urgence ou pour des motifs tirés de circonstances locales particulières et temporaires, l'autorité qui a délivré l'autorisation peut en restreindre la portée ou la suspendre pour une durée maximale d'un mois, renouvelable une fois. Lorsque l'autorisation a été délivrée en application du 1° du I, cette autorité en informe le représentant de l'Etat mentionné au 2° du même I.
+
+Cette décision est notifiée par tout moyen permettant de conférer date certaine à sa réception.
+
+IV. - L'autorisation peut être retirée par l'autorité qui l'a délivrée lorsque les conditions de sa délivrance ne sont plus remplies ou lorsque l'opérateur, son prestataire ou son sous-traitant ne respecte pas les conditions de sa mise en œuvre.
+
+Elle peut également être retirée pour des motifs d'ordre public. La désignation d'un prestataire ou d'un sous-traitant cesse de produire effet de plein droit lorsque l'autorisation d'exercice dont il dispose en application de l'article L. 612-9 est retirée, suspendue ou n'est pas renouvelée ; l'opérateur en informe sans délai l'autorité qui a délivré l'autorisation.
+
+L'autorité qui a délivré l'autorisation informe l'opérateur de son intention de la retirer et de ses motifs. Avant que la décision définitive ne soit prise, l'autorité met à même l'opérateur de présenter ses observations écrites ou orales.
+
+V. - En cas de retrait de l'autorisation ou à son expiration sans renouvellement, l'opérateur et, le cas échéant, son prestataire ou son sous-traitant se dessaisissent, dans un délai de trois mois ou dans le délai plus bref fixé par l'autorité qui a délivré l'autorisation, des dispositifs dont l'acquisition et la détention ont été autorisées. Le dessaisissement des armes, munitions et leurs éléments s'opère conformément aux dispositions de l'article L. 312-11. Les matériels de guerre et les autres dispositifs sont cédés ou remis dans les conditions prévues à l'article R. 312-19.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-11
+
+Pour la mise en œuvre d'un dispositif de brouillage, l'autorisation est en outre délivrée au vu d'une étude d'impact dont les conditions de réalisation sont prévues par arrêté du Premier ministre. L'opérateur saisit à cette fin l'Agence nationale des fréquences.
+
+L'étude d'impact a pour objet de mesurer les incidences du dispositif de brouillage sur l'utilisation des fréquences ou bandes de fréquences radioélectriques par les administrations affectataires de l'Etat ainsi que sur celles dont l'assignation est confiée à l'Autorité de régulation de la communication audiovisuelle et numérique et à l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse. Sa durée de validité ne peut excéder trois ans. L'autorisation ne peut être délivrée pour une durée excédant la durée de validité de l'étude d'impact.
+
+Outre les éléments mentionnés au I de l'article R. 213-9, la demande d'autorisation précise également les incidences principales sur les affectataires et assignataires de fréquences au regard de l'étude d'impact ainsi que les mesures d'atténuation proposées.
+
+L'Agence nationale des fréquences coordonne, après consultation des administrations et autorités affectataires de fréquences concernées, l'élaboration de l'étude d'impact. Celle-ci est réalisée en tenant compte des caractéristiques techniques du dispositif utilisé ainsi que des autres éléments mentionnés aux 1° à 5° du I de l'article R. 213-9.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-12
+
+Seuls peuvent utiliser, au titre de l'autorisation délivrée en application de l'article R. 213-10, les dispositifs mentionnés au I de l'article L. 213-2 les agents mentionnés au troisième alinéa du II du même article, expressément désignés à cet effet par leur employeur, qui en informe l'opérateur lorsqu'il n'est pas lui-même l'employeur.
+
+Ces agents sont titulaires, pendant toute la durée de leur désignation, de l'habilitation mentionnée à l'article R. 213-16 correspondant aux dispositifs qu'ils utilisent.
+
+Ils ne peuvent utiliser ces dispositifs que dans les cas et dans le périmètre fixés par l'autorisation, selon les modalités prévues par le plan particulier de lutte contre les drones aériens. Ils ne peuvent ni appréhender le télépilote, ni intervenir hors des emprises relevant de la responsabilité de l'opérateur pour rechercher le télépilote ou l'aéronef circulant sans personne à bord, ni conserver ce dernier. Lorsque cet aéronef a été intercepté ou est tombé dans les emprises relevant de la responsabilité de l'opérateur, il est remis sans délai à l'officier de police judiciaire territorialement compétent ; dans l'attente, ces agents ne peuvent prendre que les mesures conservatoires nécessaires à la sécurité des personnes et des biens ou à la continuité de l'activité du point d'importance vitale.
+
+Les agents des services internes de sécurité mentionnés à l'article L. 2251-1 du code des transports et les agents titulaires de l'agrément prévu au 2° du I de l'article L. 5332-18 du même code ne peuvent utiliser ces dispositifs qu'au titre d'une autorisation portant sur des points d'importance vitale situés dans les emprises où ils sont habilités à exercer leurs missions.
+
+La désignation d'un agent cesse de produire effet de plein droit lorsque la carte professionnelle ou l'agrément mentionnés au troisième alinéa du II de l'article L. 213-2 dont il est titulaire est retiré, suspendu ou n'est pas renouvelé. L'employeur en informe sans délai l'opérateur et l'autorité qui a délivré l'habilitation.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-13
+
+L'autorité qui a délivré l'autorisation ou, lorsque celle-ci a été délivrée en application du 1° du I de l'article R. 213-10, l'autorité désignée par le ministre de la défense veille à la mise en œuvre du plan particulier de lutte contre les drones aériens mentionné au II de l'article R. 213-9.
+
+L'opérateur doit pouvoir justifier, dans des conditions prévues par arrêté du Premier ministre, du respect des procédures décrites dans ce plan.
+
+Lorsque l'autorité mentionnée au premier alinéa constate que les conditions d'utilisation des dispositifs par un opérateur ne sont pas conformes à l'une des mesures prescrites par ce plan, elle le met en demeure de s'y conformer dans un délai qu'elle fixe, compris entre un mois et trois mois selon la nature des mesures à mettre en œuvre, à compter de la réception de la mise en demeure. Elle peut, dans l'attente, suspendre l'autorisation dans les conditions prévues au III de l'article R. 213-10.
+
+Si les mesures prescrites n'ont pas été réalisées à l'expiration de ce délai, l'autorité compétente peut retirer l'autorisation.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+#### Sous-section 2 : Habilitation des agents utilisant les dispositifs
+
+
+##### Article R213-14
+
+I. − La demande d'habilitation d'un agent mentionné au troisième alinéa du II de l'article L. 213-2 est adressée par son employeur à l'autorité mentionnée au premier alinéa de l'article R. 213-16. Elle comprend :
+
+1° Pour les ressortissants français, la copie d'une pièce d'identité en cours de validité ;
+
+2° Pour les ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen, la copie d'une pièce d'identité en cours de validité mentionnant la date et le lieu de naissance. Si la pièce d'identité ne mentionne pas la date et le lieu de naissance, elle doit être accompagnée d'un extrait d'acte de naissance ;
+
+3° Pour les ressortissants d'un autre Etat que ceux mentionnés au 1° ou au 2°, la copie de leur titre de séjour en cours de validité portant autorisation d'exercer une activité salariée ;
+
+4° Pour les ressortissants étrangers, le document équivalant à une copie du bulletin n° 3 du casier judiciaire, délivré depuis moins de trois mois par une autorité judiciaire ou administrative compétente de leur pays d'origine ou de provenance et accompagné, le cas échéant, d'une traduction en langue française ;
+
+5° Un certificat médical datant de moins de trois mois attestant que l'état de santé physique ou psychique de l'agent n'est pas incompatible avec l'utilisation des matériels, armes et munitions ;
+
+6° Le nom, l'adresse et la raison sociale de son employeur ;
+
+7° Les dispositifs mentionnés au I de l'article L. 213-2 pour lesquels l'employeur sollicite l'habilitation.
+
+II. − La demande est en outre accompagnée de la copie de la carte professionnelle ou de l'agrément mentionné au troisième alinéa du II de l'article L. 213-2, en cours de validité, de la copie de l'autorisation d'exercice mentionnée au quatrième alinéa du même II lorsque l'employeur est un prestataire ou un sous-traitant, et de l'attestation de formation mentionnée au III de l'article R. 213-15.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-15
+
+I. − La délivrance de l'habilitation mentionnée à l'article R. 213-16 est subordonnée au suivi par la personne concernée d'une formation. Cette formation porte sur :
+
+1° Le cadre juridique d'emploi des dispositifs mentionnés au I de l'article L. 213-2 ;
+
+2° Le fonctionnement et l'utilisation des dispositifs faisant l'objet de la formation et les effets induits sur les aéronefs circulant sans personne à bord. Si la formation porte sur plusieurs dispositifs, le fonctionnement et les effets de chacun sont précisés ;
+
+3° La maîtrise des risques occasionnés par l'emploi de ces dispositifs sur les tiers ainsi que sur les biens.
+
+II. − Cette formation est délivrée par :
+
+1° Les agents mentionnés à l'article R. 213-6 ;
+
+2° Des organismes de formation titulaires d'une certification délivrée par le Premier ministre.
+
+La délivrance de la certification prévue au 2° est conditionnée au respect d'un cahier des charges arrêté par le Premier ministre, qui prévoit notamment les conditions d'habilitation individuelle des formateurs, comprenant les conditions d'honorabilité et les compétences théoriques et pratiques requises.
+
+La certification vaut autorisation d'acquisition et de détention des matériels de guerre, armes, munitions et leurs éléments qu'elle mentionne. Lorsqu'elle porte sur des matériels de guerre de la catégorie A2 mentionnée à l'article R. 311-2, elle est délivrée après avis du ministre de la défense.
+
+III. − Cette formation donne lieu à la délivrance d'une attestation qui comprend les informations suivantes :
+
+1° Les nom, prénoms et date de naissance de la personne ayant suivi la formation ;
+
+2° La date de délivrance et l'organisme ou le service qui l'a délivrée ;
+
+3° La référence du ou des dispositifs ayant fait l'objet de la formation ;
+
+4° La durée de validité de l'attestation, qui ne peut excéder trois ans. Si la formation dispensée porte sur l'emploi de plusieurs types de dispositifs, la durée de validité est précisée pour chacun d'entre eux.
+
+Le contenu et les modalités de la formation, notamment les conditions d'évaluation des stagiaires, sont fixés par arrêté du Premier ministre.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-16
+
+L'habilitation des agents mentionnés au troisième alinéa du II de l'article L. 213-2 est délivrée par le préfet du département où est situé l'établissement de l'employeur auquel l'agent est rattaché ou, dans le ressort territorial de l'exercice de ses compétences, par le préfet de police. Elle est valable sur l'ensemble du territoire national.
+
+Cette habilitation ne peut être délivrée à une personne figurant au fichier national des interdits d'acquisition et de détention d'armes mentionné à l'article L. 312-16.
+
+Le silence gardé pendant deux mois sur la demande d'habilitation vaut décision de rejet.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-17
+
+L'habilitation peut être retirée par l'autorité mentionnée au premier alinéa de l'article R. 213-16 lorsque son titulaire ne remplit plus les conditions de sa délivrance ou ne respecte pas les conditions d'utilisation des dispositifs mentionnés au I de l'article L. 213-2.
+
+Elle peut également être retirée pour des motifs d'ordre public.
+
+L'autorité mentionnée au premier alinéa de l'article R. 213-16 informe l'agent de son intention de la retirer et de ses motifs. Avant que la décision définitive ne soit prise, l'autorité met à même l'agent de présenter ses observations écrites ou orales.
+
+En cas d'urgence, l'autorité mentionnée au premier alinéa de l'article R. 213-16 peut suspendre l'habilitation pour une durée maximale d'un mois, renouvelable une fois. Elle en informe l'employeur, qui en informe l'opérateur lorsqu'il n'est pas lui-même l'employeur.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-18
+
+L'habilitation prévue par l'article R. 213-16 précise :
+
+1° Le nom, les prénoms et la date de naissance du titulaire ;
+
+2° La nature et, le cas échéant, le numéro du document mentionné au troisième alinéa du II de l'article L. 213-2 ;
+
+3° Le nom, l'adresse et la raison sociale de l'employeur ;
+
+4° Le numéro de l'habilitation, sa date de délivrance et sa date d'expiration ;
+
+5° Les références de l'attestation de formation mentionnée au III de l'article R. 213-15 ;
+
+6° Les dispositifs mentionnés au I de l'article L. 213-2 pour l'utilisation desquels elle est délivrée.
+
+La durée de validité de l'habilitation ne peut excéder trois ans, ni la durée de validité restant à courir de l'attestation de formation et du document mentionné au 2°.
+
+Elle est notifiée à son titulaire ainsi qu'au demandeur mentionné au I de l'article R. 213-14.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+##### Article R213-19
+
+La demande de renouvellement de l'habilitation est présentée dans les mêmes conditions, au plus tard deux mois avant son expiration. L'employeur informe sans délai l'autorité mentionnée au premier alinéa de l'article R. 213-16 de toute modification des éléments au vu desquels l'habilitation a été délivrée, notamment de la cessation des fonctions de son titulaire.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+#### Sous-section 3 : Information en cas d'utilisation des dispositifs
+
+
+##### Article R213-20
+
+L'opérateur informe sans délai de chaque utilisation des dispositifs mentionnés au I de l'article L. 213-2 les autorités mentionnées au cinquième alinéa du II du même article ainsi que le ministre de la défense, le ministre coordonnateur du secteur d'activités d'importance vitale dont relève l'opérateur, le ministre chargé de l'aviation civile et, lorsqu'il s'agit d'un dispositif de brouillage, l'Agence nationale des fréquences. Un arrêté du Premier ministre fixe les modalités opérationnelles et techniques de cette information.
+
+Cette information contient exclusivement :
+
+1° Les caractéristiques techniques principales, l'heure et la situation géographique de l'aéronef circulant sans personne à bord lors de sa détection ;
+
+2° Les moyens employés pour rendre inopérant ou neutraliser l'aéronef circulant sans personne à bord concerné ;
+
+3° Le cas échéant, la situation géographique de l'aéronef circulant sans personne à bord après mise en œuvre des dispositifs ;
+
+4° La finalité au titre de laquelle est intervenu l'usage d'un dispositif mentionné au I de l'article L. 213-2 ;
+
+5° Le cas échéant, les dommages causés aux personnes ou aux biens.
+
+L'opérateur consigne chaque utilisation dans un registre qu'il tient à la disposition de l'autorité qui a délivré l'autorisation. Il adresse chaque année à cette autorité un compte rendu de l'utilisation des dispositifs.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
+
+#### Sous-section 4 : Conservation des matériels et des armes
+
+
+##### Article R213-21
+
+Les dispositifs mentionnés au I de l'article L. 213-2 qui constituent des matériels de guerre de la catégorie A2 sont conservés, lorsqu'ils ne sont pas utilisés, dans les conditions prévues à l'article R. 2337-1 du code de la défense. Les autres dispositifs qui constituent des armes sont conservés dans les conditions prévues au 2° de l'article R. 314-5.
+
+> Décret n°2026-1259 du 26 décembre 2026 - art. 2
 
 ## Chapitre IV : Dispositions diverses
 

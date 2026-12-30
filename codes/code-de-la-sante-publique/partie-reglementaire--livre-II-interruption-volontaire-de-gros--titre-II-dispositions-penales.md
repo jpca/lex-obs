@@ -27,9 +27,9 @@ Est puni de la même peine le fait pour le directeur d'un établissement de sant
 
 #### Article R2222-3
 
-La récidive des contraventions prévues aux articles R. 2222-1 et R. 2222-2 est réprimée conformément à l'article 132-11 du code pénal.
+La récidive des contraventions prévues à l'article R. 2222-1 est réprimée conformément à l'article 132-11 du code pénal.
 
-> Décret n°80-632 du 5 août 1980 - art. 1 (Ab) · Décret n°80-632 du 5 août 1980 - art. 2 (Ab) · Décret 2003-462 2003-05-21
+> Décret n°80-632 du 5 août 1980 - art. 1 (Ab) · Décret n°80-632 du 5 août 1980 - art. 2 (Ab) · Décret n°2003-462 du 21 mai 2003 · Décret n°2026-1284 du 26 décembre 2026 - art. 2
 
 ## Chapitre III : Entrave à l'interruption légale de grossesse
 

@@ -1639,8 +1639,8 @@ Les comptables mentionnés à l'article R. 264-1 assurent le recouvrement des im
 
 ##### Article R264-4
 
-Le receveur des services fiscaux peut, sans ordonnancement préalable de l'ordonnateur compétent, procéder au paiement du remboursement des crédits de taxe générale à la consommation.
+Le receveur des services fiscaux peut, sans ordonnancement préalable de l'ordonnateur compétent, procéder au paiement des sommes correspondant aux remboursements de crédits d'impôts et de taxes et aux restitutions afférents aux impôts, droits et taxes qu'il recouvre, ainsi que des éventuels intérêts moratoires qui s'y rapportent.
 
-> Décret n°2021-1563 du 2 décembre 2021 - art. 1
+> Décret n°2026-1290 du 26 décembre 2026 - art. 1
 
 #### Sous-section 2 : A l'égard des communes et des établissements publics communaux et intercommunaux

@@ -2,8 +2,8 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-VI-prevention-des-risques-naturels"
-version_du: 2026-10-25
-articles: 126
+version_du: 2026-12-30
+articles: 122
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -198,6 +198,12 @@ Lorsque le périmètre mis à l'étude s'étend sur plusieurs départements, l'a
 
 > Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2019-715 du 5 juillet 2019 - art. 1
 
+##### Article R562-1-1
+
+Le préfet établit une programmation pluriannuelle indicative des plans de prévention des risques naturels prévisibles à élaborer ou à réviser en priorité à l'échelle du département. Cette programmation précise, pour chaque plan, les communes concernées ainsi que le calendrier prévisionnel de prescription et de mise en œuvre de la procédure d'élaboration ou de révision. Elle fait l'objet d'un réexamen et, le cas échéant, d'une actualisation au moins tous les trois ans. Cette programmation ne fait pas obstacle à la prescription de l'élaboration ou de la révision d'un plan de prévention des risques naturels prévisibles qui n'y serait pas inscrit, dès lors que les enjeux le justifient.
+
+> Décret n°2026-1269 du 26 décembre 2026 - art. 2
+
 ##### Article R562-2
 
 L'arrêté prescrivant l'établissement d'un plan de prévention des risques naturels prévisibles détermine le périmètre mis à l'étude et la nature des risques pris en compte.
@@ -216,11 +222,7 @@ Le plan de prévention des risques naturels prévisibles est approuvé dans les 
 
 Le dossier de projet de plan comprend :
 
-1° Une note de présentation indiquant le secteur géographique concerné, la nature des phénomènes naturels pris en compte et leurs conséquences possibles, compte tenu de l'état des connaissances. S'agissant des aléas débordement de cours d'eau et submersion marine, sont intégrées à cette note de présentation les cartes suivantes :
-
-a) La carte de l'aléa de référence mentionnée à l'article R. 562-11-4 ;
-
-b) La carte de l'aléa à échéance 100 ans mentionnée à l'article R. 562-11-5 dans le cas de l'aléa submersion marine.
+1° Une note de présentation indiquant le secteur géographique concerné, la nature des phénomènes naturels pris en compte et leurs conséquences possibles, compte tenu de l'état des connaissances. S'agissant des aléas débordement de cours d'eau, ruissellements et submersion marine, la carte de l'aléa de référence mentionnée à l'article R. 562-11-4 est intégrée à cette note de présentation ;
 
 2° Un ou plusieurs documents graphiques délimitant les zones mentionnées aux 1° et 2° du II de l'article L. 562-1 ;
 
@@ -232,10 +234,10 @@ b) Les mesures de prévention, de protection et de sauvegarde mentionnées au 3�
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2019-715 du 5 juillet 2019 - art. 1 · Décret n°2019-715 du 5 juillet 2019 - art. 2
+> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1269 du 26 décembre 2026 - art. 11
 
 ##### Article R562-4
 
@@ -265,49 +267,45 @@ III.-En outre, les travaux de prévention imposés à des biens construits ou am
 
 ##### Article R562-6
 
-I.-Lorsque, en application de l'article L. 562-2, le préfet a l'intention de rendre immédiatement opposables certaines des prescriptions d'un projet de plan relatives aux constructions, ouvrages, aménagements ou exploitations nouveaux, il en informe le maire de la ou des communes sur le territoire desquelles ces prescriptions seront applicables. Ces maires disposent d'un délai d'un mois pour faire part de leurs observations.
+I. - Lorsque, en application de l'article L. 562-2, le préfet a l'intention de rendre immédiatement opposables certaines des prescriptions d'un projet de plan relatives aux constructions, ouvrages, aménagements ou exploitations nouveaux, il en informe le maire de la ou des communes sur le territoire desquelles ces prescriptions seront applicables. Ces maires disposent d'un délai d'un mois pour faire part de leurs observations.
 
-II.-A l'issue de ce délai, ou plus tôt s'il dispose de l'avis des maires, le préfet rend opposables ces prescriptions, éventuellement modifiées, par un arrêté qui fait l'objet d'une mention au Recueil des actes administratifs de l'Etat dans le département et dont une copie est affichée dans chaque mairie concernée pendant au moins un mois.
+II. - A l'issue de ce délai, ou plus tôt s'il dispose de l'avis des maires, le préfet rend opposables ces prescriptions, éventuellement modifiées, par un arrêté qui fait l'objet d'une mention au recueil des actes administratifs de l'Etat dans le département. Cet arrêté est notifié aux maires des communes ainsi qu'aux présidents des établissements publics de coopération intercommunale compétents pour l'élaboration des documents d'urbanisme dont le territoire est inclus, en tout ou partie, dans le périmètre du projet de plan.
 
-Les documents relatifs aux prescriptions rendues ainsi opposables dans une commune sont tenus à la disposition du public en préfecture et en mairie. Mention de cette mesure de publicité est faite avec l'insertion au Recueil des actes administratifs et avec l'affichage prévus à l'alinéa précédent.
+Les documents relatifs aux prescriptions rendues ainsi opposables dans une commune sont tenus à la disposition du public en préfecture. Mention de cette mesure de publicité est faite avec l'insertion au recueil des actes administratifs prévue à l'alinéa précédent.
 
-III.-L'arrêté mentionné au II rappelle les conditions dans lesquelles les prescriptions cesseraient d'être opposables conformément aux dispositions de l'article L. 562-2.
+III. - L'arrêté mentionné au II rappelle les conditions dans lesquelles les prescriptions cesseraient d'être opposables conformément aux dispositions de l'article L. 562-2.
 
-> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1269 du 26 décembre 2026 - art. 3
 
 ##### Article R562-7
 
-Le projet de plan de prévention des risques naturels prévisibles est soumis à l'avis des conseils municipaux des communes et des organes délibérants des établissements publics de coopération intercommunale compétents pour l'élaboration des documents d'urbanisme dont le territoire est couvert, en tout ou partie, par le plan.
+Le projet de plan de prévention des risques naturels prévisibles est soumis à l'avis des conseils municipaux des communes sur le territoire desquelles il doit s'appliquer et, le cas échéant, des organes délibérants des établissements publics de coopération intercommunale compétents pour l'élaboration des documents d'urbanisme dont le territoire est couvert, en tout ou partie, par le plan.
 
 Le préfet peut consulter les départements, les régions, les établissements publics et les organismes concernés par les mesures de prévention prévues par le projet de plan. Les services départementaux d'incendie et de secours intéressés sont consultés sur les mesures de prévention des incendies de forêt ou de leurs effets.
 
 Tout avis demandé en application des deux alinéas ci-dessus qui n'est pas rendu dans un délai de deux mois à compter de la réception de la demande est réputé favorable.
 
-> Décret n°2025-1325 du 26 décembre 2025 - art. 6
+> Décret n°2026-1269 du 26 décembre 2026 - art. 4
 
 ##### Article R562-8
 
-Le projet de plan est soumis par le préfet à une enquête publique dans les formes prévues par les articles R. 123-7 à R. 123-23, sous réserve des dispositions des deux alinéas qui suivent.
+Le projet de plan est soumis par le préfet à une enquête publique dans les formes prévues par les articles R. 123-7 à R. 123-23.
 
-Les avis recueillis en application des deux premiers alinéas de l'article R. 562-7 sont consignés ou annexés aux registres d'enquête dans les conditions prévues par l'article R. 123-13.
-
-Les maires des communes sur le territoire desquelles le plan doit s'appliquer sont entendus par le commissaire enquêteur ou par la commission d'enquête une fois consigné ou annexé aux registres d'enquête l'avis des conseils municipaux.
-
-> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2025-1325 du 26 décembre 2025 - art. 7
+> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1269 du 26 décembre 2026 - art. 5
 
 ##### Article R562-9
 
-A l'issue des consultations prévues aux articles R. 562-7 et R. 562-8, le plan, éventuellement modifié, est approuvé par arrêté préfectoral. Cet arrêté fait l'objet d'une mention au recueil des actes administratifs de l'Etat dans le département ainsi que dans un journal diffusé dans le département. Une copie de l'arrêté est affichée pendant un mois au moins dans chaque mairie et au siège de chaque établissement public de coopération intercommunale compétent pour l'élaboration des documents d'urbanisme sur le territoire desquels le plan est applicable.
+A l'issue des consultations prévues aux articles R. 562-7 et R. 562-8, le plan, éventuellement modifié, est approuvé par arrêté préfectoral. Cet arrêté fait l'objet d'une mention au recueil des actes administratifs de l'Etat dans le département ainsi que dans un journal diffusé dans le département.
 
-Le plan approuvé est tenu à la disposition du public dans ces mairies et aux sièges de ces établissements publics de coopération intercommunale ainsi qu'en préfecture. Cette mesure de publicité fait l'objet d'une mention avec les publications et l'affichage prévus à l'alinéa précédent.
+L'arrêté est notifié aux maires des communes ainsi qu'aux présidents des établissements publics de coopération intercommunale compétents pour l'élaboration des documents d'urbanisme dont le territoire est inclus, en tout ou partie, dans le périmètre du plan. Le plan approuvé est tenu à la disposition du public en préfecture. Cette mesure de publicité fait l'objet d'une mention avec les publications prévues à l'alinéa précédent.
 
-> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1269 du 26 décembre 2026 - art. 6
 
 ##### Article R562-10
 
 Le plan de prévention des risques naturels prévisibles peut être révisé selon la procédure décrite aux articles R. 562-1 à R. 562-9.
 
-Lorsque la révision ne porte que sur une partie du territoire couvert par le plan, seuls sont associés les collectivités territoriales et les établissements publics de coopération intercommunale concernés et les consultations, la concertation et l'enquête publique mentionnées aux articles R. 562-2, R. 562-7 et R. 562-8 sont effectuées dans les seules communes sur le territoire desquelles la révision est prescrite.
+Lorsque la révision ne porte que sur une partie du territoire couvert par le plan, seuls sont associés les collectivités territoriales et les établissements publics de coopération intercommunale concernés, et les consultations, la concertation et l'enquête publique mentionnées aux articles R. 562-2, R. 562-7 et R. 562-8 sont effectuées dans les seules communes sur le territoire desquelles la révision est prescrite.
 
 Dans le cas visé à l'alinéa précédent, les documents soumis à consultation et à l'enquête publique comprennent :
 
@@ -315,19 +313,29 @@ Dans le cas visé à l'alinéa précédent, les documents soumis à consultation
 
 2° Un exemplaire du plan tel qu'il serait après révision avec l'indication, dans le document graphique et le règlement, des dispositions faisant l'objet d'une révision et le rappel, le cas échéant, de la disposition précédemment en vigueur.
 
-Pour l'enquête publique, les documents comprennent en outre les avis requis en application de l'article R. 562-7.
-
-> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1269 du 26 décembre 2026 - art. 7
 
 ##### Article R562-10-2
 
-I. – La modification est prescrite par un arrêté préfectoral. Cet arrêté précise l'objet de la modification, définit les modalités de la concertation et de l'association des communes et des établissements publics de coopération intercommunale concernés, et indique le lieu et les heures où le public pourra consulter le dossier et formuler des observations. Cet arrêté est publié en caractères apparents dans un journal diffusé dans le département et affiché dans chaque mairie et au siège de chaque établissement public de coopération intercommunale compétent pour l'élaboration des documents d'urbanisme sur le territoire desquels le plan est applicable. L'arrêté est publié huit jours au moins avant le début de la mise à disposition du public et affiché dans le même délai et pendant toute la durée de la mise à disposition.
+I. – La modification est prescrite par un arrêté préfectoral. Cet arrêté précise l'objet de la modification, définit les modalités de la concertation et de l'association des communes et des établissements publics de coopération intercommunale concernés, et indique le lieu et les heures où le public pourra consulter le dossier et formuler des observations. Cet arrêté est publié en caractères apparents dans un journal diffusé dans le département et au recueil des actes administratifs de l'Etat dans le département. L'arrêté est publié huit jours au moins avant le début de la mise à disposition du public.
 
-II. – Seuls sont associés les communes et les établissements publics de coopération intercommunale concernés et la concertation et les consultations sont effectuées dans les seules communes sur le territoire desquelles la modification est prescrite. Le projet de modification et l'exposé de ses motifs sont mis à la disposition du public en mairie des communes concernées. Le public peut formuler ses observations dans un registre ouvert à cet effet.
+II. – Seuls sont associés les communes et les établissements publics de coopération intercommunale concernés, et la concertation et les consultations sont effectuées dans les seules communes sur le territoire desquelles la modification est prescrite. Le projet de modification et l'exposé de ses motifs sont mis à la disposition du public en mairie des communes concernées. Le public peut formuler ses observations dans un registre ouvert à cet effet.
 
-III. – La modification est approuvée par un arrêté préfectoral qui fait l'objet d'une publicité et d'un affichage dans les conditions prévues au premier alinéa de l'article R. 562-9.
+L'avis des conseils municipaux et des organes délibérants des établissements publics de coopération intercommunale est réputé favorable s'il n'a pas été rendu dans un délai de deux mois à compter de la réception de la demande.
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+II bis. – Lorsque le représentant de l'Etat dans le département met en œuvre le deuxième alinéa du II de l'article L. 562-4-1, la consultation du public, prévue par les I et II du présent article, s'effectue par la transmission aux propriétaires concernés du projet de modification du plan et de son exposé des motifs.
+
+Leur avis est réputé favorable à défaut de réponse dans un délai d'un mois à compter de la réception de ces documents.
+
+III. – La modification est approuvée par un arrêté préfectoral qui fait l'objet d'une publicité dans les conditions prévues au premier alinéa de l'article R. 562-9.
+
+> Décret n°2026-1269 du 26 décembre 2026 - art. 8
+
+##### Article R562-10-3
+
+L'arrêté du représentant de l'Etat dans le département qui rectifie une erreur matérielle fait l'objet d'une mention au recueil des actes administratifs de l'Etat dans le département et est notifié aux maires des communes ainsi qu'aux présidents des établissements publics de coopération intercommunale compétents pour l'élaboration des documents d'urbanisme concernés.
+
+> Décret n°2026-1269 du 26 décembre 2026 - art. 9
 
 ##### Article R562-11
 
@@ -335,7 +343,7 @@ Le décret du 20 octobre 1937 relatif aux plans de surfaces submersibles, le dé
 
 > Décret n°2019-715 du 5 juillet 2019 - art. 1 · Code de l'environnement - art. R562-12 (T)
 
-#### Sous-section 2 : Dispositions particulières relatives aux aléas débordement de cours d'eau et submersion marine
+#### Sous-section 2 : Dispositions particulières relatives aux aléas débordement de cours d'eau, ruissellements et submersion marine
 
 
 ##### Paragraphe 1 : Introduction
@@ -345,104 +353,101 @@ Le décret du 20 octobre 1937 relatif aux plans de surfaces submersibles, le dé
 
 Les dispositions de la présente sous-section sont applicables, en complément de la sous-section 1, aux aléas suivants :
 
- 1° Débordement de cours d'eau, à l'exclusion des débordements de cours d'eau torrentiels (qui ont pour caractéristiques une forte pente et un charriage important de matériaux solides) ;
+1° Débordement de cours d'eau, à l'exclusion des débordements de cours d'eau torrentiels (qui ont pour caractéristiques une forte pente et un charriage important de matériaux solides) ;
 
- 2° Submersion marine.
+2° Submersion marine ;
+
+3° Ruissellements.
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 13
 
 ###### Article R562-11-2
 
-Dans le cas de plans de prévention des risques naturels prévisibles pour les aléas débordement de cours d'eau et submersion marine, la délimitation des zones et la définition des mesures prévues à l'article L. 562-1 se fondent sur :
+Dans le cas de plans de prévention des risques naturels prévisibles pour les aléas débordement de cours d'eau, ruissellements et submersion marine, la délimitation des zones et la définition des mesures prévues à l'article L. 562-1 se fondent sur :
 
 1° La carte de l'aléa de référence mentionnée à l'article R. 562-11-4 ;
 
-2° La carte de l'aléa à échéance 100 ans mentionnée à l'article R. 562-11-5 dans le cas de l'aléa submersion marine ;
+2° (Abrogé) ;
 
 3° L'analyse des enjeux, que sont notamment les personnes, les biens et les activités économiques, susceptibles d'être affectés par l'aléa.
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 14
 
 ##### Paragraphe 2 : Détermination, qualification et représentation cartographique de l'aléa de référence
 
 
 ###### Article R562-11-3
 
-L'élaboration d'un plan de prévention des risques concernant les aléas débordement de cours d'eau et submersion marine nécessite la détermination préalable d'un aléa de référence. Cet aléa de référence est déterminé à partir de l'évènement le plus important connu et documenté ou d'un évènement théorique de fréquence centennale, si ce dernier est plus important. Dans le cas de l'aléa de référence pour la submersion marine, une hauteur supplémentaire, précisée par arrêté du ministre chargé de la prévention des risques majeurs, est intégrée afin de tenir compte de l'élévation du niveau moyen de la mer due aux conséquences à court terme du changement climatique.
+Pour les plans de prévention des risques relatifs aux débordements de cours d'eau ou aux ruissellements, l'aléa de référence est déterminé en retenant l'évènement le plus important connu et documenté ou, s'il est plus important, un évènement théorique de fréquence centennale majoré pour prendre en compte les effets du changement climatique.
 
-S'agissant des plans de prévention des risques concernant l'aléa débordement de cours d'eau, sur certains secteurs à faibles ou sans enjeux, l'approche hydrogéomorphologique peut être utilisée pour déterminer l'aléa de référence.
+Pour les plans de prévention des risques concernant l'aléa submersion marine, l'aléa de référence est déterminé en retenant l'évènement le plus important connu et documenté ou un évènement théorique de fréquence centennale, si ce dernier est plus important. Cet aléa est majoré pour prendre en compte l'élévation du niveau moyen de la mer due aux conséquences du changement climatique.
 
-En ce qui concerne les systèmes d'endiguement autorisés au titre de l'article R. 562-14, la détermination de l'aléa de référence prend en compte des scénarios de défaillance de ces systèmes.
+La détermination de l'aléa de référence prend en compte les scénarios de défaillance des systèmes d'endiguement autorisés au titre de l'article R. 562-14.
+
+Un arrêté du ministre chargé de la prévention des risques majeurs fixe les coefficients de majoration applicables à la pluie centennale et au débit centennal des cours d'eau, ainsi que la hauteur supplémentaire correspondant à l'élévation du niveau moyen de la mer. Ces valeurs sont déterminées en tenant compte de la trajectoire de réchauffement de référence pour l'adaptation au changement climatique mentionnée à l'article R. 229-1, pour un horizon temporel de référence déterminé. Elles peuvent, le cas échéant, être déclinées par territoire.
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 15
 
 ###### Article R562-11-4
 
-I.-L'aléa de référence est qualifié et représenté de manière cartographique, selon au maximum quatre niveaux : “ faible ”, “ modéré ”, “ fort ” et “ très fort ”, en fonction de la hauteur d'eau ainsi que de la dynamique liée à la combinaison de la vitesse d'écoulement de l'eau et de la vitesse de montée des eaux.
+I. - L'aléa de référence est qualifié et représenté de manière cartographique, selon au maximum quatre niveaux : “ faible ”, “ modéré ”, “ fort ” et “ très fort ”, en fonction de la hauteur d'eau ainsi que de la dynamique liée à la combinaison de la vitesse d'écoulement de l'eau et de la vitesse de montée des eaux.
 
- Les modalités de qualification des niveaux de l'aléa de référence sont précisées par arrêté du ministre chargé de la prévention des risques majeurs.
+Les modalités de qualification des niveaux de l'aléa de référence sont précisées par arrêté du ministre chargé de la prévention des risques majeurs.
 
- Toutefois, les bandes de précaution à l'arrière des systèmes d'endiguement sont classées en zone d'aléa de référence très fort. La largeur de cette bande de précaution est égale à cent fois la différence entre la hauteur d'eau maximale qui serait atteinte à l'amont de l'ouvrage du fait de la survenance de l'aléa de référence et le terrain naturel immédiatement derrière lui. Cette largeur peut être adaptée sur la base d'éléments techniques de l'ouvrage fournis par son propriétaire ou son gestionnaire ; elle ne peut toutefois pas être inférieure à une largeur définie par arrêté du ministre chargé de la prévention des risques majeurs.
+Pour l'aléa débordement de cours d'eau, le lit mineur est classé en aléa “très fort”.
 
- De même, dans le cas des plans de prévention des risques relatifs à l'aléa submersion marine, l'aléa de référence intègre la prise en compte des chocs mécaniques des vagues et des projections de matériaux. Dans les secteurs qui y sont soumis, cette prise en compte se traduit par la matérialisation d'une bande particulière. Cette bande particulière est classée en zone d'aléa de référence modéré à très fort, en fonction de l'intensité du phénomène.
+L'emprise des systèmes d'endiguement et les bandes de précaution à l'arrière de ces systèmes sont classées en zone d'aléa de référence très fort. La largeur de ces bandes de précaution est déterminée selon des modalités définies par arrêté du ministre chargé de la prévention des risques majeurs.
 
- II.-En sus de l'aléa de référence, la représentation cartographique fait également apparaître, à titre informatif, les zones protégées par un système d'endiguement dont le niveau de protection est au moins égal à l'aléa de référence. Cette représentation est sans incidence sur la qualification de l'aléa de référence.
+Dans le cas des plans de prévention des risques relatifs à l'aléa submersion marine, l'aléa de référence intègre la prise en compte des chocs mécaniques des vagues et des projections de matériaux. Dans les secteurs qui y sont soumis, cette prise en compte se traduit par la matérialisation d'une bande particulière. Cette bande particulière est classée en zone d'aléa de référence modéré à très fort, en fonction de l'intensité du phénomène.
 
-**Notes :**
-
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
->
-
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
-
-###### Article R562-11-5
-
-S'agissant de la submersion marine, l'aléa à échéance 100 ans correspond à l'aléa de référence mentionné à l'article R. 562-11-3 auquel est ajoutée une marge supplémentaire, précisée par arrêté du ministre chargé de la prévention des risques majeurs. Cet aléa supplémentaire correspond à la prise en compte des impacts du changement climatique à échéance 100 ans. L'aléa à échéance 100 ans est qualifié et représenté de manière cartographique selon les mêmes dispositions que celles prévues à l'article R. 562-11-4.
+II. - En sus de l'aléa de référence, la représentation cartographique fait également apparaître, à titre informatif, les zones protégées par un système d'endiguement dont le niveau de protection est au moins égal à l'aléa de référence. Cette représentation est sans incidence sur la qualification de l'aléa de référence.
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 16
 
 ##### Paragraphe 3 : Zonage réglementaire et règlement
 
 
 ###### Article R562-11-6
 
-Le règlement détermine notamment les limitations au droit de construire dans les zones définies par le plan de prévention des risques. Pour ce qui concerne les constructions nouvelles, les limitations au droit de construire prévues au 3° de l'article R. 562-3 sont les suivantes :
+I. - Le règlement détermine notamment les limitations au droit de construire prévues au 3° de l'article R. 562-3 dans les zones définies par le plan de prévention des risques.
 
-I.-Dans les zones non urbanisées, dans les zones d'aléas de référence faible, modéré, fort ou très fort, le règlement du plan de prévention des risques interdit toute construction nouvelle ;
+II. - Dans les zones exposées à l'aléa de référence défini à l'article R. 562-11-3, les dispositions suivantes s'appliquent :
+
+A. - Dans les zones non urbanisées, dans les zones d'aléas de référence faible, modéré, fort ou très fort, le règlement du plan de prévention des risques interdit toute construction nouvelle ;
 
 Toutefois, dans les zones d'aléas de référence faible ou modéré, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-II.-Dans les zones urbanisées, en dehors des centres urbains :
+B. - Dans les zones urbanisées, en dehors des centres urbains :
 
-1° Dans les zones d'aléa de référence faible et modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
+1° Dans les zones d'aléa de référence faible ou modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
 
-2° Dans les zones d'aléa de référence fort et très fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions réalisées dans le cadre d'une opération de renouvellement urbain ayant pour effet de réduire la vulnérabilité sur le périmètre de l'opération. Toute autre construction nouvelle est interdite.
+2° Dans les zones d'aléa de référence fort ou très fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions réalisées dans le cadre d'une opération de renouvellement urbain ayant pour effet de réduire la vulnérabilité sur le périmètre de l'opération. Toute autre construction nouvelle est interdite.
 
 Toutefois, dans les zones protégées par un système d'endiguement dont le niveau de protection est au moins égal à l'aléa de référence, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-III.-Dans les centres urbains :
+C. - Dans les centres urbains :
 
-1° Dans les zones d'aléa de référence faible et modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
+1° Dans les zones d'aléa de référence faible ou modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
 
 2° Dans les zones d'aléa de référence fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles suivantes :
 
@@ -458,24 +463,30 @@ Toutefois, des exceptions peuvent être autorisées si elles répondent aux cond
 
 Toutefois, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-IV.-Au sein des zones d'aléa de référence, le règlement du plan de prévention des risques peut également distinguer des zones particulières au regard du risque de débordement de cours d'eau et de submersion marine, dans lesquelles toute construction nouvelle est interdite.
+III. - Au sein des zones d'aléa de référence, le règlement du plan de prévention des risques peut également distinguer des zones particulières, dans lesquelles toute construction nouvelle est interdite.
 
-A l'intérieur ou en dehors des zones d'aléa de référence, le règlement du plan de prévention des risques peut également interdire :
+IV. - A l'intérieur ou en dehors des zones d'aléa de référence, le règlement du plan de prévention des risques prévoir des mesures d'interdiction ou des prescriptions applicables :
 
--les constructions nouvelles dont les caractéristiques ou l'usage rendent l'évacuation complexe ;
+- aux constructions nouvelles dont les caractéristiques, la localisation ou l'usage rendent l'évacuation complexe ;
 
--les constructions nécessaires à la gestion de crise ;
+- aux constructions nécessaires à la gestion de crise ;
 
--les constructions pouvant engendrer des pollutions en cas d'inondation.
+- aux constructions, ouvrages, travaux ou exploitations pouvant aggraver les risques ou en provoquer de nouveaux, notamment celles pouvant engendrer des pollutions en cas d'inondation.
 
-V.-Une reconstruction après sinistre n'est pas considérée comme une construction nouvelle au sens du présent article.
+V. - Dans les zones en principe inconstructibles en application du présent article, le règlement du plan de prévention des risques peut préciser les types de construction qui, compte tenu de leurs caractéristiques, peuvent ne pas être interdits et les soumet à prescriptions. Dans tous les cas, ces constructions n'ont pas pour vocation d'accueillir des personnes vulnérables et ne sont pas des lieux de sommeil.
+
+VI. - Sans préjudice de l'article R. 562-5, le règlement peut soumettre à prescriptions les modifications apportées aux biens construits ou aménagés, conformément aux dispositions du code de l'urbanisme, avant l'approbation du plan, lorsqu'elles sont susceptibles d'aggraver les risques ou d'en provoquer de nouveaux.
+
+VII. - Une reconstruction après sinistre n'est pas considérée comme une construction nouvelle au sens du présent article.
+
+Elle peut toutefois être interdite ou faire l'objet de prescriptions.
 
 **Notes :**
 
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+> Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1er février 2027.
 >
 
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 18
 
 ###### Article R562-11-7
 
@@ -508,36 +519,6 @@ c) Une conception de l'aménagement permettant la sécurité des personnes et de
 d) Les dispositions en matière d'alerte et de gestion de crise, y compris les délais prévisibles d'alerte et de secours au vu des caractéristiques de l'aléa ;
 
 e) La réduction de la vulnérabilité à l'échelle du bassin de vie, par une action à une échelle plus large que celle du projet.
-
-**Notes :**
-
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
->
-
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
-
-###### Article R562-11-8
-
-Dans les zones en principe inconstructibles en application de l'article R. 562-11-6, par exception, le règlement du plan de prévention des risques précise, le cas échéant, les types de construction qui, compte tenu de leurs caractéristiques, peuvent ne pas être interdits et les soumet à prescriptions. Dans tous les cas, ces constructions n'ont pas pour vocation d'accueillir des personnes vulnérables et ne sont pas des lieux de sommeil.
-
-**Notes :**
-
-> Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
->
-
-> Décret n°2019-715 du 5 juillet 2019 - art. 1
-
-###### Article R562-11-9
-
-I.-En complément des exigences mentionnées à l'article R. 562-11-6, s'agissant des plans de prévention des risques relatifs à l'aléa submersion marine, le règlement respecte les dispositions suivantes :
-
-1° Dans les zones non urbanisées où le niveau de l'aléa de référence est nul mais le niveau de l'aléa à échéance 100 ans est fort ou très fort, le règlement du plan de prévention des risques interdit les constructions nouvelles ;
-
-2° Dans les zones non urbanisées où le niveau de l'aléa de référence est nul mais le niveau de l'aléa à échéance 100 ans est faible ou modéré, le règlement du plan de prévention des risques soumet à prescriptions les constructions nouvelles ou les interdit ;
-
-3° Dans les zones urbanisées où le niveau de l'aléa de référence est nul mais le niveau de l'aléa à échéance 100 ans n'est pas nul, le règlement du plan de prévention des risques soumet à prescriptions les constructions nouvelles.
-
-II.-Lorsque le règlement du plan de prévention des risques relatifs à l'aléa submersion marine soumet à prescriptions les constructions nouvelles, ces prescriptions sont définies à partir de l'aléa à échéance 100 ans.
 
 **Notes :**
 
@@ -1751,21 +1732,23 @@ Les schémas de prévention des risques naturels peuvent être modifiés selon l
 
 #### Article R565-5
 
-I.-La commission départementale des risques naturels majeurs concourt à l'élaboration et la mise en oeuvre, dans le département, des politiques de prévention des risques naturels majeurs.
+I. - La commission départementale des risques naturels majeurs concourt à l'élaboration et la mise en oeuvre, dans le département, des politiques de prévention des risques naturels majeurs.
 
 Elle peut notamment être consultée par le préfet sur tout rapport, programme ou projet ayant trait à la prévention ou à la gestion de ces risques, sur la nature et le montant prévisionnel des aides aux travaux permettant de réduire le risque et sur l'impact des servitudes, instituées en application de l'article L. 211-12, sur le développement durable de l'espace rural.
 
-II.-Elle émet un avis sur :
+II. - Elle émet un avis sur :
 
 1° Les projets de schémas de prévention des risques naturels et leur exécution ;
 
 2° La délimitation des zones de rétention temporaire des eaux de crue ou de ruissellement et des zones de mobilité d'un cours d'eau mentionnées à l'article L. 211-12, ainsi que les obligations faites aux propriétaires et exploitants des terrains ;
 
-3° La délimitation des zones d'érosion, les programmes d'action correspondants et leur application dans les conditions prévues par les articles R. 114-1, R. 114-3 et R. 114-4 du code rural et de la pêche maritime.
+3° La délimitation des zones d'érosion, les programmes d'action correspondants et leur application dans les conditions prévues par les articles R. 114-1, R. 114-3 et R. 114-4 du code rural et de la pêche maritime ;
 
-III.-Elle est informée, chaque année, des demandes de reconnaissance de l'état de catastrophe naturelle et de l'utilisation du fonds de prévention des risques naturels majeurs.
+4° La programmation pluriannuelle indicative des plans de prévention des risques naturels prévisibles prévue à l'article R. 562-1-1.
 
-> Décret n°2006-665 du 7 juin 2006 - art. 34 (Ab) · Ordonnance n°2010-462 du 6 mai 2010 - art. 1
+III. - Elle est informée, chaque année, des demandes de reconnaissance de l'état de catastrophe naturelle et de l'utilisation du fonds de prévention des risques naturels majeurs.
+
+> Décret n°2006-665 du 7 juin 2006 - art. 34 (Ab) · Décret n°2026-1269 du 26 décembre 2026 - art. 10
 
 #### Article R565-6
 
@@ -2017,34 +2000,6 @@ IV.-Le plan de gestion des risques d'inondation est approuvé par arrêté du pr
 
 ### Section 5 : Stratégies locales
 
-
-#### Article R566-14
-
-Le préfet coordonnateur de bassin arrête, au plus tard deux ans après avoir arrêté la liste des territoires mentionnés à l'article L. 566-5 et après avis de la commission administrative du bassin, la liste des stratégies locales à élaborer pour les territoires à risque important d'inondation, leurs périmètres, les délais dans lesquels elles sont arrêtées et leurs objectifs.
-
-> Décret n°2025-1326 du 26 décembre 2025 - art. 12
-
-#### Article R566-15
-
-Un arrêté du préfet de département ou, lorsque le périmètre de la stratégie locale englobe un territoire s'étendant sur deux ou plusieurs départements, un arrêté conjoint des préfets intéressés désigne les parties prenantes concernées, ainsi que le service de l'Etat chargé de coordonner l'élaboration, la révision et le suivi de la mise en œuvre de la stratégie locale sous l'autorité du ou des préfets concernés.
-
-> Décret n°2025-1326 du 26 décembre 2025 - art. 13
-
-#### Article R566-16
-
-La stratégie locale, élaborée en application des dispositions de l'article L. 566-8, est approuvée par arrêté du préfet de département ou, lorsque le périmètre de la stratégie locale englobe un territoire s'étendant sur deux ou plusieurs départements, un arrêté conjoint des préfets intéressés, après avis du préfet coordonnateur de bassin. Elle comporte :
-
-1° La synthèse de l'évaluation préliminaire des risques d'inondation pour son périmètre ;
-
-2° Les cartes des surfaces inondables et les cartes des risques d'inondation pour les territoires mentionnés à l'article L. 566-5 et inclus dans son périmètre ;
-
-3° Les objectifs fixés par le plan de gestion des risques d'inondation pour les territoires mentionnés à l'article L. 566-5 et inclus dans son périmètre.
-
-La stratégie locale identifie des mesures, à l'échelle de son périmètre, relevant des catégories mentionnées aux 1°,2°,3° et 4° de l'article L. 566-7 et concourant à la réalisation des objectifs fixés par le plan de gestion des risques d'inondation. Elle identifie notamment les mesures de prévention, de protection et de sauvegarde adaptées aux territoires concernés.
-
-Les stratégies locales ne comprennent pas de mesures augmentant sensiblement, du fait de leur portée ou de leur impact, les risques d'inondation en amont ou en aval, à moins que ces mesures n'aient été coordonnées et qu'une solution ait été dégagée d'un commun accord dans le cadre de l'établissement des stratégies locales.
-
-> Décret n°2025-1326 du 26 décembre 2025 - art. 14
 
 ### Section 6 : Dispositions communes
 

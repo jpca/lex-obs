@@ -3,7 +3,7 @@ code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-reglementaire — livre-Ier-le-droit-a-la-mobilite — titre-Ier-dispositions-generales"
 version_du: 2026-11-04
-articles: 53
+articles: 56
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -565,6 +565,34 @@ La sanction est notifiée selon les modalités prévues au premier alinéa.
 Le site internet https://transport.data.gouv.fr constitue le point d'accès national mentionné à l'article 3 du règlement délégué (UE) 2017/1926 de la Commission du 31 mai 2017 complétant la directive 2010/40/UE du Parlement européen et du Conseil en ce qui concerne la mise à disposition, dans l'ensemble de l'Union, de services d'information sur les déplacements multimodaux.
 
 > Décret n°2020-1753 du 28 décembre 2020 - art. 1
+
+#### Article D1115-1-1
+
+Les données concernant les déplacements multimodaux et la circulation qui sont mises à jour et rendues accessibles et réutilisables par l'intermédiaire du Point d'accès national tel que défini à l'article 3 du règlement délégué (UE) 2017/1926 de la Commission du 31 mai 2017 complétant la directive 2010/40/UE du Parlement européen et du Conseil en ce qui concerne la mise à disposition dans l'ensemble de l'Union, de services d'information sur les déplacements multimodaux sont :
+
+ 1° Les données statiques ;
+
+ 2° Les données historiques ;
+
+ 3° Les données observées ;
+
+ 4° Les données dynamiques.
+
+> Décret n°2026-1298 du 26 décembre 2026 - art. 1
+
+#### Article D1115-1-2
+
+Les formats, les caractéristiques, les exigences minimales de qualité des données énumérées à l'article D. 1115-1-1 ainsi que les métadonnées associées sont précisés par arrêté du ministre chargé des transports.
+
+ Les prescriptions de ces données sont accessibles sur le site internet du point d'accès national mentionné à l'article D. 1115-1.
+
+> Décret n°2026-1298 du 26 décembre 2026 - art. 1
+
+#### Article D1115-1-3
+
+Les détenteurs et utilisateurs de données mentionnés au 1° de l'article L. 1115-1, notamment les autorités chargées des transports, les collectivités territoriales et leurs groupements, les fournisseurs de services de partage de véhicules, cycles et engins de déplacement personnel ont la responsabilité de fournir les données par l'intermédiaire du point d'accès national mentionné à l'article D. 1115-1, y compris quand ils en confient la charge à un tiers.
+
+> Décret n°2026-1298 du 26 décembre 2026 - art. 1
 
 #### Article R1115-2
 

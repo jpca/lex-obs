@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-IV-les-etablissements-d-enseigneme — titre-II-les-colleges-et-les-lycees"
-version_du: 2026-10-31
+version_du: 2026-12-30
 articles: 321
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1858,12 +1858,14 @@ Nul ne peut être membre du conseil d'administration, s'il a été privé par ju
 
 En matière disciplinaire, sont applicables aux élèves des lycées professionnels maritimes les dispositions des sous-sections 1 à 3 et 5 de la section II du chapitre unique du titre Ier de la partie réglementaire du livre V, à l'exception des articles R. 511-15, R. 511-17 à R. 511-19, R. 511-20, R. 511-23 et R. 511-29.
 
+ Pour l'application du précédent alinéa, la référence au directeur académique des services de l'éducation nationale est remplacée par la référence au directeur interrégional de la mer.
+
 **Notes :**
 
-> Conformément à l'article 12 du décret n° 2019-906 du 30 août 2019, ces dispositions s'appliquent aux procédures disciplinaires engagées à raison de faits commis à compter de la rentrée scolaire 2019.
+> Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.
 >
 
-> Décret n°2008-263 du 14 mars 2008 (V) · Décret n°2019-906 du 30 août 2019 - art. 6
+> Décret n°2008-263 du 14 mars 2008 (V) · Décret n°2026-1280 du 26 décembre 2026 - art. 1
 
 #### Sous-section 3 : Organisation financière
 

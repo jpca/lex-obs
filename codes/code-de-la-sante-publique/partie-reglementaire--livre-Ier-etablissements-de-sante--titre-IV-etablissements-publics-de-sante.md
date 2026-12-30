@@ -1795,7 +1795,7 @@ Le directeur tient le programme d'actions et le rapport annuel à la disposition
 
 ##### Article R6144-3
 
-I.-La composition de la commission médicale d'établissement des centres hospitaliers est fixée comme suit :
+I. - La composition de la commission médicale d'établissement des centres hospitaliers est fixée comme suit :
 
 1° L'ensemble des chefs de pôle d'activités cliniques et médico-techniques de l'établissement ;
 
@@ -1809,9 +1809,9 @@ I.-La composition de la commission médicale d'établissement des centres hospit
 
 6° Des représentants des internes comprenant un représentant pour les internes de médecine générale, un représentant pour les internes de médecine des autres spécialités, un représentant pour les internes de pharmacie et un représentant pour les internes en odontologie ;
 
-7° Un représentant des étudiants hospitaliers en second cycle des études de maïeutique, lorsque la structure de formation en maïeutique est rattachée à un centre hospitalier.
+7° Un représentant des étudiants hospitaliers en maïeutique.
 
-II.-Assistent en outre avec voix consultative :
+II. - Assistent en outre avec voix consultative :
 
 1° Le président du directoire ou son représentant ;
 
@@ -1831,16 +1831,11 @@ Le président du directoire peut se faire assister de toute personne de son choi
 
 La commission médicale d'établissement peut désigner, en concertation avec le directeur de l'établissement, au plus cinq invités représentant les partenaires extérieurs coopérant avec l'établissement dans la mise en œuvre d'actions de santé publique. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale.
 
-**Notes :**
-
-> Conformément à l'article 7 du décret n° 2021-675 du 27 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
->
-
-> Décret n°2021-675 du 27 mai 2021 - art. 4 · Code de la santé publique - art. R714-16-1-1 (Ab)
+> Décret n°2026-1283 du 26 décembre 2026 - art. 1 · Code de la santé publique - art. R714-16-1-1 (Ab)
 
 ##### Article R6144-3-1
 
-I.-La composition de la commission médicale d'établissement des centres hospitaliers universitaires est fixée comme suit :
+I. - La composition de la commission médicale d'établissement des centres hospitaliers universitaires est fixée comme suit :
 
 1° L'ensemble des chefs de pôle d'activités cliniques et médico-techniques lorsque l'établissement compte moins de onze pôles ; lorsque le nombre de chefs de pôles est supérieur ou égal à onze, le règlement intérieur de l'établissement détermine le nombre de représentants élus par et parmi les chefs de pôle, ce nombre ne pouvant être inférieur à dix ;
 
@@ -1856,15 +1851,15 @@ I.-La composition de la commission médicale d'établissement des centres hospit
 
 7° Des représentants des internes comprenant un représentant pour les internes de médecine générale, un pour les internes de médecine des autres spécialités, un pour les internes de pharmacie et un pour les internes en odontologie ;
 
-8° Des représentants des étudiants hospitaliers comprenant un représentant pour les étudiants hospitaliers en médecine, un représentant pour les étudiants hospitaliers en pharmacie, un représentant pour les étudiants hospitaliers en odontologie et un représentant pour les étudiants en second cycle des études de maïeutique.
+8° Des représentants des étudiants hospitaliers comprenant un représentant pour les étudiants hospitaliers en médecine, un représentant pour les étudiants hospitaliers en pharmacie, un représentant pour les étudiants hospitaliers en odontologie et un représentant pour les étudiants hospitaliers en maïeutique.
 
 Les représentants mentionnés au 3° et au 4° sont en nombre égal. Toutefois, lorsque les personnels enseignants et universitaires représentent moins de 10 % des praticiens titulaires de l'établissement le règlement intérieur peut prévoir une dérogation à cette règle.
 
-II.-Assistent en outre avec voix consultative :
+II. - Assistent en outre avec voix consultative :
 
 1° Le président du directoire ou son représentant ;
 
-2° Les directeurs d'unité de formation et de recherche de médecine ou le président du Comité de coordination de l'enseignement médical et, quand ils existent, le directeur d'unité de formation et de recherche de pharmacie et le directeur d'unité de formation et de recherche d'odontologie ;
+2° Les directeurs d'unité de formation et de recherche de médecine ou le président du Comité de coordination de l'enseignement médical et, quand ils existent, le directeur d'unité de formation et de recherche de pharmacie, le directeur d'unité de formation et de recherche d'odontologie et le directeur d'unité de formation et de recherche de maïeutique ou de l'une des composantes qui assurent ces formations au sens de l'article L. 713-4 du code de l'éducation ;
 
 3° Le président de la commission des soins infirmiers, de rééducation et médico-techniques ;
 
@@ -1882,12 +1877,7 @@ Le président du directoire peut se faire assister de toute personne de son choi
 
 La commission médicale d'établissement peut désigner, en concertation avec le directeur de l'établissement, au plus cinq invités représentant les partenaires extérieurs coopérant avec l'établissement dans la mise en œuvre d'actions de santé publique. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale.
 
-**Notes :**
-
-> Conformément à l'article 7 du décret n° 2021-675 du 27 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
->
-
-> Décret n°2021-675 du 27 mai 2021 - art. 4
+> Décret n°2026-1283 du 26 décembre 2026 - art. 1
 
 ##### Article R6144-3-2
 
@@ -1900,7 +1890,7 @@ La répartition et le nombre des sièges au sein de la commission sont détermin
 
 ##### Article R6144-4
 
-I.-En dehors des membres de droit, des représentants des internes et des membres qui assistent avec voix consultative aux réunions de la commission, les sièges sont pourvus pour chaque catégorie de représentants par la voie de l'élection au scrutin secret uninominal majoritaire à deux tours. Il est prévu un suppléant pour chaque siège attribué.
+I. - En dehors des membres de droit, des représentants des internes et des membres qui assistent avec voix consultative aux réunions de la commission, les sièges sont pourvus pour chaque catégorie de représentants par la voie de l'élection au scrutin secret uninominal majoritaire à deux tours. Il est prévu un suppléant pour chaque siège attribué.
 
 Nul ne peut être électeur et éligible à plus d'un titre.
 
@@ -1910,17 +1900,17 @@ La durée des mandats est fixée à quatre ans renouvelables. Elle peut être ex
 
 Les représentants des internes sont désignés tous les six mois à chaque début de stage. Ils sont nommés par le président du directoire après avis des organisations représentatives des internes siégeant au sein de la commission de subdivision dont relève l'établissement.
 
-Les représentants des étudiants hospitaliers sont désignés pour deux ans. Ils sont nommés par le président du directoire sur proposition des étudiants siégeant au sein des conseils des unités de formation et de recherche liées par convention à l'établissement. Le représentant des étudiants en second cycle des études de maïeutique est nommé pour deux ans par le président du directoire sur proposition des étudiants siégeant au sein du conseil de la composante universitaire liée par convention à l'établissement ou sur proposition des étudiants siégeant au sein du conseil technique de l'école hospitalière rattachée à l'établissement.
+Les représentants des étudiants hospitaliers sont désignés pour deux ans. Ils sont nommés par le président du directoire sur proposition des étudiants siégeant au sein des conseils des unités de formation et de recherche ou de la composante universitaire liées par convention à l'établissement.
 
-II.-Lorsqu'un membre titulaire démissionne ou cesse d'appartenir à la catégorie ou à la discipline qu'il représente en cours de mandat, il est remplacé par le suppléant de la même catégorie ou de la même discipline qui a obtenu le plus grand nombre de voix.
+II. - Lorsqu'un membre titulaire démissionne ou cesse d'appartenir à la catégorie ou à la discipline qu'il représente en cours de mandat, il est remplacé par le suppléant de la même catégorie ou de la même discipline qui a obtenu le plus grand nombre de voix.
 
 Les fonctions des nouveaux membres prennent fin à la date à laquelle auraient cessé celles des membres qu'ils remplacent.
 
 En l'absence d'autre membre suppléant dans la catégorie ou la discipline considérée, il est aussitôt pourvu au remplacement du membre suppléant devenu titulaire, dans des conditions prévues par le règlement intérieur de l'établissement.
 
-III.-La convocation ainsi que l'organisation des élections incombent au directeur de l'établissement. Il proclame les résultats et arrête la liste des membres de la commission médicale d'établissement.
+III. - La convocation ainsi que l'organisation des élections incombent au directeur de l'établissement. Il proclame les résultats et arrête la liste des membres de la commission médicale d'établissement.
 
-> Décret n°2019-294 du 9 avril 2019 - art. 1 · Code de la santé publique - art. R714-16-2 (Ab) · Code de la santé publique - art. R714-16-2 (M)
+> Décret n°2026-1283 du 26 décembre 2026 - art. 1 · Code de la santé publique - art. R714-16-2 (Ab) · Code de la santé publique - art. R714-16-2 (M)
 
 #### Sous-section 5 : Président et vice-président
 

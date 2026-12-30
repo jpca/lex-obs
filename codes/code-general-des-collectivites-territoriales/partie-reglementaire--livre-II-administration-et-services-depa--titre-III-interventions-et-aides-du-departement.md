@@ -120,7 +120,7 @@ III. - Dans le domaine de la gestion des milieux aquatiques et de prévention de
 
 3° Le recensement des digues existantes, l'identification des autres ouvrages ou infrastructures susceptibles de contribuer à la prévention des inondations conformément au II de l'article L. 566-12-1 du code de l'environnement et à la définition de systèmes d'endiguement et d'aménagements hydrauliques, au sens des articles R. 562-13 et R. 562-18 du même code, qui sont susceptibles d'être constitués à partir de ces ouvrages et infrastructures ;
 
-4° La mise en cohérence entre, d'une part, les actions de prévention des inondations décidées dans le cadre de l'exercice de la compétence de gestion des milieux aquatiques et de prévention des inondations définie au I bis de l'article L. 211-7 du code de l'environnement et, d'autre part, les autres actions concourant à la gestion des risques d'inondation conformément aux articles L. 566-2 et L. 566-8 du même code.
+4° La mise en cohérence entre, d'une part, les actions de prévention des inondations décidées dans le cadre de l'exercice de la compétence de gestion des milieux aquatiques et de prévention des inondations définie au I bis de l'article L. 211-7 du code de l'environnement et, d'autre part, les autres actions concourant à la gestion des risques d'inondation conformément à l'article L. 566-2 du même code.
 
 IV. - Dans le domaine de la voirie, qui, au sens de la présente section, comprend les chaussées, trottoirs, pistes cyclables, équipements routiers ouverts à la circulation publique et ouvrages d'art, l'assistance technique porte sur :
 
@@ -136,25 +136,25 @@ IV. - Dans le domaine de la voirie, qui, au sens de la présente section, compre
 
 V. - Dans le domaine de la mobilité, l'assistance technique porte sur :
 
- 1° L'organisation des services réguliers de transport public de personnes ;
+1° L'organisation des services réguliers de transport public de personnes ;
 
- 2° L'organisation des services à la demande de transport public de personnes ;
+2° L'organisation des services à la demande de transport public de personnes ;
 
- 3° L'organisation des services de transport scolaire définis aux articles L. 3111-7 à L. 3111-10 du code des transports, dans les cas prévus au quatrième alinéa de l'article L. 3111-7 et à l'article L. 3111-8 du même code ;
+3° L'organisation des services de transport scolaire définis aux articles L. 3111-7 à L. 3111-10 du code des transports, dans les cas prévus au quatrième alinéa de l'article L. 3111-7 et à l'article L. 3111-8 du même code ;
 
- 4° L'organisation de services relatifs aux mobilités actives définies à l'article L. 1271-1 du code des transports ou la contribution au développement de ces mobilités ;
+4° L'organisation de services relatifs aux mobilités actives définies à l'article L. 1271-1 du code des transports ou la contribution au développement de ces mobilités ;
 
- 5° L'organisation des services relatifs aux usages partagés des véhicules terrestres à moteur ou la contribution au développement de ces usages ;
+5° L'organisation des services relatifs aux usages partagés des véhicules terrestres à moteur ou la contribution au développement de ces usages ;
 
- 6° L'organisation des services de mobilité solidaire, la contribution au développement de tels services ou le versement d'aides individuelles à la mobilité, afin d'améliorer l'accès à la mobilité des personnes se trouvant en situation de vulnérabilité économique ou sociale et des personnes en situation de handicap ou dont la mobilité est réduite ;
+6° L'organisation des services de mobilité solidaire, la contribution au développement de tels services ou le versement d'aides individuelles à la mobilité, afin d'améliorer l'accès à la mobilité des personnes se trouvant en situation de vulnérabilité économique ou sociale et des personnes en situation de handicap ou dont la mobilité est réduite ;
 
- 7° L'offre des services de conseil et d'accompagnement individualisé à la mobilité destiné aux personnes se trouvant en situation de vulnérabilité économique ou sociale ainsi qu'à celles en situation de handicap ou dont la mobilité est réduite ;
+7° L'offre des services de conseil et d'accompagnement individualisé à la mobilité destiné aux personnes se trouvant en situation de vulnérabilité économique ou sociale ainsi qu'à celles en situation de handicap ou dont la mobilité est réduite ;
 
- 8° La mise en place d'un conseil en mobilité destiné aux employeurs et aux gestionnaires d'activités générant des flux de déplacements importants ;
+8° La mise en place d'un conseil en mobilité destiné aux employeurs et aux gestionnaires d'activités générant des flux de déplacements importants ;
 
- 9° L'organisation ou la contribution au développement des services de transport de marchandises et de logistique urbaine, en cas d'inexistence, d'insuffisance ou d'inadaptation de l'offre privée, afin de réduire la congestion urbaine ainsi que les pollutions et les nuisances affectant l'environnement ;
+9° L'organisation ou la contribution au développement des services de transport de marchandises et de logistique urbaine, en cas d'inexistence, d'insuffisance ou d'inadaptation de l'offre privée, afin de réduire la congestion urbaine ainsi que les pollutions et les nuisances affectant l'environnement ;
 
- 10° La planification, le suivi et l'évaluation de leur politique de mobilité.
+10° La planification, le suivi et l'évaluation de leur politique de mobilité.
 
 VI. - Dans le domaine de l'aménagement et de l'habitat, l'assistance technique porte sur :
 
@@ -162,7 +162,7 @@ VI. - Dans le domaine de l'aménagement et de l'habitat, l'assistance technique 
 
 2° La réalisation de diagnostics techniques des situations de non-conformité des logements par rapport au règlement sanitaire départemental portées à la connaissance des maires et le repérage, pour transmission aux autorités compétentes, des situations d'insalubrité.
 
-> Décret n°2020-751 du 18 juin 2020 - art. 1
+> Décret n°2026-1269 du 26 décembre 2026 - art. 23
 
 #### Article R3232-1-3
 

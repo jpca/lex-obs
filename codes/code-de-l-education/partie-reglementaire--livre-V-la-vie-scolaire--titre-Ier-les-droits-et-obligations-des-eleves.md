@@ -2,8 +2,8 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-V-la-vie-scolaire — titre-Ier-les-droits-et-obligations-des-eleves"
-version_du: 2026-10-31
-articles: 79
+version_du: 2026-12-30
+articles: 78
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -193,9 +193,20 @@ Dans le cas mentionné au 2° du II, les deux sanctions sont exécutées cumulat
 
 Dans les collèges et lycées relevant du ministre chargé de l'éducation, le chef d'établissement peut prononcer seul les sanctions énumérées du 1° au 5° du I de l'article R. 511-13.
 
-En cas d'atteinte aux principes de la République, notamment au principe de laïcité, le directeur académique des services de l'éducation nationale ou son représentant peut également, à la demande du chef d'établissement motivée par le souci de garantir la sérénité de la procédure et en lieu et place de celui-ci, engager la procédure disciplinaire dans les conditions prévues à l'article R. 421-10-1 et prononcer seul les sanctions énumérées aux 1° à 5° du I de l'article R. 511-13.
+Afin d'assurer la sérénité de la procédure, le directeur académique des services de l'éducation nationale ou son représentant peut engager, sur demande du chef d'établissement ou de sa propre initiative, la procédure disciplinaire dans les conditions prévues à l'article R. 421-10-1 et prononcer seul les sanctions mentionnées à l'alinéa précédent en cas d'atteinte :
 
-> Décret n°85-924 du 30 août 1985 - art. 8, 1ère phrase (Ab) · Décret n°85-1348 du 18 décembre 1985 - art. 1 (Ab) · Décret n°86-164 du 31 janvier 1986 - art. 8, 1ère phrase (Ab) · Décret n°2023-782 du 16 août 2023 - art. 3
+ 1° Aux principes de la République, notamment au principe de laïcité ;
+
+ 2° Aux personnes ou aux biens.
+
+ Il en informe le chef d'établissement. Ce dernier ne peut engager de procédure et prononcer de sanction pour les mêmes faits.
+
+**Notes :**
+
+> Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.
+>
+
+> Décret n°85-924 du 30 août 1985 - art. 8, 1ère phrase (Ab) · Décret n°85-1348 du 18 décembre 1985 - art. 1 (Ab) · Décret n°86-164 du 31 janvier 1986 - art. 8, 1ère phrase (Ab) · Décret n°2026-1280 du 26 décembre 2026 - art. 2
 
 ##### Article R511-15
 
@@ -283,11 +294,20 @@ Le conseil de discipline de l'établissement comprend quatorze membres :
 
 ###### Article R511-20-1
 
-Lorsque le conseil de discipline d'un établissement public local d'enseignement relevant du ministre chargé de l'éducation est saisi pour des actes portant gravement atteinte aux principes de la République, notamment au principe de laïcité, le chef d'établissement peut demander au directeur académique des services de l'éducation nationale de désigner au sein des services académiques une personne compétente dans ce domaine pour siéger avec voix consultative au conseil de discipline.
+Lorsque le conseil de discipline d'un établissement public local d'enseignement relevant du ministre chargé de l'éducation est saisi pour des actes portant gravement atteinte aux principes de la République, notamment au principe de laïcité, ou pour des atteintes graves aux personnes ou aux biens le chef d'établissement peut demander au directeur académique des services de l'éducation nationale de désigner au sein des services académiques une personne pour siéger avec voix consultative au conseil de discipline.
 
-Par dérogation aux dispositions de l'article R. 511-20, la présidence du conseil de discipline peut être assurée, sur demande du chef d'établissement motivée par le souci de garantir la sérénité de la procédure, par le directeur académique des services de l'éducation nationale ou son représentant.
+ Afin d'assurer la sérénité de la procédure, la présidence du conseil de discipline peut être assurée par le directeur académique des services de l'éducation nationale ou son représentant, sur demande du chef d'établissement ou de sa propre initiative, en cas d'atteinte grave :
 
-> Décret n°2023-782 du 16 août 2023 - art. 4
+ 1° Aux principes de la République, notamment au principe de laïcité ;
+
+ 2° Aux personnes ou aux biens.
+
+**Notes :**
+
+> Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.
+>
+
+> Décret n°2026-1280 du 26 décembre 2026 - art. 3
 
 ###### Article R511-21
 
@@ -504,23 +524,22 @@ Lorsqu'une sanction d'exclusion définitive est prononcée par le conseil de dis
 
 ##### Article R511-44
 
-Lorsque, pour des faits d'atteinte grave aux personnes ou aux biens, un chef d'établissement public local d'enseignement engage une action disciplinaire à l'encontre d'un élève qui a déjà fait l'objet d'une sanction d'exclusion définitive de son précédent établissement ou est l'objet de poursuites pénales, il peut, s'il estime que la sérénité du conseil de discipline n'est pas assurée ou que l'ordre et la sécurité dans l'établissement seraient compromis, saisir le conseil de discipline départemental. Il peut également, pour les mêmes motifs, saisir ce conseil à l'égard d'un élève à l'encontre duquel il engage une action disciplinaire pour atteinte grave aux principes de la République, notamment au principe de laïcité.
+I. - Lorsque, pour des faits d'atteinte grave aux personnes ou aux biens, un chef d'établissement public local d'enseignement engage une action disciplinaire à l'encontre d'un élève qui a déjà fait l'objet d'une sanction d'exclusion définitive de son précédent établissement ou est l'objet de poursuites pénales, il peut, s'il estime que la sérénité du conseil de discipline n'est pas assurée ou que l'ordre et la sécurité dans l'établissement seraient compromis, saisir le conseil de discipline départemental. Il peut également, pour les mêmes motifs, saisir ce conseil à l'égard d'un élève à l'encontre duquel il engage une action disciplinaire pour atteinte grave aux principes de la République, notamment au principe de laïcité.
 
-> Décret n°85-924 du 30 août 1985 - art. 31 alinéa 16 (Ab) · Décret n°85-1348 du 18 décembre 1985 - art. 7-1 alinéa 1 (Ab) · Décret n°2023-782 du 16 août 2023 - art. 6
+ II. - Afin d'assurer la sérénité de la procédure, le directeur académique des services de l'éducation nationale peut, sur demande du chef d'établissement ou de sa propre initiative, saisir, à l'égard d'un élève, le conseil de discipline départemental en cas d'atteinte grave :
 
-##### Article R511-45
+ 1° Aux principes de la République, notamment au principe de laïcité ;
 
-Le conseil de discipline départemental est présidé par le directeur académique des services de l'éducation nationale agissant sur délégation du recteur d'académie, ou son représentant.
-Ce conseil comprend en outre dix membres :
-1° Deux représentants des personnels de direction ;
-2° Deux représentants des personnels d'enseignement ;
-3° Un représentant des personnels administratifs, sociaux et de santé, techniques, ouvriers et de service ;
-4° Un conseiller principal d'éducation ;
-5° Deux représentants des parents d'élèves ;
-6° Deux représentants des élèves.
-Les membres autres que le président ont la qualité de membre d'un conseil de discipline d'établissement. Ils sont nommés pour un an par le recteur d'académie.
+ 2° Aux personnes ou aux biens.
 
-> Décret n°85-924 du 30 août 1985 - art. 31 alinéa 17 (Ab) · Décret n°85-1348 du 18 décembre 1985 - art. 7-1 alinéa 1 (Ab) · Décret n°2012-16 du 5 janvier 2012 - art. 7 (VD)
+ Le conseil de discipline départemental se prononce en lieu et place du conseil de discipline de l'établissement si ce dernier a déjà été saisi.
+
+**Notes :**
+
+> Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.
+>
+
+> Décret n°85-924 du 30 août 1985 - art. 31 alinéa 16 (Ab) · Décret n°85-1348 du 18 décembre 1985 - art. 7-1 alinéa 1 (Ab) · Décret n°2026-1280 du 26 décembre 2026 - art. 4
 
 ##### Article D511-46
 

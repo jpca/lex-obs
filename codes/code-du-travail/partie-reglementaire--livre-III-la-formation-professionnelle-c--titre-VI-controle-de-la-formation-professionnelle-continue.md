@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-la-formation-professionnelle-c — titre-VI-controle-de-la-formation-professionnelle-continue"
 version_du: 2026-12-26
-articles: 15
+articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -84,6 +84,20 @@ La mise en demeure est motivée. Elle précise le délai dont dispose l'intéres
 
 > Décret n°2010-530 du 20 mai 2010 - art. 9
 
+### Article R6362-1-4
+
+Les agents mentionnés à l'article L. 6361-5 peuvent, pour la conduite d'un contrôle des actions de formation et des dépenses de l'organisme en application du deuxième alinéa de l'article L. 6361-3, utiliser une méthode de vérification par échantillonnage et extrapolation définie par arrêté du ministre chargé de la formation professionnelle, afin d'établir les montants devant faire l'objet des versements mentionnés au même alinéa.
+
+Dans ce cas, l'agent habilité chargé du contrôle remet à l'organisme contrôlé, à l'ouverture de la période d'instruction, un avis de contrôle précisant la liste des éléments devant être transmis dans un délai ne pouvant être inférieur à trente jours, accompagné d'un document lui indiquant les différentes phases de mise en œuvre de la méthode mentionnée à l'alinéa précédent, les actions de formation et les dépenses examinées, les critères utilisés pour définir les échantillons devant assurer la représentativité de chacun d'eux, ainsi que leur mode de tirage, leur contenu et la méthode d'extrapolation envisagée pour chacun d'eux. Il lui remet également les formules statistiques utilisées pour leur application et l'arrêté mentionné à l'alinéa précédent.
+
+L'organisme contrôlé peut présenter à l'agent chargé du contrôle ses observations tout au long de la mise en œuvre de la méthode de vérification par échantillonnage. Il est invité à faire part, le cas échéant, de ses observations écrites ou orales sur la constitution de la base de sondage, sur l'échantillon obtenu et sur les résultats des vérifications effectuées sur chaque élément composant cet échantillon. Il peut demander la constitution d'un échantillon supplémentaire lorsqu'il justifie que les résultats de la vérification par échantillon ne sont pas valables pour le reste des actions ou dépenses faisant l'objet du contrôle. En cas d'observation ou de demande exprimée par écrit, l'agent chargé du contrôle y répond par écrit et peut modifier, le cas échéant, l'échantillon.
+
+La notification des résultats du contrôle mentionnée à l'article R. 6362-2 précise les actions de formation et les dépenses ayant fait l'objet des vérifications, les critères retenus pour procéder au tirage des échantillons, leur contenu, les cas atypiques qui en ont été exclus, les résultats obtenus pour chacun des échantillons, la méthode d'extrapolation appliquée, ainsi que les résultats obtenus par application de cette méthode aux actions de formation et dépenses ayant servi de base au tirage de chacun des échantillons, corrigés d'un coefficient de minoration dans les conditions prévues par l'arrêté mentionné au premier alinéa. La notification comporte, le cas échéant, les réponses apportées aux observations formulées par l'organisme au titre de l'alinéa précédent.
+
+A l'issue de la période contradictoire mentionnée à l'article L. 6362-10, la décision mentionnée au même article comporte, lorsque le montant devant faire l'objet de versements a été établi au moyen d'une méthode de vérification par échantillonnage et extrapolation, les éléments mentionnés à l'alinéa précédent.
+
+> Décret n°2026-1266 du 26 décembre 2026 - art. 1
+
 ### Article R6362-2
 
 La notification des résultats du contrôle prévue à l'article L. 6362-9 intervient dans un délai ne pouvant dépasser trois mois à compter de la fin de la période d'instruction avec l'indication des procédures dont l'organisme contrôlé dispose pour faire valoir ses observations.
@@ -112,6 +126,20 @@ La décision est motivée et notifiée à l'intéressé.
 Les décisions de rejet et de versement sont transmises, s'il y a lieu, à l'administration fiscale.
 
 > Décret n°2018-1209 du 21 décembre 2018 - art. 1
+
+### Article R6362-6
+
+En cas de manquement constaté par un agent mentionné à l'article L. 6361-5 dans les conditions prévues à l'article L. 6362-8-1, il est fait mention des modalités de consultation et d'utilisation des services en ligne sur la notification et la décision respectivement mentionnées aux articles L. 6362-9 et R. 6362-4, notamment :
+
+ 1° Les noms, qualité et résidence administrative de l'agent habilité ayant conduit le contrôle ;
+
+ 2° L'identité d'emprunt sous laquelle l'agent habilité a conduit le contrôle ;
+
+ 3° La date et l'heure du contrôle ;
+
+ 4° Les modalités de connexion au site internet, d'utilisation des services en ligne et de recueil des informations.
+
+> Décret n°2026-1266 du 26 décembre 2026 - art. 1 · Code du travail - art. R991-8 al 1 (Ab)
 
 ### Article R6362-7
 

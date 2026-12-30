@@ -3147,11 +3147,11 @@ Lorsqu'ils ne sont pas utilisés, doivent être remisés dans des coffres-forts 
 
 1° Des catégories A, B et C détenus par les entreprises qui testent ces armes ou qui se livrent à des essais de matériaux à l'aide de ces armes sur des produits ou matériels qu'elles fabriquent ;
 
-2° (Abrogé)
+2° Des catégories A, B et C détenus, au titre du II de l'article L. 213-2, par les opérateurs mentionnés au premier alinéa de ce II ainsi que par leurs prestataires ou sous-traitants. Les locaux de stockage sont équipés d'un système d'alarme sonore audible sur la voie publique et relié à un service de télésurveillance ;
 
 3° Des catégories A, B et C détenus par les personnes dont l'activité est d'effectuer leur location à des entreprises de production de films cinématographiques et de films de télévision ainsi qu'à des entreprises de spectacles.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 114, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 13
+> Décret n°2013-700 du 30 juillet 2013 - art. 114, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1259 du 26 décembre 2026 - art. 4
 
 ##### Article R314-6
 

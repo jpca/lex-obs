@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-12-25
-articles: 712
+articles: 713
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -3828,6 +3828,12 @@ Pour l'application de la présente section, le droit d'accès aux données à ca
 Le bénéficiaire dispose selon le cas, auprès de cette caisse ou du contrôle médical, d'un droit de rectification des données le concernant.
 
 > Décret 85-1353 1985-12-17 · Décret n°2006-143 du 9 février 2006 - art. 1 () JORF 11 février 2006
+
+#### Article R162-1-15-1
+
+Pour l'application du deuxième alinéa du I de l'article L. 162-5-11, lorsque l'étudiant en médecine générale effectue son stage au sein d'un centre de santé mentionné à l'article L. 6323-1 du code de la santé publique et que les frais facturés en tiers payant relatifs aux soins qu'il délivre ont donné lieu au versement d'un trop-perçu au bénéfice du centre de santé au titre de la part prise en charge par les régimes obligatoires d'assurance maladie ou de la participation prise en charge en application du 1° de l'article L. 861-3, l'assurance maladie adresse au centre de santé une notification de payer la somme correspondant au trop-perçu. La procédure prévue aux quatre derniers alinéas du III de l'article L. 133-4 et au I de l'article R. 133-9-1 est applicable au remboursement de cette somme, à l'exception de la majoration de 10 % prévue en l'absence de paiement dans le délai fixé par la lettre de mise en demeure.
+
+> Décret n°2026-1285 du 26 décembre 2026 - art. 1
 
 ### Section 1-2 : Soins palliatifs à domicile
 

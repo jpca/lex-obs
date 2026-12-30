@@ -60,7 +60,7 @@ Le registre régi par le présent chapitre assure la publicité :
 
 13° Du privilège du Trésor ;
 
-14° Des privilèges de la sécurité sociale et des régimes complémentaires prévus à l'article L. 243-5 du code de la sécurité sociale ;
+14° (Abrogé) ;
 
 15° Des warrants agricoles ;
 
@@ -70,7 +70,12 @@ Le registre régi par le présent chapitre assure la publicité :
 
 18° Des arrêtés pris en application des articles L. 184-1 ou L. 511-11 du code de la construction et de l'habitation portant sur un immeuble dans lequel est exploité un fonds de commerce à des fins d'hébergement.
 
-> Décret n°2007-431 du 25 mars 2007 · Décret n°2025-1101 du 19 novembre 2025 - art. 7 · Décret n°1863-08-29 du 29 août 1863 - art. 3 (Ab)
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1291 du 26 décembre 2026 - art. 2 · Décret n°1863-08-29 du 29 août 1863 - art. 3 (Ab)
 
 #### Article R521-3
 
@@ -128,15 +133,13 @@ Il comprend les informations suivantes :
 
 -pour une personne morale, sa forme, sa dénomination sociale, l'adresse de son siège social ou à défaut, celle de l'établissement principal, et son numéro unique d'identification complété, s'il y a lieu, par la mention RCS suivie du nom de la ville où se trouve le greffe où elle est immatriculée ;
 
--pour le privilège de la sécurité sociale visé à l'article L. 243-5 du code de la sécurité sociale, également, le numéro matricule d'employeur ou de travailleur indépendant du débiteur, la référence de la créance concernée par l'inscription et la désignation et l'adresse de l'organisme créancier ;
-
 -pour le privilège du Trésor donnant lieu à inscription au sens des articles 1929 quater du code général des impôts et 379 bis du code des douanes, la dénomination du poste comptable ou service assimilé gestionnaire et son adresse ;
 
 -pour les opérations de crédit-bail en matière mobilière, les éléments d'identification concernant le crédit-bailleur et le crédit-preneur ; pour les contrats mentionnés à l'article R. 624-15, les éléments d'identification concernant le débiteur et le propriétaire du bien ;
 
 3° L'élection de domicile dans un Etat membre de l'Union européenne par le créancier, la déclaration d'adresse valant élection de domicile pour les créanciers résidant au sein de l'Union européenne ;
 
-4° En présence d'une créance garantie, le montant de cette créance garantie en principal, la date de son exigibilité ou les éléments permettant de la déterminer, le cas échéant, l'indication du taux des intérêts ; pour les créances futures, les éléments permettant de les déterminer ; pour le privilège du Trésor, le montant des sommes dues par un redevable à un même poste comptable ou service assimilé dans les conditions des articles 1929 quater du code général des impôts et 379 bis du code des douanes ; pour le privilège de la sécurité sociale, le montant des sommes dues à l'organisme créancier ; pour le privilège du vendeur du fonds de commerce, les prix de la vente, établis distinctement pour le matériel, les marchandises et les éléments incorporels du fonds ;
+4° En présence d'une créance garantie, le montant de cette créance garantie en principal, la date de son exigibilité ou les éléments permettant de la déterminer, le cas échéant, l'indication du taux des intérêts ; pour les créances futures, les éléments permettant de les déterminer ; pour le privilège du Trésor, le montant des sommes dues par un redevable à un même poste comptable ou service assimilé dans les conditions des articles 1929 quater du code général des impôts et 379 bis du code des douanes ; pour le privilège du vendeur du fonds de commerce, les prix de la vente, établis distinctement pour le matériel, les marchandises et les éléments incorporels du fonds ;
 
 5° La désignation du bien grevé avec l'indication des éléments permettant de l'identifier, notamment sa nature, son lieu de situation, sa marque, son numéro de série ou d'immatriculation. Lorsqu'il s'agit d'un ensemble de biens présents ou futurs, leur nature, qualité, et quantité.
 
@@ -144,7 +147,7 @@ Pour les sociétés dont les parts sociales sont nanties, les informations menti
 
 Lorsqu'il s'agit d'un fonds de commerce, sa désignation et celle de ses succursales avec l'indication précise des éléments qui les constituent et sont compris dans la vente ou le nantissement, la nature de leurs opérations et leur siège, sous réserve de tous autres renseignements propres à les faire connaître ; si la vente ou le nantissement s'étend à d'autres éléments du fonds de commerce que l'enseigne, le nom commercial, le droit au bail et la clientèle, ces éléments sont nommément désignés avec notamment la mention, pour les droits de propriété intellectuelle, des références du titre concerné ;
 
-Le présent 5° n'est pas applicable au privilège du Trésor ni au privilège de la sécurité sociale ;
+Le présent 5° n'est pas applicable au privilège du Trésor ;
 
 6° (Supprimé) ;
 
@@ -152,15 +155,25 @@ Le présent 5° n'est pas applicable au privilège du Trésor ni au privilège d
 
 Les modalités d'établissement du bordereau sont fixées par arrêté.
 
-> Décret n°2023-369 du 11 mai 2023 - art. 1
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°2026-1291 du 26 décembre 2026 - art. 2
 
 ##### Article R521-7
 
 Le requérant joint au bordereau, selon le cas, l'original de l'acte constitutif de la sûreté s'il est sous seing privé, l'expédition s'il est authentique, la décision de justice ou la copie de ces justificatifs. Pour le privilège du vendeur de fonds commerce, l'acte à remettre doit être l'original de l'acte de cession du fonds de commerce s'il est sous seing privé ou l'expédition s'il est authentique.
 
-L'alinéa précédent n'est pas applicable aux déclarations de créance en cas d'apport du fonds de commerce à une société, ni aux privilèges du Trésor et de la sécurité sociale ni aux opérations de crédit-bail en matière mobilière, ni aux contrats mentionnés à l'article L. 624-10.
+L'alinéa précédent n'est pas applicable aux déclarations de créance en cas d'apport du fonds de commerce à une société, ni au privilège du Trésor ni aux opérations de crédit-bail en matière mobilière, ni aux contrats mentionnés à l'article L. 624-10.
 
-> Décret n°2023-369 du 11 mai 2023 - art. 1
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°2026-1291 du 26 décembre 2026 - art. 2
 
 ##### Article R521-8
 
@@ -236,13 +249,16 @@ Par exception au premier alinéa de l'article R. 521-11, l'inscription produit e
 
 -quatre ans pour le privilège du Trésor ;
 
--deux ans et six mois pour le privilège de la sécurité sociale, l'inscription n'est pas renouvelable ;
-
 -la durée fixée par la décision du tribunal, pour la mesure d'inaliénabilité ;
 
 -trois ans pour la publicité provisoire du nantissement judiciaire du fonds de commerce.
 
-> Décret n°2023-369 du 11 mai 2023 - art. 1
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°2026-1291 du 26 décembre 2026 - art. 2
 
 #### Sous-section 2 : Inscriptions modificatives
 

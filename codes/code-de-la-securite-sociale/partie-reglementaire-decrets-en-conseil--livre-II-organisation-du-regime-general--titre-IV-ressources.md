@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-II-organisation-du-regime-general — titre-IV-ressources"
 version_du: 2026-12-25
-articles: 105
+articles: 99
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1089,102 +1089,46 @@ L'Agence centrale des organismes de sécurité sociale adresse à l'autorité me
 
 #### Article R243-46
 
-L'organisme chargé du recouvrement des cotisations demande l'inscription de son privilège dans le registre visé à l'article R. 521-1 du code de commerce, selon les modalités prévues aux articles R. 521-1 et suivants du même code, sous réserve des dispositions de la présente section.
+La durée des privilèges mentionnés aux articles L. 133-4-13 et L. 243-4 est de quatre ans.
 
-Pour les entreprises dont le siège social ou le principal établissement n'est pas situé sur le territoire métropolitain, l'inscription est effectuée au greffe du tribunal de commerce de Paris, en ce qui concerne les créances nées du fonctionnement de ces entreprises sur ce territoire.
+ Cette durée court à compter de la date limite de paiement des sommes dues à l'organisme créancier ou, lorsque la créance a été constatée à l'occasion d'un contrôle réalisé en application des dispositions de l'article L. 243-7, à compter de la date de notification de l'avertissement ou de la mise en demeure prévus à l'article L. 244-2.
 
 **Notes :**
 
-> Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
 >
 
-> Décret n°51-1269 du 29 octobre 1951 - art. 1 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2021-1887 du 29 décembre 2021 - art. 8
+> Décret n°51-1269 du 29 octobre 1951 - art. 1 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1291 du 26 décembre 2026 - art. 1
+
+#### Article R243-47
+
+La durée des privilèges mentionnés aux articles L. 133-4-13 et L. 243-4 est de dix ans sur les biens qui ont fait l'objet, pendant la durée mentionnée à l'article R. 243-46, d'une saisie pratiquée à la requête de l'organisme créancier.
+
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°51-1269 du 29 octobre 1951 - art. 2 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1291 du 26 décembre 2026 - art. 1
 
 #### Article R243-48
 
-En même temps qu'il requiert l'inscription de son privilège, l'organisme créancier en avise le débiteur par lettre recommandée.
+Les durées prévues aux articles R. 243-46 et R. 243-47 sont suspendues pour la période comprise :
 
-> Décret n°51-1269 du 29 octobre 1951 - art. 3 (Ab) · Décret 85-1353 1985-12-17 · Décret 85-1353 1985-12-17 art. 1 JORF 21 décembre 1985 · Loi n°87-563 du 17 juillet 1987 - art. 5 (Ab)
+ 1° Entre la date de conclusion d'un plan d'apurement de la dette du débiteur avec l'organisme créancier et la date à laquelle la dénonciation du plan est notifiée au débiteur ;
 
-#### Article R243-50
+ 2° Entre la date du jugement d'ouverture d'une procédure collective et la date du jugement ou de l'ordonnance prononçant la clôture de cette procédure ;
 
-L'organisme créancier ne peut requérir l'inscription des créances privilégiées qui ne font pas l'objet de l'obligation prévue au premier alinéa de l'article L. 243-5 après l'expiration du délai prévu au même alinéa du même article
+ 3° Entre la date du jugement arrêtant un plan de sauvegarde ou de redressement incluant la dette du débiteur à l'égard de l'organisme créancier et la date d'achèvement de ce plan ou celle du jugement en prononçant la résolution ;
 
-> Décret 51-1269 1951-10-29 art. 5 al. 1 · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2011-41 du 10 janvier 2011 - art. 6
-
-#### Article R243-51
-
-L'organisme créancier peut requérir l'inscription même si les sommes dues font l'objet d'une contestation de la part du débiteur.
-
-L'existence de la contestation est inscrite comme une formalité modificative de l'inscription du privilège, sur le registre visé à l'article R. 521-1 du code de commerce. Elle y est mentionnée à la demande de l'organisme créancier, du greffe du tribunal judiciaire spécialement désigné ou du débiteur. Dans ce dernier cas, le débiteur justifie de sa demande en communiquant au greffier un certificat délivré par l'organisme créancier.
-
-La suppression de la mention de la contestation peut être requise et effectuée dans les mêmes conditions.
+ 4° Entre la date de saisine de la juridiction devant laquelle le débiteur conteste tout ou partie de la créance et la date de la signification à l'organisme créancier de la décision juridictionnelle définitive statuant sur cette contestation.
 
 **Notes :**
 
-> Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
 >
 
-> Décret n°51-1269 du 29 octobre 1951 - art. 6 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2021-1887 du 29 décembre 2021 - art. 8
-
-#### Article R243-52
-
-En cas de subrogation dans les droits de l'organisme créancier, celui-ci remet ou transmet au subrogé un certificat de subrogation.
-
-Si le bien-fondé de la radiation n'est pas contesté, le débiteur se voit remettre ou transmettre un certificat délivré par l'organisme créancier ou un acte de mainlevée émanant du créancier subrogé. En application de l'article R. 521-20 du code de commerce, la preuve de l'accord des parties est apportée par la production de ces pièces.
-
-**Notes :**
-
-> Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
->
-
-> Décret n°51-1269 du 29 octobre 1951 - art. 7 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2021-1887 du 29 décembre 2021 - art. 8
-
-#### Article R243-53
-
-La durée durant laquelle l'inscription du privilège produit effet est prolongée en cas de mention d'une saisie avant l'expiration de ce délai.
-
-Pour la mention de l'acte de saisie sur le registre visé à l'article R. 521-1 du code de commerce, il est procédé comme pour une formalité modificative de l'inscription du privilège.
-
-Il est justifié auprès du greffier de l'acte de saisie par un certificat établi par l'organisme créancier, si la saisie a été pratiquée à la requête de celui-ci, ou par le percepteur, lorsqu'il a été fait usage de la procédure sommaire mentionnée à l'article R. 155-4.
-
-Le greffier retranscrit les informations suivantes : date et nature de la saisie, nom et qualité de la personne qui l'a pratiquée, désignation sommaire des biens qui en font l'objet.
-
-Si le bien-fondé de la suppression de la mention de la saisie n'est pas contesté, le débiteur se voit remettre ou transmettre un certificat de mainlevée totale ou partielle délivré par l'organisme créancier ou par le percepteur.
-
-A l'expiration d'un délai de 10 ans à compter de sa date, toute mention de saisie non renouvelée est supprimée du registre.
-
-**Notes :**
-
-> Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
->
-
-> Décret 51-1269 1951-10-29 art. 7 bis · Décret n°51-1269 du 29 octobre 1951 - art. 7 BIS (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2021-1887 du 29 décembre 2021 - art. 8
-
-#### Article R243-55
-
-Le responsable du service mentionné à l'article R. 155-1 peut requérir, dans les conditions des articles précédents, l'inscription ou la radiation du privilège.
-
-> Décret n°51-1269 du 29 octobre 1951 - art. 9 (Ab) · Décret n°2009-1596 du 18 décembre 2009 - art. 12
-
-#### Article R243-56
-
-Les frais d'inscription sont à la charge du débiteur, mais sont avancés par l'organisme créancier. Toutefois, ils restent à la charge de cet organisme dans la mesure où l'inscription a été requise à tort.
-
- Les frais de radiation sont à la charge du débiteur. Toutefois, si l'inscription a été requise à tort, ils sont à la charge de l'organisme requérant, mais avancés par la personne qui demande la radiation.
-
-> Décret n°51-1269 du 29 octobre 1951 - art. 10 (Ab) · Décret 85-1353 1985-12-17 · Décret 85-1353 1985-12-17 art. 1 JORF 21 décembre 1985 · Loi n°87-563 du 17 juillet 1987 - art. 5 (Ab)
-
-#### Article R243-58
-
-Le modèle des avis et certificats prévus aux articles R. 243-48, R. 243-51 à R. 243-53, est fixé par un arrêté pris conjointement par le ministre chargé de la justice et par le ministre chargé de la sécurité sociale.
-
-**Notes :**
-
-> Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
->
-
-> Décret n°51-1269 du 29 octobre 1951 - art. 13 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2021-1887 du 29 décembre 2021 - art. 8
+> Décret n°51-1269 du 29 octobre 1951 - art. 3 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1291 du 26 décembre 2026 - art. 1
 
 ### Section 4 : Contrôle
 

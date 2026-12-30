@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-VII-dispositions-sociales — titre-II-organisation-generale-des-regimes-de-protection-soc"
 version_du: 2026-12-24
-articles: 369
+articles: 370
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -4085,6 +4085,21 @@ Pour l'application du troisième alinéa du même article, la copie de la contra
 Les dispositions de l'article D. 243-15 du code de la sécurité sociale relatives aux modalités de délivrance et au contenu des attestations relatives aux obligations en matière de déclaration et de paiement des cotisations et contributions de sécurité sociale sont applicables aux employeurs relevant du régime agricole.
 
 > Décret n°2017-1492 du 25 octobre 2017 - art. 14
+
+##### Article R725-22-6
+
+Les dispositions des articles R. 243-46 à R. 243-48 du code de la sécurité sociale sont applicables au paiement des cotisations, des majorations et pénalités de retard ainsi qu'au paiement des créances mentionnées à l'article L. 133-4-13 du même code, lorsqu'elles sont dues aux régimes légaux de protection sociale agricole et aux institutions mentionnées à l'article L. 727-2, sous réserve des adaptations particulières suivantes pour l'application de l'article R. 243-46 :
+
+1° La référence à l'article L. 243-7 du code de la sécurité sociale est remplacée par la référence à l'article L. 724-7 du présent code ;
+
+2° La référence à l'article L. 244-2 du code de la sécurité sociale est remplacée par la référence à l'article L. 725-3 du présent code.
+
+**Notes :**
+
+> Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.
+>
+
+> Décret n°2026-1291 du 26 décembre 2026 - art. 3
 
 ### Section 2 : Sanctions et dispositions diverses
 

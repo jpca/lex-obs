@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-V-la-vie-scolaire — titre-VI-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-10-31
+version_du: 2026-12-30
 articles: 31
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -250,8 +250,7 @@ R. 511-6 à R. 511-11
 
  |
 
-R. 511-12-1
-
+ R. 511-12-1
  |
 
  Résultant du décret n° 2025-609 du 1er juillet 2025
@@ -267,7 +266,7 @@ R. 511-12-1
  R. 511-14
  |
 
- Résultant du décret n° 2023-782 du 16 août 2023
+ Résultant du décret n° 2026-1280 du 26 décembre 2026
 
  |
 
@@ -288,7 +287,7 @@ R. 511-12-1
  R. 511-20-1
  |
 
- Résultant du décret n° 2023-782 du 16 août 2023
+ Résultant du décret n° 2026-1280 du 26 décembre 2026
 
  |
 
@@ -348,10 +347,10 @@ c) Le 4° est complété par les mots : “ ou, à défaut, pour les collèges, 
 
 **Notes :**
 
-> Conformément à l'article 3 du décret n° 2026-637 du 16 juillet 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux procédures disciplinaires engagées à raison de faits commis à compter de la prochaine rentrée scolaire.
+> Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.
 >
 
-> Décret n°2026-637 du 16 juillet 2026 - art. 2
+> Décret n°2026-1280 du 26 décembre 2026 - art. 6
 
 ### Article D565-2
 

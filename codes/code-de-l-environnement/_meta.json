@@ -1,5 +1,5 @@
 {
- "articles": 7228,
+ "articles": 7224,
  "cid": "LEGITEXT000006074220",
  "etat": "VIGUEUR",
  "fichiers": 81,
@@ -8,9 +8,10 @@
  "nature": "CODE",
  "titre": "Code de l'environnement",
  "titrefull": "Code de l'environnement",
- "version_du": "2026-10-25",
+ "version_du": "2026-12-30",
  "versions_a_venir": [
   "2027-01-01",
+  "2027-02-01",
   "2027-12-31",
   "2028-01-01",
   "2029-01-01",

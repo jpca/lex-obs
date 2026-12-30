@@ -80,7 +80,7 @@ La mise en œuvre d'une action de formation en situation de travail comprend :
 
 #### Article R6313-4
 
-Le bilan de compétences mentionné au 2° de l'article L. 6313-1 comprend, sous la conduite du prestataire effectuant ce bilan, les trois phases suivantes :
+Le bilan de compétences mentionné au 2° de l'article L. 6313-1 comprend, sous la conduite du prestataire effectuant ce bilan, les trois phases suivantes, dont la durée totale est d'au moins treize heures :
 
 1° Une phase préliminaire qui a pour objet :
 
@@ -100,7 +100,14 @@ b) De recenser les conditions et moyens favorisant la réalisation du ou des pro
 
 c) De prévoir les principales modalités et étapes du ou des projets professionnels, dont la possibilité de bénéficier d'un entretien de suivi avec le prestataire de bilan de compétences.
 
-> Décret n°2018-1330 du 28 décembre 2018 - art. 2
+La durée des prestations qui ne consistent pas en un échange direct entre le bénéficiaire et une personne en charge de réaliser le bilan ne peut excéder un tiers de la durée totale de celui-ci.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 du décret n° 2026-1263 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, s'appliquent aux contrats conclus au titre de l'article L. 6353-3 du code du travail à compter du 1er janvier 2027 et aux conventions conclues au titre de l'article L. 6353-1 du même code pour les prestations réalisées à compter du 1er avril 2027.
+>
+
+> Décret n°2026-1263 du 21 décembre 2026 - art. 1
 
 #### Article R6313-5
 

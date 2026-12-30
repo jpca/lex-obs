@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-service-public-de-l-emploi-et — titre-Ier-le-service-public-de-l-emploi"
 version_du: 2026-12-26
-articles: 160
+articles: 161
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2337,6 +2337,23 @@ L'opérateur France Travail publie sur la plateforme numérique nationale prévu
 Pour chaque dispositif de financement publié sur la plateforme mentionnée à l'article R. 5312-57, l'opérateur France Travail relance, avant le 31 mars de chaque année, les services et collectivités qui n'ont pas procédé à la déclaration prévue à l'article R. 5312-55, qui ont alors jusqu'au 31 mai de la même année civile pour y procéder. En l'absence de déclaration dans ce délai, il indique sur la plateforme l'absence de mise à jour des informations relatives au dispositif de financement concerné.
 
 > Décret n°2024-1234 du 30 décembre 2024 - art. 1 · Code du travail - art. R311-4-14 al 1 (Ab)
+
+## Chapitre II bis : Lutte contre la fraude
+
+
+### Article R5312-49-1
+
+La mesure de suspension prévue à l'article L. 5312-18 est notifiée avec l'indication de ses motifs, de sa durée et du délai de quatorze jours dont dispose l'intéressé pour présenter des observations écrites et, s'il le souhaite, demander à être entendu, le cas échéant assisté d'une personne de son choix.
+
+L'opérateur France Travail dispose d'un délai de quatorze jours à compter de la date de réception des observations de l'intéressé ou de son audition pour lui notifier si les éléments produits remettent en cause les motifs de la suspension. En l'absence de réponse dans ce délai, la décision de suspension doit être regardée comme maintenue.
+
+Il peut être mis fin à la suspension à tout moment.
+
+A l'expiration, dans les conditions mentionnées aux alinéas précédents ou par l'achèvement du délai maximal fixé par le troisième alinéa de l'article L. 5312-18, de la mesure de suspension et lorsque n'a pas été prononcée, à raison des mêmes faits, une sanction dans les conditions prévues par l'article R. 5412-7-1, l'opérateur France Travail restitue sans délai à l'intéressé les sommes dont le versement avait été suspendu et effectivement dues.
+
+La suspension ne peut conduire à priver le ménage de l'intéressé du montant forfaitaire mentionné à l'article L. 262-2 du code de l'action sociale et des familles.
+
+> Décret n°2026-1264 du 26 décembre 2026 - art. 1
 
 ## Chapitre III : Maisons de l'emploi
 
