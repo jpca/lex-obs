@@ -24,21 +24,16 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 Sont applicables en Nouvelle-Calédonie les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
- |
+ | Articles applicables
+ | Dans leur rédaction résultant du décret
 
-Articles applicables
- |
+ | D. 411-2-1
+ | n° 2026-1314 du 26 décembre 2026
 
-Dans leur rédaction résultant du décret
+ | D. 411-4
+ | n° 2019-1097 du 28 octobre 2019
 
- |
-
-D. 411-2-1 et D. 411-4
- |
-
-n° 2019-1097 du 28 octobre 2019
-
-> Décret n°2022-1456 du 23 novembre 2022 - art · Code monétaire et financier - art. D744-1 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1314 du 26 décembre 2026 - art. 2 · Code monétaire et financier - art. D744-1 (Ab)
 
 ### Section 2 : Plateformes de négociation
 
@@ -321,21 +316,16 @@ n° 2016-1121 du 11 août 2016
 
 Sont applicables en Polynésie française les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
- |
+ | Articles applicables
+ | Dans leur rédaction résultant du décret
 
-Articles applicables
- |
+ | D. 411-2-1
+ | n° 2026-1314 du 26 décembre 2026
 
-Dans leur rédaction résultant du décret
+ | D. 411-4
+ | n° 2019-1097 du 28 octobre 2019
 
- |
-
-D. 411-2-1 et D. 411-4
- |
-
-n° 2019-1097 du 28 octobre 2019
-
-> Décret n°2022-1456 du 23 novembre 2022 - art · Code monétaire et financier - art. D754-1 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1314 du 26 décembre 2026 - art. 2 · Code monétaire et financier - art. D754-1 (Ab)
 
 ### Section 2 : Plateformes de négociation
 
@@ -618,21 +608,16 @@ n° 2016-1121 du 11 août 2016
 
 Sont applicables dans les îles Wallis et Futuna les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
- |
+ | Articles applicables
+ | Dans leur rédaction résultant du décret
 
-Articles applicables
- |
+ | D. 411-2-1
+ | n° 2026-1314 du 26 décembre 2026
 
-Dans leur rédaction résultant du décret
+ | D. 411-4
+ | n° 2019-1097 du 28 octobre 2019
 
- |
-
-D. 411-2-1 et D. 411-4
- |
-
-n° 2019-1097 du 28 octobre 2019
-
-> Décret n°2022-1456 du 23 novembre 2022 - art · Code monétaire et financier - art. D764-1 (Ab)
+> Décret n°2022-1456 du 23 novembre 2022 - art · Décret n°2026-1314 du 26 décembre 2026 - art. 2 · Code monétaire et financier - art. D764-1 (Ab)
 
 ### Section 2 : Plateformes de négociation
 

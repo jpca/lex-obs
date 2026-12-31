@@ -231,9 +231,9 @@ Ne peuvent être inscrits sur un plan d'épargne d'entreprise ni les bons de sou
 
 #### Article L3332-16
 
-Un plan d'épargne d'entreprise établi par accord avec le personnel peut prévoir l'affectation des sommes versées à un fonds dédié au rachat des titres de cette entreprise ou d'actions émises par des sociétés créées dans les conditions prévues à l'article 220 nonies du code général des impôts, ainsi que de titres d'une entreprise du même groupe au sens du deuxième alinéa de l'article L. 3344-1, dans le cadre d'une opération de rachat réservée aux salariés.
+Un plan d'épargne d'entreprise établi par accord avec le personnel peut prévoir l'affectation des sommes versées à un fonds dédié au rachat ou à la souscription des titres de cette entreprise ou d'actions émises par des sociétés créées dans les conditions prévues à l'article 220 nonies du code général des impôts, ainsi que de titres d'une entreprise du même groupe au sens du deuxième alinéa de l'article L. 3344-1 du présent code, dans le cadre d'une opération de rachat proposée aux salariés et aux personnes mentionnées à l'article L. 3332-2 à l'exception des anciens salariés ayant quitté l'entreprise à la suite d'un départ à la retraite ou en préretraite.
 
-Les sommes ou valeurs inscrites aux comptes des participants, sur décision individuelle de ces derniers, doivent être détenues jusqu'au terme de l'opération de rachat mentionnée au 2°, sans que la durée de détention puisse être inférieure à trois ans. Toutefois, un décret précise les cas dans lesquels les sommes ou valeurs mentionnées ci-dessus peuvent être exceptionnellement débloquées avant l'expiration de ce délai.
+Les sommes ou valeurs inscrites aux comptes des participants, sur décision individuelle de ces derniers, doivent être détenues jusqu'au terme de l'opération de rachat mentionnée au 2°, sans que la durée de détention puisse être inférieure à trois ans. Toutefois, les cas dans lesquels les sommes ou valeurs mentionnées ci-dessus peuvent être exceptionnellement débloquées ou réaffectées avant l'expiration de ce délai sont précisés par décret.
 
 Par dérogation aux dispositions de l'article L. 3332-17, l'actif de ce fonds peut être investi à 95 % en titres de l'entreprise.
 
@@ -241,11 +241,11 @@ Par dérogation aux dispositions de l'article L. 214-165 du code monétaire et f
 
 La mise en place de ce fonds est subordonnée aux conditions suivantes :
 
-1° Au moins dix salariés, ou au moins 20 % des salariés si les effectifs de l'entreprise n'excèdent pas cinquante salariés, sont impliqués dans l'opération de rachat réservée aux salariés ;
+1° Au moins dix salariés, ou au moins 20 % des salariés si les effectifs de l'entreprise n'excèdent pas cinquante salariés, sont impliqués dans l'opération de rachat mentionnée au premier alinéa du présent article ;
 
-2° L'accord avec le personnel précise l'identité des salariés impliqués dans l'opération, le contrôle final de l'entreprise au sens de l'article L. 233-16 du code de commerce et le terme de l'opération.
+2° L'accord avec le personnel précise l'identité des salariés impliqués dans l'opération et celle des autres participants, le contrôle final de l'entreprise au sens de l'article L. 233-16 du code de commerce et le terme de l'opération. La liste définitive des personnes impliquées dans l'opération est annexée à cet accord une fois le fonds constitué.
 
-> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2019-486 du 22 mai 2019 - art. 65 · Code du travail - art. L443-3-1 (AbD) · Code du travail - art. L443-3-1 (M)
+> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2026-1299 du 29 décembre 2026 - art. 2 · Code du travail - art. L443-3-1 (AbD) · Code du travail - art. L443-3-1 (M)
 
 #### Article L3332-17
 
@@ -335,16 +335,16 @@ La présente section s'applique aux cessions par une société de ses titres, da
 
 #### Article L3332-25
 
-Sauf dans les cas énumérés par le décret en Conseil d'Etat prévu à l'article L. 3324-10, les actions ou parts acquises pour le compte des salariés et des anciens salariés leur sont délivrées à l'expiration d'un délai minimum de cinq ans courant à compter de la date d'acquisition des titres.
+Sauf dans les cas prévus au second alinéa de l'article L. 3324-10, les actions ou parts acquises pour le compte des salariés et des anciens salariés leur sont délivrées à l'expiration d'un délai minimum de cinq ans courant à compter de la date d'acquisition des titres.
 
 Ce délai ne s'applique pas si la liquidation des avoirs acquis dans le cadre du plan d'épargne d'entreprise sert à acheter des parts de l'entreprise ou à lever des options consenties dans les conditions prévues aux articles L. 225-177, L. 22-10-56 ou L. 225-179 du code de commerce. Les actions ou les parts de l'entreprise ainsi souscrites ou achetées sont versées dans le plan d'épargne et ne sont disponibles qu'à l'expiration d'un délai minimum de cinq ans à compter de ce versement. Toutefois, les actions peuvent être apportées à une société ou à un fonds commun de placement dont l'actif est exclusivement composé de titres de capital ou donnant accès au capital émis par l'entreprise ou par une entreprise du même groupe au sens du deuxième alinéa de l'article L. 3344-1. Le délai de cinq ans mentionné au présent alinéa reste applicable, pour la durée restant à courir à la date de l'apport, aux actions ou parts reçues en contrepartie de l'apport.
 
 **Notes :**
 
-> Conformément à l'article 19 de l'ordonnance n° 2020-1142 du 16 septembre 2020, ces dispositions entrent en vigueur le 1er janvier 2021.
+> Conformément au II de l'article 3 de la loi n° 2026-1299 du 29 décembre 2026, la possibilité de déblocage anticipé prévue audit article en cas de naissance ou d'adoption d'un enfant ne s'applique que pour les naissances et les adoptions survenues après la promulgation de la loi précitée.
 >
 
-> Ordonnance n°2007-329 du 12 mars 2007 · Ordonnance n°2020-1142 du 16 septembre 2020 - art. 18 · Code du travail - art. L443-6 (AbD) · Code du travail L443-6 alinéas 1 et 2
+> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2026-1299 du 29 décembre 2026 - art. 3 (V) · Code du travail - art. L443-6 (AbD) · Code du travail L443-6 alinéas 1 et 2
 
 #### Article L3332-26
 

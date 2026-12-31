@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-III-entree-en-france — titre-VI-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-10-30
+version_du: 2026-12-31
 articles: 38
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -39,13 +39,14 @@ Pour l'application du présent livre en Guadeloupe, en Guyane, en Martinique, à
 
 1° quinquies Le chapitre IV du titre III n'est pas applicable ;
 
-2° Le deuxième alinéa de l'article R. 351-1 n'est pas applicable ;
+1° sexies L'article R. 343-11-1 n'est pas applicable.
 
-3° A l'article R. 351-3, les mots : " Sauf dans le cas où l'examen de la demande d'asile relève de la compétence d'un autre Etat, " sont supprimés ;
+**Notes :**
 
-4° L'article R. 352-2 n'est pas applicable.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, I et II (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, I et II (Ab)
 
 ### Article D361-2-1
 
@@ -98,16 +99,29 @@ Pour l'application du présent livre à Mayotte, les références à la cour d'a
 ### Article R361-6
 
 Pour l'application du présent livre à Saint-Pierre-et-Miquelon :
+
 1° Les références au tribunal judiciaire sont remplacées par la référence au tribunal de première instance ;
+
 2° Les références à la cour d'appel sont remplacées par la référence au tribunal supérieur d'appel ;
-3° Les références au président du conseil départemental sont remplacées par la référence au président du conseil territorial de Saint-Pierre-et-Miquelon.
+
+3° Les références au président du conseil départemental sont remplacées par la référence au président du conseil territorial de Saint-Pierre-et-Miquelon ;
+
+4° Les articles R. 350-1, R. 351-1 à R. 351-6, y demeurent applicables dans leur rédaction résultant du décret n° 2020-1734 du 16 décembre 2020 portant partie réglementaire du code de l'entrée et du séjour des étrangers et du droit d'asile ;
+
+5° Le deuxième alinéa de l'article R. 351-1 n'est pas applicable ;
+
+6° A l'article R. 351-3, les mots : “Sauf dans le cas où l'examen de la demande d'asile relève de la compétence d'un autre Etat,” sont supprimés ;
+
+7° Pour l'application de l'article R. 351-6, la référence : “L. 342-19” est remplacée par la référence : “L. 351-3”.
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
+> Conformément au II de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, les 4° à 7° du présent article, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile en cours d'examen à Saint-Pierre-et-Miquelon à la date mentionnée au I précité.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre II : DISPOSITIONS APPLICABLES À SAINT-BARTHÉLEMY
 
@@ -365,21 +379,12 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 343-23 à R. 343-34
  |
 
- | Au titre V
- |
-
- | R. 350-1
- |
-
- | R. 351-1 à R. 351-7
- |
-
 **Notes :**
 
-> Conformément au I de l'article 5 du décret n° 2024-570 du 20 juin 2024, ces dispositions entrent en vigueur le 1er septembre 2024.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, III (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, III (Ab)
 
 ### Article R363-3
 
@@ -391,13 +396,14 @@ Pour l'application du présent livre à Saint-Martin :
 
 3° A l'article R. 311-1, après les mots : " du ministre chargé de l'immigration ", sont insérés les mots : " le ministre des affaires étrangères et le ministre chargé de l'outre-mer " et les mots : " en France " sont remplacés par les mots : " à Saint-Martin " ;
 
-3° bis A l'article R. 312-8, la référence aux articles D. 312-5-1, D. 312-5-2 et D. 312-7-2 est remplacée par la référence aux articles D. 312-5-1 et D. 312-5-2 ;
+3° bis A l'article R. 312-8, la référence aux articles D. 312-5-1, D. 312-5-2 et D. 312-7-2 est remplacée par la référence aux articles D. 312-5-1 et D. 312-5-2.
 
-4° Le deuxième alinéa de l'article R. 351-1 n'est pas applicable ;
+**Notes :**
 
-5° A l'article R. 351-3, les mots : " Sauf dans le cas où l'examen de la demande d'asile relève de la compétence d'un autre Etat, " sont supprimés.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2022-962 du 29 juin 2022 - art. 2 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, III (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R213-9, III (Ab)
 
 ### Article D363-4
 

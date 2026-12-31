@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-II-reserve-militaire — titre-III-disponibilite-2"
 version_du: 2026-12-17
-articles: 8
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -74,11 +74,5 @@ Une telle demande ne peut être faite que pour les personnes visées par un plan
 L'autorité militaire informe l'opérateur et le réserviste de sa décision par tout moyen écrit. En cas de refus, la décision précise le délai dans lequel le réserviste opérationnel rejoint son affectation.
 
 A l'expiration d'un délai de huit jours à compter de la date de réception de la demande de l'opérateur, mentionnée au premier alinéa, l'autorité militaire est réputée avoir refusé d'accéder à la demande de l'opérateur. Le réserviste opérationnel rejoint son affectation dans le même délai que celui initialement prévu.
-
-> Décret n°2024-665 du 2 juillet 2024 - art. 7
-
-### Article R4231-7
-
-Les personnes appelées ou maintenues en activité en application des dispositions des articles L. 4231-2 et L. 4231-5 sont dégagées de leurs autres obligations à ce titre dès lors qu'elles sont placées sous le régime du service de sécurité nationale.
 
 > Décret n°2024-665 du 2 juillet 2024 - art. 7

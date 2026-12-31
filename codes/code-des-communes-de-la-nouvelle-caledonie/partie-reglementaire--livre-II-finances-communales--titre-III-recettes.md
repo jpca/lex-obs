@@ -3,7 +3,7 @@ code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-reglementaire — livre-II-finances-communales — titre-III-recettes"
 version_du: 2026-08-19
-articles: 54
+articles: 55
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -303,6 +303,15 @@ Le secrétariat de la commission est assuré par les services du haut-commissair
 A chaque réunion, la commission désigne un président de séance.
 
 > Décret n° 2001-579 du 29 juin 2001 · Décret n°2021-1291 du 4 octobre 2021 - art. 5
+
+### Section 3 : Dotations particulières relatives aux conditions d'exercice des mandats locaux et des attributions exercées au nom de l'Etat
+
+
+#### Article R234-11
+
+Les communes de la Nouvelle-Calédonie bénéficient de la dotation particulière mentionnée à l'article L. 235-4, dans les conditions prévues à la section 1 du chapitre V du titre III du livre III de la deuxième partie de la partie règlementaire du code général des collectivités territoriales, dans sa rédaction résultant du décret n° 2026-363 du 8 mai 2026.
+
+> Décret n°2026-1323 du 26 décembre 2026 - art. 5
 
 ### Section 4 : Dotation spéciale pour le logement des instituteurs
 

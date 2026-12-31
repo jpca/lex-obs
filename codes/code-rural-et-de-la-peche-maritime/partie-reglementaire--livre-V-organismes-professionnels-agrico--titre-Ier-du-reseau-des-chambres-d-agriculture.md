@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-V-organismes-professionnels-agrico — titre-Ier-du-reseau-des-chambres-d-agriculture"
 version_du: 2026-12-24
-articles: 243
+articles: 238
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1312,14 +1312,6 @@ Le président est ordonnateur des dépenses et des recettes, dans les conditions
 
 > Code rural R511-79 · Décret n° 2005-368 du 19 avril 2005 · Décret n°2012-1247 du 7 novembre 2012 - art. 40
 
-#### Article D511-80
-
-Par dérogation aux dispositions de l'article 3 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, la chambre d'agriculture est soumise aux dispositions des titres Ier et III de ce même décret, à l'exception du 1° et du 2° de l'article 175 et des articles 178 à 185, 204 à 208 et 220 à 228.
-
-L'agent comptable est nommé par la chambre d'agriculture sur proposition du directeur départemental des finances publiques ; il perçoit une rémunération fixée par la chambre d'agriculture, dans les limites arrêtées conjointement par le ministre de l'agriculture et le ministre du budget.
-
-> Code rural R511-80 · Décret n° 2005-368 du 19 avril 2005 · Décret n°2016-610 du 13 mai 2016 - art. 1
-
 #### Article D511-82
 
 Le président et l'agent comptable rendent compte de leur gestion dans un document commun, le compte financier, qui constate les résultats du budget de la chambre d'agriculture et décrit l'évolution du patrimoine.
@@ -1401,19 +1393,6 @@ Sauf dérogations prévues par le ministre de l'agriculture et le ministre du bu
 Les écritures sont tenues conformément au plan comptable approuvé par le ministre de l'agriculture et par le ministre du budget.
 
 > Décret 2005-368 2005-04-19 · Décret n°2007-345 du 14 mars 2007 - art. 1 () JORF 16 mars 2007 · Décret n°2007-345 du 14 mars 2007 - art. 2 () JORF 16 mars 2007 · Code rural R511-94
-
-#### Article D511-96
-
-Par dérogation à l'article 188 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les chambres d'agriculture peuvent, après accord de leurs sessions, constituer un groupement comptable au sein d'une même région.
-
-Une convention précise les modalités de fonctionnement et le siège de ce groupement. Un poste d'agent comptable unique est créé dans l'établissement siège du groupement. L'agent comptable du groupement tient la comptabilité de chacune des chambres du groupement.
-
-**Notes :**
-
-> Conformément à l'article 89 du décret n° 2022-1605 du 22 décembre 2022, ces dispositions sont applicables à compter du 1er janvier 2023 dans les conditions fixées aux II à IV dudit article.
->
-
-> Code rural R511-96 · Décret n° 2005-368 du 19 avril 2005 · Décret n°2022-1605 du 22 décembre 2022 - art. 21
 
 ### Section 6 : Chambres interdépartementales
 
@@ -1857,49 +1836,6 @@ Chambres d'agriculture France établit chaque année un bilan du fonctionnement 
 
 > Décret n°2024-80 du 2 février 2024 - art. 1 (V)
 
-##### Article D512-1-2
-
-La chambre régionale d'agriculture assure des missions d'appui juridique, administratif et comptable au bénéfice des chambres départementales de sa circonscription.
-
-A ce titre, notamment :
-
-1° Elle assure la coordination et l'harmonisation des pratiques d'achats au titre du 20° de l'article D. 513-1 ;
-
-2° Elle assure la gestion du personnel et la paie ;
-
-3° (Abrogé) ;
-
-4° Elle élabore un schéma directeur du patrimoine immobilier tenant compte des principes de la politique immobilière de l'Etat ;
-
-5° Elle assure les opérations comptables et harmonise les dispositifs de contrôle interne et de gestion mis en œuvre par ces établissements.
-
-> Décret n°2024-80 du 2 février 2024 - art. 2
-
-##### Article D512-1-3
-
-La chambre régionale d'agriculture exerce également, au bénéfice des chambres départementales de sa circonscription et conformément aux orientations fixées par Chambres d'agriculture France, les missions suivantes :
-
-1° Elle analyse les politiques publiques qui relèvent de leurs missions et participe à leur élaboration, leur suivi et leur évaluation ; (1)
-
-2° Elle réalise un suivi des marchés agricoles ainsi que des études économiques et prospectives ; (1)
-
-3° Elle élabore, coordonne et promeut une offre de formation adaptée, axée notamment sur la triple performance économique, sociale et environnementale des exploitations agricoles et de leurs filières ; (1)
-
-4° Elle met au point des prestations certifiées et des outils performants couvrant les domaines technique, économique, environnemental, réglementaire et stratégique ; (1)
-
-5° Elle conçoit et met en œuvre des actions et outils de communication ;
-
-6° Elle promeut la création et la reprise d'entreprises agricoles en encourageant les projets agro-écologiques. (1)
-
-**Notes :**
-
-> Conformément à l'article 2 du décret n° 2016-610 du 13 mai 2016, l'article D. 512-1-3 entre en vigueur un an après la publication dudit décret. A cette même date, les personnels des chambres départementales d'agriculture affectés principalement aux missions mentionnées au présent article dans sa rédaction résultant dudit décret, sont transférés à la chambre régionale d'agriculture dans la circonscription de laquelle se situe la chambre départementale. L'article 2 du décret n° 2017-670 du 27 avril 2017 a modifié la date d'entrée en vigueur au 1er juillet 2017.
->
-> (1) Conformément à l'article 1er de la décision du Conseil d'Etat nos 404914, 408533 du 9 février 2018, les dispositions du 6° de l’article 1er du décret n° 2016-610 du 13 mai 2016 relatif au réseau des chambres d'agriculture sont annulées en tant qu’elles insèrent dans le code rural les 1°, 2°, 3°, 4° et 6° de l’article D. 512-1-3.
->
-
-> Ordonnance n°2022-583 du 20 avril 2022 - art. 1 (V)
-
 ##### Article D512-2
 
 A l'initiative de la chambre régionale, il est créé en son sein un service commun à la chambre régionale et aux chambres départementales de sa circonscription dénommé " Recherche-Développement-Innovation ", selon les modalités définies aux articles D. 514-25 à D. 514-27.
@@ -2029,20 +1965,6 @@ Les modalités du vote sont précisées par un arrêté du ministre chargé de l
 Le préfet de région procède à l'installation des membres des chambres régionales d'agriculture à la première session ordinaire suivant leur renouvellement.
 
 > Décret n°81-277 du 18 mars 1981 · Décret n°2018-640 du 19 juillet 2018 - art. 5
-
-##### Article D512-5
-
-Les dispositions du premier alinéa de l'article L. 511-3, du 4° de l'article L. 511-4, des articles L. 511-10, L. 511-11, D. 511-1 à D 511-4, R. 511-7. R. 511-51, R. 511-52, D. 511-54 à D. 511-57, D. 511-59 à D. 511-70, D. 511-73 à D. 511-83, D. 511-85, et D. 511-91 à D. 511-96 sont applicables aux chambres régionales d'agriculture.
-
-Toutefois, pour l'application de ces dispositions aux chambres régionales d'agriculture, le préfet compétent est le préfet de région.
-
-Pour l'application du premier alinéa de l'article D. 511-63, le bureau de la chambre régionale d'agriculture dont la circonscription s'étend sur sept départements ou plus est composé au maximum de dix-huit membres, dont un président, trois à cinq vice-présidents, un secrétaire, un à onze secrétaires adjoints. Une délibération de la chambre régionale en fixe la composition.
-
-Pour l'application du premier alinéa, dernière phrase de l'article D. 511-61, la délégation spéciale est choisie parmi les membres des chambres départementales.
-
-Pour l'application du 4° de l'article L. 511-4 et de l'article D. 511-4, la chambre départementale d'agriculture peut déléguer à la chambre régionale la gestion de la mission de service public mentionnée au 4° de l'article L. 511-4.
-
-> Décret n°2024-438 du 14 mai 2024 - art. 1 · Code rural et de la pêche maritime - art. R512-5 (T)
 
 ##### Article D512-6
 

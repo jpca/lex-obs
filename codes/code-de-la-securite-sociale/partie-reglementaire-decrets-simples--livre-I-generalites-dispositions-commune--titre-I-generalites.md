@@ -415,11 +415,16 @@ Le comité de suivi des retraites soumet au jury citoyen les orientations qu'il 
 
 #### Article D114-4-0-9
 
-Les neuf femmes et les neuf hommes membres du jury citoyen sont tirés au sort parmi les personnes âgées de plus de dix-huit ans. Ils exercent leurs fonctions pour une durée de trois ans.
+Les neuf femmes et les neuf hommes membres du jury citoyen sont tirés au sort parmi les personnes âgées de plus de dix-huit ans. Ils exercent leurs fonctions pour une durée de quatre ans.
 
- Le tirage au sort est assuré par le secrétariat du comité de suivi des retraites qui peut recourir, le cas échéant, à un prestataire extérieur.
+Le tirage au sort est assuré par le secrétariat du comité de suivi des retraites qui peut recourir, le cas échéant, à un prestataire extérieur.
 
-> Décret n°85-1354 du 17 décembre 1985 · DÉCRET n°2014-654 du 20 juin 2014 - art. 1
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1305 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent à compter du premier renouvellement du jury citoyen mentionné à l'article L. 114-4 du code de la sécurité sociale intervenant après la publication dudit décret.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1305 du 28 décembre 2026 - art. 1
 
 #### Article D114-4-0-10
 
@@ -439,9 +444,14 @@ Le salarié prévient son employeur de sa participation au jury citoyen en lui r
 
 #### Article D114-4-0-12
 
-La formation des jurés est, à la demande du président du comité de suivi des retraites et en fonction des orientations qu'il définit, assurée par le secrétariat du comité de suivi des retraites
+La formation des jurés est organisée à la demande du président du comité de suivi des retraites et en fonction des orientations qu'il définit.
 
-> Décret n°85-1354 du 17 décembre 1985 · DÉCRET n°2014-654 du 20 juin 2014 - art. 1
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1305 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent à compter du premier renouvellement du jury citoyen mentionné à l'article L. 114-4 du code de la sécurité sociale intervenant après la publication dudit décret.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1305 du 28 décembre 2026 - art. 2
 
 #### Article D114-4-0-13
 

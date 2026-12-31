@@ -3,7 +3,7 @@ code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-reglementaire — livre-III-equipements-et-amenagements — titre-II-hebergements-autres-que-hotels-et-terrains-de-campi"
 version_du: 2026-09-03
-articles: 75
+articles: 76
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -741,6 +741,17 @@ La liste des chambres d'hôtes est consultable en mairie.
 Le fait, pour une personne qui offre à la location une ou plusieurs chambres d'hôtes au sens de l'article D. 324-13, de ne pas respecter l'obligation de déclaration prévue à l'article L. 324-4 est puni des peines prévues pour les contraventions de la troisième classe
 
 > Décret n°2009-1650 du 23 décembre 2009 - art. 12
+
+### Section 3 : Gîtes ruraux
+
+
+#### Article D324-17
+
+Pour l'application de l'article L. 324-6, le respect des signes de qualité officiels reconnus par l'Etat mentionnés à cet article s'entend, pour le meublé de tourisme concerné, de l'obtention du classement prévu à l'article L. 324-1 et de la satisfaction d'au moins l'un des critères du tableau de classement relatifs à la présence d'une cour intérieure aménagée, d'un jardin ou d'un parc.
+
+Si la satisfaction de l'un de ces critères n'est pas constatée lors de la visite de classement, elle peut l'être postérieurement à celle-ci et pendant la durée de validité du classement, à l'issue d'une visite sur place effectuée par un organisme mentionné aux 1° ou 2° de l'article L. 324-1. Dans ce dernier cas, cet organisme délivre au loueur ou à son mandataire une attestation constatant la satisfaction du critère concerné pour la durée de validité restante du classement.
+
+> Décret n°2026-1320 du 28 décembre 2026 - art. 1
 
 ## Chapitre V : Villages et maisons familiales de vacances
 

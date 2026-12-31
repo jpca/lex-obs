@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-II-des-societes-commerciales-et-de — titre-Ier-dispositions-preliminaires"
-version_du: 2026-10-01
+version_du: 2026-12-31
 articles: 21
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -118,7 +118,7 @@ Après immatriculation au registre du commerce et des sociétés, la constitutio
 
 #### Article R210-9
 
-Si l'une des mentions de l'avis prévu à l'article R. 210-3 est frappée de caducité par suite de la modification des statuts ou d'un autre acte, délibération ou décision, la modification intervenue est publiée dans les conditions prévues à l'article R. 210-3.
+Si l'une des mentions de l'avis prévu à l'article R. 210-3 est frappée de caducité par suite de la modification des statuts ou d'un autre acte, délibération ou décision, la modification intervenue est publiée dans les conditions prévues à l'article R. 210-3. Toutefois, la personne immatriculée est dispensée de l'obligation de publication dans le cas d'une modification d'adresse postale résultant d'une décision administrative.
 
 L'avis est signé par le notaire qui a reçu l'acte ou au rang des minutes duquel il a été déposé ; dans les autres cas, il est signé par les représentants légaux de la société.
 
@@ -136,7 +136,7 @@ Il contient les indications suivantes :
 
 6° L'indication des modifications intervenues, reproduisant l'ancienne mention à côté de la nouvelle.
 
-> Décret 2007-431 2007-03-25 JORF 27 mars 2007 · Décret n°2007-750 du 9 mai 2007 - art. 32 () JORF 10 mai 2007
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 #### Article R210-10
 

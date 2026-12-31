@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-VI-des-difficultes-des-entreprises — titre-IV-de-la-liquidation-judiciaire-et-du-retablissement-p"
-version_du: 2026-10-01
+version_du: 2026-12-31
 articles: 144
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

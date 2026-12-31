@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-II-reserve-militaire — titre-II-volontaires-pour-servir-dans-la-reserve-operationne-2"
 version_du: 2026-12-17
-articles: 33
+articles: 32
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -86,14 +86,6 @@ Chaque période couvre des services effectifs continus et fait l'objet d'une con
  Les services comptent du jour de la mise en route jusqu'à celui du retour du réserviste à son domicile.
 
 > Décret n°2008-392 du 23 avril 2008 - art. (V)
-
-#### Article R4221-10
-
-Le réserviste opérationnel est tenu d'informer par écrit, lors de la signature du contrat d'engagement à servir dans la réserve opérationnelle, l'autorité militaire d'emploi et l'organisme chargé de sa gestion administrative de son appartenance à l'une des réserves mentionnées à l'article L. 2171-1 ou de son assujettissement aux dispositions du titre V du livre Ier de la deuxième partie relatives au service de sécurité nationale.
-
-Le réserviste opérationnel est tenu d'informer par écrit, sans délai, l'autorité militaire d'emploi et l'organisme chargé de sa gestion administrative de tout changement dans sa situation susceptible d'affecter l'exécution des périodes d'activité.
-
-> DÉCRET n°2015-296 du 16 mars 2015 - art. 15
 
 #### Article R4221-10-1
 

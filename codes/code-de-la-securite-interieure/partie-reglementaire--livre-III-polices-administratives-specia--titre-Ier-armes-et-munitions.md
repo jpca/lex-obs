@@ -2,8 +2,8 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-III-polices-administratives-specia — titre-Ier-armes-et-munitions"
-version_du: 2026-12-25
-articles: 334
+version_du: 2026-12-31
+articles: 335
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2453,6 +2453,20 @@ Lorsqu'il se livre au commerce de détail, le commerçant doit exercer son activ
 
 > Décret n°2013-700 du 30 juillet 2013 - art. 90 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 9
 
+##### Article R313-17-1
+
+Toute personne, établie en France ou hors de l'Union européenne, se livrant à la vente à distance d'armes définies au 10° du I de l'article R. 311-1 affiche sur la fiche descriptive de l'arme un message avertissant le client de l'interdiction de la vente d'armes aux mineurs en application de l'article L. 317-2.
+
+Les modalités d'affichage de ce message et son contenu sont déterminés par arrêté du ministre de l'intérieur.
+
+Lorsque les armes mentionnées au premier alinéa sont proposées à la vente par l'intermédiaire d'une plateforme en ligne au sens du règlement (UE) 2022/2065 du 19 octobre 2022 relatif à un marché unique des services numériques, établie en France ou hors de l'Union européenne, le fournisseur de cette plateforme met en place les mesures techniques nécessaires pour permettre au vendeur de se conformer à l'obligation d'affichage prévue au premier alinéa. Dans ce cas, la surveillance et l'exécution de ces obligations s'exercent conformément au chapitre IV de ce règlement et la responsabilité du fournisseur ne peut être recherchée que dans les conditions prévues à ses articles 6 et 8.
+
+Les obligations prévues aux alinéas ci-dessus sont également applicables aux prestataires de services de la société de l'information établis dans un autre Etat membre de l'Union européenne, lorsqu'ils sont nommément désignés par arrêté conjoint du ministre de l'intérieur et du ministre chargé du commerce, et que sont remplies les conditions de fond et de procédure mentionnées aux paragraphes 4 et 5 de l'article 3 de la directive 2000/31/CE du 8 juin 2000 relative à certains aspects juridiques des services de la société de l'information, et notamment du commerce électronique, dans le marché intérieur. Ces prestataires disposent d'un délai de six mois à compter de la publication de l'arrêté qui les désigne pour se mettre en conformité avec les obligations résultant du présent article.
+
+Par dérogation à l'alinéa précédent, les prestataires de services de la société de l'information établis dans un autre Etat membre de l'Union européenne qui sont soumis à une obligation au moins équivalente ne sont pas soumis aux dispositions du présent article.
+
+> Décret n°2026-1302 du 28 décembre 2026 - art. 1 (V)
+
 #### Sous-section 4 : Conditions de suspension ou de retrait
 
 
@@ -4644,9 +4658,9 @@ Est puni de l'amende prévue pour les contraventions de la cinquième classe le 
 
 #### Article R317-9-4
 
-Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait pour toute personne se livrant à la fabrication ou au commerce d'armes, de munitions ou de leurs éléments de ne pas respecter l'obligation d'affichage prévue au 6° de l'article R. 313-16 et à l'article R. 313-16-1.
+Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait pour toute personne se livrant à la fabrication ou au commerce d'armes, de munitions ou de leurs éléments de ne pas respecter l'obligation d'affichage prévue au 6° de l'article R. 313-16 et aux articles R. 313-16-1 et R. 313-17-1.
 
-> Décret n°2025-894 du 5 septembre 2025 - art. 7
+> Décret n°2026-1302 du 28 décembre 2026 - art. 2
 
 ### Section 3 : Conservation
 

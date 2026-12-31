@@ -2,8 +2,8 @@
 code: "Code de procédure pénale"
 cid_texte: LEGITEXT000006071154
 section: "partie-reglementaire-decrets-en-conseil — livre-V-des-procedures-d-execution — titre-X-des-frais-de-justice"
-version_du: 2026-12-18
-articles: 149
+version_du: 2026-12-31
+articles: 152
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1212,15 +1212,27 @@ Les dispositions des articles R. 222, R. 223, R. 224-2, R. 225, R. 228, R. 228-1
 
 > Décret 59-318 1959-02-23 · Décret n°88-600 du 6 mai 1988 - art. 11 () JORF 8 mai 1988 en vigueur le 1er octobre 1988
 
+#### Article R214-1
+
+Le recouvrement des frais énumérés au I de l'article R. 93 est poursuivi à la diligence des comptables de la direction générale des finances publiques selon les procédures et sous les garanties prévues en matière d'amende pénale, excepté la contrainte judiciaire.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n°2026-1310 du 26 décembre 2026 - art. 1
+
 #### Article R215
 
-Par dérogation à la règle établie à l'article précédent, sont payés conformément au tarif fixé par le présent titre, les frais des poursuites exercées devant le tribunal civil ou devant la cour d'appel :
+Par dérogation à la règle établie à l'article R. 214, sont payés conformément au tarif fixé par le présent titre, les frais des poursuites exercées devant le tribunal civil ou devant la cour d'appel : 1° Pour contravention aux lois sur la tenue des registres de l'état civil, dans les cas prévus aux articles 50 et 53 du code civil, et sur la célébration des mariages, dans le cas prévu à l'article 192 du code civil ; 2° Pour infractions disciplinaires commises par des officiers publics ou ministériels.
 
-1° Pour contravention aux lois sur la tenue des registres de l'état civil, dans les cas prévus aux articles 50 et 53 du code civil, et sur la célébration des mariages, dans le cas prévu à l'article 192 du code civil ;
+**Notes :**
 
-2° Pour infractions disciplinaires commises par des officiers publics ou ministériels.
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
 
-> Décret 59-318 1959-02-23 · Décret 59-318 1959-02-23 JORF 25 février 1959 en vigueur le 2 mars 1959 rectificatif JORF 13 juin 1959 · Décret 59-318 1959-02-23 art. 5
+> Décret n° 59-318 du 23 février 1959 · Décret n°2026-1310 du 26 décembre 2026 - art. 1
 
 ### Section 2 : Règles spéciales
 
@@ -1481,21 +1493,53 @@ Sont déclarés dans tous les cas à la charge de l'Etat et sans recours envers 
 
 1° Les frais et dépens engagés en cas de décision juridictionnelle rectifiant ou interprétant une précédente décision ;
 
-2° Les frais exposés devant la commission prévue à l'article 16-2.
+2° Les frais exposés devant la commission prévue à l'article 16-2 ;
 
-> Décret 59-318 1959-02-23 · Décret n°93-867 du 28 juin 1993 - art. 12 () JORF 29 juin 1993 · Décret n°93-867 du 28 juin 1993 - art. 14 () JORF 29 juin 1993 · Décret n°93-867 du 28 juin 1993 - art. 17 () JORF 29 juin 1993
+3° Les indemnités prévues pour les personnes désignées au f du 3° de l'article R. 92, à l'exception des cas prévus à la seconde phrase du III de l'article 800-1.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n° 59-318 du 23 février 1959 · Décret n°2026-1310 du 26 décembre 2026 - art. 1
+
+##### Article R241-1
+
+Les frais de justice criminelle, correctionnelle et de police mentionnés à l'article 800-1 ne peuvent être mis à la charge de la personne condamnée par la juridiction compétente que si l'Etat peut justifier de leur paiement au jour du prononcé de la décision. Leur recouvrement ne peut avoir lieu qu'une fois la décision définitive.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n°2026-1310 du 26 décembre 2026 - art. 1
 
 ##### Article R242
 
-Il est dressé pour chaque affaire criminelle ou de police, un état de liquidation des frais autres que ceux qui sont à la charge de l'Etat sans recours envers les condamnés.
+Il est dressé, pour chaque affaire criminelle, correctionnelle ou de police, un état de liquidation des frais autres que ceux qui sont à la charge de l'Etat sans recours envers les condamnés.
 
-Au cours de l'instruction, cet état est dressé par le greffier d'instruction au fur et à mesure des frais comme il est dit à l'article 81, alinéa 2.
+ Cet état est dressé par la juridiction ou par le service compétent pour traiter les états ou les mémoires de frais de justice.
 
-Cette liquidation doit être insérée soit dans l'ordonnance, soit dans l'arrêt, le jugement ou l'ordonnance pénale qui prononce la condamnation aux frais.
+ Le montant mis à la charge de la personne condamnée figure au dispositif de la décision de condamnation. S'agissant des procédures de conventions judiciaires d'intérêt public et de comparutions sur reconnaissance préalable de culpabilité, le montant des frais de justice est mentionné dans la décision d'homologation du tribunal judiciaire.
 
-Lorsque cette insertion ne peut être faite, le juge décerne exécutoire contre qui de droit, au bas de l'état même de liquidation.
+**Notes :**
 
-> Décret 59-318 1959-02-23 · Décret n°93-867 du 28 juin 1993 - art. 12 () JORF 29 juin 1993
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n° 59-318 du 23 février 1959 · Décret n°2026-1310 du 26 décembre 2026 - art. 1
+
+##### Article R243-1
+
+La juridiction apprécie le caractère proportionné de la charge qu'est susceptible de représenter le montant des frais de justice au regard de la situation économique de la personne condamnée.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n°2026-1310 du 26 décembre 2026 - art. 1
 
 ##### Article R244
 
@@ -1508,9 +1552,14 @@ Le greffier doit remettre au directeur départemental ou, le cas échéant, rég
 
 ##### Article R249
 
-Le recouvrement des frais de justice avancés par le Trésor public qui ne restent pas définitivement à la charge de l'Etat est poursuivi à la diligence des comptables de la direction générale des finances publiques par toutes voies de droit et notamment celle de la contrainte judiciaire s'il y a lieu.
+Le recouvrement des frais de justice avancés par le Trésor public qui ne restent pas définitivement à la charge de l'Etat est poursuivi à la diligence des comptables de la direction générale des finances publiques selon les procédures et sous les garanties prévues en matière d'amende pénale, exceptée la contrainte judiciaire.
 
-> Décret n° 59-318 du 23 février 1959 · Décret n°2014-551 du 27 mai 2014 - art. 24
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n° 59-318 du 23 février 1959 · Décret n°2026-1310 du 26 décembre 2026 - art. 1
 
 #### Paragraphe 3 : Des extraits délivrés par les greffes
 
@@ -1544,9 +1593,14 @@ Il est alors fait application, selon le cas, des dispositions du deuxième alin�
 
 Le paiement de l'indemnité est effectué au vu de la décision de la juridiction qui l'a allouée.
 
-Lorsque la décision met l'indemnité à la charge de la partie civile, l'indemnité est ordonnancée à titre d'avance. Le recouvrement du montant de l'indemnité auprès de la partie civile est poursuivi à la diligence des comptables de la direction générale des finances publiques par toutes voies de droit.
+Lorsque la décision met l'indemnité à la charge de la partie civile, l'indemnité est ordonnancée à titre d'avance. Le recouvrement du montant de l'indemnité auprès de la partie civile est poursuivi à la diligence des comptables de la direction générale des finances publiques selon les procédures et sous les garanties prévues en matière d'amende pénale, exceptée la contrainte judiciaire.
 
-> Décret n° 59-318 du 23 février 1959 · Décret n°2016-479 du 18 avril 2016 - art. 11
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1310 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux affaires appelées à être jugées ou à faire l'objet d'une homologation à compter du 1er avril 2027, ainsi qu'aux conventions judiciaires d'intérêt public conclues à compter de la même date. S'agissant des personnes physiques, seuls sont pris en compte les frais de justice engagés à compter du 20 février 2026.
+>
+
+> Décret n° 59-318 du 23 février 1959 · Décret n°2026-1310 du 26 décembre 2026 - art. 1
 
 ### Article R249-8
 

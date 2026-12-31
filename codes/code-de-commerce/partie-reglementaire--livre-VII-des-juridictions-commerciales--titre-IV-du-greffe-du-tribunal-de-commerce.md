@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-VII-des-juridictions-commerciales — titre-IV-du-greffe-du-tribunal-de-commerce"
-version_du: 2026-10-01
+version_du: 2026-12-31
 articles: 263
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -2594,7 +2594,7 @@ Il n'est dû aucune rémunération :
 
 a) Des procédures de redressement ou de liquidation judiciaire des entreprises ouvertes à compter du 1er janvier 2006 et de la procédure de rétablissement professionnel instituée par le chapitre V du titre IV du livre VI ;
 
-b) Des informations transmises par le ministère public ou l'autorité administrative, s'agissant d'une décision juridictionnelle passée en force de chose jugée ou d'une décision administrative définitive portant sur un changement dans le libellé des adresses déclarées ;
+b) Des informations transmises par le ministère public ou l'autorité administrative, s'agissant d'une décision juridictionnelle passée en force de chose jugée ;
 
 3° Pour l'inscription au registre du commerce et des sociétés de la décision, rendue par une juridiction d'un Etat membre de l'Union européenne soumis à l'application du règlement n° 1346-2000 du 29 mai 2000 du Conseil relatif aux procédures d'insolvabilité ou du règlement (UE) n° 2015-848 du 20 mai 2015 du Parlement européen et du Conseil relatif aux procédures d'insolvabilité, ouvrant une procédure d'insolvabilité en application de l'article 3, paragraphe 1, de l'un ou l'autre de ces règlements à l'égard d'une personne physique ou morale, immatriculée au registre précité, dont le centre des intérêts principaux ou le domicile est situé dans cet Etat ;
 
@@ -2606,11 +2606,13 @@ b) Des informations transmises par le ministère public ou l'autorité administr
 
 7° Pour les inscriptions initiales, modificatives ou de radiation au registre des sûretés mobilières des saisies pénales du fonds de commerce ;
 
- 8° Pour la radiation de toute mention au registre des sûretés mobilières du fait d'un transfert d'inscription vers un autre registre des hypothèques maritimes et fluviales ;
+8° Pour la radiation de toute mention au registre des sûretés mobilières du fait d'un transfert d'inscription vers un autre registre des hypothèques maritimes et fluviales ;
 
- 9° Pour la délivrance du récépissé prévu à l'article R. 521-8.
+9° Pour la délivrance du récépissé prévu à l'article R. 521-8 ;
 
-> Décret n°2007-431 du 25 mars 2007 · Décret n°2023-916 du 3 octobre 2023 - art. 1
+10° Pour l'inscription portée au registre d'une modification d'adresse postale résultant d'une décision administrative.
+
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 #### Article R743-146
 

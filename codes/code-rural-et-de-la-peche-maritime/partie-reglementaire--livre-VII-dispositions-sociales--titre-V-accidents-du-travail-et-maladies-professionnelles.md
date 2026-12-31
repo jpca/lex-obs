@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-VII-dispositions-sociales — titre-V-accidents-du-travail-et-maladies-professionnelles"
 version_du: 2026-12-24
-articles: 240
+articles: 242
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -544,6 +544,23 @@ Lorsqu'une demande de reconnaissance de maladie professionnelle est présentée 
 
 > Décret n°94-723 du 18 août 1994 - art. 2 (Ab) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-906 du 5 septembre 2025 - art. 26
 
+##### Article D751-34-1
+
+L'avis mentionné au sixième l'alinéa de l'article L. 461-1 du code de la sécurité sociale est rendu conjointement par :
+
+1° Le médecin-conseil chef de service du contrôle médical ou un médecin-conseil qu'il désigne pour le représenter ;
+
+2° Un médecin-conseil désigné par le médecin-conseil chef du contrôle médical membre de la même circonscription administrative régionale que le médecin-conseil chef de service mentionné au 1°.
+
+En cas de désaccord, le dossier est à nouveau examiné par les médecins mentionnés au 1° et 2°, ainsi que par un autre médecin-conseil désigné dans les conditions du 2°.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°2026-1304 du 28 décembre 2026 - art. 1
+
 ##### Article D751-35
 
 Le comité régional compétent prévu à l'article D. 461-28 du code de la sécurité sociale est celui dans le ressort duquel se trouve la caisse de mutualité sociale agricole dont relève la victime.
@@ -569,14 +586,14 @@ Pour l'application de l'article D. 461-29 du code de la sécurité sociale :
 
 Pour l'application du premier alinéa de l'article D. 461-30 du code de la sécurité sociale, le dossier est rapporté devant le comité par le médecin-conseil qui a examiné la victime ou qui a statué sur son taux d'incapacité permanente ou par le médecin-conseil qu'il a désigné pour le représenter.
 
-Pour l'application du deuxième alinéa, le comité peut prendre l'avis d'un conseiller de prévention de la mutualité sociale agricole.
+Pour l'application du deuxième alinéa, les médecins-conseils mentionnés à l'article D. 751-34-1 ou le comité peuvent prendre l'avis d'un conseiller de prévention de la mutualité sociale agricole.
 
 **Notes :**
 
-> Conformément à l’article 33 du décret n° 2025-1283 du 22 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux accidents du travail et aux maladies professionnelles déclarés à compter du 1er janvier 2026. Les procédures engagées avant cette date restent régies par les dispositions antérieures à l'entrée en vigueur du même décret.
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
 >
 
-> Décret n°94-723 du 18 août 1994 - art. 5 (Ab) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1283 du 22 décembre 2025 - art. 3
+> Décret n°94-723 du 18 août 1994 - art. 5 (Ab) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-1304 du 28 décembre 2026 - art. 1
 
 ##### Article D751-38
 
@@ -656,11 +673,11 @@ Les bénéficiaires du régime défini au présent chapitre, qui effectuent un s
 
 ##### Article R751-47
 
-Pour l'application des articles L. 433-2 et L. 434-15 du code de la sécurité sociale au régime prévu par le présent chapitre, le salaire servant de base au calcul de l'indemnité journalière et des rentes s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du code de la sécurité sociale, servant au calcul des cotisations dues au titre des accidents du travail et des maladies professionnelles et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 751-48 et R. 751-57 du présent code. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions de l'article L. 751-19 du présent code.
+Pour l'application des articles L. 433-2 et L. 434-15 du code de la sécurité sociale au régime prévu par le présent chapitre, le salaire servant de base au calcul de l'indemnité journalière et des rentes s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du code de la sécurité sociale et déclarées dans le cadre des déclarations sociales nominatives définies à son article L. 133-5-3, servant au calcul des cotisations définies à l'article L. 242-1 du code de la sécurité sociale et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 751-48 et R. 751-57 du présent code. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions du II de l'article L. 741-27 et du second alinéa de l'article L. 751-17 du présent code.
 
-La rémunération de base fait l'objet d'un abattement en raison des frais professionnels qui y sont incorporés, lorsque le travailleur bénéficie, en matière d'impôt sur les traitements et salaires, d'une réduction propre, en sus du taux général de réduction pour frais professionnels. Le taux d'abattement de la rémunération est égal au taux de cette réduction supplémentaire.
+La rémunération servant de base fait l'objet d'un abattement en raison des frais professionnels qui y sont incorporés, lorsque le travailleur bénéficie, en matière d'impôt sur les traitements et salaires, d'une réduction propre, en sus du taux général de réduction pour frais professionnels. Le taux d'abattement de la rémunération est égal au taux de cette réduction supplémentaire.
 
-> Décret 73-752 1973-07-31 art. 14 · DÉCRET n°2014-953 du 20 août 2014 - art. 2
+> Décret 73-752 1973-07-31 art. 14 · Décret n°2026-1303 du 28 décembre 2026 - art. 1
 
 ##### Article D751-47-1
 
@@ -1932,7 +1949,7 @@ Le comité régional compétent prévu à l'article D. 461-28 du code de la séc
 
 ###### Article D752-11
 
-Le dossier mentionné à l'article D. 461-29 du code de la sécurité sociale est constitué par la caisse de mutualité sociale agricole et comprend les éléments mentionnés à l'article D. 752-77 du présent code, auxquels s'ajoutent :
+Le dossier mentionné à l'article D. 461-29 du code de la sécurité sociale, examiné par les médecins-conseils mentionnés à l'article D. 752-80-1 ou par le comité régional, est constitué par la caisse de mutualité sociale agricole et comprend les éléments mentionnés à l'article D. 752-77 du présent code, auxquels s'ajoutent :
 
 1° Les éléments d'investigation éventuellement recueillis par la caisse après la saisine du comité en application de l'article R. 752-69 ;
 
@@ -1946,25 +1963,25 @@ Le dossier ne peut être communiqué que dans les conditions définies à l'arti
 
 **Notes :**
 
-> Conformément à l’article 33 du décret n° 2025-1283 du 22 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux accidents du travail et aux maladies professionnelles déclarés à compter du 1er janvier 2026. Les procédures engagées avant cette date restent régies par les dispositions antérieures à l'entrée en vigueur du même décret.
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
 >
 
-> Décret n°2003-199 du 7 mars 2003 - art. 4, v. init · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1283 du 22 décembre 2025 - art. 22
+> Décret n°2003-199 du 7 mars 2003 - art. 4, v. init · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-1304 du 28 décembre 2026 - art. 1
 
 ###### Article D752-12
 
 Pour l'application du premier alinéa de l'article D. 461-30 du code de la sécurité sociale, le dossier est rapporté devant le comité par le médecin-conseil qui a examiné la victime ou qui a statué sur son taux d'incapacité permanente, ou par le médecin-conseil qu'il a désigné pour le représenter.
 
-Pour l'application du deuxième alinéa de l'article D. 461-30 du code de la sécurité sociale, le comité peut prendre l'avis d'un conseiller en prévention ou d'un médecin du travail de la caisse de mutualité sociale agricole territorialement compétente.
+Pour l'application du deuxième alinéa de l'article D. 461-30 du code de la sécurité sociale, les médecins-conseils mentionnés à l'article D. 752-80-1 ou le comité peuvent prendre l'avis d'un conseiller en prévention ou d'un médecin du travail de la caisse de mutualité sociale agricole territorialement compétente.
 
-Le comité peut entendre la victime ou ses représentants s'il l'estime nécessaire.
+Les médecins-conseils mentionnés à l'article D. 752-80-1 ou le comité peuvent entendre la victime ou ses représentants s'ils l'estiment nécessaire.
 
 **Notes :**
 
-> Conformément à l’article 33 du décret n° 2025-1283 du 22 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux accidents du travail et aux maladies professionnelles déclarés à compter du 1er janvier 2026. Les procédures engagées avant cette date restent régies par les dispositions antérieures à l'entrée en vigueur du même décret.
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
 >
 
-> Décret n°2003-199 du 7 mars 2003 - art. 6, v. init · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1283 du 22 décembre 2025 - art. 23
+> Décret n°2003-199 du 7 mars 2003 - art. 6, v. init · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-1304 du 28 décembre 2026 - art. 1
 
 ###### Article D752-13
 
@@ -2583,6 +2600,23 @@ En cas de rechute ou d'une nouvelle lésion consécutive à un accident du trava
 >
 
 > Décret 2002-200 2002-02-14 art. 39 · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1283 du 22 décembre 2025 - art. 29
+
+##### Article D752-80-1
+
+L'avis mentionné au sixième alinéa de l'article L. 461-1 du code de la sécurité sociale est rendu conjointement par :
+
+1° Le médecin-conseil chef de service du contrôle médical ou un médecin-conseil qu'il désigne pour le représenter ;
+
+2° Un médecin-conseil désigné par le médecin-conseil chef du contrôle médical membre de la même circonscription administrative régionale que le médecin-conseil chef de service mentionné au 1°.
+
+En cas de désaccord, le dossier est à nouveau examiné par les médecins mentionnés au 1° et 2°, ainsi que par un autre médecin-conseil désigné dans les conditions du 2°.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°2026-1304 du 28 décembre 2026 - art. 1
 
 #### Sous-section 3 : Contrôle médical et administratif
 

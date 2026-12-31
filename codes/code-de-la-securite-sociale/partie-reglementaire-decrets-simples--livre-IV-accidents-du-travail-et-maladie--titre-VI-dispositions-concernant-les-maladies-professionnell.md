@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-simples — livre-IV-accidents-du-travail-et-maladie — titre-VI-dispositions-concernant-les-maladies-professionnell"
 version_du: 2026-12-25
-articles: 32
+articles: 33
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -272,13 +272,20 @@ Les modalités de la surveillance médicale post-professionnelle mentionnée au 
 
 Le comité régional de reconnaissance des maladies professionnelles mentionné à l'article L. 461-1 a pour ressort territorial la circonscription administrative régionale. En tant que de besoin le comité peut se réunir au chef-lieu de chacun des départements compris dans son ressort.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2025-1392 du 28 décembre 2025 - art. 3
+Les médecins-conseils mentionnés au sixième alinéa de l'article L. 461-1 sont issus des organismes situés dans le même ressort territorial que le comité mentionné au premier alinéa.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-27
 
 Le comité régional comprend :
 
-1° Le médecin-conseil directeur médical mentionné à l'article R. 315-4 du code de la sécurité sociale ou un médecin-conseil, en activité ou retraité, qu'il désigne pour le représenter ;
+1° Le médecin-conseil directeur médical mentionné à l'article R. 315-3 du code de la sécurité sociale ou un médecin-conseil, en activité ou retraité, qu'il désigne pour le représenter ;
 
 2° Le médecin inspecteur du travail mentionné à l'article L. 8123-1 du code du travail ou, en cas d'indisponibilité, un médecin particulièrement compétent en matière de pathologies professionnelles, en activité ou retraité, inscrit sur une liste pour quatre ans renouvelables et titulaire du diplôme mentionné au premier alinéa de l'article L. 4623-1 du code du travail ou, lorsque la demande est présentée par un assuré relevant du régime des salariés ou des non-salariés des professions agricoles, titulaire d'un diplôme mentionné au 2° de l'article R. 717-50 du code rural et de la pêche maritime et qualifié en médecine du travail.
 
@@ -292,7 +299,7 @@ b) Sur la proposition du responsable du centre mentionné à l'article R. 1339-1
 
 3° Un professeur des universités-praticien hospitalier ou un praticien hospitalier en activité ou retraité, particulièrement qualifié en matière de pathologie professionnelle nommé pour quatre ans et inscrit sur une liste établie par arrêté du directeur général de l'agence régionale de santé. Pour les pathologies psychiques, le professeur des universités-praticien hospitalier ou le praticien hospitalier particulièrement qualifié en pathologie professionnelle peut être remplacé par un professeur des universités-praticien hospitalier ou un praticien hospitalier spécialisé en psychiatrie.
 
-Lorsqu'il est saisi dans le cadre du sixième alinéa de l'article L. 461-1, le comité régional peut régulièrement rendre son avis en présence de deux de ses membres. En cas de désaccord, le dossier est à nouveau soumis pour avis à l'ensemble des membres du comité.
+Lorsqu'il est saisi dans le cadre du septième alinéa de l'article L. 461-1, le comité régional peut régulièrement rendre son avis en présence de deux de ses membres. En cas de désaccord, le dossier est à nouveau soumis pour avis à l'ensemble des membres du comité.
 
 Pour les pathologies psychiques, le médecin-conseil ou le comité fait appel, chaque fois qu'il l'estime utile, à l'avis d'un médecin spécialiste ou compétent en psychiatrie.
 
@@ -306,21 +313,48 @@ Les membres du comité, lorsqu'ils sont retraités, sont nommés pour une durée
 
 Les membres du comité mentionnés au 1°, lorsqu'ils sont retraités, ainsi que les médecins du travail mentionnés au 2° et les membres mentionnés au 3° perçoivent pour cette mission une rémunération dans des conditions fixées par arrêté du ministre chargé de la sécurité sociale.
 
-> Arrêté du 28 septembre 1993 · Arrêté du 28 septembre 1993 - art. 1 (V) · Arrêté du 9 mai 1995 · Arrêté du 9 mai 1995 - art. 1 (M) · Décret n°2025-1392 du 28 décembre 2025 - art. 3
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Arrêté du 28 septembre 1993 · Arrêté du 28 septembre 1993 - art. 1 (V) · Arrêté du 9 mai 1995 · Arrêté du 9 mai 1995 - art. 1 (M) · Décret n°2026-1304 du 28 décembre 2026 - art. 2
+
+## Article D461-27-1
+
+L'avis mentionné au sixième alinéa de l'article L. 461-1 est rendu conjointement par :
+
+1° Un médecin-conseil directeur médical mentionné à l'article R. 315-3 du code de la sécurité sociale ou un médecin-conseil, en activité ou retraité, qu'il désigne pour le représenter ;
+
+2° Un médecin-conseil, en activité ou retraité, désigné par un médecin-conseil directeur médical membre de la même circonscription administrative régionale que le médecin-conseil directeur médical mentionné au 1°.
+
+En cas de désaccord, le dossier est à nouveau examiné par les médecins mentionnés au 1° et 2°, ainsi que par un autre médecin-conseil désigné dans les conditions du 2°.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-28
 
-Le comité régional compétent est celui du lieu où demeure la victime. Si la victime ne demeure pas en France, le comité régional compétent est celui dans le ressort duquel l'organisme de sécurité sociale dont relève ou relevait la victime a son siège.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité régional compétents sont ceux du lieu où demeure la victime. Si la victime ne demeure pas en France, les médecins-conseils ou le comité régional compétents sont ceux dans le ressort duquel l'organisme de sécurité sociale dont relève ou relevait la victime a son siège.
 
-Par dérogation à l'alinéa précédent, le directeur général de la Caisse nationale de l'assurance maladie peut donner compétence à un autre comité régional que celui du lieu où demeure la victime, pour une durée maximale de six mois, renouvelable dans les mêmes conditions, pour tout ou partie des dossiers qui lui sont transmis sur cette période, afin d'améliorer le délai dans lequel l'avis mentionné à l'article L. 461-1 sera rendu. La victime est informée de cette décision dans le cadre de la notification mentionnée à l'article R. 461-10.
+Par dérogation à l'alinéa précédent, le directeur général de la Caisse nationale de l'assurance maladie peut donner compétence à d'autres médecins-conseils mentionnés à l'article D. 461-27-1 ou à un autre comité régional que ceux du lieu où demeure la victime, pour une durée maximale de six mois, renouvelable dans les mêmes conditions, pour tout ou partie des dossiers qui leur sont transmis sur cette période, afin d'améliorer le délai dans lequel l'avis mentionné à l'article L. 461-1 sera rendu. La victime est informée de cette décision dans le cadre de la notification mentionnée à l'article R. 461-10.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2022-374 du 16 mars 2022 - art. 1
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-29
 
-Le dossier examiné par le comité régional comprend les éléments mentionnés à l'article R. 441-14 auxquels s'ajoutent :
+Le dossier examiné par les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité régional comprend les éléments mentionnés à l'article R. 441-14 auxquels s'ajoutent :
 
-1° Les éléments d'investigation éventuellement recueillis par la caisse après la saisine du comité en application de l'article R. 461-10 ;
+1° Les éléments d'investigation éventuellement recueillis par la caisse après la saisine des médecins-conseils mentionnés au premier alinéa ou du comité en application de l'article R. 461-10 ;
 
 2° Les observations et éléments éventuellement produits par la victime ou ses représentants et l'employeur en application de l'article R. 461-10 ;
 
@@ -336,23 +370,38 @@ L'avis motivé du médecin du travail et le rapport établi par les services du 
 
 Seules les conclusions administratives auxquelles ces documents ont pu aboutir sont communicables de plein droit à son employeur.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2019-356 du 23 avril 2019 - art. 3
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-30
 
 L'ensemble du dossier est rapporté devant le comité par le médecin conseil qui a examiné la victime ou qui a statué sur son taux d'incapacité permanente, ou par un médecin-conseil habilité à cet effet par le médecin-conseil directeur médical de la caisse mentionnée au 5° de l'article D. 461-29.
 
-Le comité peut entendre l'ingénieur-conseil chef du service de prévention de la caisse d'assurance retraite et de la santé au travail ou l'ingénieur-conseil qu'il désigne pour le représenter.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre l'ingénieur-conseil chef du service de prévention de la caisse d'assurance retraite et de la santé au travail ou l'ingénieur-conseil qu'il désigne pour le représenter.
 
-Le comité peut entendre la victime et l'employeur, s'il l'estime nécessaire.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre la victime et l'employeur, s'ils l'estiment nécessaire.
 
-> Décret n°94-723 du 18 août 1994 - art. 5 (Ab) · Décret n°2025-1392 du 28 décembre 2025 - art. 3
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°94-723 du 18 août 1994 - art. 5 (Ab) · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-31
 
-Le comité régional adresse chaque année aux ministres chargés de la sécurité sociale, du travail et de l'agriculture un rapport d'activité dont le modèle est fixé par arrêté conjoint de ces trois ministres. Ce rapport est communiqué au Conseil d'orientation des conditions de travail.
+La Caisse nationale d'assurance maladie adresse chaque année aux ministres chargés de la sécurité sociale, du travail et de l'agriculture un rapport d'activité portant sur la mise en œuvre des sixième, septième, huitième et neuvième alinéas de l'article L. 461-1 du code de la sécurité sociale. Ce rapport est communiqué au Conseil d'orientation des conditions de travail.
 
-> Décret n°2016-1834 du 22 décembre 2016 - art. 2
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-32
 
@@ -364,9 +413,14 @@ Il en est de même des travailleurs salariés expatriés ayant souscrit l'assura
 
 ## Article D461-33
 
-Le comité régional compétent prévu à l'article D. 461-28 est celui dans le ressort duquel se trouve l'organisme gestionnaire du risque d'accident du travail et maladie professionnelle. Toutefois, pour les agents statutaires des industries électriques et gazières, le comité régional compétent est celui dont relève la caisse primaire d'assurance maladie dont ils dépendent.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité régional prévu à l'article D. 461-28 compétents sont ceux dans le ressort duquel se trouve l'organisme gestionnaire du risque d'accident du travail et maladie professionnelle. Toutefois, pour les agents statutaires des industries électriques et gazières, l'instance compétente est celle dont relève la caisse primaire d'assurance maladie dont ils dépendent.
 
-> Décret 85-1354 1985-12-17 · Décret n°96-458 du 24 mai 1996 - art. 1 () JORF 30 mai 1996
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-34
 
@@ -382,25 +436,33 @@ Pour les agents non titulaires de l'Etat, ce rapport est établi par le médecin
 
 ## Article D461-35
 
-Le dossier, constitué conformément aux prescriptions de l'article D. 461-34, est transmis par l'organisme ou l'administration gestionnaire au comité régional compétent qui dispose de quatre mois à compter de sa saisine pour rendre son avis motivé et de deux mois supplémentaires lorsqu'un examen ou une enquête complémentaire est nécessaire.
+Le dossier, constitué conformément aux prescriptions de l'article D. 461-34, est transmis par l'organisme ou l'administration gestionnaire aux médecins-conseils mentionnés à l'article D. 461-27-1 où au comité régional compétents qui disposent de quatre mois à compter de sa saisine pour rendre son avis motivé et de deux mois supplémentaires lorsqu'un examen ou une enquête complémentaire est nécessaire. Toutefois, le dossier des agents statutaires des industries électriques et gazières est transmis par la caisse primaire d'assurance maladie dont ils relèvent aux médecins-conseil ou au comité régional compétents.
 
-Toutefois, le dossier des agents statutaires des industries électriques et gazières est transmis par la caisse primaire d'assurance maladie dont ils relèvent au comité régional compétent.
+**Notes :**
 
-> Décret 85-1354 1985-12-17 · Décret n°99-746 du 31 août 1999 - art. 15 () JORF 2 septembre 1999
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-36
 
-I.-Le dossier mentionné à l'article D. 461-34 est rapporté devant le comité régional soit par le médecin-chef du service du contrôle médical de l'organisme intéressé dont relève la victime ou par le médecin qu'il a désigné pour le représenter, soit par le médecin agréé de l'administration.
+I. - Le dossier mentionné à l'article D. 461-34 est rapporté devant le comité régional soit par le médecin-chef du service du contrôle médical de l'organisme intéressé dont relève la victime ou par le médecin qu'il a désigné pour le représenter, soit par le médecin agréé de l'administration.
 
 Pour les salariés expatriés, le médecin rapporteur est le médecin-conseil du service médical de la caisse primaire d'assurance maladie dans la circonscription de laquelle se trouve le siège de la Caisse des Français de l'étranger.
 
-II.-Le comité peut entendre soit l'ingénieur de sécurité en fonction dans l'organisme ou l'administration concerné, soit l'agent nommé en application de l'article 4 du décret n° 82-453 du 28 mai 1982 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la prévention médicale dans la fonction publique, soit pour les établissements publics de santé le médecin exerçant dans le service de médecine du travail mentionné à l'article D. 4626-2 du code du travail.
+II.- Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre soit l'ingénieur de sécurité en fonction dans l'organisme ou l'administration concerné, soit l'agent nommé en application de l'article 4 du décret n° 82-453 du 28 mai 1982 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la prévention médicale dans la fonction publique, soit pour les établissements publics de santé le médecin exerçant dans le service de médecine du travail mentionné à l'article D. 4626-2 du code du travail.
 
-Dans le cas où l'organisme gestionnaire ne peut faire entendre l'agent qualifié en matière de prévention, il appartient à l'ingénieur-conseil mentionné au deuxième alinéa de l'article D. 461-30 de réunir les renseignements nécessaires et d'être entendu à la demande du comité.
+Dans le cas où l'organisme gestionnaire ne peut faire entendre l'agent qualifié en matière de prévention, il appartient à l'ingénieur-conseil mentionné au deuxième alinéa de l'article D. 461-30 de réunir les renseignements nécessaires et d'être entendu à la demande des médecins-conseils où du comité.
 
-Pour les salariés expatriés, l'ingénieur-conseil se trouvant dans la circonscription du comité régional est entendu par ce comité.
+Pour les salariés expatriés, l'ingénieur-conseil se trouvant dans la circonscription des médecins-conseils ou du comité régional est entendu par ces derniers.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2019-356 du 23 avril 2019 - art. 3
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1304 du 28 décembre 2026 - art. 2
 
 ## Article D461-37
 

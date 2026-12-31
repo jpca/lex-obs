@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-les-syndicats-professionnels — titre-III-statut-juridique"
 version_du: 2026-12-26
-articles: 39
+articles: 40
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -219,6 +219,15 @@ La mise en œuvre de la procédure de transmission prévue au premier alinéa a 
 L'exercice par le commissaire du Gouvernement de son droit d'opposition dans le délai mentionné au premier alinéa fait obstacle à la mise en œuvre de la délibération ou de la décision qui en fait l'objet.
 
 > DÉCRET n°2015-87 du 28 janvier 2015 - art. 1
+
+##### Paragraphe 4 bis : Contrôle économique et financier de l'Etat
+
+
+###### Article R2135-20-1
+
+L'association paritaire prévue à l'article L. 2135-15 est soumise au contrôle économique et financier de l'Etat dans les conditions prévues par le décret n° 55-733 du 26 mai 1955 modifié relatif au contrôle économique et financier de l'Etat
+
+> Décret n°2026-1316 du 28 décembre 2026 - art. 1
 
 ##### Paragraphe 5 : Rapport annuel du fonds paritaire
 

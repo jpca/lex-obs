@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-IX-dispositions-relatives-a-l-outr — titre-V-dispositions-applicables-dans-les-iles-wallis-et-fut"
-version_du: 2026-10-01
+version_du: 2026-12-31
 articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -63,7 +63,8 @@ Décret n° 2020-118 du 12 février 2020
  | Décret n° 2007-431 du 27 mars 2007
 
  | Article R. 123-5
- | Décret n° 2020-118 du 12 février 2020
+ |
+Décret n° 2020-118 du 12 février 2020
 
  |
 
@@ -90,7 +91,8 @@ Article R. 123-29
 Décret n° 2007-431 du 27 mars 2007
 
  | Article R. 123-30
- | Décret n° 2020-118 du 12 février 2020
+ |
+Décret n° 2020-118 du 12 février 2020
 
  |
 
@@ -276,7 +278,8 @@ Décret n° 2023-430 du 2 juin 2023
 
 Articles R. 123-70
 
- | Décret n° 2020-106 du 10 février 2020
+ |
+Décret n° 2020-106 du 10 février 2020
 
  | Articles R. 123-71 à R. 123-72
  |
@@ -412,7 +415,8 @@ Décret n° 2007-431 du 27 mars 2007
 
 Article R. 123-96
 
- | Décret n° 2019-987 du 25 septembre 2019
+ |
+Décret n° 2019-987 du 25 septembre 2019
 
  |
 
@@ -450,7 +454,8 @@ Décret n° 2012-928 du 31 juillet 2012
 
 Article R. 123-102-1
 
- | Décret n° 2026-340 du 30 avril 2026
+ |
+Décret n° 2026-340 du 30 avril 2026
 
  |
 
@@ -617,7 +622,7 @@ Article R. 123-126
 
  |
 
-Décret n° 2007-431 du 27 mars 2007
+Décret n° 2026-1315 du 28 décembre 2026
 
  |
 
@@ -642,6 +647,10 @@ Article R. 123-128
  |
 
 Décret n° 2007-750 du 9 mai 2007
+
+ | Article R. 123-128-1
+ |
+Décret n° 2026-1315 du 28 décembre 2026
 
  |
 
@@ -1055,7 +1064,8 @@ Décret n° 2010-1706 du 29 décembre 2010
 
 Article D. 123-321
 
- | Décret n° 2026-576 du 30 juin 2026
+ |
+Décret n° 2026-576 du 30 juin 2026
 
  |
 
@@ -1221,7 +1231,8 @@ Article R. 141-2
 
 Article R. 141-6
 
- | Décret n° 2021-1887 du 29 décembre 2021
+ |
+Décret n° 2021-1887 du 29 décembre 2021
 
  |
 
@@ -1239,7 +1250,8 @@ Décret n° 2007-431 du 27 mars 2007
 
 Article R. 143-4
 
- | Décret n° 2021-1887 du 29 décembre 2021
+ |
+Décret n° 2021-1887 du 29 décembre 2021
 
  |
 
@@ -1251,7 +1263,8 @@ Article R. 143-5
 
 Article R. 143-10, R. 143-18 et R. 143-22
 
- | Décret n° 2021-1887 du 29 décembre 2021
+ |
+Décret n° 2021-1887 du 29 décembre 2021
 
  |
 
@@ -1329,7 +1342,8 @@ Décret n° 2007-431 du 27 mars 2007
 Décret n° 2026-683 du 27 juillet 2026
 
  | Articles R. 145-29 et R. 145-29-1
- | Décret n° 2024-673 du 3 juillet 2024
+ |
+Décret n° 2024-673 du 3 juillet 2024
 
  | Article R. 145-30
  |
@@ -1398,13 +1412,15 @@ Décret n° 2019-1333 du 11 décembre 2019
 
 R. 153-1 à R. 153-8
 
- | Décret n° 2018-1126 du 11 décembre 2018
+ |
+Décret n° 2018-1126 du 11 décembre 2018
 
  |
 
 R. 153-9
 
- | Décret n° 2023-1391 du 29 décembre 2023
+ |
+Décret n° 2023-1391 du 29 décembre 2023
 
  | R. 153-10
  |
@@ -1418,6 +1434,8 @@ Les articles R. 123-220 à R. 123-234-2 sont applicables en ce qu'ils concernent
 L'article R. 210-3 est applicable dans sa rédaction résultant du décret n° 2020-106 du 10 février 2020;
 
 Les articles R. 210-6 et R. 210-7 sont applicables dans leur rédaction résultant du décret n° 2019-1097 du 28 octobre 2019;
+
+L'article R. 210-9 est applicable dans sa rédaction résultant du décret n° 2026-1315 du 28 décembre 2026 ;
 
 Les articles R. 210-11 et R. 210-16 sont applicables dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020 ;
 
@@ -1583,6 +1601,8 @@ Les articles R. 236-1 à R. 236-40 sont applicables dans leur rédaction résult
 
 Les articles R. 237-2, R. 237-8 et R. 237-16 sont applicables dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020;
 
+L'article R. 237-7 est applicable dans sa rédaction résultant du décret n° 2026-1315 du 28 décembre 2026 ;
+
 L'article R. 247-2 est applicable dans sa rédaction résultant du décret n° 2020-1742 du 29 décembre 2020;
 
 L'article R. 210-21 est applicable dans sa rédaction résultant du décret n° 2021-669 du 27 mai 2021.
@@ -1639,13 +1659,15 @@ décret n° 2019-339 du 18 avril 2019
 
 Articles R. 430-5, R. 430-6, R. 430-7, R. 430-9 et R. 430-10
 
- | décret n° 2009-139 du 10 février 2009
+ |
+décret n° 2009-139 du 10 février 2009
 
  |
 
 Article D. 430-8
 
- | décret n° 2009-186 du 17 février 2009
+ |
+décret n° 2009-186 du 17 février 2009
 
  |
 
@@ -1663,19 +1685,22 @@ décret n° 2007-431 du 25 mars 2007
 
 Article D. 440-1
 
- | décret n° 2021-211 du 24 février 2021
+ |
+décret n° 2021-211 du 24 février 2021
 
  |
 
 Article D. 440-2
 
- | décret n° 2022-483 du 4 avril 2022
+ |
+décret n° 2022-483 du 4 avril 2022
 
  |
 
 Articles D. 440-3 à D. 440-13, R. 442-1, R. 442-4 et D. 443-2
 
- | décret n° 2021-211 du 24 février 2021
+ |
+décret n° 2021-211 du 24 février 2021
 
  |
 
@@ -1693,28 +1718,33 @@ Décret n° 2016-230 du 26 février 2016
 
 Article R. 444-11-1
 
- | Décret n° 2016-1369 du 12 octobre 2016
+ |
+Décret n° 2016-1369 du 12 octobre 2016
 
  |
 
 Articles R. 444-3, R. 444-9, R. 444-15, R. 444-20, R. 444-72 à R. 444-76
 
- | Décret n° 2017-862 du 9 mai 2017
+ |
+Décret n° 2017-862 du 9 mai 2017
 
  | Article R. 444-18
- | Décret n° 2025-553 du 18 juin 2025
+ |
+Décret n° 2025-553 du 18 juin 2025
 
  |
 
 Article R. 444-71
 
- | Décret n° 2018-200 du 23 mars 2018
+ |
+Décret n° 2018-200 du 23 mars 2018
 
  |
 
 Articles R. 444-2, R. 444-5 à R. 444-7, R. 444-10, R. 444-10-1, R. 444-12-1, R. 444-17, R. 444-21, R. 444-39 et R. 444-43
 
- | Décret n° 2020-179 du 28 février 2020
+ |
+Décret n° 2020-179 du 28 février 2020
 
  |
 
@@ -1724,19 +1754,22 @@ Articles R. 444-2, R. 444-5 à R. 444-7, R. 444-10, R. 444-10-1, R. 444-12-1, R.
  |
 
  Article R. 450-1
- | décret n° 2022-973 du 1er juillet 2022
+ |
+décret n° 2022-973 du 1er juillet 2022
 
  |
 
 Article R. 450-2
 
- | décret n° 2007-431 du 25 mars 2007
+ |
+décret n° 2007-431 du 25 mars 2007
 
  |
 
 Articles R. 450-2-1 à R. 450-2-5
 
- | décret n° 2021-1302 du 7 octobre 2021
+ |
+décret n° 2021-1302 du 7 octobre 2021
 
  |
 
@@ -1747,7 +1780,8 @@ Articles R. 450-2-1 à R. 450-2-5
 
 Article R. 461-10
 
- | décret 2019-169 du 6 mars 2019
+ |
+décret 2019-169 du 6 mars 2019
 
  |
 
@@ -1824,7 +1858,8 @@ décret n° 2021-715 du 2 juin 2021
 
 Articles R. 463-14
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
@@ -1838,7 +1873,8 @@ décret n° 2021-715 du 2 juin 2021
 
 Articles R. 463-15-1
 
- | décret n° 2009-142 du 10 février 2009
+ |
+décret n° 2009-142 du 10 février 2009
 
  |
 
@@ -1888,19 +1924,22 @@ décret n° 2009-312 du 20 mars 2009
 
 Article R. 464-9-1
 
- | Décret n° 2022-1701 du 29 décembre 2022
+ |
+Décret n° 2022-1701 du 29 décembre 2022
 
  |
 
 Art. R. 464-9-2 et R. 464-9-3
 
- | décret n° 2009-140 du 10 février 2009
+ |
+décret n° 2009-140 du 10 février 2009
 
  |
 
 Article R. 464-9-4
 
- | décret n° 2014-1109 du 30 septembre 2014
+ |
+décret n° 2014-1109 du 30 septembre 2014
 
  |
 
@@ -1920,25 +1959,29 @@ décret n° 2012-840 du 29 juin 2012
 
 Articles R. 464-12 à R. 464-18
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
 Article R. 464-19
 
- | décret n° 2012-840 du 29 juin 2012
+ |
+décret n° 2012-840 du 29 juin 2012
 
  |
 
 Article R. 464-20
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
 Article R. 464-21
 
- | décret n° 2012-840 du 29 juin 2012
+ |
+décret n° 2012-840 du 29 juin 2012
 
  |
 
@@ -1958,25 +2001,29 @@ décret n° 2017-823 du 5 mai 2017
 
 Article R. 464-24
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
 Articles R. 464-24-1 à R. 464-24-8
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
 Article R. 464-25
 
- | décret n° 2007-431 du 25 mars 2007
+ |
+décret n° 2007-431 du 25 mars 2007
 
  |
 
 Article R. 464-25-1
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
@@ -1996,19 +2043,22 @@ décret n° 2007-431 du 25 mars 2007
 
 Article R. 464-28
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
 Article R. 464-29
 
- | décret n° 2015-521 du 11 mai 2015
+ |
+décret n° 2015-521 du 11 mai 2015
 
  |
 
 Article R. 464-30
 
- | décret n° 2017-823 du 5 mai 2017
+ |
+décret n° 2017-823 du 5 mai 2017
 
  |
 
@@ -2033,7 +2083,8 @@ décret n° 2017-305 du 9 mars 2017
 
 Articles R. 483-11 à R. 483-14
 
- | décret n° 2017-305 du 9 mars 2017
+ |
+décret n° 2017-305 du 9 mars 2017
 
  |
 
@@ -2043,37 +2094,44 @@ Articles R. 483-11 à R. 483-14
  |
 
  Article R. 490-1
- | décret n° 2017-305 du 9 mars 2017
+ |
+décret n° 2017-305 du 9 mars 2017
 
  |
 
 Article R. 490-2
 
- | décret n° 2022-973 du 1er juillet 2022
+ |
+décret n° 2022-973 du 1er juillet 2022
 
  |
 
 Articles R. 490-3
 
- | décret n° 2017-305 du 9 mars 2017
+ |
+décret n° 2017-305 du 9 mars 2017
 
  | Articles R. 490-4
- | décret n° 2022-973 du 1er juillet 2022
+ |
+décret n° 2022-973 du 1er juillet 2022
 
  | Articles R. 490-3 à R. 490-7
- | décret n° 2017-305 du 9 mars 2017
+ |
+décret n° 2017-305 du 9 mars 2017
 
  |
 
 Article R. 490-8
 
- | décret n° 2021-211 du 24 février 2021
+ |
+décret n° 2021-211 du 24 février 2021
 
  |
 
 Articles R. 490-9 et R. 490-10
 
- | décret n° 2017-305 du 9 mars 2017
+ |
+décret n° 2017-305 du 9 mars 2017
 
 5° Le livre V dans les conditions suivantes :
 
@@ -2189,7 +2247,8 @@ Décret n° 2019-987 du 25 septembre 2019
 
 Article R. 526-7
 
- | Décret n° 2010-1706 du 29 décembre 2010
+ |
+Décret n° 2010-1706 du 29 décembre 2010
 
  |
 
@@ -2216,7 +2275,8 @@ Décret n° 2010-1706 du 29 décembre 2010
 
 Article R. 526-12
 
- | Décret n° 2019-987 du 25 septembre 2019
+ |
+Décret n° 2019-987 du 25 septembre 2019
 
  | Article R. 526-13
  |
@@ -2227,7 +2287,8 @@ Décret n° 2022-709 du 26 avril 2022
 
 Article R. 526-14
 
- | Décret n° 2010-1706 du 29 décembre 2010
+ |
+Décret n° 2010-1706 du 29 décembre 2010
 
  |
 
@@ -2252,13 +2313,15 @@ Décret n° 2010-1706 du 29 décembre 2010
 
 Article R. 526-18
 
- | Décret n° 2019-987 du 25 septembre 2019
+ |
+Décret n° 2019-987 du 25 septembre 2019
 
  |
 
 Article R. 526-19
 
- | Décret n° 2010-1706 du 29 décembre 2010
+ |
+Décret n° 2010-1706 du 29 décembre 2010
 
  |
 
@@ -2275,7 +2338,8 @@ Décret n° 2019-987 du 25 septembre 2019
 Décret n° 2022-709 du 26 avril 2022
 
  | Article R. 526-22
- | Décret n° 2010-1706 du 29 décembre 2010
+ |
+Décret n° 2010-1706 du 29 décembre 2010
 
  | Article R. 526-23
  |
@@ -2331,12 +2395,14 @@ Décret n° 2007-431 du 25 mars 2007
  |
 
  R. 611-10 et R 611-11
- | Décret n° 2022-890 du 14 juin 2022
+ |
+Décret n° 2022-890 du 14 juin 2022
 
  |
 
  R. 611-12
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2384,7 +2450,8 @@ Décret n° 2022-890 du 14 juin 2022
 
 R. 611-20
 
- | Décret n° 2014-736 du 30 juin 2014
+ |
+Décret n° 2014-736 du 30 juin 2014
 
  |
 
@@ -2468,7 +2535,8 @@ Décret n° 2014-736 du 30 juin 2014
 
 R. 611-35
 
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2509,7 +2577,8 @@ Décret n° 2007-431 du 25 mars 2007
 
 R. 611-39-1
 
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2549,7 +2618,8 @@ Décret n° 2020-106 du 10 février 2020
  |
 
  R. 611-44
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2561,13 +2631,15 @@ Décret n° 2009-160 du 12 février 2009
  |
 
  R. 611-46
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
 R. 611-46-1
 
- | Décret n° 2022-890 du 14 juin 2022
+ |
+Décret n° 2022-890 du 14 juin 2022
 
  |
 
@@ -2647,12 +2719,14 @@ b) Les dispositions des chapitres Ier, IV et VI du titre II mentionnées dans la
  |
 
  R. 621-1
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
  R. 621-2
- | Décret n° 2021-1354 du 16 octobre 2021
+ |
+Décret n° 2021-1354 du 16 octobre 2021
 
  |
 
@@ -2664,7 +2738,8 @@ Décret n° 2020-100 du 7 février 2020
  |
 
  R. 621-3
- | Décret n° 2021-1354 du 16 octobre 2021
+ |
+Décret n° 2021-1354 du 16 octobre 2021
 
  |
 
@@ -2705,10 +2780,12 @@ Décret n° 2014-736 du 30 juin 2014 pris pour l'application de l'ordonnance n°
 
 R. 621-8
 
- | Décret n° 2026-96 du 16 février 2026
+ |
+Décret n° 2026-96 du 16 février 2026
 
  | R. 621-8-1
- | Décret n° 2022-890 du 14 juin 2022
+ |
+Décret n° 2022-890 du 14 juin 2022
 
  |
 
@@ -2720,7 +2797,8 @@ Décret n° 2012-1190 du 25 octobre 2012 pris pour l'application de la loi n° 2
  |
 
  R. 621-9
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2753,7 +2831,8 @@ Décret n° 2016-1851 du 23 décembre 2016 relatif à la désignation des huissi
  |
 
  R. 621-14
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2798,7 +2877,8 @@ Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code
  |
 
  R. 621-26
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2814,7 +2894,8 @@ Décret n° 2014-736 du 30 juin 2014
  |
 
  R. 624-3
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2879,7 +2960,8 @@ Décret n° 2022-890 du 14 juin 2022
 Décret n° 2007-431 du 25 mars 2007
 
  | R. 624-15
- | Décret n° 2023-369 du 11 mai 2023
+ |
+Décret n° 2023-369 du 11 mai 2023
 
  |
 
@@ -3132,7 +3214,8 @@ Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code
  |
 
  R. 641-14
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -3210,10 +3293,12 @@ Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code
 Décret n° 2014-736 du 30 juin 2014 pris pour l'application de l'ordonnance n° 2014-326 du 12 mars 2014 portant réforme de la prévention des difficultés des entreprises et des procédures collectives
 
  | R. 641-36 et R. 641-37
- | Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce
+ |
+Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce
 
  | R. 641-38
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  |
 
@@ -3493,7 +3578,8 @@ Décret n° 2007-431 du 25 mars 2007
  |
 
  R. 645-1
- | Décret n° 2021-1218 du 23 septembre 2021
+ |
+Décret n° 2021-1218 du 23 septembre 2021
 
  | R. 645-2 à R. 645-8
  |
@@ -3712,7 +3798,8 @@ Décret n° 2014-736 du 30 juin 2014 pris pour l'application de l'ordonnance n°
 Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce
 
  | R. 663-1-1
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  |
 
@@ -3732,46 +3819,60 @@ Décret n° 2020-100 du 7 février 2020
 Décret n° 2016-230 du 26 février 2016
 
  | R. 663-9 et R. 663-10
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-11 et R. 663-12
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-12-1 et R. 663-13
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-13-1 et R. 663-14
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-15 et R. 663-15-1
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-16 à R. 663-24
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-25
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-26 à R. 663-30
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-31
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-31-1 à R. 663-33
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-34
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-35
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  | R. 663-36 à R. 663-38
- | Décret n° 2023-434 du 3 juin 2023
+ |
+Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-39 et R. 663-40
- | Décret n° 2016-230 du 26 février 2016
+ |
+Décret n° 2016-230 du 26 février 2016
 
  |
 
@@ -3912,7 +4013,8 @@ Décret n° 2016-400 du 1er avril 2016 relatif aux administrateurs judiciaires e
  |
 
  R. 811-19
- | Décret n° 2018-262 du 11 avril 2018
+ |
+Décret n° 2018-262 du 11 avril 2018
 
  |
 
@@ -3964,13 +4066,16 @@ Décret n° 2016-400 du 1er avril 2016
 Décret n° 2018-262 du 11 avril 2018
 
  | R. 811-28-1 et R. 811-28-2
- | Décret n° 2018-262 du 11 avril 2018
+ |
+Décret n° 2018-262 du 11 avril 2018
 
  | R. 811-28-3 et R. 811-28-4
- | Décret n° 2016-400 du 1er avril 2016
+ |
+Décret n° 2016-400 du 1er avril 2016
 
  | R. 811-28-5 à R. 811-28-7
- | Décret n° 2018-262 du 11 avril 2018
+ |
+Décret n° 2018-262 du 11 avril 2018
 
  |
 
@@ -3980,7 +4085,8 @@ Décret n° 2018-262 du 11 avril 2018
 Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce
 
  | R. 811-31 et R. 811-31-1
- | Décret n° 2018-262 du 11 avril 2018
+ |
+Décret n° 2018-262 du 11 avril 2018
 
  |
 
@@ -4058,7 +4164,8 @@ Décret n° 2016-109 du 3 février 2016 relatif à la Commission nationale d'ins
 Décret n° 2007-431 du 25 mars 2007
 
  | Article R. 811-48
- | Décret n° 2018-1126 du 11 décembre 2018
+ |
+Décret n° 2018-1126 du 11 décembre 2018
 
  |
 
@@ -4075,10 +4182,12 @@ Décret n° 2016-109 du 3 février 2016 relatif à la Commission nationale d'ins
 Décret n° 2007-431 du 25 mars 2007
 
  | R. 811-51
- | Décret n° 2018-1126 du 11 décembre 2018
+ |
+Décret n° 2018-1126 du 11 décembre 2018
 
  | Articles R. 811-52 à R. 811-56
- | Décret n° 2007-431 du 25 mars 2007
+ |
+Décret n° 2007-431 du 25 mars 2007
 
  |
 
@@ -4174,7 +4283,8 @@ Décret n° 2008-484 du 22 mai 2008 relatif à la procédure devant la Cour de c
 Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce
 
  | R. 814-28-1 à R. 814-28-6
- | Décret n° 2017-1225 du 2 août 2017
+ |
+Décret n° 2017-1225 du 2 août 2017
 
  |
 
@@ -4296,12 +4406,7 @@ Les articles R. 236-5, R. 236-5-1 et R. 236-5-2 sont applicables dans leur réda
 
 Les articles R. 822-77 et R. 822-108 sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020.
 
-**Notes :**
-
-> Conformément au 1° de l'article 21 du décret n° 2026-683 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er octobre 2026.
->
-
-> Décret n°2026-1079 du 24 novembre 2026 - art. 57
+> Décret n°2026-1315 du 28 décembre 2026 - art. 2
 
 ## Article D950-1-1
 

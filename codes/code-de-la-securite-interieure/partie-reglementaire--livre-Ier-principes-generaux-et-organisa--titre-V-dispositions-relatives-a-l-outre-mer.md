@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-Ier-principes-generaux-et-organisa — titre-V-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-12-25
+version_du: 2026-12-31
 articles: 49
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

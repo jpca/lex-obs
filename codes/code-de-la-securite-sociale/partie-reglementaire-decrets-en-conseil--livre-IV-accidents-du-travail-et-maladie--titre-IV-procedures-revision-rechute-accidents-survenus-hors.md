@@ -45,9 +45,11 @@ Pour la déclaration des accidents dont sont victimes hors des locaux de l'étab
 
 L'employeur est tenu d'adresser à la caisse primaire d'assurance maladie, en même temps que la déclaration d'accident ou au moment de l'arrêt du travail, si celui-ci est postérieur, une attestation indiquant la période du travail, le nombre de journées et d'heures auxquelles s'appliquent la ou les payes mentionnées à l'article R. 433-4, le montant et la date de ces payes.
 
+Lorsque les données déclarées dans le cadre des déclarations sociales nominatives définies à l'article L. 133-5-3 ne permettent pas la détermination du salaire servant de base au calcul de la rente mentionnée à l'article R. 434-29, l'employeur est également tenu, sur demande de la caisse, d'adresser l'attestation mentionnée au premier alinéa, couvrant la période définie par la caisse.
+
 La caisse primaire peut demander à l'employeur et à la victime ou à ses ayants droit tous renseignements complémentaires qu'elle juge utiles.
 
-> Décret n°46-2959 du 31 décembre 1946 - art. 40 (Ab) · Décret 85-1353 1985-12-17 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006
+> Décret n°46-2959 du 31 décembre 1946 - art. 40 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1303 du 28 décembre 2026 - art. 2
 
 #### Article R441-5
 
@@ -111,29 +113,21 @@ En application de l'article L. 441-6, dans les vingt-quatre heures, l'un des exe
 
 #### Article R441-11
 
-La feuille d'accident prévue à l'article L. 441-5, remise par la victime au praticien, n'entraîne pas de plein droit la prise en charge de l'indemnisation au titre du présent livre.
+La feuille d'accident prévue à l'article L. 441-5 est délivrée par l'employeur dès qu'il a connaissance de l'accident. Elle est délivrée par la caisse en cas de maladie professionnelle, dès la déclaration de celle-ci ou la transmission du certificat médical initial mentionné à l'article L. 461-5. Elle est remise par la victime au praticien et n'entraîne pas de plein droit la prise en charge de l'indemnisation au titre du présent livre.
 
 Elle porte désignation de la caisse primaire d'assurance maladie chargée du service des prestations.
 
 Il est interdit d'y mentionner le nom et l'adresse d'un praticien, d'un pharmacien, d'une clinique ou d'un dispensaire quelconque.
 
-La caisse elle-même peut délivrer la feuille d'accident.
-
-La feuille d'accident est valable pour la durée du traitement consécutif à l'accident ou à la maladie professionnelle.
-
-A la fin du traitement ou dès que la feuille d'accident est entièrement utilisée, la victime adresse celle-ci à la caisse. Celle-ci délivre à la victime, s'il y a lieu, une nouvelle feuille d'accident.
-
-> Décret 46-2959 1946-12-31 art. 68 al. 2 · Décret n°2019-356 du 23 avril 2019 - art. 1 · Code de la sécurité sociale. - art. R441-8 (VT)
+> Décret 46-2959 1946-12-31 art. 68 al. 2 · Décret n°2026-1303 du 28 décembre 2026 - art. 2
 
 #### Article R441-12
 
-Tout praticien, tout auxiliaire médical appelé à donner des soins mentionne sur la feuille d'accident en possession de la victime les actes accomplis et appose sa signature. Il en est de même pour le pharmacien ou le fournisseur lors de toute fourniture aussi bien que pour l'établissement hospitalier dans le cas d'hospitalisation.
+La victime doit conserver la feuille mentionnée à l'article L. 441-5 et la présenter systématiquement au praticien qui dispense les soins ou, le cas échéant, à l'hôpital, ainsi qu'à l'auxiliaire médical, au pharmacien ou au fournisseur et au biologiste chaque fois qu'une ordonnance est exécutée, afin de bénéficier des prestations mentionnées au 1° de l'article L. 431-1.
 
-Le praticien, auxiliaire médical, pharmacien, fournisseur ou établissement hospitalier utilise la partie de la feuille d'accident qui lui est destinée pour établir sa note d'honoraires ou sa facture, ou bien il reproduit sur cette note les mentions figurant sur ladite feuille, en ce qui concerne, notamment, les nom et prénoms et adresse, numéro d'immatriculation de la victime, désignation de l'employeur, date de l'accident, ainsi que toutes circonstances particulières qu'il lui paraîtrait utile de signaler.
+La note d'honoraires ou la facture établie par les professionnels mentionnés au premier alinéa est adressée, selon le cas, soit à la caisse primaire d'assurance maladie, soit à l'établissement, service ou entreprise autorisé à gérer le risque d'accident du travail conformément aux dispositions de l'article L. 413-13, tels qu'ils sont désignés sur la feuille d'accident présentée par la victime.
 
-La note d'honoraires ou la facture est adressée, selon le cas, soit à la caisse primaire d'assurance maladie, soit à l'établissement, service ou entreprise autorisé à gérer le risque d'accident du travail conformément aux dispositions de l'article L. 413-13, tels qu'ils sont désignés sur la feuille d'accident présentée par la victime.
-
-> Décret 46-2959 1946-12-31 art. 68 al. 3 · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2019-356 du 23 avril 2019 - art. 1 · Code de la sécurité sociale. - art. R441-13 (VD) · Code de la sécurité sociale. - art. R441-9 (VT)
+> Décret 46-2959 1946-12-31 art. 68 al. 3 · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1303 du 28 décembre 2026 - art. 2 · Code de la sécurité sociale. - art. R441-13 (VD)
 
 #### Article R441-13
 

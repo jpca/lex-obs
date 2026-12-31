@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-I-generalites-dispositions-commune — titre-IV-expertise-medicale-contentieux-penalites"
 version_du: 2026-12-25
-articles: 151
+articles: 150
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -713,14 +713,6 @@ L'expert adresse son rapport médical intégral au greffe dans le délai imparti
 
 #### Sous-section 2 : Dispositions particulières à certaines mesures d'instruction ordonnées dans les contentieux mentionnés au 1° de l'article L. 142-1
 
-
-##### Article R142-17-2
-
-Lorsque le différend porte sur la reconnaissance de l'origine professionnelle d'une maladie dans les conditions prévues aux sixième et septième alinéas de l'article L. 461-1, le tribunal recueille préalablement l'avis d'un comité régional autre que celui qui a déjà été saisi par la caisse en application du huitième alinéa de l'article L. 461-1.
-
-Le tribunal désigne alors le comité d'une des régions les plus proches.
-
-> Décret n°2018-928 du 29 octobre 2018 - art. 2
 
 ##### Article R142-17-3
 

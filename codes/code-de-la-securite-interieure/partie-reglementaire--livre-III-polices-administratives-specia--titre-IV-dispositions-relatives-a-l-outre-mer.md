@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-III-polices-administratives-specia — titre-IV-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-12-25
+version_du: 2026-12-31
 articles: 77
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -903,6 +903,9 @@ R. 313-16 et R. 313-16-1
 
 Résultant du décret n° 2023-557 du 3 juillet 2023
 
+ | R. 313-17-1
+ | Résultant du décret n° 2026-1302 du 28 décembre 2026
+
  | R. 313-18 et R. 313-19
  |
 
@@ -1446,7 +1449,7 @@ Résultant du décret n° 2023-557 du 3 juillet 2023
 
 R. 317-9-4
 
- | Résultant du décret n° 2025-894 du 5 septembre 2025
+ | Résultant du décret n° 2026-1302 du 28 décembre 2026
 
  |
 
@@ -1528,7 +1531,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
  Résultant du décret n° 2014-1253 du 27 octobre 2014
 
-> Décret n°2026-1259 du 26 décembre 2026 - art. 4
+> Décret n°2026-1302 du 28 décembre 2026 - art. 3
 
 ### Article D344-1-1
 
@@ -3171,6 +3174,9 @@ R. 313-16 et R. 313-16-1
 
 Résultant du décret n° 2023-557 du 3 juillet 2023
 
+ | R. 313-17-1
+ | Résultant du décret n° 2026-1302 du 28 décembre 2026
+
  | R. 313-18 et R. 313-19
  |
 
@@ -3690,7 +3696,7 @@ Résultant du décret n° 2023-557 du 3 juillet 2023
 
 R. 317-9-4
 
- | Résultant du décret n° 2025-894 du 5 septembre 2025
+ | Résultant du décret n° 2026-1302 du 28 décembre 2026
 
  |
 
@@ -3765,7 +3771,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
 ;
 
-> Décret n°2026-1259 du 26 décembre 2026 - art. 4
+> Décret n°2026-1302 du 28 décembre 2026 - art. 3
 
 ### Article D345-2
 

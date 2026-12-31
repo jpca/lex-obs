@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-VIII-controles-et-sanctions — titre-III-dispositions-applicables-a-l-outre-mer"
-version_du: 2026-10-30
+version_du: 2026-12-31
 articles: 20
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -28,18 +28,23 @@ Les dispositions du présent livre sont applicables de plein droit en Guadeloupe
 ### Article R831-2
 
 Pour l'application du présent livre en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon :
+
 1° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
 2° L'article R. 812-1 n'est pas applicable ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
+
 3° L'article R. 821-2 est ainsi rédigé :
 
 " Art. R. 821-2.-Les services compétents pour procéder aux contrôles mentionnés au second alinéa de l'article L. 821-7 sont la formation territoriale de la gendarmerie nationale implantée dans la collectivité ou, en l'absence de tels services, les services des douanes relevant de l'Etat " ;
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R281-5 (M)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R281-5 (M)
 
 ### Article R831-3
 
@@ -81,8 +86,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 810-1 à R. 811-5
  |
 
- | R. 814-1 à R. 814-4
+ | R. 814-1 à R. 814-3
  |
+
+ | R. 814-4
+ | du décret n° 2026-454 du 6 juin 2026
 
  | Au titre II
  |
@@ -101,26 +109,31 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R832-3
 
 Pour l'application du présent livre à Saint-Barthélemy :
+
 1° Les références au préfet sont remplacées par la référence au représentant de l'Etat à Saint-Barthélemy ;
+
 2° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
+
 3° L'article R. 821-2 est ainsi rédigé :
 
 " Art. R. 821-2.-Les services compétents pour procéder aux contrôles mentionnés au second alinéa de l'article L. 821-7 sont la formation territoriale de la gendarmerie nationale implantée dans la collectivité ou, en l'absence de tels services, les services des douanes relevant de l'Etat ".
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre III : DISPOSITIONS APPLICABLES À SAINT-MARTIN
 
@@ -149,8 +162,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 810-1 à R. 811-5
  |
 
- | R. 814-1 à R. 814-4
+ | R. 814-1 à R. 814-3
  |
+
+ | R. 814-4
+ | du décret n° 2026-454 du 6 juin 2026
 
  | Au titre II
  |
@@ -169,26 +185,31 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R833-3
 
 Pour l'application du présent livre à Saint-Martin :
+
 1° Les références au préfet sont remplacées par la référence au représentant de l'Etat à Saint-Martin ;
+
 2° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
+
 3° L'article R. 821-2 est ainsi rédigé :
 
 " Art. R. 821-2.-Les services compétents pour procéder aux contrôles mentionnés au second alinéa de l'article L. 821-7 sont la formation territoriale de la gendarmerie nationale implantée dans la collectivité ou, en l'absence de tels services, les services des douanes relevant de l'Etat ".
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre IV : DISPOSITIONS APPLICABLES DANS LES ÎLES WALLIS ET FUTUNA
 
@@ -217,8 +238,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 810-1 à R. 811-5
  |
 
- | R. 814-1 à R. 814-4
+ | R. 814-1 à R. 814-3
  |
+
+ | R. 814-4
+ | du décret n° 2026-454 du 6 juin 2026
 
  | Au titre II
  |
@@ -237,10 +261,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R834-3
 
@@ -249,6 +273,8 @@ Pour l'application du présent livre dans les îles Wallis et Futuna :
 1° Les références au préfet sont remplacées par la référence à l'administrateur supérieur des îles Wallis et Futuna ;
 
 2° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
 
 3° L'article R. 821-2 est ainsi rédigé :
 
@@ -276,10 +302,10 @@ b) Après les mots : " La créance est recouvrée par le ", sont insérés les m
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre V : DISPOSITIONS APPLICABLES EN POLYNÉSIE FRANÇAISE
 
@@ -308,8 +334,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 810-1 à R. 811-5
  |
 
- | R. 814-1 à R. 814-4
+ | R. 814-1 à R. 814-3
  |
+
+ | R. 814-4
+ | du décret n° 2026-454 du 6 juin 2026
 
  | Au titre II
  |
@@ -328,10 +357,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R835-3
 
@@ -340,6 +369,8 @@ Pour l'application du présent livre à la Polynésie française :
 1° Les références au préfet sont remplacées par la référence au haut-commissaire de la République en Polynésie française ;
 
 2° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
 
 3° L'article R. 821-2 est ainsi rédigé :
 
@@ -367,10 +398,10 @@ b) Après les mots : " La créance est recouvrée par le ", sont insérés les m
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre VI : DISPOSITIONS APPLICABLES EN NOUVELLE-CALÉDONIE
 
@@ -399,8 +430,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 810-1 à R. 811-5
  |
 
- | R. 814-1 à R. 814-4
+ | R. 814-1 à R. 814-3
  |
+
+ | R. 814-4
+ | du décret n° 2026-454 du 6 juin 2026
 
  | Au titre II
  |
@@ -419,10 +453,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R836-3
 
@@ -431,6 +465,8 @@ Pour l'application du présent livre en Nouvelle-Calédonie :
 1° Les références au préfet sont remplacées par la référence au haut-commissaire de la République en Nouvelle-Calédonie ;
 
 2° A l'article R. 810-1, la référence à l'article R. 812-1 est supprimée ;
+
+2° bis Au II de l'article R. 814-4, les mots : “frontière extérieure” sont remplacés par les mots : “frontière” et les mots : “ou qui n'est pas autorisé à entrer sur le territoire national en application des règlements (UE) 2024/1356 du 14 mai 2024 et (UE) 2024/1348 du 14 mai 2024” sont supprimés, en tant qu'ils concernent la nouvelle procédure d'asile à la frontière ;
 
 3° L'article R. 821-2 est ainsi rédigé :
 
@@ -458,10 +494,10 @@ b) Après les mots : " La créance est recouvrée par le ", sont insérés les m
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1318 du 26 décembre 2025 - art. 2
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre VII : DISPOSITIONS APPLICABLES AUX TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES
 

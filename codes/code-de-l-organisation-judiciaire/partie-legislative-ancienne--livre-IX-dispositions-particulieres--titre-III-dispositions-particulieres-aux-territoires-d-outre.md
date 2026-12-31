@@ -2,7 +2,7 @@
 code: "Code de l'organisation judiciaire"
 cid_texte: LEGITEXT000006071164
 section: "partie-legislative-ancienne — livre-IX-dispositions-particulieres — titre-III-dispositions-particulieres-aux-territoires-d-outre"
-version_du: 2026-12-19
+version_du: 2026-12-27
 articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -3,7 +3,7 @@ code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-II-saint-barthelemy — titre-II-les-institutions-de-la-collectivite"
 version_du: 2026-10-01
-articles: 7
+articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -125,3 +125,29 @@ Le port de l'insigne officiel du président du conseil territorial aux couleurs 
 
 
 ## CHAPITRE IV : Conditions d'exercice des mandats
+
+
+### Section 1 : Chèques services
+
+
+#### Article D6224-1
+
+La délibération par laquelle le conseil territorial attribue l'aide financière prévue par l'article L. 6224-3-1 peut préciser les modalités d'attribution et de contrôle de cette aide, notamment le fractionnement éventuel de son versement.
+
+Il est communiqué au conseil territorial, au titre de chaque année civile, un état récapitulatif individuel des aides versées aux élus bénéficiaires.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 11
+
+#### Article D6224-2
+
+Pour pouvoir prétendre à l'aide financière prévue par l'article L. 6224-3-1, les élus concernés doivent produire tout document justifiant de l'utilisation d'un chèque emploi-service universel conforme à l'article précité.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 11
+
+#### Article D6224-3
+
+Le montant maximum de cette aide est égal à celui fixé par l'article D. 7233-8 du code du travail, par année civile et par bénéficiaire ayant eu recours à un ou plusieurs services financés par cette aide.
+
+Il ne peut excéder le coût des services supportés par le bénéficiaire.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 11

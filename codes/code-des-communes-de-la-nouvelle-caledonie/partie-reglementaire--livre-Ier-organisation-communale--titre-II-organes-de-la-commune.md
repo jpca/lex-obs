@@ -3,7 +3,7 @@ code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-reglementaire — livre-Ier-organisation-communale — titre-II-organes-de-la-commune"
 version_du: 2026-08-19
-articles: 101
+articles: 107
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -182,9 +182,51 @@ Dans les cas prévus à l'article L. 121-23, la démission d'office des membres 
 
 #### Article R121-12
 
-Afin de bénéficier du temps nécessaire pour se rendre et participer aux séances et réunions visées à l'article L. 121-28, l'élu membre d'un conseil municipal, qui a la qualité de salarié, informe son employeur par écrit, dès qu'il en a connaissance, de la date et de la durée de la ou des absences envisagées.
+I. - Afin de bénéficier du temps nécessaire pour se rendre et participer aux séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 121-28 et pour accomplir les missions mentionnées au 6° du même I, l'élu membre d'un conseil municipal, qui a la qualité de salarié, informe son employeur par écrit, dès qu'il en a connaissance, de la date et de la durée de la ou des absences envisagées.
 
-> Décret 2001-579 2001-06-29 · Décret 2001-579 2001-06-29 annexe jorf 5 juillet 2001
+II. - En cas de prescription de mesures de sûreté visées au II de l'article L. 121-28, l'élu membre du conseil municipal informe sans délai son employeur, par tout moyen, de la nature, de l'objet et de la durée de l'absence envisagée. Dans un délai maximal de quarante-huit heures suivant cette information, il la confirme par écrit.
+
+> Décret n° 2001-579 du 29 juin 2001 · Décret n°2026-1323 du 26 décembre 2026 - art. 2
+
+#### Article D121-12-1
+
+Les commémorations, fêtes et journées nationales mentionnées au 5° de l'article L. 121-28 correspondent aux dates suivantes :
+
+1° Le 11 mars, journée nationale d'hommage aux victimes du terrorisme ;
+
+2° Le 19 mars, journée nationale du souvenir et de recueillement à la mémoire des victimes civiles et militaires de la guerre d'Algérie et de combats en Tunisie et au Maroc ;
+
+3° Le 7 avril, commémoration annuelle du génocide des Tutsis ;
+
+4° Le 24 avril, commémoration annuelle du génocide arménien de 1915 ;
+
+5° Le dernier dimanche d'avril, journée nationale du souvenir des victimes et des héros de la déportation ;
+
+6° Le 9 mai, journée de l'Europe, commémoration de la déclaration Schuman ;
+
+7° Le deuxième dimanche de mai, fête nationale de Jeanne d'Arc, fête du patriotisme ;
+
+8° Le 10 mai, journée nationale des mémoires de la traite, de l'esclavage et de leurs abolitions ;
+
+9° Le 23 mai, journée nationale en hommage aux victimes de l'esclavage ;
+
+10° Le 27 mai, journée nationale de la Résistance ;
+
+11° Le 8 juin, journée nationale d'hommage aux “morts pour la France” en Indochine ;
+
+12° Le 18 juin, journée nationale commémorative de l'appel historique du général de Gaulle à refuser la défaite et à poursuivre le combat contre l'ennemi ;
+
+13° Le 12 juillet, journée de commémoration nationale de la reconnaissance de l'innocence d'Alfred Dreyfus ;
+
+14° Le 16 juillet, journée nationale à la mémoire des victimes de crimes racistes et antisémites de l'Etat français et d'hommage aux “Justes” de France si ce jour est un dimanche ; sinon, elle est reportée au dimanche suivant ;
+
+15° Le 25 septembre, journée nationale d'hommage aux Harkis et autres membres des formations supplétives ;
+
+16° Le 5 décembre, journée nationale d'hommage aux “morts pour la France” de la guerre d'Algérie et des combats du Maroc et de Tunisie ;
+
+17° Les dates prévues par la réglementation applicable localement en matière du droit du travail et celles pouvant être complétées par arrêté du haut-commissaire de la République relatives aux commémorations, fêtes et journées instituées par la Nouvelle-Calédonie.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 2
 
 #### Article R121-13
 
@@ -201,16 +243,16 @@ Les militaires en position d'activité qui exercent des fonctions publiques éle
 
 #### Article R121-14
 
-Pour bénéficier de la compensation financière prévue à l'article L. 121-29, l'élu qui ne perçoit pas d'indemnités de fonction et qui a la qualité de salarié doit justifier auprès de la collectivité concernée qu'il a subi une diminution de rémunération du fait de l'assistance aux séances et réunions prévues à l'article L. 121-28.
+Pour bénéficier de la compensation financière prévue à l'article L. 121-29, l'élu qui ne perçoit pas d'indemnités de fonction et qui a la qualité de salarié doit justifier auprès de la collectivité concernée qu'il a subi une diminution de rémunération du fait de l'assistance aux séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 121-28, de l'accomplissement des missions mentionnées au 6° du même I ou de la mise en œuvre des mesures de sûreté visées au II de ce même article.
 
-Les fonctionnaires de l'Etat, régis par les titres Ier et II du statut général de la fonction publique, les militaires en position d'activité, les fonctionnaires des collectivités territoriales ainsi que les agents contractuels de l'Etat, des collectivités territoriales et de leurs établissements publics administratifs qui exercent des fonctions publiques électives ne donnant pas lieu au versement d'indemnités de fonction, lorsqu'ils subissent une réduction de leur traitement du fait de l'assistance à ces séances et réunions, peuvent bénéficier, sous réserve de justifier de la diminution de leur rémunération, de la compensation financière prévue à l'article L. 121-29.
+Les fonctionnaires de l'Etat, régis par les titres Ier et II du statut général de la fonction publique, les militaires en position d'activité, les fonctionnaires des collectivités territoriales ainsi que les agents contractuels de l'Etat, des collectivités territoriales et de leurs établissements publics administratifs qui exercent des fonctions publiques électives ne donnant pas lieu au versement d'indemnités de fonction, lorsqu'ils subissent une réduction de leur traitement du fait de l'assistance à ces séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 121-28, de l'accomplissement des missions mentionnées au 6° du même I ou de la mise en œuvre des mesures de sûreté visées au II de ce même article, peuvent bénéficier, sous réserve de justifier de la diminution de leur rémunération, de la compensation financière prévue à l'article L. 121-29.
 
 **Notes :**
 
 > Conformément aux dispositions de l'article 3 du décret n° 2018-1252 du 26 décembre 2018, ces dispositions entrent en vigueur le 1er janvier 2020, ou lors du prochain renouvellement général des conseils municipaux s'il intervient avant cette date.
 >
 
-> Décret n° 2001-579 du 29 juin 2001 · Décret n°2018-1252 du 26 décembre 2018 - art. 2
+> Décret n° 2001-579 du 29 juin 2001 · Décret n°2026-1323 du 26 décembre 2026 - art. 3
 
 #### Article R121-15
 
@@ -299,15 +341,15 @@ Pour l'application des dispositions de l'article L. 121-30, le président, les v
 
 #### Article D121-23-1
 
-I.-L'article D. 2123-22-4-A du code général des collectivités territoriales est applicable en Nouvelle-Calédonie dans sa rédaction résultant du décret n° 2020-948 du 30 juillet 2020.
+I. - L'article D. 2123-22-4-A du code général des collectivités territoriales est applicable en Nouvelle-Calédonie dans sa rédaction résultant du décret n° 2026-1078 du 23 novembre 2026.
 
-II.-Pour l'application de l'article D. 2123-22-4-A du code général des collectivités territoriales :
+II. - Pour l'application de l'article D. 2123-22-4-A du code général des collectivités territoriales :
 
 1° Les mots : “ L. 2123-18-2 ” sont remplacés par les mots : “ L. 123-2-2 du code des communes de la Nouvelle-Calédonie ” ;
 
 2° Les mots : “ L. 2123-1 ” sont remplacés par les mots : “ L. 121-28 du code des communes de la Nouvelle-Calédonie ”.
 
-> Décret n°2023-352 du 9 mai 2023 - art. 6
+> Décret n°2026-1324 du 26 décembre 2026 - art. 3
 
 ### Section 7 : Droit à la formation
 
@@ -331,6 +373,26 @@ La prise en charge par la commune des dépenses liées à l'exercice du droit de
 Pour bénéficier de la prise en charge prévue à l'article L. 121-38, l'élu doit justifier auprès de la commune concernée qu'il a subi une diminution de revenu du fait de l'exercice de son droit à la formation.
 
 > Décret 2001-579 2001-06-29 · Décret 2001-579 2001-06-29 annexe jorf 5 juillet 2001
+
+##### Article R121-25-1
+
+Tout membre de l'organe délibérant d'une commune ou d'un établissement public de coopération intercommunale peut suivre, au cours des six premiers mois de son mandat, une session d'information sur les fonctions d'élu local.
+
+Cette session comporte :
+
+1° Un rappel général du rôle assigné aux différentes catégories d'élus locaux incluant le détail des attributions exercées par le maire au nom de l'Etat en application des articles L. 122-14 et L. 122-23 à L. 122-28-1 ;
+
+2° Une présentation détaillée des principaux droits et des obligations, notamment déontologiques, applicables aux élus communaux.
+
+> Décret n°2026-1323 du 26 décembre 2026 - art. 4
+
+##### Article R121-25-2
+
+Sont accessibles gratuitement des modules dématérialisés d'informations élémentaires sur l'exercice d'un mandat d'élu local. Un arrêté du ministre chargé des collectivités territoriales, pris après avis du conseil national de la formation des élus locaux, en définit le contenu. Cet arrêté peut être complété par un arrêté du haut-commissaire de la République en Nouvelle-Calédonie.
+
+Sont accessibles gratuitement, sur le site internet du ministère de l'intérieur et celui du haut-commissariat de la République en Nouvelle-Calédonie, l'ensemble des documents utiles permettant d'obtenir les informations nécessaires pour faire acte de candidature à un mandat local.
+
+> Décret n°2026-1323 du 26 décembre 2026 - art. 4
 
 #### Sous-section 2 : Dispositions applicables aux élus salariés
 
@@ -727,12 +789,6 @@ A l'issue de leur mandat, les personnes ayant exercé un des mandats électifs m
 
 > DÉCRET n°2015-1400 du 3 novembre 2015 - art. 4
 
-#### Article D122-12
-
-La demande, accompagnée des pièces justificatives permettant de déterminer le montant de l'allocation susceptible d'être attribuée, doit être adressée à la Caisse des dépôts et consignations au plus tard onze mois après l'issue du mandat.
-
-> Décret n°2021-1708 du 17 décembre 2021 - art. 26
-
 #### Article D122-13
 
 L'indemnité différentielle de fin de mandat est personnelle.
@@ -741,19 +797,19 @@ L'indemnité différentielle de fin de mandat est personnelle.
 
 #### Article D122-14
 
-Pendant les six premiers mois, son montant est égal à 80 % de la différence entre le montant de l'indemnité brute mensuelle, avant retenue à la source de l'imposition, que l'intéressé percevait pour l'exercice de ses fonctions électives, et l'ensemble des ressources perçues au titre des revenus du travail, des revenus de substitution ou des indemnités liées à d'autres mandats électifs.
+Pendant les douze premiers mois, son montant est égal à 100 % de la différence entre le montant de l'indemnité brute mensuelle, avant retenue à la source de l'imposition, que l'intéressé percevait pour l'exercice de ses fonctions électives, et l'ensemble des ressources perçues au titre des revenus du travail, des revenus de substitution ou des indemnités liées à d'autres mandats électifs.
 
- A compter du septième mois suivant le début de versement de l'allocation, le montant de l'allocation différentielle de fin de mandat est égal à 40 %.
+A compter du treizième mois suivant le début de versement de l'allocation, le montant de l'allocation différentielle de fin de mandat est égal à 80 %.
 
-> DÉCRET n°2015-1400 du 3 novembre 2015 - art. 4
+> Décret n°2026-1324 du 26 décembre 2026 - art. 4
 
 #### Article D122-15
 
-L'indemnité mensuelle est versée pour une durée maximale d'un an.
+L'indemnité mensuelle est versée pour une durée maximale de deux ans.
 
- L'indemnité est versée chaque mois dès lors que son montant mensuel est supérieur à 12 000 francs CFP. Dans le cas où le montant de l'allocation est inférieur à cette somme, le paiement est effectué en deux fois au cours des six premiers mois, et à compter du septième mois, en deux fois également.
+L'indemnité est versée chaque mois dès lors que son montant mensuel est supérieur à 12 000 francs CFP. Dans le cas où le montant de l'allocation est inférieur à cette somme, le paiement est effectué en quatre fois au cours des douze premiers mois, et à compter du treizième mois, en quatre fois également.
 
-> DÉCRET n°2015-1400 du 3 novembre 2015 - art. 4
+> Décret n°2026-1324 du 26 décembre 2026 - art. 4
 
 #### Article D122-16
 
@@ -761,8 +817,45 @@ Le bénéficiaire est tenu de faire connaître sans délai tout changement de si
 
 > DÉCRET n°2015-1400 du 3 novembre 2015 - art. 4
 
+#### Article D122-17
+
+L'article D. 1621-1 du code général des collectivités territoriales dans sa rédaction issue du décret n° 2003-592 du 2 juillet 2003 et l'article D. 1621-2 du même code dans sa rédaction résultant du décret n° 2026-1326 du 28 décembre 2026 sont applicables en Nouvelle-Calédonie
+
+**Notes :**
+
+> Conformément au second alinéa de l'article 6 du décret n° 2026-1326 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 5 du décret précité, s'appliquent aux cotisations dues à compter de l'année 2026.
+>
+
+> Décret n°2026-1326 du 28 décembre 2026 - art. 5
+
 ## Chapitre III : Indemnités et régime de retraite des titulaires de certaines fonctions municipales
 
+
+### Section 1 : Remboursement des frais liés à l'exercice d'un mandat spécial
+
+
+#### Article D123-1-A-A
+
+Les membres du conseil municipal chargés de mandats spéciaux par leur assemblée peuvent prétendre, sur justificatif de la durée réelle du déplacement, d'une part, au paiement d'indemnités journalières destinées à rembourser forfaitairement leurs frais supplémentaires de repas et de nuitée nécessités par l'exercice de ces mandats et, d'autre part, au remboursement des frais de transport engagés à cette occasion.
+
+ La prise en charge de ces frais est assurée par la commune dans la limite du montant des indemnités journalières allouées à cet effet aux agents de la Nouvelle-Calédonie, des communes, des provinces et de leurs établissements publics.
+
+ Le remboursement des frais mentionnés au premier alinéa du présent article est cumulable avec celui prévu à l'article R. 123-1-A.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 5
+
+### Section 2 : Remboursement des frais de transport et de séjour
+
+
+#### Article D123-1-A-B
+
+Les membres du conseil municipal peuvent prétendre, sur présentation de pièces justificatives, à la prise en charge des frais de transport et de séjour qu'ils engagent à l'occasion de leurs déplacements hors du territoire de la commune pour prendre part aux réunions des organismes dont ils font partie ès qualités.
+
+La prise en charge de ces frais de transport et de séjour est assurée dans les conditions prévues au deuxième alinéa de l'article D. 123-1-A-A.
+
+Le remboursement de ces frais est cumulable avec celui prévu à l'article R. 123-1-A.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 5
 
 ### Section 3 : Remboursement des frais liés au handicap
 
@@ -787,6 +880,16 @@ I.-Pour l'application des deuxième et troisième alinéas de l'article L. 123-2
 II.-La compensation est versée annuellement. Les montants en euros sont remplacés par des montants équivalents en francs CFP compte tenu de la contre-valeur de l'euro dans cette monnaie. La population prise en compte correspond à la population totale. Celle-ci est obtenue par addition de la population municipale et de la population comptée à part telle que prise en compte lors du dernier renouvellement général des conseils municipaux.
 
 > Décret n°2023-352 du 9 mai 2023 - art. 6
+
+#### Article D123-1-C
+
+La délibération par laquelle le conseil municipal accorde l'aide financière prévue par l'article L. 123-2-4 peut préciser les modalités d'attribution et de contrôle de cette aide, notamment le fractionnement éventuel de son versement.
+
+Il est communiqué au conseil municipal, au titre de chaque année civile, un état récapitulatif individuel des aides versées aux élus bénéficiaires.
+
+Le montant maximum de cette aide, par année civile et par bénéficiaire, est fixé par arrêté du haut-commissaire de la République en Nouvelle-Calédonie. Ce montant ne peut excéder ni le coût des services supportés par le bénéficiaire ni le montant de l'aide financière en faveur des salariés, du chef d'entreprise ou des dirigeants sociaux pour des activités de services à la personne, prévu le cas échéant par la règlementation applicable localement en matière de droit du travail.
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 6
 
 ### Section 4 : Régime de retraite des maires et adjoints
 

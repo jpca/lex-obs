@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-Ier-du-commerce-en-general — titre-II-des-commercants"
-version_du: 2026-10-01
-articles: 369
+version_du: 2026-12-31
+articles: 379
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -183,71 +183,6 @@ Un arrêté du ministre chargé de l'économie fixe les caractéristiques élect
 
 > Décret n°2025-840 du 22 août 2025 - art. 1
 
-##### Article R123-4
-
-I.-Les déclarations mentionnées au 1° du I de l'article R. 123-1 comportent les informations indispensables à l'exercice de leurs prérogatives par les organismes destinataires ou à l'immatriculation au sein des registres ou du répertoire d'entreprises. Parmi celles-ci figurent les informations suivantes :
-
-1° Pour les créations d'entreprises :
-
-a) Les nom, nom d'usage, prénoms et nationalité du déclarant pour les personnes physiques, la dénomination ou la raison sociale pour les personnes morales ;
-
-b) La forme juridique de l'entreprise ;
-
-c) Le siège de l'entreprise, le domicile du déclarant ou l'adresse de l'établissement ;
-
-d) Les coordonnées téléphoniques et, s'il en dispose, l'adresse électronique du déclarant ;
-
-e) L'objet de la formalité ;
-
-f) La ou les activités exercées par l'entreprise au sein de chacun de ses établissements, en précisant l'activité principale de l'entreprise et de chacun de ses établissements ;
-
-g) L'existence de salariés dans l'entreprise ou dans l'établissement et, le cas échéant, leur nombre ;
-
-h) La date d'effet de l'événement objet de la formalité ;
-
-i) Les date et lieu de naissance des déclarants personnes physiques ;
-
-j) S'il en dispose, le numéro de sécurité sociale du déclarant personne physique ;
-
-k) L'existence d'activités exercées simultanément à l'activité faisant l'objet de la déclaration et, le cas échéant, la désignation de ces activités ainsi que l'indication du registre ou répertoire d'entreprises au sein duquel elles sont enregistrées et le régime social auquel elles sont rattachées ;
-
-l) La nature de la gérance, lorsque l'entreprise est une société à responsabilité limitée ;
-
-m) L'exercice ou non d'une activité professionnelle régulière du conjoint du chef d'entreprise dans l'entreprise et le statut choisi par ce dernier à ce titre, ainsi que, en cas d'activité régulière, les nom, nom d'usage, prénoms, nationalité et domicile de ce conjoint ;
-
-2° Pour les modifications de la situation de l'entreprise ainsi que pour sa cessation d'activité :
-
-a) Les nom, nom d'usage, prénoms, pseudonyme et numéro de sécurité sociale du déclarant pour les personnes physiques, la dénomination ou la raison sociale pour les personnes morales ;
-
-b) Les coordonnées téléphoniques et, s'il en dispose, l'adresse électronique du déclarant ;
-
-c) Le numéro unique d'identification de l'entreprise et, le cas échéant, le nom de la ville où se trouve le greffe où elle est immatriculée, ou la chambre de métiers et de l'artisanat de région compétente pour contrôler son immatriculation en tant qu'entreprise du secteur des métiers et de l'artisanat au sein du Registre national des entreprises ;
-
-d) L'objet de la formalité ainsi que la date d'effet de l'événement la justifiant ;
-
-e) En cas de déclaration modificative portant mention que le conjoint du chef d'entreprise exerce une activité professionnelle régulière dans l'entreprise, le statut choisi par le conjoint à ce titre ainsi que ses nom, nom d'usage, prénoms, nationalité et domicile.
-
-L'organisme unique ne transmet pas les déclarations qui ne respectent pas les conditions ci-dessus énumérées. Il ne peut en apprécier le bien-fondé. Il informe sans délai le déclarant de tout refus de transmission, en indiquant les motifs, dans les conditions prévues à l'article R. 123-6.
-
-L'organisme unique interroge le répertoire national d'identification des personnes physiques afin d'avoir confirmation, pour les personnes physiques inscrites, du caractère identique des éléments déclarés à ceux figurant dans ce répertoire.
-
-Le résultat de cette consultation est porté à la connaissance des organismes destinataires mentionnés à l'arrêté prévu à l'article R. 123-16.
-
-II.-Les demandes d'autorisation mentionnées au 2° du I de l'article R. 123-1 comportent l'identité du demandeur et l'objet de la demande.
-
-L'organisme unique ne transmet pas les demandes d'autorisation qui ne respectent pas les conditions ci-dessus énumérées. Il ne peut en apprécier le bien-fondé. Il informe sans délai le déclarant de tout refus de transmission, en indiquant les motifs, dans les conditions prévues à l'article R. 123-6.
-
-L'organisme unique interroge le répertoire national d'identification des personnes physiques, afin d'avoir confirmation, pour les personnes physiques inscrites, du caractère identique des éléments déclarés à ceux figurant dans ce répertoire.
-
-Le résultat de cette consultation est porté à la connaissance des organismes destinataires mentionnés à l'arrêté prévu à l'article R. 123-16.
-
-**Notes :**
-
-> Conformément à l'article 45 du décret n° 2022-1014 du 19 juillet 2022, ces dispositions entrent en vigueur le 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 1
-
 ##### Article R123-5
 
 Lorsqu'une signature est requise, le recours à une signature électronique avancée reposant sur un certificat qualifié est exigé dans les conditions prévues par le règlement (UE) n° 910/2014 du 23 juillet 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur. Le certificat de signature électronique qualifié répond aux exigences de l'annexe 1 de ce règlement et est délivré par un prestataire de service de confiance qualifié ou par une autorité de certification française ou étrangère. Toutefois, pour la transmission des dossiers de création d'entreprise, des déclarations prévues à l'article L. 526-7 ou des demandes d'autorisation, est autorisé, y compris pour les demandes d'immatriculation au registre du commerce et des sociétés, le recours à une signature électronique simple répondant aux exigences du même règlement.
@@ -396,6 +331,12 @@ L'organisme unique ne peut conserver au-delà d'un délai de trois ans les décl
 >
 
 > Décret n°2022-1014 du 19 juillet 2022 - art. 1
+
+##### Article R123-13-1
+
+Les informations transmises pour l'application des dispositions de l'article L. 135 JA du livre des procédures fiscales et de l'article L. 114-20-1 du code de la sécurité sociale ne peuvent être conservées par l'organisme unique que pour la durée strictement nécessaire à l'accomplissement des formalités prévues par ces articles et dans la limite d'un délai maximal de trois ans.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ##### Article R123-14
 
@@ -2013,9 +1954,7 @@ Lorsque le greffier est informé que l'immatriculation d'une personne ou l'inscr
 
 Lorsque le greffier est informé par une autorité administrative ou judiciaire du changement de l'une des adresses déclarées par la personne immatriculée, il mentionne d'office ces modifications et en avise la personne à la nouvelle adresse.
 
- Le greffier procède de même s'il est informé d'un changement, résultant d'une décision de l'autorité administrative compétente, dans le libellé de l'une des adresses déclarées ; toutefois, il n'est pas, dans ce cas, tenu d'en aviser la personne immatriculée.
-
-> Décret 2007-431 2007-03-25 JORF 27 mars 2007
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-126-1
 
@@ -2044,9 +1983,17 @@ Est radié d'office tout commerçant :
 
 2° Décédé depuis plus d'un an, sauf déclaration faite dans les conditions prévues aux 6° et 7° de l'article R. 123-46. Dans ce dernier cas, la radiation est faite dans le délai d'un an à compter de la mention de la déclaration ou de son renouvellement ; notification en est faite à l'exploitant avec invitation d'avoir à requérir son immatriculation.
 
-En application des deux premiers alinéas de l'article L. 613-4 du code de la sécurité sociale , est également radié d'office, dès que le greffier est informé de la radiation prononcée par un organisme de sécurité sociale, tout commerçant qui n'est plus affilié à cet organisme en sa qualité de travailleur indépendant.
+Lorsqu'il est informé, par l'organisme de sécurité sociale dont le commerçant relève, notamment en application de l'article L. 613-4 du code de la sécurité sociale, d'une décision de radiation du régime prévu à l'article L. 631-1 du même code devenue définitive, notifiée à ce commerçant et ayant précisé les conséquences sur le registre prévu par l'article L. 123-1 ainsi que les voies et délais de recours, le greffier procède à la radiation de ce commerçant de ce dernier registre.
 
-> Décret n°2007-431 du 25 mars 2007 · Décret n°2019-1080 du 23 octobre 2019 - art. 2
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-128-1
+
+Lorsque, à la suite de vérifications effectuées à l'initiative du greffier ou des informations portées à sa connaissance par un tiers, notamment une autorité administrative ou judiciaire, il apparaît manifeste que les pièces produites lors de l'immatriculation ou d'une inscription modificative ne reflètent pas la réalité de l'identité ou de l'adresse d'une personne physique, le greffier procède à la radiation d'office de la personne ou de l'entité immatriculée.
+
+Il en informe sans délai et par tous moyens la personne concernée en précisant les voies et délais de recours prévus à l'article R. 123-138.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-129
 
@@ -2402,7 +2349,7 @@ Pour les autres personnes morales, un arrêté du garde des sceaux, ministre de 
 
 ###### Article R123-159
 
-Si l'une des mentions prévues aux articles R. 123-156 à R. 123-158 est modifiée, un avis modificatif est inséré au Bulletin officiel des annonces civiles et commerciales.
+Si l'une des mentions prévues aux articles R. 123-156 à R. 123-158 est modifiée, un avis modificatif est inséré au Bulletin officiel des annonces civiles et commerciales sauf si la modification de l'une des adresses postales déclarées par la personne immatriculée résulte d'une décision administrative.
 
 L'avis contient :
 
@@ -2428,7 +2375,7 @@ e) L'indication des modifications intervenues.
 
 Le présent article est applicable à la dissolution et la nullité d'une personne morale. Il n'est pas applicable aux sociétés mentionnées au second alinéa de l'article R. 123-155.
 
-> Décret n°2008-1488 du 30 décembre 2008 - art. 5
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-160
 
@@ -3675,11 +3622,11 @@ Lorsqu'elles exercent une activité de nature commerciale, artisanale, agricole 
 
 ###### Article R123-243
 
-Sont inscrits au sein du Registre national des entreprises, sur déclaration de la personne physique à l'occasion de son immatriculation, les éléments suivants :
+Sont inscrits au sein du Registre national des entreprises, sur déclaration de la personne physique exerçant une activité en France au moyen d'un établissement stable, à l'occasion de son immatriculation, les éléments suivants :
 
 1° S'agissant de la personne :
 
-a) Ses nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, numéro d'inscription au répertoire national d'identification des personnes physiques si elle y est inscrite, adresse du domicile personnel et coordonnées téléphoniques et électroniques ;
+a) Ses nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, numéro d'inscription au répertoire national d'identification des personnes physiques si elle y est inscrite, adresse du domicile personnel et coordonnées téléphoniques et électroniques. A défaut de coordonnées électroniques personnelles, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
 
 b) Le cas échéant, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, adresse du domicile personnel lorsqu'il est différent du sien, coordonnées téléphoniques et électroniques de son conjoint, de la personne qui lui est liée par un pacte civil de solidarité ou de son concubin, lorsque celui-ci collabore effectivement à son activité dans les conditions définies par l'article R. 121-1 et par le premier alinéa de l'article L. 321-5 du code rural et de la pêche maritime. Si la personne immatriculée a la qualité d'actif agricole au sens de l'article L. 311-2 du code rural et de la pêche maritime, est également inscrit le numéro d'inscription au répertoire national d'identification des personnes physiques, s'il y est inscrit, de son conjoint, de la personne qui lui est liée par un pacte civil de solidarité ou de son concubin collaborant effectivement à son activité ;
 
@@ -3697,12 +3644,59 @@ d) Le cas échéant, le bénéfice d'un contrat d'appui au projet d'entreprise p
 
 e) Le cas échéant, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, adresse du domicile personnel et nationalité des personnes ayant le pouvoir d'engager à titre habituel par leur signature la responsabilité de la personne physique immatriculée.
 
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-243-1
+
+Sont inscrits, sur déclaration de toute personne établie hors de l'Espace économique européen exerçant une activité en France en tant qu'entreprise individuelle, à l'occasion de son immatriculation au sein du Registre national des entreprises :
+
+a) Ses nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, adresse du domicile personnel et coordonnées téléphoniques et électroniques. A défaut de coordonnées électroniques personnelles, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
+
+b) La dénomination de son entreprise, son nom commercial le cas échéant et, si elle en dispose, le nom de domaine de son site internet ;
+
+c) La description littérale de son activité en France ;
+
+d) Les communes en France où s'exerce l'activité ;
+
+e) Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, adresse du domicile personnel et nationalité des personnes ayant le pouvoir d'engager à titre habituel par leur signature la responsabilité de la personne immatriculée ;
+
+f) Le cas échéant, le lieu et le numéro d'immatriculation de l'entreprise sur le registre public dont elle relève dans son Etat d'établissement ;
+
+g) Les informations suivantes relatives au représentant mentionné au I de l'article 289 A du code général des impôts :
+
+- pour les personnes physiques : le numéro d'accréditation, le numéro d'immatriculation, les nom, prénoms, date de naissance, pays de naissance, nationalité, adresse postale et adresse électronique ;
+
+- pour les personnes morales : le numéro d'accréditation, le numéro d'immatriculation, les lieu du registre, dénomination, forme juridique, fonction, adresse postale et adresse électronique ;
+
+h) Le nombre de salariés affiliés à la sécurité sociale en France ;
+
+i) Si la personne exerce une activité de location meublée à titre non professionnel, l'adresse de chaque immeuble mis en location et la date de sa mise en location.
+
 **Notes :**
 
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
+> Conformément à l'article 4 du décret n° 2026-1315 du 28 décembre 2026, ces dispositions, dans leur rédaction issue du 8° de l'article 1 du décret précité, entrent en vigueur à la date du 1er juillet 2027 pour ce qui concerne les entreprises étrangères exerçant, avant l'entrée en vigueur dudit décret, une activité en France sans y disposer d'établissement stable.
 >
 
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-243-2
+
+Sont inscrits, sur déclaration de toute entreprise individuelle établie dans l'Espace économique européen exerçant une activité en France sans y disposer d'établissement stable, à l'occasion de son immatriculation au sein du Registre national des entreprises :
+
+1° Les nom, pseudonyme, prénoms, domicile, date, lieu de naissance, pays de naissance, nationalité, adresse postale et coordonnées électroniques de la personne exerçant en tant qu'entrepreneur individuel. A défaut de coordonnées électroniques personnelles, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
+
+2° La nature et la description de son activité professionnelle en France ;
+
+3° Son Etat d'établissement et la référence, le cas échéant, de son immatriculation dans le registre public de l'Etat d'établissement ;
+
+4° Si cette entreprise est établie dans un Etat avec lequel la France ne dispose pas d'un instrument juridique relatif à l'assistance mutuelle ayant une portée similaire à celle prévue par la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures et par le règlement (UE) n° 904/2010 du Conseil du 7 octobre 2010 concernant la coopération administrative et la lutte contre la fraude dans le domaine de la taxe sur la valeur ajoutée, les informations mentionnées au g de l'article R. 123-243-1.
+
+**Notes :**
+
+> Conformément à l'article 4 du décret n° 2026-1315 du 28 décembre 2026, ces dispositions, dans leur rédaction issue du 9° de l'article 1 du décret précité, entrent en vigueur à la date du 1er juillet 2027 pour ce qui concerne les entreprises étrangères exerçant, avant l'entrée en vigueur dudit décret, une activité en France sans y disposer d'établissement stable
+>
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-244
 
@@ -3888,7 +3882,7 @@ Font l'objet d'un dépôt par la personne physique, en annexe du Registre nation
 
 ###### Article R123-252
 
-Sont inscrits au sein du Registre national des entreprises, sur déclaration de la société à l'occasion de son immatriculation, les éléments suivants relatifs à la personne morale :
+Sont inscrits au sein du Registre national des entreprises, sur déclaration de la société de droit français exerçant une activité au moyen d'un établissement stable, à l'occasion de son immatriculation, les éléments suivants relatifs à la personne morale :
 
 1° Sa raison ou sa dénomination sociale suivie, le cas échéant, de son sigle ;
 
@@ -3916,25 +3910,89 @@ Sont inscrits au sein du Registre national des entreprises, sur déclaration de 
 
 13° Pour les sociétés européennes issues d'une fusion, les dénomination sociale, forme juridique et siège social de toutes les sociétés y ayant participé, ainsi que, en ce qui concerne chacune d'entre elles, les renseignements prévus aux 1° et 2° de l'article R. 123-237, ou, en ce qui concerne celles ayant leur siège dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, les lieu et numéro de leur immatriculation sur un registre public ;
 
-14° Pour les groupements agricoles d'exploitation en commun, les éléments mentionnés à l'article R. 323-15 du code rural et de la pêche maritime
-.
+14° Pour les groupements agricoles d'exploitation en commun, les éléments mentionnés à l'article R. 323-15 du code rural et de la pêche maritime.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-252-1
+
+Sont inscrits, sur déclaration de toute personne morale établie dans un Etat hors de l'Espace économique européen exerçant une activité en France en tant qu'entreprise étrangère sans établissement stable, à l'occasion de son immatriculation au sein du Registre national des entreprises :
+
+1° Sa raison ou sa dénomination sociale suivie, le cas échéant, de son sigle ;
+
+2° Sa forme juridique en précisant, s'il y a lieu, le fait que la société est constituée d'un associé unique, et, le cas échéant, l'indication du statut légal particulier auquel la société est soumise ;
+
+3° Le montant de son capital social ou l'indication d'un capital variable mentionnant, s'il y a lieu, le montant au-dessous duquel il ne peut être réduit ;
+
+4° L'adresse du siège social en précisant, le cas échéant, soit l'usage de la possibilité ouverte par le deuxième alinéa de l'article L. 123-11-1, soit, en cas d'installation dans des locaux occupés en commun avec une ou plusieurs entreprises, l'existence du contrat de domiciliation prévu aux articles R. 123-167 et R. 123-168, sa date de conclusion, l'indication du nom ou de la dénomination sociale de l'entreprise domiciliataire, ainsi que son numéro unique d'identification et les références de son éventuelle immatriculation au sein d'un registre public, indiquant le nom et le lieu du registre ;
+
+5° La description littérale de l'activité principale ;
+
+6° Sa durée, telle que fixée par les statuts ;
+
+7° S'il s'agit d'une société soumise à publicité de ses comptes et bilans annuels, la date de clôture de l'exercice social ;
+
+8° Le nombre de salariés affiliés à la sécurité sociale en France ;
+
+9° Le nom de domaine de son site internet ;
+
+10° Pour les sociétés résultant d'une fusion ou d'une scission, les raison sociale ou dénomination, forme juridique et siège social de toutes les sociétés y ayant participé, ainsi que, en ce qui concerne chacune d'entre elles, les renseignements prévus aux 1° et 2° de l'article R. 123-237 ;
+
+11° Pour les sociétés européennes issues d'une fusion, les dénomination sociale, forme juridique et siège social de toutes les sociétés y ayant participé, ainsi que, en ce qui concerne chacune d'entre elles, les renseignements prévus aux 1° et 2° de l'article R. 123-237, ou, en ce qui concerne celles ayant leur siège dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, les lieu et numéro de leur immatriculation sur un registre public ;
+
+12° Le cas échéant, le lieu et le numéro d'immatriculation de l'entreprise sur un registre public ;
+
+13° Si l'entreprise est soumise à l'obligation prévue au I de l'article 289 A du code général des impôts, les informations suivantes relatives au représentant fiscal :
+
+a) Pour les personnes physiques : le numéro d'accréditation, le numéro d'immatriculation, les nom, prénoms, date de naissance, pays de naissance, nationalité, adresse postale et adresse électronique ;
+
+b) Pour les personnes morales : le numéro d'accréditation, le numéro d'immatriculation, les lieu du registre, dénomination, forme juridique, fonction, adresse postale et adresse électronique ;
+
+14° Si la personne exerce une activité de location meublée à titre non professionnel, l'adresse de chaque immeuble mis en location et la date de sa mise en location.
 
 **Notes :**
 
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
+> Conformément à l'article 4 du décret n° 2026-1315 du 28 décembre 2026, ces dispositions, dans leur rédaction issue du 11° de l'article 1 du décret précité, entrent en vigueur à la date du 1er juillet 2027 pour ce qui concerne les entreprises étrangères exerçant, avant l'entrée en vigueur dudit décret, une activité en France sans y disposer d'établissement stable
 >
 
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-252-2
+
+Sont inscrits, sur déclaration de toute société établie dans l'Espace économique européen exerçant une activité en France sans y disposer d'établissement stable, à l'occasion de son immatriculation au sein du Registre national des entreprises :
+
+1° Sa raison sociale ou sa dénomination suivie, le cas échéant, de son sigle ;
+
+2° Sa forme juridique ;
+
+3° La nature et la description de son activité professionnelle en France ;
+
+4° S'il s'agit d'une société soumise à publicité de ses comptes et bilans annuels, la date de clôture de l'exercice social ;
+
+5° Son Etat d'établissement et la référence, le cas échéant, de son immatriculation dans le registre public de l'Etat d'établissement ;
+
+6° Les nom, prénoms, domicile, date, lieu de naissance, pays de naissance, nationalité, adresse postale et coordonnées électroniques des personnes ayant le pouvoir de les diriger, gérer ou engager à titre habituel. A défaut de coordonnées électroniques personnelles, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
+
+7° Si cette société est établie dans un Etat avec lequel la France ne dispose pas d'un instrument juridique relatif à l'assistance mutuelle ayant une portée similaire à celle prévue par la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures et par le règlement (UE) n° 904/2010 du Conseil du 7 octobre 2010 concernant la coopération administrative et la lutte contre la fraude dans le domaine de la taxe sur la valeur ajoutée, les informations relatives au représentant fiscal mentionnées au 13° de l'article R. 123-252-1.
+
+Les informations au titre des 4° et 6° ne sont déclarées que si elles ne sont pas publiées dans un registre de l'Etat d'établissement et accessibles sans frais et sans restriction aux autorités mentionnées à l'article L. 123-53 du code de commerce.
+
+**Notes :**
+
+> Conformément à l'article 4 du décret n° 2026-1315 du 28 décembre 2026, ces dispositions, dans leur rédaction issue du 12° de l'article 1 du décret précité, entrent en vigueur à la date du 1er juillet 2027 pour ce qui concerne les entreprises étrangères exerçant, avant l'entrée en vigueur dudit décret, une activité en France sans y disposer d'établissement stable
+>
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-253
 
-Sont également inscrits au Registre national des entreprises, sur déclaration de la société à l'occasion de son immatriculation, les éléments suivants relatifs à sa gouvernance :
+Sont également inscrits au Registre national des entreprises, sur déclaration de la société mentionnée à l'article R. 123-252, à l'occasion de son immatriculation, les éléments suivants relatifs à sa gouvernance :
 
 1° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des associés tenus indéfiniment ou tenus indéfiniment et solidairement des dettes sociales ;
 
 2° Selon la forme juridique, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des :
 
-a) Gérants, présidents, directeurs généraux, directeurs généraux délégués, membres du directoire, président du directoire ou, le cas échéant, directeur général unique, associés et tiers ayant le pouvoir de diriger, gérer ou engager à titre habituel la société avec l'indication, pour chacun d'eux lorsqu'il s'agit d'une société commerciale, qu'ils engagent seuls ou conjointement la société vis-à-vis des tiers ;
+a) Gérants, présidents, directeurs généraux, directeurs généraux délégués, membres du directoire, président du directoire ou, le cas échéant, directeur général unique, associés et tiers ayant le pouvoir de diriger, gérer ou engager à titre habituel la société avec l'indication, pour chacun d'eux lorsqu'il s'agit d'une société commerciale, qu'ils engagent seuls ou conjointement la société vis-à-vis des tiers. Est également inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
 
 b) Administrateurs, président du conseil d'administration, président du conseil de surveillance, membres du conseil de surveillance ;
 
@@ -3956,7 +4014,25 @@ d) Lorsque la désignation d'un représentant permanent est prévue par un texte
 
 7° Lorsque la société a désigné un organisme tiers indépendant pour la certification des informations en matière de durabilité, les informations le concernant exigées au 4°.
 
-> Décret n°2026-340 du 30 avril 2026 - art. 1
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-253-1
+
+Sont également inscrits au Registre national des entreprises, sur déclaration de toute personne mentionnée au premier alinéa de l'article R. 123-252-1, à l'occasion de son immatriculation, les éléments suivants relatifs à sa gouvernance :
+
+1° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des associés tenus indéfiniment ou tenus indéfiniment et solidairement des dettes sociales ;
+
+2° Selon la forme juridique, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des :
+
+a) Gérants, présidents, directeurs généraux, directeurs généraux délégués, membres du directoire, président du directoire ou toute autre personne ayant la qualité de dirigeant au sens du droit national de cette personne, et le cas échéant, directeur général unique, associés et tiers ayant le pouvoir de diriger, gérer ou engager à titre habituel la personne avec l'indication, pour chacun d'eux, qu'ils engagent seuls ou conjointement la personne vis-à-vis des tiers. Est également inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
+
+b) Administrateurs, président du conseil d'administration, président du conseil de surveillance, membres du conseil de surveillance ;
+
+3° Le cas échéant, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile personnel ou adresse professionnelle et nationalité des commissaires aux comptes ;
+
+4° Lorsque les personnes mentionnées aux 1° et 2° sont des personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège ainsi que, lorsque la désignation d'un représentant permanent est obligatoire en application de dispositions législatives ou réglementaires, les renseignements le concernant mentionnés au 2°.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-254
 
@@ -4078,9 +4154,9 @@ e) Pour chaque personne physique membre du groupement, les renseignements prévu
 
 f) Pour chaque personne morale membre du groupement, les renseignements prévus aux 1°, 2° et 4° de l'article R. 123-244 et, le cas échéant, le numéro unique d'identification de ces personnes, l'indication du nom du greffe auprès duquel elles sont immatriculées, ainsi que l'indication des personnes exonérées des dettes nées antérieurement à leur entrée dans le groupement ;
 
-g) Pour les administrateurs et les personnes chargées du contrôle de la gestion et du contrôle des comptes, lorsqu'il s'agit de personnes physiques, leurs nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile personnel et nationalité et lorsqu'il s'agit de personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège ainsi que :
+g) Pour les administrateurs et les personnes chargées du contrôle de la gestion et du contrôle des comptes, lorsqu'il s'agit de personnes physiques, leurs nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile personnel, coordonnées électroniques et nationalité et lorsqu'il s'agit de personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège ainsi que :
 
-i) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ;
+i) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ainsi qu'au 2° de l'article R. 123-253 ;
 
 ii) Pour les sociétés relevant de la législation d'un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, le numéro et le lieu d'immatriculation dans un registre public ;
 
@@ -4092,12 +4168,7 @@ h) Les références, le cas échéant, des établissements principaux ou seconda
 
 2° En ce qui concerne l'activité et l'établissement, les renseignements prévus aux articles R. 123-243 à R. 123-245. Les informations relatives aux sociétés commerciales ou relevant du secteur des métiers et de l'artisanat sont déclarées par le groupement d'intérêt économique, lorsque son objet relève de ces natures d'activités.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-261
 
@@ -4222,11 +4293,11 @@ Sont inscrits au sein du Registre national des entreprises, sur déclaration de 
 
 2° La description littérale de son activité principale ;
 
-3° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des personnes physiques la composant, sous réserve du recueil de l'accord exprès de celles-ci par l'organisme unique ;
+3° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des personnes physiques la composant, sous réserve du recueil de l'accord exprès de celles-ci par l'organisme unique. A défaut de coordonnées électroniques des personnes physiques la composant, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
 
 4° Lorsque les personnes mentionnées au 3° sont des personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège, ainsi que :
 
-a) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ;
+a) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ainsi qu'au 2° de l'article R. 123-253 ;
 
 b) Pour les sociétés relevant de la législation d'un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, le numéro et le lieu d'immatriculation dans un registre public ;
 
@@ -4238,7 +4309,7 @@ d) Lorsque la désignation d'un représentant permanent est prévue par un texte
 
 6° La qualité d'employeur de l'entreprise et, s'il y a lieu, de chacun de ses établissements.
 
-> Décret n°2023-955 du 17 octobre 2023 - art. 7
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 #### Sous-section 2 : De la validation des données présentes dans le Registre national des entreprises et des contrôles opérés par certaines autorités
 
@@ -4494,7 +4565,7 @@ Lorsqu'une personne physique ou morale transfère sa principale exploitation ou 
 
 ###### Article R123-285
 
-La caisse départementale ou pluridépartementale de mutualité sociale agricole procède à la validation des inscriptions d'informations et des dépôts de pièces prévus et aux contrôles mentionnés à l'article R. 123-284, dans le délai de quarante-cinq jours ouvrables après réception du dossier par la caisse.
+La caisse départementale ou pluridépartementale de mutualité sociale agricole procède à la validation des inscriptions d'informations et des dépôts de pièces prévus et aux contrôles mentionnés aux articles L. 123-49-1 et R. 123-284, dans le délai de quarante-cinq jours ouvrables après réception du dossier par la caisse.
 
 Lorsque le dossier est incomplet, la caisse départementale ou pluridépartementale de mutualité sociale agricole réclame dans ce délai les renseignements ou pièces manquants, qui sont fournis dans un délai de quinze jours à compter de cette réclamation. Le délai mentionné au premier alinéa est suspendu depuis la date de réclamation et jusqu'à la date de réception des renseignements ou pièces manquants.
 
@@ -4502,12 +4573,7 @@ A défaut de régularisation du dossier dans les conditions indiquées à l'alin
 
 Lorsque la caisse départementale ou pluridépartementale de mutualité sociale agricole n'a pas reçu la déclaration prévue à l'article R. 722-19 du code rural et de la pêche maritime, les délais prévus aux premier et deuxième alinéas ne commencent à courir qu'à la réception de cette déclaration.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-286
 
@@ -4536,6 +4602,29 @@ Lorsque l'exploitation agricole est constituée sous la forme d'une personne mor
 >
 
 > Décret n°2022-1014 du 19 juillet 2022 - art. 4
+
+##### Paragraphe 5 : De la validation et des contrôles opérés par la direction générale des finances publiques
+
+
+###### Article R123-287-1
+
+La direction générale des finances publiques est chargée de la validation des inscriptions d'informations et des dépôts de pièces des entreprises mentionnées à l'article L. 123-49-3.
+
+Lorsque le dossier est incomplet, la direction générale des finances publiques demande les renseignements ou pièces manquants dans un délai de quinze jours. A la réception de ces renseignements ou pièces, elle procède à la validation.
+
+A défaut de régularisation du dossier dans les conditions indiquées à l'alinéa précédent, la direction générale des finances publiques prend une décision de refus de validation.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-287-2
+
+La direction générale des finances publiques est chargée de la validation des pièces suivantes :
+
+1° Pour les personnes physiques, celles qui sont mentionnées aux articles R. 123-243, au premier alinéa et au 2° de l'article R. 123-247 ;
+
+2° Pour les personnes morales, celles qui sont mentionnées aux articles R. 123-252-1, R. 123-253, R. 123-253-1, au 1° de l'article R. 123-257, au premier alinéa de l'article R. 123-263 et à l'article R. 123-266.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 #### Sous-section 3 : De la tenue du Registre national des entreprises
 
@@ -4799,36 +4888,23 @@ Le greffier procède à la transmission, au teneur du Registre national des entr
 
 ###### Article R123-302
 
-Lorsque le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental est informé par une autorité administrative ou judiciaire de ce que l'évolution de la situation d'une personne immatriculée nécessiterait de compléter ou de modifier les inscriptions la concernant figurant au Registre national des entreprises en tant qu'entreprise du secteur des métiers et de l'artisanat, il invite la personne intéressée à s'acquitter de ses obligations déclaratives. Si l'intéressée ne défère pas à cette invitation dans le délai d'un mois, le président sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, l'inscription à ce registre des modifications appropriées.
+Lorsque le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental est informé par une autorité administrative ou judiciaire, soit de ce que la situation d'une personne justifierait son immatriculation au Registre national des entreprises en tant qu'entreprise du secteur des métiers et de l'artisanat, soit de ce que l'évolution de la situation d'une personne immatriculée nécessiterait de compléter ou de modifier les inscriptions la concernant figurant à ce registre en tant qu'entreprise du secteur des métiers et de l'artisanat, il invite la personne intéressée à s'acquitter de ses obligations déclaratives. Si l'intéressée ne défère pas à cette invitation dans le délai d'un mois, le président sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7, l'immatriculation à ce registre ou l'inscription des modifications appropriées.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-303
 
-Lorsqu'il est informé de ce qu'une personne remplit les conditions pour se prévaloir de la qualité d'artisan ou d'artisan d'art, le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, l'inscription de la mention de cette qualité au Registre national des entreprises. Il procède de même lorsque la qualité d'artisan ou d'artisan d'art est attribuée conformément aux articles R. 215-1 à R. 215-5 du code de l'artisanat ou lorsque le titre de maître artisan ou de maître artisan en métier d'art prévu par les articles R. 221-1, R. 221-3 et R. 221-4 du même code est attribué à une personne physique, y compris si celle-ci est dirigeant d'une personne morale immatriculée.
+Lorsqu'il est informé de ce qu'une personne remplit les conditions pour se prévaloir de la qualité d'artisan ou d'artisan d'art, le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7, l'inscription de la mention de cette qualité au Registre national des entreprises. Il procède de même lorsque la qualité d'artisan ou d'artisan d'art est attribuée conformément aux articles R. 215-1 à R. 215-5 du code de l'artisanat ou lorsque le titre de maître artisan ou de maître artisan en métier d'art prévu par les articles R. 221-1, R. 221-3 et R. 221-4 du même code est attribué à une personne physique, y compris si celle-ci est dirigeant d'une personne morale immatriculée.
 
-**Notes :**
+Lorsqu'il est informé de ce qu'une personne ne remplit plus les conditions requises pour se prévaloir d'une mention prévue à l'alinéa précédent, le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental sollicite du teneur du Registre national des entreprises, selon les mêmes modalités et conditions, la suppression de la mention concernée.
 
-> Conformément à l'article 7 du décret n° 2023-500 du 22 juin 2023, les modifications des présentes dispositions effectuées en conséquence de l'article 2 du même décret entrent en vigueur le 1er juillet 2023.
->
-
-> Décret n°2023-500 du 22 juin 2023 - art. 2 (V)
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-304
 
-Lorsque le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental est informé par une autorité administrative ou judiciaire de ce qu'une personne immatriculée ne remplit plus les conditions d'immatriculation au Registre national des entreprises en tant qu'entreprise du secteur des métiers et de l'artisanat, il met en demeure, par lettre recommandée avec demande d'avis de réception, la personne immatriculée, ou, le cas échéant, ses héritiers ou ayants droit, de régulariser sa situation dans le délai de trois mois. A défaut de régularisation à l'expiration de ce délai, il sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, la suppression de cette mention.
+Lorsque le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental est informé par une autorité administrative ou judiciaire de ce qu'une personne immatriculée ne remplit plus les conditions d'immatriculation au Registre national des entreprises en tant qu'entreprise du secteur des métiers et de l'artisanat, il met en demeure, par lettre recommandée avec demande d'avis de réception, la personne immatriculée, ou, le cas échéant, ses héritiers ou ayants droit, de régulariser sa situation dans le délai d'un mois. A défaut de régularisation à l'expiration de ce délai, il sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7, la suppression de cette mention.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-305
 
@@ -4884,14 +4960,13 @@ Lorsque le président de la chambre de métiers et de l'artisanat de région ou,
 
 ###### Article R123-309
 
-Le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, l'inscription au dossier de l'entreprise concernée, pour chaque activité relevant du secteur des métiers et de l'artisanat, du code complémentaire de la nomenclature d'activités française de l'artisanat en vigueur, et, le cas échéant, l'indication que l'activité exercée relève des métiers d'art, tels que définis par l'article 20 de la loi n° 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l'artisanat, en précisant le libellé du métier d'art de rattachement.
+Le président de la chambre de métiers et de l'artisanat de région ou, par délégation, le président de la chambre de métiers et de l'artisanat de niveau départemental sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7 :
 
-**Notes :**
+ 1° L'inscription au dossier de l'entreprise concernée, pour chaque activité relevant du secteur des métiers et de l'artisanat, du code complémentaire de la nomenclature d'activités françaises de l'artisanat en vigueur mentionnée aux 2° et 3° de l'article R. 123-223 et, le cas échéant, l'indication que l'activité exercée relève des métiers d'art, en précisant celui ou ceux concernés dans la liste prévue pour l'application de l'article L. 212-2 du code de l'artisanat ;
 
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
+ 2° Ou la suppression au dossier de l'entreprise concernée d'une mention en tout ou partie erronée du code complémentaire de la nomenclature d'activités françaises de l'artisanat en vigueur ou d'un métier d'art.
 
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-310
 
@@ -4918,6 +4993,22 @@ A défaut d'activités secondaires déclarées par une personne physique à l'oc
 >
 
 > Décret n°2022-1014 du 19 juillet 2022 - art. 4
+
+###### Article R123-311-1
+
+L'administration fiscale sollicite du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, dans les conditions prévues à l'article R. 123-7, l'immatriculation de toute personne exerçant une activité occulte au sens du deuxième alinéa de l'article L. 169 du livre des procédures fiscales.
+
+Cette inscription d'office n'exonère l'entreprise en cause d'aucune de ses obligations déclaratives, notamment pas de celles prévues par l'article L. 123-33.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
+
+###### Article R123-311-2
+
+Les organismes mentionnés aux articles L. 213-1 et L. 752-4 du code de la sécurité sociale et à l'article L. 725-3 du code rural et de la pêche maritime sollicitent du teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, dans les conditions prévues à l'article R. 123-7, l'immatriculation de toute personne exerçant un travail dissimulé au sens des articles L. 8221-3 et L. 8221-5 du code du travail.
+
+Cette inscription d'office n'exonère l'entreprise en cause d'aucune de ses obligations déclaratives, notamment pas de celles prévues par l'article L. 123-33.
+
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Sous-Paragraphe 2 : Des radiations
 
@@ -4978,14 +5069,9 @@ Le teneur du Registre national des entreprises, informé par toute autorité adm
 
 2° En cas d'interdiction d'exercice de toute activité indépendante en vertu d'une décision judiciaire passée en force de chose jugée ou d'une décision administrative exécutoire.
 
-Lorsqu'il est informé de la radiation prononcée par un organisme de sécurité sociale en application de l'article L. 613-4 du code de la sécurité sociale, le teneur du Registre national des entreprises procède à la radiation du Registre national des entreprises de l'entreprise individuelle concernée.
+ Lorsqu'il est informé, par l'organisme de sécurité sociale dont la personne relève, notamment en application des articles L. 613-4 et R. 382-16-3 du code de la sécurité sociale, que celui-ci a pris une décision définitive de refus d'affiliation ou de radiation concernant l'un des régimes prévus aux articles L. 631-1, L. 640-1 et L. 651-1 du code de la sécurité sociale ou à l'article L. 5555-1 du code des transports, et l'a notifiée à la personne intéressée en ayant précisé les conséquences sur le Registre national des entreprises ainsi que les voies et délais de recours, le teneur de ce registre procède à la radiation, selon les mêmes modalités et conditions qu'au premier alinéa, soit de l'entreprise individuelle concernée, soit, dans le cas où cette personne exerce plusieurs activités ou dispose de plusieurs établissements, de l'activité ou de l'établissement concerné par la décision.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-316
 
@@ -4993,29 +5079,19 @@ Le teneur du Registre national des entreprises procède à la radiation de toute
 
 1° A compter de la clôture d'une procédure, soit de faillite, soit de liquidation des biens pour insuffisance d'actif ou dissolution de l'union, soit de liquidation judiciaire pour insuffisance d'actif ;
 
-2° Au terme du délai d'un an après la mention au registre de la cessation totale de son activité, sauf en ce qui concerne les personnes morales pouvant faire l'objet d'une dissolution ;
+2° Au terme du délai d'un an après la mention au registre de la cessation totale de son activité, sauf en ce qui concerne les personnes morales pouvant faire l'objet d'une dissolution.
 
-3° Au terme du délai d'un mois après la mention de demande de régularisation en application de l'article R. 123-308, lorsque la personne physique n'a pas régularisé sa situation.
+Sur sollicitation du président de la chambre de métiers et de l'artisanat de région ou, par délégation, du président de la chambre de métiers et de l'artisanat de niveau départemental, le teneur du Registre national des entreprises, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, et dans les conditions prévues à l'article R. 123-7, procède également à la radiation de toute personne physique qui n'a pas régularisé sa situation au terme du délai d'un mois après la mention de demande de régularisation en application de l'article R. 123-308.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ###### Article R123-317
 
-Le teneur du Registre national des entreprises, informé par toute autorité administrative ou judiciaire par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7, procède à la radiation de toute personne physique dont les données déclarées n'ont pas été soumises à la validation d'une autorité mentionnée à la sous-section 2 de la présente section, dès lors que l'immatriculation a été obtenue sur le fondement d'une identité usurpée ou qui s'avère être fausse.
+Lorsqu'il est informé, par toute autorité administrative ou judiciaire, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, dans les conditions prévues à l'article R. 123-7, que l'immatriculation au Registre national des entreprises d'une entreprise ne relevant pas du registre du commerce et des sociétés ou que l'inscription modificative relative à la situation d'une telle entreprise a été obtenue sur le fondement d'une identité ou d'une adresse usurpée ou qui s'avère fausse, le teneur du Registre national des entreprises procède à la radiation de cette entreprise ou, dans le cas où celle-ci exerce plusieurs activités ou dispose de plusieurs établissements, des mentions relatives à l'activité ou à l'établissement concerné.
 
-Il procède à la radiation des mêmes personnes physiques et selon les mêmes conditions, lorsqu'il est informé, par les organismes sociaux dont ces personnes relèvent, d'une décision définitive de refus d'affiliation ou de radiation des régimes des travailleurs indépendants prévus à l'article L. 611-1 du code de la sécurité sociale et à l'article L. 731-1 du code rural et de la pêche maritime.
+ Il en informe sans délai et par tous moyens la personne concernée en précisant les voies et délais de recours.
 
-**Notes :**
-
-> En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1er janvier 2023.
->
-
-> Décret n°2022-1014 du 19 juillet 2022 - art. 4
+> Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 ##### Paragraphe 3 : De la publicité du registre
 

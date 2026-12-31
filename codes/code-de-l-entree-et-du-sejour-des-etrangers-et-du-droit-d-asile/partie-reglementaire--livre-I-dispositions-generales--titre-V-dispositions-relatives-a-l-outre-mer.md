@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-I-dispositions-generales — titre-V-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-10-30
+version_du: 2026-12-31
 articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -592,8 +592,32 @@ Au titre III
 
  |
 
-R. 131-1 à R. 131-8
+R. 131-1 à R. 131-5
 
+ |
+
+ | R. 131-5-1
+ | du décret n° 2026-717 du 1er août 2026
+
+ | R. 131-5-2
+ | du décret n° 2026-717 du 1er août 2026
+
+ | R. 131-6
+ |
+
+ | R. 131-6-1
+ | du décret n° 2026-717 du 1er août 2026
+
+ | R. 131-6-2
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 131-6-3
+ | du décret n° 2026-717 du 1er août 2026
+
+ | R. 131-7
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 131-8
  |
 
  |
@@ -664,7 +688,12 @@ R. 142-41
  | R. 142-59 à R. 142-68
  | du décret n° 2024-810 du 6 juillet 2024
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+**Notes :**
+
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
+
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R154-2
 

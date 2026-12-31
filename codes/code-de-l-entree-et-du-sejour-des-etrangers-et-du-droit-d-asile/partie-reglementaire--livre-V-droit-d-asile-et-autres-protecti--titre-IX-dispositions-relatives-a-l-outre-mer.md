@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-V-droit-d-asile-et-autres-protecti — titre-IX-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-10-30
+version_du: 2026-12-31
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -345,6 +345,18 @@ Pour l'application du présent livre à Saint-Pierre-et-Miquelon :
 
 1° Les références au préfet sont remplacées par la référence au représentant de l'Etat dans la collectivité et les références à la préfecture sont remplacées par la référence aux services de l'Etat dans la collectivité ;
 
+1° bis A l'article R. 521-1 A :
+
+a) Le premier alinéa est ainsi rédigé :
+
+"Les autorités compétentes pour recevoir la demande d'asile sont la gendarmerie, les autorités chargées de l'immigration, le service local de la police aux frontières, les autorités chargées de la rétention administrative ou d'un centre d'accueil et l'Office français de l'immigration et de l'intégration."
+
+b) Au second alinéa, les mots : "dans les conditions prévues au paragraphe 3 de l'article 27 du règlement (UE) 2024/1348 mentionné ci-dessus" sont remplacés par les mots : "dans un délai de trois jours ouvrés à compter de la présentation de la demande d'asile" ;
+
+1° ter Les articles R. 521-3 à R. 521-6, R. 521-8 à R. 521-10, R. 521-17 et R. 541-1 y sont applicables dans leur rédaction résultant du décret n° 2020-1734 du 16 décembre 2020 portant partie réglementaire du code de l'entrée et du séjour des étrangers et du droit d'asile. Pour l'application de l'article R. 521-4, les mots : “ou de l'administration pénitentiaire” sont supprimés ;
+
+"Les articles R. 521-16 et R. 531-3 y demeurent applicables dans leur rédaction résultant du décret n° 2024-828 du 16 juillet 2024 relatifs aux pôles territoriaux France Asile et modifiant la procédure de demande d'asile ;"
+
 2° L'article R. 521-7 n'est pas applicable ;
 
 3° Au second alinéa de l'article R. 521-8, le mot : " autres " est supprimé ;
@@ -357,17 +369,34 @@ Pour l'application du présent livre à Saint-Pierre-et-Miquelon :
 
 6° bis L'article R. 523-14 n'est pas applicable ;
 
+6° ter A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
 7° Les articles R. 531-8 et R. 531-9 ne sont pas applicables ;
+
+7° bis Les articles R. 531-26 à R. 531-28, la section 4 du chapitre 1 du titre III, l'intitulé de la section 5 du chapitre I du titre III, les articles R. 531-35, R. 531-36 et R. 531-38 y demeurent applicables dans leur rédaction résultant du décret n° 2020-1734 du 16 décembre 2020 portant partie réglementaire du code de l'entrée et du séjour des étrangers et du droit d'asile. L'article R. 531-11 y demeure applicable dans sa rédaction résultant du décret n° 2025-1345 du 26 décembre 2025 modifiant le code de l'entrée et du séjour des étrangers et du droit d'asile ;
+
+7° ter Au deuxième alinéa de l'article R. 532-10, les mots : “prévue par l'article 42 du règlement (UE) n° 2024/1348” sont supprimés ;
 
 8° Les dispositions du titre V ne sont pas applicables ;
 
-9° L'article R. 571-1 n'est pas applicable ;
+8° bis L'article R. 562-1 A n'est pas applicable ;
+
+9° Les dispositions du titre VII ne sont pas applicables ;
 
 10° Au premier alinéa de l'article R. 581-8, le mot : " autre " est supprimé ;
 
 11° L'article R. 581-19 n'est pas applicable.
 
-> Décret n°2025-1345 du 26 décembre 2025 - art. 4
+**Notes :**
+
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
+> Conformément au II de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, les 1° ter et 7° bis du présent article, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile en cours d'examen à Saint-Pierre-et-Miquelon à la date mentionnée au I précité.
+>
+> Conformément au III de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, les dispositions du 7° ter du présent article, dans sa rédaction résultant du 5° du VI de l'article 5 du décret précité, sont applicables aux recours formés contre les décisions prises sur les demandes enregistrées à compter de la date mentionnée au I précité.
+>
+
+> Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 #### Article D591-15
 
@@ -445,6 +474,9 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 520-1
  |
 
+ | R. 521-1 A
+ | du décret n° 2026-454 du 6 juin 2026
+
  | R. 521-1
  |
 
@@ -463,7 +495,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 530-1
  |
 
- | R. 531-2 à R. 531-39
+ | R. 531-2 à R. 531-5
+ |
+
+ | R. 531-6
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-7 à R. 531-39
  |
 
  | R. 532-1 à R. 532-58
@@ -540,29 +578,51 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R592-3
 
 Pour l'application du présent livre à Saint-Barthélemy :
+
 1° Les références au préfet sont remplacées par la référence au représentant de l'Etat à Saint-Barthélemy et la référence à la préfecture est remplacée par la référence aux services de l'Etat à Saint-Barthélemy ;
+
+1° bis A l'article R. 521-1 A :
+
+ a) Le premier alinéa est ainsi rédigé :
+
+ “Les autorités compétentes pour recevoir la demande d'asile sont la gendarmerie, les autorités chargées de l'immigration, le service local de la police aux frontières, les autorités chargées de la rétention administrative ou d'un centre d'accueil et l'Office français de l'immigration et de l'intégration.” ;
+
+ b) Au second alinéa, les mots : “dans les conditions prévues au paragraphe 3 de l'article 27 du règlement (UE) 2024/1348 mentionné ci-dessus” sont remplacés par les mots : “dans un délai de trois jours ouvrés à compter de la présentation de la demande d'asile” ;
+
 2° A l'article R. 521-1, les mots : " à l'intérieur du territoire français " sont remplacés par les mots : " sur le territoire de Saint-Barthélemy " ;
+
 3° Au second alinéa de l'article R. 521-8, le mot : " autres " est supprimé ;
+
 4° A l'article R. 521-9, les mots : ", ou lorsque ses empreintes relevées en application de l'article R. 521-7 sont inexploitables, " sont supprimés ;
+
 5° A l'article R. 521-18, la référence à l'article R. 521-7 est supprimée ;
+
+5° bis A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
+5° ter Au deuxième alinéa de l'article R. 532-10, les mots : “prévue par l'article 42 du règlement (UE) n° 2024/1348” sont supprimés ;
+
 6° Le deuxième alinéa de l'article R. 552-8 n'est pas applicable.
+
 7° A l'article R. 581-6, les mots : " régie par les dispositions des articles L. 341-4, R. 341-1, R. 341-3, R. 341-4 et R. 341-7 du code du travail " sont remplacés par les mots : " régie par les dispositions de la législation et de la réglementation applicables localement " ;
+
 8° Au premier alinéa de l'article R. 581-8, le mot : " autre " est supprimé.
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
+>
+> Conformément au III de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, les dispositions des 5° bis et 5° ter du présent article, dans leur rédaction résultant du 2° du VIII de l'article 5 du décret précité, sont applicables aux recours formés contre les décisions prises sur les demandes enregistrées à compter de la date mentionnée au I.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article D592-4
 
@@ -725,13 +785,31 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 520-1
  |
 
+ | R. 521-1 A
+ | du décret n° 2026-454 du 6 juin 2026
+
  | R. 521-1
  |
 
- | R. 521-3 à R. 521-10
+ | R. 521-4 et R. 521-5
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 521-7 à R. 521-9
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 521-13 à R. 521-15
  |
 
- | R. 521-13 à R. 522-2
+ | R. 521-16
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 521-18 à R. 521-20
+ |
+
+ | R. 522-1
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 522-2
  |
 
  | Au titre III
@@ -740,7 +818,46 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 530-1
  |
 
- | R.531-2 à R. 531-39
+ | R. 531-2
+ |
+
+ | R. 531-3
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 531-4 et R. 531-5
+ |
+
+ | R. 531-6
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-7 à R. 531-10
+ |
+
+ | R. 531-11
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-12 à R. 531-25
+ |
+
+ | R. 531-26 et R. 531-27
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-29 à R. 531-31
+ |
+
+ | R. 531-32 et R. 531-33
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-35 et R. 531-36
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-37
+ |
+
+ | R. 531-38
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-39
  |
 
  | R. 532-1 à R. 532-58
@@ -755,7 +872,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 540-1
  |
 
- | R. 541-1 et R. 541-2
+ | R. 541-1
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 541-2
  |
 
  | Au titre V
@@ -764,6 +884,9 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 550-1
  |
 
+ | R. 550-2
+ | du décret n° 2026-454 du 6 juin 2026
+
  | R. 551-7 à R. 551-15
  |
 
@@ -771,9 +894,21 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  |
 
  | R. 551-23
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 552-1
  |
 
- | R. 552-1 à R. 552-16
+ | R. 552-2
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 552-3 à R. 552-10
+ |
+
+ | R. 552-11 et R. 552-12
+ | du décret n° 2026-454 du 6 juin 2026
+
+ | R. 552-13 à R. 552-16
  |
 
  | Au titre VI
@@ -791,7 +926,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 561-3 à R. 561-11
  |
 
- | R. 561-15 à R. 562-2
+ | R. 561-15
+ |
+
+ | R. 562-1 A
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 562-1 et R. 562-2
  |
 
  | Au titre VIII
@@ -817,10 +958,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R593-3
 
@@ -997,36 +1138,89 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 530-1
  |
 
- | R. 531-2 à R. 531-7
+ | R. 531-2 à R. 531-5
  |
 
- | R. 531-10 à R. 532-6
+ | R. 531-6
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-7
+ |
+
+ | R. 531-10 à R. 532-4
+ |
+
+ | R. 532-5
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-6
  |
 
  | R. 532-7
- | décret n° 2021-274 du 11 mars 2021
+ | du décret n° 2024-800 du 8 juillet 2024
 
- | R. 532-8 à R. 532-16
+ | R. 532-8 et R. 532-9
  |
 
+ | R. 532-10
+ | du décret n° 2026-451 du 3 juin 2026
+
+ | R. 532-11 à R. 532-14
  |
 
- R. 532-17
+ | R. 532-15
+ | du décret n° 2026-635 du 17 juillet 2026
+
+ | R. 532-16
  |
 
- | R. 532-18 à R. 532-28
+ | R. 532-17
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-18 à R. 532-21
+ |
+
+ | R. 532-22 et R. 532-23
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-24 à R. 532-26
+ |
+
+ | R. 532-27
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-28
  |
 
  | R. 532-28-1 à R. 532-28-6
- | décret n° 2021-274 du 11 mars 2021
+ | du décret n° 2021-274 du 11 mars 2021
 
+ | R. 532-29 à R. 532-31
  |
 
- R. 532-29 à R. 532-58
+ | R. 532-32
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-33 à R. 532-39
  |
 
- | R. 532-67 à R. 532-72
+ | R. 532-40 et R. 532-41
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-42 à R. 532-51
  |
+
+ | R. 532-52 et R. 532-53
+ | du décret n° 2024-800 du 8 juillet 2024
+
+ | R. 532-54 à R. 532-58
+ |
+
+ | R. 532-67 à R. 532-71
+ |
+
+ | R. 532-72
+ | du décret n° 2024-800 du 8 juillet 2024
 
  | Au titre IV
  |
@@ -1063,36 +1257,55 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R594-3
 
 Pour l'application du présent livre dans les îles Wallis et Futuna :
+
 1° A l'exception de l'article R. 561-11, les mots : " en France " sont remplacés par les mots : " dans les îles Wallis et Futuna " et les mots : " de la France " par les mots : " des îles Wallis et Futuna " ;
+
 2° A l'article R. 520-1, après la référence à l'article R. 521-9, est insérée la référence à l'article R. 521-13 ;
+
 3° A l'article R. 521-1, les mots : " à l'intérieur du territoire français " sont remplacés par les mots : " dans les îles Wallis et Futuna " ;
+
 4° Les références au préfet sont remplacées par la référence à l'administrateur supérieur des îles Wallis et Futuna ;
+
 5° L'article R. 521-8 est ainsi modifié :
+
 a) au premier alinéa, après les mots : " mis en possession ", sont ajoutés les mots : ", par l'administrateur supérieur des îles Wallis et Futuna, " ;
+
 b) au second alinéa, le mot : " autres " est supprimé ;
+
 6° A l'article R. 521-9, les mots : " ou lorsque ses empreintes relevées en application de l'article R. 521-7 sont inexploitables, " sont supprimés ;
+
 7° A l'article R. 521-18, la référence à l'article R. 521-7 est supprimée ;
+
 8° Aux articles R. 531-5, R. 531-19 et R. 531-21, la référence au directeur général de l'Office français de l'immigration et de l'intégration est supprimée ;
+
+8° bis A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
 9° A l'article R. 531-18, les dispositions du 2° ne sont pas applicables ;
+
+9° bis Le deuxième alinéa de l'article R. 532-10 n'est pas applicable ;
+
 10° A l'article R. 532-57, les mots : " au préfet compétent et au directeur de l'Office français de l'immigration et de l'intégration " sont remplacés par les mots : " à l'administrateur supérieur des îles Wallis et Futuna " ;
+
 11° A l'article R. 532-71, les mots : " au ministre de l'intérieur et au ministre chargé de l'asile, qui disposent d'une semaine pour produire leurs observations " sont remplacés par les mots : " à l'administrateur supérieur des îles Wallis et Futuna qui dispose d'une semaine pour produire ses observations " ;
+
 12° A l'article R. 532-72, les mots : " au ministre de l'intérieur et au ministre chargé de l'asile " sont remplacés par les mots : " à l'administrateur supérieur des îles Wallis et Futuna " ;
+
 13° A l'article R. 561-3, les mots : " le ministre chargé de l'asile " sont remplacés par les mots : " l'administrateur supérieur des îles Wallis et Futuna ".
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre V : DISPOSITIONS APPLICABLES EN POLYNÉSIE FRANÇAISE
 
@@ -1198,9 +1411,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  R. 530-1
  |
 
+ | R. 531-2 à R. 531-5
  |
 
- R. 531-2 à R. 531-7
+ | R. 531-6
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-7
  |
 
  |
@@ -1275,10 +1492,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R595-3
 
@@ -1304,7 +1521,11 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 
 8° Aux articles R. 531-5, R. 531-19 et R. 531-21, la référence au directeur général de l'Office français de l'immigration et de l'intégration est supprimée ;
 
-8° bis A l'article R. 532-28-2, la référence au second alinéa de l'article 1367 du code civil est remplacée par une référence à la disposition ayant le même objet applicable localement ;
+8° bis A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
+8° ter Au deuxième alinéa de l'article R. 532-10, les mots : “prévue par l'article 42 du règlement (UE) n° 2024/1348” sont supprimés ;
+
+8° quater A l'article R. 532-28-2, la référence au second alinéa de l'article 1367 du code civil est remplacée par une référence à la disposition ayant le même objet applicable localement ;
 
 9° A l'article R. 532-55, les mots : " le préfet compétent ou, à Paris, le préfet de police, " sont remplacés par les mots : " le haut-commissaire de la République en Polynésie française " ;
 
@@ -1318,10 +1539,10 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2021-274 du 11 mars 2021 - art. 4
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre VI : DISPOSITIONS APPLICABLES EN NOUVELLE-CALÉDONIE
 
@@ -1427,9 +1648,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  R. 530-1
  |
 
+ | R. 531-2 à R. 531-5
  |
 
- R. 531-2 à R. 531-7
+ | R. 531-6
+ | du décret n° 2026-452 du 6 juin 2026
+
+ | R. 531-7
  |
 
  |
@@ -1504,10 +1729,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2024-810 du 6 juillet 2024 - art. 5 (V)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ### Article R596-3
 
@@ -1533,7 +1758,11 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 
 8° Aux articles R. 531-5, R. 531-19 et R. 531-21, la référence au directeur général de l'Office français de l'immigration et de l'intégration est supprimée ;
 
+8° bis A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
 9° A l'article R. 531-18, les dispositions du 2° ne sont pas applicables ;
+
+9° bis A Au deuxième alinéa de l'article R. 532-10, les mots : “prévue par l'article 42 du règlement (UE) n° 2024/1348” sont supprimés ;
 
 9° bis A l'article R. 532-28-2, la référence au second alinéa de l'article 1367 du code civil est remplacée par une référence à la disposition ayant le même objet applicable localement ;
 
@@ -1549,10 +1778,10 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 
 **Notes :**
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+> Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.
 >
 
-> Décret n°2021-274 du 11 mars 2021 - art. 4
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1325 du 28 décembre 2026 - art. 4
 
 ## Chapitre VII : DISPOSITIONS APPLICABLES AUX TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES
 

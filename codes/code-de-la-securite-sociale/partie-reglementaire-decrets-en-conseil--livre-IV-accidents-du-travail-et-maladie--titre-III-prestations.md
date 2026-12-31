@@ -879,13 +879,13 @@ Le capital mentionné au premier alinéa de l'article L. 434-20 est égal à tro
 
 ### Article R436-1
 
-Le salaire servant de base au calcul de l'indemnité journalière et des rentes par application des articles L. 433-2 et L. 434-15 s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du présent code, servant au calcul des cotisations dues au titre des accidents du travail et des maladies professionnelles et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 433-4 et R. 434-29. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions du deuxième alinéa de l'article L. 241-5.
+Le salaire servant de base au calcul de l'indemnité journalière et des rentes par application des articles L. 433-2 et L. 434-15 s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du présent code et déclarées dans le cadre des déclarations sociales nominatives définies à son article L. 133-5-3, servant au calcul des cotisations définies à l'article L. 242-1 et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 433-4 et R. 434-29. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions du deuxième alinéa de l'article L. 241-5.
 
 En ce qui concerne les revenus non salariaux, ceux-ci ne peuvent être pris en compte que pour le calcul de la rente et seulement dans la mesure où ils ont supporté une cotisation d'assurance volontaire au titre de l'article L. 743-1.
 
 La rémunération de base fait l'objet d'un abattement en raison des frais professionnels qui y sont incorporés, lorsque le travailleur bénéficie, en matière d'impôts sur les traitements et salaires, d'une réduction propre, en sus du taux général de réduction pour frais professionnels. Le taux d'abattement de la rémunération est égal au taux de cette réduction supplémentaire.
 
-> Décret 46-2959 1946-12-31 art. 103 · Décret n°46-2959 du 31 décembre 1946 - art. 103 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · DÉCRET n°2014-953 du 20 août 2014 - art. 1
+> Décret 46-2959 1946-12-31 art. 103 · Décret n°46-2959 du 31 décembre 1946 - art. 103 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1303 du 28 décembre 2026 - art. 2
 
 ### Article R436-2
 

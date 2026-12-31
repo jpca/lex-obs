@@ -3,7 +3,7 @@ code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-VI-dispositions-financieres-et-com — titre-II-garanties-accordees-aux-elus-locaux"
 version_du: 2026-10-01
-articles: 17
+articles: 16
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -19,21 +19,20 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 #### Article D1621-1
 
-Le montant total des indemnités maximales susceptibles d'être allouées par les collectivités territoriales et les établissements publics de coopération intercommunale à leurs élus, mentionné au deuxième alinéa de l'article L. 1621-2 du présent code, correspond au montant brut annuel des indemnités maximales pouvant être perçues par les élus locaux potentiellement bénéficiaires de l'allocation de fin de mandat, y compris les différentes majorations prévues à l'article L. 2123-22 du même code.
+Le montant total des indemnités maximales susceptibles d'être allouées par les collectivités territoriales et les établissements publics de coopération intercommunale à leurs élus, mentionné au deuxième alinéa de l'article L. 1621-2 du présent code, correspond au montant brut annuel des indemnités maximales pouvant être perçues par les élus locaux des collectivités et établissements mentionnés au premier alinéa de l'article L. 1621-2, y compris les différentes majorations prévues à l'article L. 2123-22 du même code.
 
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2019-546 du 29 mai 2019 - art. 1
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1326 du 28 décembre 2026 - art. 1
 
 #### Article D1621-2
 
-Le taux de cotisation obligatoire mentionné à l'article L. 1621-2 du présent code est fixé à 0,2 % du montant total des indemnités maximales susceptibles d'être versées aux bénéficiaires potentiels du fonds, tel que défini à l'article D. 1621-1. La cotisation est versée au plus tard le 1er décembre de l'année au titre de laquelle elle est due.
+Le taux de cotisation obligatoire mentionné à l'article L. 1621-2 du présent code est fixé à 0,8 % du montant total des indemnités maximales susceptibles d'être versées aux élus des collectivités et établissements mentionnés au premier alinéa de l'article L. 1621-2, tel que défini à l'article D. 1621-1. La cotisation est versée au plus tard le 1er décembre de l'année au titre de laquelle elle est due.
 
-> Décret n°2019-546 du 29 mai 2019 - art. 2
+**Notes :**
 
-#### Article D1621-3
+> Conformément au second alinéa de l'article 6 du décret n° 2026-1326 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, s'appliquent aux cotisations dues à compter de l'année 2026.
+>
 
-Les collectivités territoriales et établissements publics de coopération intercommunale assujettis à la cotisation obligatoire au fonds de financement de l'allocation de fin de mandat transmettent chaque année, à la demande de la Caisse des dépôts et consignations, un état retraçant l'assiette ainsi que le montant de la cotisation à leur charge.
-
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2016-870 du 29 juin 2016 - art. 8
+> Décret n°2026-1326 du 28 décembre 2026 - art. 2
 
 ### Section 2 - Financement et gestion du droit individuel à la formation des élus locaux
 

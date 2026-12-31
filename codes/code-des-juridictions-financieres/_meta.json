@@ -1,5 +1,5 @@
 {
- "articles": 1303,
+ "articles": 1302,
  "cid": "LEGITEXT000006070249",
  "etat": "VIGUEUR",
  "fichiers": 27,
@@ -8,8 +8,10 @@
  "nature": "CODE",
  "titre": "Code des juridictions financières",
  "titrefull": "Code des juridictions financières",
- "version_du": "2026-08-05",
+ "version_du": "2026-12-30",
  "versions_a_venir": [
+  "2027-09-01",
+  "2028-01-01",
   "2029-01-01"
  ]
 }

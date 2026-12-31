@@ -126,21 +126,24 @@ Le fait de faire obstacle à l'accès aux pièces et documents sur support infor
 ### Article R515-5
 
 Sont punis d'une amende de 3 700 euros et, sous réserve des droits du propriétaire de bonne foi, de la confiscation des marchandises de fraude :
-1° Tout fait de contrebande ainsi que tout fait d'importation ou d'exportation sans déclaration lorsque l'infraction ne porte pas sur des produits du tabac, sur des marchandises prohibées à l'entrée, sur des marchandises soumises à des taxes de consommation intérieure ou prohibées ou taxées à la sortie ;
+
+1° Tout fait de contrebande ainsi que tout fait d'importation ou d'exportation sans déclaration lorsque l'infraction ne porte pas sur des produits du tabac ou sur des marchandises prohibées à l'entrée ou à la sortie ;
+
 2° Toute fausse déclaration dans l'espèce, la valeur ou l'origine des marchandises importées, exportées ou placées sous un régime particulier au sens de l'article 210 du code des douanes de l'Union, lorsqu'un droit de douane ou une taxe s'en trouve éludé ou compromis ;
+
 3° Toute fausse déclaration dans la désignation du destinataire réel ou de l'expéditeur réel des marchandises ;
+
 4° Toute fausse déclaration tendant à obtenir indûment le bénéfice des dispositions prévues par le règlement (CE) n° 1186/2009 du Conseil du 16 novembre 2009 relatif à l'établissement du régime communautaire des franchises douanières ;
+
 5° Tout détournement de marchandises non prohibées destinées à l'avitaillement des navires et des aéronefs au sens du c) du 2. de l'article 269 du code des douanes de l'Union, de l'article 104 du règlement délégué (UE) 2015/2446 de la Commission du 28 juillet 2015 complétant le règlement (UE) n° 952/2013 du Parlement européen et du Conseil au sujet des modalités de certaines dispositions du code des douanes de l'Union ou bénéficiant d'une franchise au sens du règlement (CE) n° 1186/2009 du Conseil du 16 novembre 2009 relatif à l'établissement du régime communautaire des franchises douanières ;
+
 6° Tout transport de marchandises par des navires qui ne sont pas exploités par des armateurs ressortissants d'un État membre de l'Union européenne ou d'un État partie à l'accord sur l'Espace économique européen, ni immatriculés dans un État membre de l'Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen et battant pavillon de ce même État d'un port français à un autre port français, à l'exception des cas prévus à l'article L. 5432-2 du code des transports ;
+
 7° L'absence de détention ou de présentation par l'une des personnes mentionnées au premier alinéa de l'article L. 522-4 du présent code du manifeste prévu par le droit de l'Union européenne ou toute différence dans le nombre ou la nature des marchandises inscrites dans ce document ;
+
 8° Le fait de solliciter ou d'obtenir auprès du service mentionné à l'article 24 ter de l'annexe IV au code général des impôts le visa du bordereau de vente à l'exportation lorsque les conditions d'application de l'exonération prévue au 2° du I de l'article 262 du code général des impôts ne sont pas remplies.
 
-**Notes :**
-
-> Conformément à l'article 12 du décret n° 2026-266 du 8 avril 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er mai 2026.
->
-
-> Décret n°2026-266 du 8 avril 2026 - art · Code des douanes - art. 412, al. 1 à 6, 8, 9 et 11
+> Décret n°2026-266 du 8 avril 2026 - art · Décret n°2026-1327 du 28 décembre 2026 - art. 6 · Code des douanes - art. 412, al. 1 à 6, 8, 9 et 11
 
 ### Article R515-7
 
@@ -169,18 +172,23 @@ Pour l'application du présent article, l'obligation de notification n'est pas r
 ### Article R515-9
 
 Est punie d'une amende de 3 000 euros :
+
 1° L'absence de dépôt des déclarations prévues aux articles 127, 130 à 132 et 145 du code des douanes de l'Union ;
+
 2° La méconnaissance des dispositions des articles 133, 149 et 274 du même code ;
+
 3° Toute omission ou inexactitude dans les indications figurant dans les déclarations prévues aux articles 127, 130 à 132, 145, 158, 263, 265, 270, 271 et 273 du même code lorsqu'elle est sans incidence sur l'application des droits et taxes ou des prohibitions ;
+
 4° La méconnaissance par le déclarant ou la personne qui détient les documents d'accompagnement des obligations mentionnées aux articles L. 221-1 à L. 221-3 du présent code ;
+
 5° La méconnaissance par le déclarant ou la personne qui détient les documents d'accompagnement des dispositions des articles R. 221-1 et R. 221-4 à R. 221-6 ;
+
 6° La méconnaissance par le redevable assujetti des dispositions du 3 de l'article 293 A du code général des impôts ;
+
 7° Toute omission, inexactitude ou irrégularité ayant pour effet d'obtenir tout ou partie d'un avantage quelconque alloué par le Fonds européen agricole de garantie et le Fonds européen agricole pour le développement rural lorsqu'il s'agit de marchandises faisant l'objet d'opérations à l'intérieur du territoire douanier de l'Union européenne ;
-8° La méconnaissance des dispositions des articles 147, 148 et 241 du code des douanes de l'Union lorsqu'elle est sans incidence sur l'application des droits et taxes ou des prohibitions.
 
-**Notes :**
+8° La méconnaissance des dispositions des articles 147, 148 et 241 du code des douanes de l'Union lorsqu'elle est sans incidence sur l'application des droits et taxes ou des prohibitions ;
 
-> Conformément à l'article 12 du décret n° 2026-266 du 8 avril 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er mai 2026.
->
+9° Toute inobservation des mesures de suivi et de gestion applicables aux produits soumis à l'accise sur les énergies en application de l'article L. 312-2 du code des impositions sur les biens et services, autres que les charbons, les gaz naturels et l'électricité, n'ayant pas pour résultat de faire bénéficier indûment son auteur d'une exemption ou d'un tarif inférieur à celui qui est applicable.
 
-> Décret n°2026-266 du 8 avril 2026 - art · Code des douanes - art. 410, al. 1, 3 et 7 · Code des douanes - art. 65 A bis, al. 9 (dernière phrase)
+> Décret n°2026-266 du 8 avril 2026 - art · Décret n°2026-1327 du 28 décembre 2026 - art. 6 · Code des douanes - art. 410, al. 1, 3 et 7 · Code des douanes - art. 65 A bis, al. 9 (dernière phrase)

@@ -3,7 +3,7 @@ code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-Ier-le-contrat — titre-II-regles-relatives-aux-assurances-de-dommages"
 version_du: 2026-12-13
-articles: 47
+articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -362,27 +362,6 @@ L'assuré ne peut souscrire un contrat d'assurance pour couvrir la part de risqu
 
 > Décret n°2022-1737 du 30 décembre 2022 - art. 1
 
-#### Article D125-5-1
-
-Pour chaque évènement qui, dans une commune, a fait l'objet d'une décision de reconnaissance de l'état de catastrophe naturelle au sens de l'article L. 125-1, le montant de cette franchise est appliqué pour chaque contrat :
-
- 1° Une fois par véhicule terrestre à moteur ;
-
- 2° Une fois par établissement professionnel ;
-
- 3° Sur la totalité des dommages causés sur les biens couverts par un même contrat pour les autres biens ou par risque pour les contrats couvrant plusieurs risques.
-
- Au sens de la présence section, l'établissement professionnel recouvre l'ensemble des locaux professionnels couverts par un même contrat et sis à la même adresse.
-
-**Notes :**
-
-> Conformément à l'alinéa 2 de l’article 4 du décret n°2022-1737 du 30 décembre 2022, ces dispositions entrent en vigueur au 1er janvier 2024.
->
-> Conformément à l'alinéa 3 de l'article 4 du décret n°2022-1737 du 30 décembre 2022, les contrats d'assurance conclus avant la date prévue par l'alinéa précédent demeurent soumis à la loi ancienne, y compris pour leurs effets légaux et pour les dispositions d'ordre public.
->
-
-> Décret n°2022-1737 du 30 décembre 2022 - art. 1
-
 #### Article D125-5-2
 
 Pour l'application des articles D. 125-5-3, D. 125-5-4, D. 125-5-5, D. 125-5-6, D. 125-5-7 et D. 125-5-8, chaque contrat contient des indications suffisamment précises permettant d'identifier l'usage des biens couverts par ce contrat et prévoit, pour les biens à usage professionnel, la surface de l'établissement professionnel auxquels ils se rattachent.
@@ -500,19 +479,6 @@ Pour les biens autres que ceux visés aux articles D. 125-5-3 à D. 125-5-7-1, l
 >
 
 > Décret n°2025-613 du 1er juillet 2025 - art. 2
-
-#### Article D125-5-8
-
-En cas de perte d'exploitation, une franchise est applicable sur une partie de l'indemnité due au titre d'un évènement ayant fait l'objet d'une décision de reconnaissance de l'état de catastrophe naturelle au sens de l'article L. 125-1. Les modalités de fixation de cette franchise sont déterminées par un arrêté conjoint des ministres chargés de l'économie, des comptes publics, de l'intérieur et des outre-mer et de la transition écologique et de la cohésion des territoires.
-
-**Notes :**
-
-> Conformément à l'alinéa 2 de l’article 4 du décret n°2022-1737 du 30 décembre 2022, ces dispositions entrent en vigueur au 1er janvier 2024.
->
-> Conformément à l'alinéa 3 de l'article 4 du décret n°2022-1737 du 30 décembre 2022, les contrats d'assurance conclus avant la date prévue par l'alinéa précédent demeurent soumis à la loi ancienne, y compris pour leurs effets légaux et pour les dispositions d'ordre public.
->
-
-> Décret n°2022-1737 du 30 décembre 2022 - art. 1
 
 #### Article D125-5-9
 

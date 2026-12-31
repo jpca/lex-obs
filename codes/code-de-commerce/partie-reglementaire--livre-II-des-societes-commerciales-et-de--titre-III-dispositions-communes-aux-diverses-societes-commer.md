@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-II-des-societes-commerciales-et-de — titre-III-dispositions-communes-aux-diverses-societes-commer"
-version_du: 2026-10-01
+version_du: 2026-12-31
 articles: 129
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1715,14 +1715,11 @@ Le tribunal de commerce statue sur ces comptes et, le cas échéant, sur la clô
 
 #### Article R237-7
 
-Les comptes définitifs établis par le liquidateur sont déposés au greffe du tribunal de commerce en annexe au registre du commerce et des sociétés. Il y est joint la décision de l'assemblée des associés statuant sur ces comptes, sur le quitus de la gestion et la décharge de son mandat, ou, à défaut, la décision de justice prévue à l'article R. 237-6 ainsi que l'attestation mentionnée à l'article L. 243-15 du code de la sécurité sociale et le certificat relatif à certains impôts et taxes prévu à l'article R. 2143-7 du code de la commande publique.
+Les comptes définitifs établis par le liquidateur sont déposés au greffe du tribunal de commerce en annexe au registre du commerce et des sociétés. Il y est joint la décision de l'assemblée des associés statuant sur ces comptes, sur le quitus de la gestion et la décharge de son mandat, ou, à défaut, la décision de justice prévue à l'article R. 237-6.
 
-**Notes :**
+L'attestation mentionnée à l'article L. 243-15 du code de la sécurité sociale pour les personnes redevables de cotisations et contributions sociales et le certificat relatif à certains impôts et taxes prévu à l'article R. 2143-7 du code de la commande publique sont déposés à titre de pièces justificatives de la régularité de la situation de la société.
 
-> Conformément à l'article 3 du décret n° 2024-751 du 7 juillet 2024, ces dispositions entrent en vigueur le 1er octobre 2024.
->
-
-> Décret n°2007-431 du 25 mars 2007 · Décret n°2024-751 du 7 juillet 2024 - art. 2
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1315 du 28 décembre 2026 - art. 1
 
 #### Article R237-8
 

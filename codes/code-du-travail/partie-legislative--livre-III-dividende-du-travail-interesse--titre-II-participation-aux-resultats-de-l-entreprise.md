@@ -190,11 +190,16 @@ Les accords de participation sont déposés auprès de l'autorité administrativ
 
 Lorsque, dans un délai d'un an suivant la clôture de l'exercice au titre duquel sont nés les droits des salariés, un accord de participation n'a pas été conclu, cette situation est constatée par l'inspecteur du travail.
 
-Les sommes attribuées aux salariés sont affectées sur un compte courant que l'entreprise doit consacrer à des investissements et, sous réserve des cas prévus par décret en application de l'article L. 3324-10, bloquées pour huit ans sauf si le salarié demande le versement de tout ou partie des sommes correspondantes dans des conditions fixées par décret. La demande peut être présentée à l'occasion de chaque versement effectué au titre de la répartition de la réserve spéciale de participation. Les sommes précitées, versées à des comptes courants, portent intérêt à un taux fixé par arrêté du ministre chargé du budget et de l'économie.
+Les sommes attribuées aux salariés sont affectées sur un compte courant que l'entreprise doit consacrer à des investissements et, sous réserve des cas prévus au second alinéa de l'article L. 3324-10, bloquées pour huit ans sauf si le salarié demande le versement de tout ou partie des sommes correspondantes dans des conditions fixées par décret. La demande peut être présentée à l'occasion de chaque versement effectué au titre de la répartition de la réserve spéciale de participation. Les sommes précitées, versées à des comptes courants, portent intérêt à un taux fixé par arrêté du ministre chargé du budget et de l'économie.
 
 La provision pour investissement prévue à l'article L. 3325-3 ne peut être constituée.
 
-> LOI n°2019-486 du 22 mai 2019 - art. 155 (V) · Code du travail - art. L442-12 (AbD) · Code du travail - art. L442-12 (M)
+**Notes :**
+
+> Conformément au II de l'article 3 de la loi n° 2026-1299 du 29 décembre 2026, la possibilité de déblocage anticipé prévue audit article en cas de naissance ou d'adoption d'un enfant ne s'applique que pour les naissances et les adoptions survenues après la promulgation de la loi précitée.
+>
+
+> LOI n°2026-1299 du 29 décembre 2026 - art. 3 (V) · Code du travail - art. L442-12 (AbD) · Code du travail - art. L442-12 (M)
 
 #### Sous-section 3 : Participation volontaire
 
@@ -388,14 +393,14 @@ L'application au supplément de réserve spéciale de participation des disposit
 
 Les droits constitués en application des dispositions du présent titre sont négociables ou exigibles à l'expiration d'un délai de cinq ans à compter du premier jour du sixième mois suivant l'exercice au titre duquel les droits sont nés , sauf si le salarié demande le versement de tout ou partie des sommes correspondantes dans des conditions fixées par décret. La demande peut être présentée à l'occasion de chaque versement effectué au titre de la répartition de la réserve spéciale de participation. Toutefois, un accord collectif qui, en application de l'article L. 3324-2, établit un régime de participation comportant une base de calcul différente de celle établie à l'article L. 3324-1, peut prévoir que tout ou partie de la part des sommes versées aux salariés au titre de la participation aux résultats de l'entreprise supérieure à la répartition d'une réserve spéciale de participation calculée selon les modalités de l'article L. 3324-1 n'est négociable ou exigible qu'à l'expiration d'un délai de cinq ans à compter du premier jour du sixième mois suivant l'exercice au titre duquel les droits sont nés .
 
-Lorsque les sommes ont été affectées dans les conditions prévues à l'article L. 3323-2, un décret en Conseil d'Etat détermine les conditions liées à la situation ou aux projets du salarié, dans lesquelles ces droits peuvent être exceptionnellement liquidés ou transférés avant l'expiration de ces délais.
+Lorsque les sommes ont été affectées dans les conditions prévues à l'article L. 3323-2, ces droits peuvent être exceptionnellement liquidés ou transférés avant l'expiration de ces délais, en cas de naissance ou d'adoption d'un enfant, en cas de maladie, de handicap ou d'accident, d'une particulière gravité, d'un enfant à charge nécessitant une présence soutenue et des soins contraignants ainsi que dans d'autres situations déterminées par décret en Conseil d'Etat.
 
 **Notes :**
 
-> Ces dispositions sont applicables aux droits à intéressement et à participation des salariés aux résultats de l'entreprise attribués au titre des exercices clos après la publication de la loi n° 2015-990 du 6 août 2015.
+> Conformément au II de l'article 3 de la loi n° 2026-1299 du 29 décembre 2026, la possibilité de déblocage anticipé prévue audit article en cas de naissance ou d'adoption d'un enfant ne s'applique que pour les naissances et les adoptions survenues après la promulgation de la loi précitée.
 >
 
-> LOI n°2015-990 du 6 août 2015 - art. 153 · Code du travail - art. L442-7 (AbD) · Code du travail - art. L442-7 (M)
+> LOI n°2026-1299 du 29 décembre 2026 - art. 3 (V) · Code du travail - art. L442-7 (AbD) · Code du travail - art. L442-7 (M)
 
 ### Section 4 : Paiement et déblocage anticipé
 

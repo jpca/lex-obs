@@ -1448,110 +1448,110 @@ II.-Les personnes morales et organismes auxquels est ouvert le remboursement du 
 
 #### Article R124-5
 
-I.-La demande tendant à assurer aux occupants des logements-foyers ou des logements gérés par un organisme exerçant une activité d'intermédiation locative, lorsque cet organisme est titulaire du contrat de fourniture d'électricité du logement, le bénéfice de l'aide spécifique prévue à l'avant-dernier alinéa de l'article L. 124-1 est adressée, par les gestionnaires de ces logements, à l'Agence de services et de paiement mentionnée à l'article L. 313-1 du code rural et de la pêche maritime ou au prestataire agissant pour son compte.
+I. - La demande tendant à assurer aux occupants des logements-foyers ou des logements gérés par un organisme exerçant une activité d'intermédiation locative, lorsque cet organisme est titulaire du contrat de fourniture d'électricité du logement, le bénéfice de l'aide spécifique prévue à l'avant-dernier alinéa de l'article L. 124-1 est adressée, par les gestionnaires de ces logements, à l'Agence de services et de paiement mentionnée à l'article L. 313-1 du code rural et de la pêche maritime ou au prestataire agissant pour son compte.
 
- I bis.-La demande visant à assurer, sous condition de revenu, aux occupants des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles le bénéfice de l'aide spécifique prévue à l'avant-dernier alinéa de l'article L. 124-1 est adressée par semestre, par les gestionnaires de ces établissements, à l'Agence de services et de paiement ou au prestataire agissant pour son compte selon une période de dépôt définie par arrêté des ministres chargés du budget et de l'énergie.
+I bis. - La demande visant à assurer, sous condition de revenu, aux occupants des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles le bénéfice de l'aide spécifique prévue à l'avant-dernier alinéa de l'article L. 124-1 est adressée par semestre, par les gestionnaires de ces établissements, à l'Agence de services et de paiement ou au prestataire agissant pour son compte selon une période de dépôt définie par arrêté des ministres chargés du budget et de l'énergie.
 
- II.-a) Le montant de l'aide spécifique versée par l'Agence de services et de paiement aux gestionnaires de logements-foyers ou aux organismes exerçant des activités d'intermédiation locative est établi en fonction du nombre de logements occupés qu'ils gèrent, sur la base d'un montant unitaire fixé par arrêté des ministres chargés du budget et de l'énergie ;
+II. - a) Le montant de l'aide spécifique versée par l'Agence de services et de paiement aux gestionnaires de logements-foyers ou aux organismes exerçant des activités d'intermédiation locative est établi en fonction du nombre de logements occupés qu'ils gèrent, sur la base d'un montant unitaire fixé par arrêté des ministres chargés du budget et de l'énergie ;
 
- b) Le montant de l'aide spécifique versée par l'Agence de services et de paiement aux gestionnaires des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles est calculé en fonction du nombre de logements dont les occupants perçoivent des revenus inférieurs au plafond mentionné à l'article R. 124-1 et sur la base du même montant unitaire que celui mentionné au a ;
+b) Le montant de l'aide spécifique versée par l'Agence de services et de paiement aux gestionnaires des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles est calculé en fonction du nombre de logements dont les occupants perçoivent des revenus inférieurs au plafond mentionné à l'article R. 124-1 et sur la base du même montant unitaire que celui mentionné au a ;
 
- c) Les frais de gestion du gestionnaire sont fixés à 5 % du montant total de l'aide versée aux gestionnaires par l'Agence de services et de paiement. Ce taux peut être modifié par arrêté conjoint des ministres chargés du budget et de l'énergie.
+c) Les frais de gestion du gestionnaire sont fixés à 5 % du montant total de l'aide versée aux gestionnaires par l'Agence de services et de paiement. Ce taux peut être modifié par arrêté conjoint des ministres chargés du budget et de l'énergie.
 
-II bis.- Avant le 1er mars de chaque année, un bilan de l'utilisation de l'aide au cours de l'année écoulée est adressé avec avis de réception par le gestionnaire de logements-foyers ou l'organisme exerçant des activités d'intermédiation locative à l'Agence de services et de paiement.
+II bis. - Avant le 1er mars de chaque année, un bilan de l'utilisation de l'aide au cours de l'année écoulée est adressé avec avis de réception par le gestionnaire de logements-foyers ou l'organisme exerçant des activités d'intermédiation locative à l'Agence de services et de paiement.
 
-En l'absence de transmission du bilan de l'utilisation de l'aide ou de dossier complet, l'agence, après une relance avec avis de réception restée infructueuse, suspend tout versement sous un mois suivant la réception de cet avis et réclame le remboursement des montants perçus par le gestionnaire dont la déduction au profit des résidents n'est pas établie. Le gestionnaire continue cependant de déduire le montant de l'aide des redevances quittancées aux résidents selon les modalités antérieures à la suspension jusqu'à régularisation de sa situation.
+En l'absence de transmission du bilan de l'utilisation de l'aide ou de dossier complet, l'agence suspend les versements. Après une relance écrite et en l'absence de transmission du bilan dans un délai d'un mois après cette relance, l'agence réclame le remboursement des montants perçus par le gestionnaire dont la déduction au profit des résidents n'est pas établie. Le gestionnaire continue cependant de déduire le montant de l'aide des redevances quittancées aux résidents selon les modalités antérieures à la suspension jusqu'à régularisation de sa situation.
 
-II ter.-Le gestionnaire d'un établissement mentionné aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles adresse à l'Agence de services et de paiement un bilan de l'utilisation de l'aide :
+II ter. - Le gestionnaire d'un établissement mentionné aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles adresse à l'Agence de services et de paiement un bilan de l'utilisation de l'aide :
 
--avant le 1 er mars de chaque année pour le second semestre de l'année précédente ;
+- avant le 1 er mars de chaque année pour le second semestre de l'année précédente ;
 
--avant le 15 septembre de chaque année pour le premier semestre de l'année en cours.
+- avant le 15 septembre de chaque année pour le premier semestre de l'année en cours.
 
- La transmission du bilan d'utilisation de l'aide au titre d'un semestre est, le cas échéant, concomitante à la demande d'aide au titre du semestre suivant.
+La transmission du bilan d'utilisation de l'aide au titre d'un semestre est, le cas échéant, concomitante à la demande d'aide au titre du semestre suivant.
 
- Aucune nouvelle demande d'aide ne peut être instruite par l'Agence de services et de paiement en l'absence de transmission du bilan prévu par le présent II ter.
+Aucune nouvelle demande d'aide ne peut être instruite par l'Agence de services et de paiement en l'absence de transmission du bilan prévu par le présent II ter.
 
- En l'absence de transmission du bilan de l'utilisation de l'aide, l'agence, après une relance avec avis de réception restée infructueuse, réclame le remboursement des montants perçus par le gestionnaire dont la déduction au profit des résidents n'est pas établie.
+En l'absence de transmission du bilan de l'utilisation de l'aide, l'agence, après une relance écrite restée infructueuse, réclame le remboursement des montants perçus par le gestionnaire dont la déduction au profit des résidents n'est pas établie.
 
-III.-La demande d'aide prévue au I est réputée renouvelée chaque année au 15 octobre.
+III. -La demande d'aide prévue au I est réputée renouvelée chaque année au 15 octobre.
 
 Pour les logements-foyers, ce renouvellement ne peut excéder la date d'expiration de la convention prévue à l'article L. 831-1 du code de la construction et de l'habitation.
 
- Pour les organismes exerçant des activités d'intermédiation locative, mentionnées au 3° de l'article L. 365-1 du code de la construction et de l'habitation, ce renouvellement ne peut excéder la date de validité de leur agrément mentionné à l'article L. 365-4 du code de la construction et de l'habitation.
+Pour les organismes exerçant des activités d'intermédiation locative, mentionnées au 3° de l'article L. 365-1 du code de la construction et de l'habitation, ce renouvellement ne peut excéder la date de validité de leur agrément mentionné à l'article L. 365-4 du code de la construction et de l'habitation.
 
 Le gestionnaire signale, dans le délai d'un mois, toute interruption ou modification de leur convention ou agrément pour des raisons autres que celles mentionnées dans le cas de la demande modificative mentionnée au deuxième alinéa du I de l'article D. 124-5-1. Le cas échéant, l'agence réclame les sommes indûment versées au gestionnaire.
 
-IV.-L'agence contrôle a posteriori et par échantillonnage l'exactitude des éléments déclaratifs renseignés par les gestionnaires.
+IV. - L'agence contrôle a posteriori et par échantillonnage l'exactitude des éléments déclaratifs renseignés par les gestionnaires au soutien de leur demande d'aide et dans les bilans transmis.
 
 Pour contrôler l'éligibilité des occupants déclarés par les établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles, l'Agence de services et de paiement utilise le fichier fourni par l'administration fiscale mentionné au I de l'article R. 124-7
 
-En cas de constatation par l'agence du caractère inexact des déclarations des gestionnaires ou à défaut de fourniture des pièces justificatives demandées par l'agence aux fins de contrôle dans un délai d'un mois à compter de la demande de pièces, le gestionnaire reverse à l'agence l'intégralité des sommes indûment perçues ou non justifiées dans un délai de trois mois.
+En cas de constatation par l'agence du caractère inexact des déclarations des gestionnaires ou à défaut de fourniture des pièces justificatives demandées par l'agence aux fins de contrôle dans un délai d'un mois à compter de la demande de pièces, le dossier est déclaré non conforme par l'agence et, le gestionnaire reverse à l'agence l'intégralité des sommes indûment perçues ou non justifiées.
 
-V.-La liste des pièces à fournir pour les demandes prévues au I et au I bis, pour le bilan prévu au II bis et au II ter, ainsi que dans le cadre des contrôles prévus au IV réalisés par l'Agence de services et de paiement est précisée par arrêté du ministre chargé de l'énergie.
+V. - La liste des pièces à fournir pour les demandes prévues au I et au I bis, pour le bilan prévu au II bis et au II ter, ainsi que dans le cadre des contrôles prévus au IV réalisés par l'Agence de services et de paiement est précisée par arrêté du ministre chargé de l'énergie.
 
- Les demandées effectuées au titre du I bis comportent l'identifiant fiscal national individuel des occupants pour le compte desquels l'aide spécifique est demandée.
+Les demandes effectuées au titre du I bis comportent l'identifiant fiscal national individuel des occupants pour le compte desquels l'aide spécifique est demandée.
 
- Les gestionnaires des établissements concernés informent ces occupants de cette transmission à l'Agence de services et de paiement. Ils leur indiquent également comment faire valoir auprès d'elle leurs droits d'accès, de rectification ou de limitation conformément à l'article 13 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/ CE.
+Les gestionnaires des établissements concernés informent ces occupants de cette transmission à l'Agence de services et de paiement. Ils leur indiquent également comment faire valoir auprès d'elle leurs droits d'accès, de rectification ou de limitation conformément à l'article 13 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE.
 
- L'Agence de services et de paiement ne peut conserver cette donnée au-delà d'un délai de dix ans après la clôture du contrôle prévu au IV pour les établissements concernés par ce contrôle et, pour les autres établissements, de dix ans après l'instruction du bilan mentionné au II ter.
+L'Agence de services et de paiement ne peut conserver cette donnée au-delà d'un délai de dix ans après la clôture du contrôle prévu au IV pour les établissements concernés par ce contrôle et, pour les autres établissements, de dix ans après l'instruction du bilan mentionné au II ter.
 
 **Notes :**
 
-> Se reporter aux modalités d'application prévues par l'article 18 du décret n° 2025-735 du 31 juillet 2025.
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
 >
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 7
+> Décret n°2026-1313 du 26 décembre 2026 - art. 2
 
 #### Article D124-5-1
 
-I.-Pour les gestionnaires de logements-foyers et les organismes exerçant des activités d'intermédiation locative, l'Agence de services et de paiement accuse réception du dossier complet de demande mentionné au I de l'article R. 124-5 et fait connaître au demandeur, dans les deux mois à compter de la date de réception du dossier complet, le montant prévisionnel de l'aide auquel il a droit pour l'année en cours. L'aide est attribuée à compter du premier jour du mois de réception du dossier complet et calculée au prorata d'une année civile complète.
+I. - Pour les gestionnaires de logements-foyers et les organismes exerçant des activités d'intermédiation locative, l'Agence de services et de paiement accuse réception du dossier complet de demande mentionné au I de l'article R. 124-5 et fait connaître au demandeur, dans les deux mois à compter de la date de réception du dossier complet, le montant prévisionnel de l'aide auquel il a droit pour l'année en cours. L'aide est attribuée à compter du premier jour du mois de réception du dossier complet et calculée au prorata d'une année civile complète.
 
 Dans le cas d'une demande relative à l'évolution du nombre de logements servant au calcul de l'aide au sein d'un logement-foyer ou gérés par un organisme exerçant des activités d'intermédiation locative ou à l'ouverture d'un logement-foyer dont le gestionnaire s'est déjà vu attribuer l'aide spécifique pour d'autres logements, le dossier de demande d'aide modificative est envoyé à l'Agence de services et de paiement. L'aide est attribuée à compter du premier jour du mois de la date prévisionnelle de l'évolution du nombre de logements occupés servant au calcul de l'aide, sauf si la demande complète a été reçue postérieurement à cette date. Dans ce cas, l'aide est attribuée à compter du premier jour du mois de réception de la demande complète. Dans tous les cas, l'aide est calculée au prorata d'une année civile complète.
 
-II.-L'aide au titre de l'année complète est versée en deux parts, l'une au plus tard le 1er mars et l'autre au plus tard le 1er septembre.
+II. - L'aide au titre de l'année complète est versée en deux parts, l'une au plus tard le 1er mars et l'autre au plus tard le 1er septembre.
 
 Lorsque l'aide porte sur une année incomplète, à la suite d'une nouvelle demande ou d'une demande relative à l'évolution du nombre de logements servant au calcul de l'aide ou à l'ouverture d'un logement-foyer, elle est versée en deux parts si la demande complète est reçue avant le 1er juillet ou en un versement unique si la demande est reçue postérieurement à cette date. Les montants des versements sont calculés au prorata des mois non écoulés avant la fin du semestre.
 
-III.-Le gestionnaire déduit le montant de l'aide des redevances mensuelles quittancées aux résidents, sous réserve des frais de gestion, à compter du mois suivant la réception de la notification d'attribution de l'agence, ou le cas échéant à compter du mois au cours duquel est attribuée l'aide correspondant à une nouvelle demande ou à une demande modificative. Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
+III. - Le gestionnaire déduit le montant de l'aide des redevances mensuelles quittancées aux résidents, sous réserve des frais de gestion, à compter du mois suivant la réception de la notification d'attribution de l'agence, ou le cas échéant à compter du mois au cours duquel est attribuée l'aide correspondant à une nouvelle demande ou à une demande modificative. Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
 
 Le gestionnaire peut, à ses frais, risques et périls, répercuter les déductions qu'il pratique sur les avis d'échéance des résidents pour les mois antérieurs à la date à laquelle il reçoit la notification d'acceptation de sa demande d'aide spécifique de l'agence. Les déductions anticipées ne peuvent en aucun cas donner lieu à une créance sur l'Etat ou sur un organisme public.
 
 Le montant de la déduction mensuelle ne peut excéder le montant mensuel à acquitter par le résident. Le montant de l'aide spécifique qui, le cas échéant, dépasse la somme annuelle des redevances mensuelles est déduit du versement suivant effectué par l'agence pour l'année en cours, ou reversé par le gestionnaire à l'agence.
 
-IV.-Le nouvel occupant d'un logement-foyer qui reçoit un chèque énergie au titre d'un précédent logement et ne l'utilise pas pour ce logement peut, par dérogation, l'utiliser pour le paiement de la redevance qui lui est quittancée par le gestionnaire. Dans ce cas, le gestionnaire déduit le montant du chèque énergie de la ou des redevances mensuelles quittancées à ce résident selon les modalités prévues à l'article R. 124-11 et l'aide spécifique prévue aux articles R. 124-5 et D. 124-5-1 n'est mise en œuvre qu'au terme d'un délai de 12 mois pour le même résident, ou à l'arrivée dans le logement d'un autre occupant n'ayant pas reçu le chèque énergie au titre d'un précédent logement.
+IV. - Le nouvel occupant d'un logement-foyer qui reçoit un chèque énergie au titre d'un précédent logement et ne l'utilise pas pour ce logement peut, l'utiliser pour le paiement de la redevance qui lui est quittancée par le gestionnaire. Dans ce cas, le gestionnaire déduit le montant du chèque énergie de la ou des redevances mensuelles quittancées à ce résident selon les modalités prévues à l'article R. 124-11 et l'aide spécifique prévue aux articles R. 124-5 et D. 124-5-1 n'est mise en œuvre qu'au terme d'un délai de 12 mois pour le même résident, ou à l'arrivée dans le logement d'un autre occupant n'ayant pas reçu le chèque énergie au titre d'un précédent logement.
 
 **Notes :**
 
-> Se reporter aux modalités d'application prévues par l'article 18 du décret n° 2025-735 du 31 juillet 2025.
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
 >
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 8
+> Décret n°2026-1313 du 26 décembre 2026 - art. 3
 
 #### Article D124-5-2
 
-I.-Pour les gestionnaires des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles, l'Agence de services et de paiement accuse réception du dossier complet de demande mentionné au I bis de l'article R. 124-5 et fait connaître au demandeur, dans les deux mois à compter de la date de réception du dossier de demande complet et, le cas échéant, du bilan complet, le montant prévisionnel de l'aide auquel il a droit pour le semestre concerné par la demande.
+I. - Pour les gestionnaires des établissements mentionnés aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles, l'Agence de services et de paiement accuse réception du dossier complet de la demande mentionné au I bis de l'article R. 124-5 et fait connaître au demandeur, dans les deux mois à compter de la date de réception du dossier de demande complet et, le cas échéant, du bilan complet, le montant prévisionnel de l'aide auquel il a droit pour le semestre concerné par la demande.
 
-Les pièces complémentaires reçues plus de deux mois après la fin de la période de dépôt prévue au premier alinéa du I bis de l'article R. 124-5 ne peuvent être instruites par l'Agence de services et de paiement et le dossier est rejeté.
+Les pièces complémentaires reçues plus de deux mois après la date de la notification de demande de pièces ne peuvent être instruites par l'Agence de services et de paiement et le dossier est rejeté.
 
 L'aide est versée dans un délai maximum d'un mois après la notification prévue au premier alinéa.
 
-II.-Le gestionnaire déduit le montant de l'aide des redevances mensuelles quittancées aux résidents, sous réserve des frais de gestion, à compter du mois suivant la réception de la notification d'attribution de l'agence. Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
+II. - Le gestionnaire déduit le montant de l'aide des redevances mensuelles quittancées aux résidents, sous réserve des frais de gestion, à compter du mois suivant la réception de la notification d'attribution de l'agence. Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
 
 Le gestionnaire peut, à ses frais, risques et périls, répercuter les déductions qu'il pratique sur les avis d'échéance des résidents pour les mois antérieurs à la date à laquelle il reçoit la notification d'acceptation de sa demande d'aide spécifique de l'agence. Les déductions anticipées ne peuvent en aucun cas donner lieu à une créance sur l'Etat ou sur un organisme public.
 
 En cas d'occupation simultanée du même logement par plusieurs résidents éligibles pour lequel le montant de la redevance ne dépend pas du nombre d'occupants du logement, le montant de l'aide est calculé sur la base du logement et il revient au gestionnaire de déduire le montant proratisé par le nombre de résidents éligibles dudit logement.
 
-Le montant de la déduction mensuelle ne peut excéder le montant mensuel à acquitter par le résident au titre des frais d'hébergement. Le montant de l'aide spécifique qui, le cas échéant, dépasse la somme semestrielle des redevances mensuelles est déduit du versement suivant effectué par l'agence pour le semestre en cours, ou reversé par le gestionnaire à l'agence.
+Le montant de la déduction mensuelle ne peut excéder le montant mensuel à acquitter par le résident au titre des frais d'hébergement. Le montant de l'aide spécifique qui, le cas échéant, dépasse la somme semestrielle des redevances mensuelles fait l'objet d'un recouvrement par l'agence.
 
-III.-Le nouvel occupant éligible à l'aide spécifique d'un établissement mentionné aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles qui reçoit un chèque énergie au titre d'un précédent logement et ne l'utilise pas pour ce logement peut, par dérogation, l'utiliser pour le paiement de la redevance qui lui est quittancée par le gestionnaire. Dans ce cas, le gestionnaire déduit le montant du chèque énergie de la ou des redevances mensuelles quittancées à ce résident selon les modalités prévues à l'article R. 124-11 et l'aide spécifique prévue à l'article R. 124-5 et au présent article n'est versée qu'au terme d'un délai de douze mois pour le même résident, ou à l'arrivée dans le logement d'un autre occupant n'ayant pas reçu le chèque énergie au titre d'un précédent logement.
+III. - Le nouvel occupant éligible à l'aide spécifique d'un établissement mentionné aux I à IV bis de l'article L. 313-12 du code de l'action sociale et des familles qui reçoit un chèque énergie au titre d'un précédent logement et ne l'utilise pas pour ce logement peut l'utiliser pour le paiement de la redevance qui lui est quittancée par le gestionnaire. Dans ce cas, le gestionnaire déduit le montant du chèque énergie de la ou des redevances mensuelles quittancées à ce résident selon les modalités prévues à l'article R. 124-11 et l'aide spécifique prévue à l'article R. 124-5 et au présent article n'est versée qu'au terme d'un délai de douze mois pour le même résident, ou à l'arrivée dans le logement d'un autre occupant n'ayant pas reçu le chèque énergie au titre d'un précédent logement.
 
 **Notes :**
 
-> Se reporter aux modalités d'application prévues par l'article 18 du décret n° 2025-735 du 31 juillet 2025.
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
 >
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 9
+> Décret n°2026-1313 du 26 décembre 2026 - art. 4
 
 #### Article R124-6
 
@@ -1579,7 +1579,7 @@ Ces missions peuvent être confiées, en tout ou partie, à un ou plusieurs pres
 
 #### Article R124-7
 
-I.-La liste des bénéficiaires du chèque énergie est établie chaque année par l'Agence de services et de paiement. Elle est composée de deux listes :
+I. - La liste des bénéficiaires du chèque énergie est établie chaque année par l'Agence de services et de paiement. Elle est composée de deux listes :
 
 1° La liste principale des bénéficiaires identifiés automatiquement suite à la transmission des données mentionnées au II ;
 
@@ -1587,7 +1587,7 @@ I.-La liste des bénéficiaires du chèque énergie est établie chaque année p
 
 L'Agence de services et de paiement est responsable du traitement nécessaire pour établir la liste des bénéficiaires du chèque énergie. Elle informe les foyers fiscaux figurant sur cette liste du traitement des données les concernant. Elle leur indique également les modalités leur permettant de faire valoir auprès d'elle leurs droits d'accès, de rectification, de limitation et d'opposition, conformément aux articles 13 ou 14, selon le cas, du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/ CE.
 
-II.-Afin d'établir la liste principale mentionnée au 1° du I :
+II. - Afin d'établir la liste principale mentionnée au 1° du I :
 
 1° L'administration fiscale transmet chaque année à l'Agence de services et de paiement, par voie électronique et sous forme chiffrée, un fichier des foyers fiscaux vérifiant la condition de ressources mentionnée à l'article R. 124-1. Ce fichier contient, pour chaque foyer fiscal, les informations suivantes :
 
@@ -1629,8 +1629,6 @@ L'Agence de services et de paiement croise ces données avec celles transmises p
 
 4° Après comparaison des listes associant les foyers fiscaux aux points de livraison obtenus par les deux croisements de données mentionnés aux 2° et au 3° et élimination des doublons, l'Agence de services et de paiement dresse la liste principale mentionnée au I. Elle informe les personnes figurant sur cette liste qu'elles ont été identifiées automatiquement comme éligibles au chèque énergie.
 
-Lorsqu'au terme des croisements de données du 2° et du 3°, aucun point de livraison n'est associé à un foyer fiscal figurant sur la liste transmise par l'administration fiscale conformément au 1°, l'Agence de services et de paiement informe ce foyer fiscal qu'il est potentiellement éligible au chèque énergie et qu'il peut en faire la demande sur la plateforme prévue au III.
-
 L'administration fiscale, les gestionnaires de réseaux publics de distribution d'électricité et les fournisseurs d'électricité informent les personnes concernées de la transmission à l'Agence de services et de paiement des informations les concernant. Ils leur indiquent également les modalités leur permettant de faire valoir auprès de chacun d'entre eux leurs droits d'accès, de rectification et de limitation conformément à l'article 13 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/ CE ;
 
 5° L'Agence de services et de paiement désigne les personnes habilitées à traiter ou consulter, en tant que de besoin, les informations issues des traitements mentionnés aux 2°, 3° et 4°.
@@ -1643,28 +1641,30 @@ La durée d'enregistrement des données sur l'espace sécurisé est limitée au 
 
 L'administration fiscale, l'Agence de services et de paiement, les gestionnaires de réseaux publics de distribution d'électricité et les fournisseurs d'électricité prennent, chacun en ce qui le concerne, toutes les précautions utiles pour préserver la sécurité et la confidentialité des données.
 
-III.-Afin d'établir la liste des bénéficiaires sur demande mentionnée au 2° du I :
+III. - Afin d'établir la liste des bénéficiaires sur demande mentionnée au 2° du I :
 
-1° Les foyers fiscaux qui vérifient la condition de ressources définie à l'article R. 124-1 peuvent faire une demande de chèque énergie, par courrier postal ou sur une plateforme sécurisée mise à disposition à cet effet par l'Agence des services et de paiement.
+1° Les foyers fiscaux qui vérifient la condition de ressources définie à l'article R. 124-1 peuvent faire une demande de chèque énergie sur une plateforme sécurisée mise à disposition à cet effet par l'Agence des services et de paiement ou par courrier postal.
 
-Les modalités de dépôt de cette demande, ainsi que la liste des pièces justificatives devant être jointes à la demande, sont fixées par arrêté des ministres chargés de l'énergie et du budget. L'Agence de services et de paiement peut, dans un délai de deux mois suivant la réception de la demande, demander au foyer de produire, dans un délai de deux mois, tout document nécessaire pour vérifier l'actualité et l'authenticité des pièces déjà transmises. Copie de ces pièces et documents doit être conservée par le foyer pendant une période de trois ans à compter de la demande. Si le foyer ne transmet pas les pièces demandées au bout du délai imparti, sa demande est rejetée ;
+Les modalités de dépôt de cette demande, ainsi que la liste des pièces justificatives devant être jointes à la demande, sont fixées par arrêté des ministres chargés de l'énergie et du budget. L'Agence de services et de paiement peut demander au foyer de produire, dans un délai de deux mois, tout document nécessaire pour vérifier l'actualité et l'authenticité des informations utiles pour l'instruction de sa demande. Une copie de ces pièces et documents doit être conservée par le foyer pendant une période de trois ans à compter de la demande. Si le foyer ne transmet pas les pièces demandées au bout du délai imparti, sa demande est rejetée. Le foyer fiscal qui n'a pas reçu de chèque énergie et qui satisfait à la condition de revenu mentionnée au premier alinéa de l'article R. 124-1 et qui emménage dans un logement dont le numéro de point de livraison a déjà fait l'objet de la délivrance d'un chèque énergie peut demander à l'Agence de services et de paiement le bénéfice d'un chèque énergie au titre de ce logement. Les pièces à fournir à l'appui de la demande sont précisées par arrêté du ministre chargé de l'énergie ;
 
-2° Après avoir vérifié que la demande est complète et que le foyer fiscal est éligible au chèque énergie en croisant les ressources déclarées avec celles transmises par l'administration fiscale, l'Agence de services et de paiement l'inscrit sur la liste sur demande.
+2° Après avoir vérifié que la demande est complète et que le foyer fiscal est éligible au chèque énergie en croisant, le cas échéant, les ressources déclarées avec celles transmises par l'administration fiscale, l'Agence de services et de paiement l'inscrit sur la liste sur demande.
 
-L'inscription sur la liste sur demande intervient au cours de l'année au titre de laquelle le chèque énergie est demandé si la demande est déposée entre le 1 er janvier et le 31 décembre de la même année.
+ Lorsqu'un foyer fiscal n'a pas reçu de chèque en raison de son absence du ficher mentionné au I de l'article R. 124-7, elle-même liée à la remise de sa déclaration de revenus à l'administration fiscale hors des délais légaux ou à l'absence de déclaration, l'Agence de services et de paiement instruit son dossier sur la base des éléments qui lui sont fournis et, si les critères sont réunis, accorde le bénéfice du chèque énergie.
 
-IV.-Dès que l'Agence de services et de paiement a établi la liste annuelle des bénéficiaires du chèque énergie, elle supprime les données collectées conformément aux II et III relatives aux foyers fiscaux qui ne figurent pas sur cette liste.
+L'inscription sur la liste sur demande intervient au cours de l'année au titre de laquelle le chèque énergie est demandé si la demande est déposée avant le 31 décembre de la même année.
+
+IV. - Dès que l'Agence de services et de paiement a établi la liste annuelle des bénéficiaires du chèque énergie, elle supprime les données collectées conformément aux II et III relatives aux foyers fiscaux qui ne figurent pas sur cette liste.
 
 Les données concernant les bénéficiaires du chèque peuvent être conservées pendant un délai qui ne peut être supérieur à trois ans après leur réception. Toutefois, lorsque le bénéficiaire fait usage du chèque pour payer une dépense mentionnée au I de l'article R. 124-4, les informations le concernant sont conservées par l'Agence de services et de paiement conformément aux obligations relatives au délai de conservation des pièces justificatives de la dépense publique en application des articles 52 et 199 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
-V.-L'Agence de services et de paiement attribue les chèques énergie de l'année aux foyers fiscaux figurant sur la liste annuelle.
+V. - L'Agence de services et de paiement attribue les chèques énergie de l'année aux foyers fiscaux figurant sur la liste annuelle.
 
 **Notes :**
 
-> Conformément au premier alinéa de l'article 20 du décret n° 2024-735 du 31 juillet 2025, par dérogation au présent VI, l'Agence de services et de paiement attribue les chèques énergie au titre de 2025 aux foyers bénéficiaires pour les demandes formulées dans le cadre du présent V avant le 28 février 2026.
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
 >
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 11
+> Décret n°2026-1313 du 26 décembre 2026 - art. 5
 
 #### Article R124-7-1
 
@@ -1674,22 +1674,18 @@ Les informations nécessaires à la mise en œuvre des articles R. 124-10 et R. 
 
 #### Article R124-7-2
 
-I.-Lorsque la situation fiscale d'un foyer fiscal est corrigée et que cette correction permet au foyer de satisfaire les critères d'éligibilité prévus à l'article R. 124-1 ou lui donne droit à un montant d'aide plus élevé, l'Agence de services et de paiement, sur réclamation de ce foyer fiscal et sur présentation des justificatifs nécessaires, notamment le justificatif d'imposition et une attestation de contrat au nom du demandeur mentionnant le numéro de point de livraison de son logement, selon le cas, émet un chèque énergie ou émet un chèque énergie complémentaire ou échange le chèque initialement reçu par le foyer fiscal contre un nouveau chèque, de telle sorte que le foyer fiscal bénéficie du montant auquel sa situation modifiée le rend éligible.
+I. - Lorsque la situation fiscale d'un foyer fiscal est corrigée et que cette correction lui donne droit à un montant d'aide plus élevé, l'Agence de services et de paiement, sur réclamation de ce foyer fiscal et sur présentation des justificatifs nécessaires, notamment le justificatif d'imposition et une attestation de contrat au nom du demandeur mentionnant le numéro de point de livraison de son logement émet un chèque énergie complémentaire ou échange le chèque initialement reçu par le foyer fiscal contre un nouveau chèque, de telle sorte que le foyer fiscal bénéficie du montant auquel sa situation modifiée le rend éligible.
 
-Lorsqu'un foyer fiscal n'a pas reçu de chèque en raison de son absence du fichier mentionné au I de l'article R. 124-7, elle-même liée à la remise de sa déclaration de revenus à l'administration fiscale hors des délais légaux ou à l'absence de déclaration, l'Agence de services et de paiement instruit son dossier sur la base des éléments qui lui sont fournis et, si les critères sont réunis, accorde le bénéfice du chèque énergie. Une information écrite est adressée au demandeur lui rappelant la nécessité de remplir ses obligations fiscales dans les délais légaux et lui indiquant qu'une réclamation pour le même motif ne sera pas recevable les années suivantes. La réclamation déposée par le même foyer fiscal pour le même motif les années suivantes est rejetée par l'Agence de services et de paiement.
+Pour être recevable, la réclamation doit être formulée avant le 31 décembre de l'année au titre de laquelle le chèque énergie a été émis ou aurait dû être émis. Les réclamations incomplètes sont, en l'absence de réaction du foyer fiscal dans les deux mois suivant la date de la dernière communication adressée par l'Agence de services et de paiement, rejetées définitivement.
 
-Pour être recevable, la réclamation doit être formulée avant le 31 décembre de l'année suivant l'année au titre de laquelle le chèque énergie a été émis ou aurait dû être émis. Au-delà de cette date, les réclamations en cours de traitement sont, en l'absence de réaction du foyer fiscal dans les deux mois suivant la date de la dernière communication adressée par l'Agence de services et de paiement, clôturées définitivement.
-
-II.-Le foyer fiscal qui n'a pas reçu de chèque énergie et qui satisfait à la condition de revenu mentionnée au premier alinéa de l'article R. 124-1 et qui emménage dans un logement dont le numéro de point de livraison a déjà fait l'objet de la délivrance d'un chèque énergie peut demander à l'Agence de services et de paiement le bénéfice d'un chèque énergie au titre de ce logement avant le 31 décembre de l'année au titre de laquelle le chèque est émis. Les pièces à fournir à l'appui de la demande sont précisées par arrêté du ministre chargé de l'énergie.
-
-III.-L'Agence de services et de paiement adresse au ménage satisfaisant aux conditions mentionnées à l'article R. 124-1, dans un délai maximal de deux mois après la réception de sa demande complète, le chèque énergie auquel il est éligible. Elle peut demander aux bénéficiaires, après réception des éléments mentionnés au I, tout document de nature à vérifier leur actualité et leur authenticité.
+II. - L'Agence de services et de paiement adresse au ménage satisfaisant aux conditions mentionnées à l'article R. 124-1, dans un délai maximal de deux mois après la réception de sa demande complète, le chèque énergie auquel il est éligible. Elle peut demander aux bénéficiaires, après réception des éléments mentionnés au I, tout document de nature à vérifier leur actualité et leur authenticité.
 
 **Notes :**
 
-> Conformément au second alinéa de l'article 20 du décret n° 2024-735 du 31 juillet 2025, par dérogation au présent article, une réclamation émise au titre de l'année 2025 doit être formulée au plus tard le 28 février 2026 pour être recevable.
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
 >
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 13
+> Décret n°2026-1313 du 26 décembre 2026 - art. 6
 
 #### Article R124-8
 
@@ -1720,15 +1716,20 @@ En cas de constatation par l'agence de l'inadéquation des dépenses avec les di
 
 #### Article R124-10
 
-I.-Lorsqu'il a déjà été bénéficiaire du chèque énergie l'année précédente, un foyer fiscal peut demander à l'Agence de services et de paiement ou aux personnes morales et organismes mentionnés au II de l'article R. 124-4 d'affecter directement la valeur du chèque auquel il aura droit les années suivantes au paiement des dépenses relevant de son contrat de fourniture d'électricité, de gaz ou de chaleur ou des charges récupérables listées en annexe au décret n° 82-955 du 9 novembre 1982 modifié et au décret n° 87-713 du 26 août 1987 modifié incluant des frais d'énergie.
+I. - Lorsqu'il a déjà été bénéficiaire du chèque énergie l'année précédente, un foyer fiscal peut demander à l'Agence de services et de paiement ou aux personnes morales et organismes mentionnés au II de l'article R. 124-4 d'affecter directement la valeur du chèque auquel il aura droit les années suivantes au paiement des dépenses relevant de son contrat de fourniture d'électricité, de gaz ou de chaleur ou des charges récupérables listées en annexe au décret n° 82-955 du 9 novembre 1982 modifié et au décret n° 87-713 du 26 août 1987 modifié incluant des frais d'énergie.
 
 Dans ce cas, sauf demande expresse de la part du bénéficiaire, l'Agence de services et de paiement verse le montant du chèque énergie à la personne morale ou à l'organisme concerné parmi ceux mentionnés au II de l'article R. 124-4. La valeur du chèque est déduite par la personne morale ou l'organisme concerné de la ou des factures du bénéficiaire ou du ou des montants des charges récupérables quittancés pour l'occupation du logement qui suivent ce versement. Pour les consommateurs mensualisés, le paiement des mensualités s'effectue selon les mêmes modalités que celles prévues à l'article R. 124-11.
 
 Les modalités d'échange, entre l'Agence de services et de paiement et la personne morale ou l'organisme concerné parmi ceux mentionnés au II de l'article R. 124-4, des informations nécessaires à l'application du présent article, y compris des adresses courriels des bénéficiaires sont prévues par les conditions d'adhésion mentionnées à l'article R. 124-8.
 
-II.-(Abrogé)
+ II. - Par dérogation au I, la valeur du chèque énergie des bénéficiaires résidant en Corse est, sauf opposition de leur part, affectée automatiquement au paiement des dépenses relevant de leur contrat de fourniture de gaz de pétrole liquéfié lorsque leur logement est alimenté en gaz de pétrole liquéfié, ou, à défaut, de leur contrat de fourniture d'électricité. En cas d'opposition de leur part, les bénéficiaires peuvent demander l'émission d'un chèque énergie en remplacement de cette affectation automatique. Les modalités de cette demande sont précisées par arrêté du ministre chargé de l'énergie.
 
-> Décret n°2025-735 du 31 juillet 2025 - art. 14
+**Notes :**
+
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
+>
+
+> Décret n°2026-1313 du 26 décembre 2026 - art. 7
 
 #### Article R124-11
 

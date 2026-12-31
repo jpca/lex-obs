@@ -3,7 +3,7 @@ code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-Ier-l-organisation-generale-du-sec — titre-V-dispositions-relatives-a-l-outre-mer"
 version_du: 2026-12-27
-articles: 14
+articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -14,7 +14,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ## Chapitre Ier : Dispositions particulières aux collectivités régies par l'article 73 de la Constitution et à Saint-Pierre-et-Miquelon
 
 
-### Section unique : Comités du système public de distribution d'électricité des zones non interconnectées au réseau métropolitain continental
+### Section 1 : Comités du système public de distribution d'électricité des zones non interconnectées au réseau métropolitain continental
 
 
 #### Article R151-1
@@ -126,6 +126,22 @@ Le comité du système de distribution publique d'électricité peut adresser au
 Chaque comité du système de distribution publique d'électricité adopte son règlement intérieur dans un délai de six mois à compter de son installation. Ce texte porte notamment sur les délais et modalités de convocation du comité, sur les règles de diffusion par le secrétariat des documents nécessaires au comité pour exercer sa mission ainsi que sur les modalités de publication de ses travaux.
 
 > Décret n°2016-705 du 30 mai 2016 - art. 2
+
+### Section 2 : Mise en œuvre du chèque énergie
+
+
+#### Article R151-14
+
+Par dérogation au I de l'article R. 124-10, pour les bénéficiaires du chèque énergie résidant en Guadeloupe, en Guyane, en Martinique, à La Réunion ou à Mayotte, la valeur du chèque énergie est, sauf opposition de leur part, automatiquement affectée au paiement des dépenses relevant de leur contrat de fourniture d'électricité.
+
+ En cas d'opposition de leur part, les bénéficiaires peuvent demander l'émission d'un chèque énergie en remplacement de cette affectation automatique. Les modalités de cette demande sont précisées par arrêté du ministre chargé de l'énergie.
+
+**Notes :**
+
+> Conformément à l'article 10 du décret n° 2026-1313 du 26 décembre 2026, par dérogation au II de l'article R. 124-16, pour la campagne 2027, le bénéfice des droits mentionnés à cet article est ouvert au 1er janvier 2027 et jusqu'au 30 avril 2028, quelle que soit la date à laquelle le bénéficiaire du chèque énergie s'est fait connaître, par le règlement d'une facture avec son chèque énergie ou par la transmission à son fournisseur d'électricité ou de gaz de l'attestation prévue à l'article R. 124-2.
+>
+
+> Décret n°2026-1313 du 26 décembre 2026 - art. 9
 
 ## Chapitre II : Dispositions applicables aux îles Wallis et Futuna
 

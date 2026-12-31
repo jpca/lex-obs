@@ -2,8 +2,8 @@
 code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-Ier-des-personnes — titre-XI-de-la-majorite-et-des-majeurs-proteges-par-la-loi"
-version_du: 2026-07-29
-articles: 111
+version_du: 2026-12-31
+articles: 112
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -193,6 +193,17 @@ Si la personne protégée a fait l'objet d'une interdiction d'émettre des chèq
 >
 
 > LOI n°2019-222 du 23 mars 2019 - art. 9 (V)
+
+#### Article 427-1
+
+Les informations relatives aux mesures de sauvegarde de justice, de curatelle, de tutelle et d'habilitation familiale ainsi que celles relatives aux mandats de protection future ayant pris effet en application de l'article 481 et aux désignations anticipées prévues à l'article 448 sont inscrites dans un registre national dématérialisé dans des conditions prévues par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au II de l'article 18 de la loi n° 2024-317 du 8 avril 2024, ces dispositions entrent en vigueur à une date fixée par décret, et au plus tard le 31 décembre 2026.
+>
+
+> LOI n°2024-317 du 8 avril 2024 - art. 18 (V)
 
 ### Section 2 : Des dispositions communes aux mesures judiciaires
 
