@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-III-impositions-percues-au-profit-de-certains-etabliss"
 version_du: 2026-10-31
-articles: 40
+articles: 49
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -911,11 +911,326 @@ VI. – La taxe est contrôlée sous les mêmes garanties et sanctions qu'en mat
 ### Section XIV : Contribution additionnelle à l'imposition forfaitaire sur les entreprises de réseaux applicable aux stations radioélectriques
 
 
+## Chapitre I bis : Taxes sur les biens et services
+
+
+### Section I : Centre national du livre
+
+
+### Section II ter : Centre national de la musique
+
+
+#### Article 1609 sexdecies C
+
+I. - Il est institué une taxe sur les locations en France de phonogrammes musicaux et de vidéomusiques destinés à l'usage privé du public dans le cadre d'une mise à disposition à la demande sur les réseaux en ligne.
+
+Pour l'application de la taxe, est assimilée à une activité de location de phonogrammes musicaux ou de vidéomusiques la mise à la disposition du public d'un service offrant, à titre autre qu'accessoire, l'accès à titre onéreux ou à titre gratuit à des enregistrements phonographiques musicaux ou vidéomusicaux, sur demande individuelle formulée par un procédé de communication électronique. Le présent alinéa n'est pas applicable au service gratuit dont l'objet principal est d'assurer la fourniture d'informations relatives à des œuvres musicales et leur promotion auprès du public.
+
+Le phonogramme musical s'entend de la fixation d'une œuvre musicale autrement que sous la forme d'une fixation incorporée dans un contenu audiovisuel.
+
+La vidéomusique s'entend du contenu audiovisuel qui met en images une œuvre musicale et pour laquelle la séquence d'image fixée présente un caractère accessoire de la musique.
+
+L'œuvre musicale s'entend de l'œuvre de l'esprit dont l'originalité résulte de la combinaison de mélodie, d'harmonie ou de rythme créés par des sons perçus simultanément ou successivement.
+
+II. - Les services mentionnés au I sont réputés mis à la disposition du public en France lorsqu'ils sont effectués en faveur des personnes qui sont établies ou ont leur domicile ou leur résidence habituelle en France.
+
+III. - Sont redevables de la taxe les personnes, qu'elles soient établies en France ou hors de France, qui encaissent les prix, les sommes ou les revenus mentionnés au IV.
+
+A cette fin, les contreparties encaissées par une personne autre que le fournisseur qui sont reversées sont réputées être encaissées par le bénéficiaire de ce reversement.
+
+Lorsque plusieurs personnes sont redevables au titre d'un même service mentionné au I, le montant de la taxe est établi séparément pour chacune d'elles à partir des seules contreparties qu'elle a encaissées.
+
+IV. - La taxe est assise sur le montant hors taxe sur la valeur ajoutée :
+
+1° Du prix acquitté par le public au titre des opérations mentionnées au I ;
+
+2° Des sommes versées par les annonceurs et les parrains pour la diffusion de leurs messages publicitaires sur un service donnant ou permettant l'accès à des enregistrements phonographiques musicaux ou vidéomusicaux ou donnant accès gratuitement à des contenus créés par des utilisateurs privés à des fins de partage et d'échanges au sein de communautés d'intérêts. Ces sommes sont prises en compte à hauteur de 34 % de leur montant.
+
+L'assiette est déterminée, chaque année civile, comme la fraction de la somme de ces montants excédant le seuil de 20 millions d'euros. Ce seuil est apprécié séparément pour chaque service mentionné au I. Lorsque plusieurs personnes sont redevables au titre d'un même service mentionné au même I, ce seuil est réparti entre ces redevables en proportion des montants encaissés.
+
+V. - Le taux est fixé à 1,2 %.
+
+VI. - Le fait générateur intervient à l'achèvement de l'année civile au cours de laquelle des prix, des sommes ou des revenus mentionnés au IV ont été encaissés.
+
+La taxe est exigible à chaque encaissement des montants mentionnés au même IV intervenant à compter du dépassement du seuil mentionné au dernier alinéa dudit IV.
+
+ La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+ L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+VII. - Le produit de la taxe est affecté au Centre national de la musique dans la limite d'un plafond annuel.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+### Section V : Contribution spéciale CDG-Express
+
+
+### Section VI : Taxe d'aéroport
+
+
+### Section VI bis : Taxe sur les nuisances sonores aériennes
+
+
+### Section VII : Contribution à la formation professionnelle des chefs d'entreprise individuelle exerçant une activité artisanale et bénéficiant du régime prévu à l'article L. 133-6-8 du code de la sécurité sociale
+
+
+### Section VII bis : Contribution supplémentaire à l'apprentissage
+
+
+### Section VIII : Taxe pour le développement de la formation professionnelle dans les métiers de la réparation de l'automobile, du cycle et du motocycle
+
+
+### Section IX : Taxe d'abattage
+
+
+### Section XI : Prélèvements sur les jeux de loterie et les paris sportifs perçus au profit de l'Agence nationale du sport
+
+
+#### Article 1609 novovicies
+
+Un prélèvement de 5,1 % est effectué sur le produit brut des jeux de loterie commercialisés en réseau physique de distribution et en ligne mentionnés au I de l'article 137 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. Le produit brut des jeux est constitué par la différence entre les sommes misées par les joueurs et les sommes versées ou à reverser aux gagnants. Les sommes engagées par les joueurs à compter du 1er janvier 2020 sont définies comme des sommes misées à compter de la date de réalisation du ou des événements sur lesquels repose le jeu, y compris celles apportées par l'opérateur à titre gracieux. Les sommes versées ou à reverser aux gagnants sont constituées de l'ensemble des gains en numéraire ou en nature versés ou à reverser aux joueurs à compter de la date de réalisation du ou des événements sur lesquels repose le jeu, à l'exclusion des sommes en numéraire ou en nature attribuées à titre gracieux à certains joueurs dans le cadre d'actions commerciales.
+
+Pour le calcul du prélèvement, le montant du produit brut des jeux est multiplié par le rapport entre, d'une part, le montant des mises effectuées sur le jeu en France métropolitaine et dans les départements d'outre-mer et, d'autre part, le montant total des mises effectuées sur le jeu.
+
+L'exigibilité du prélèvement est constituée par la réalisation du ou des événements sur lesquels repose le jeu. Pour les jeux de loterie pour lesquels l'intervention du hasard est antérieure à la mise à disposition du support de jeu, l'exigibilité du prélèvement est constituée par l'affectation au jeu des mises engagées par les joueurs.
+
+> LOI n°2025-127 du 14 février 2025 - art. 125 (V)
+
+#### Article 1609 tricies
+
+Il est institué, pour les paris sportifs, un prélèvement assis sur le produit brut des jeux, constitué par la différence entre les sommes misées par les joueurs et les sommes versées ou à reverser aux gagnants. Les sommes engagées par les joueurs à compter du 1er janvier 2020 sont définies comme des sommes misées à compter de la date de réalisation du ou des événements sur lesquels repose le jeu. Les sommes versées ou à reverser aux gagnants sont constituées de l'ensemble des gains en numéraire ou en nature versés ou à reverser aux joueurs à compter de la date de réalisation du ou des événements sur lesquels repose le jeu, y compris les gains résultant de sommes apportées par l'opérateur, à condition que le joueur puisse en demander le versement en numéraire ou sur son compte de paiement.
+
+Pour le calcul du prélèvement, le montant du produit brut des jeux est multiplié par le rapport entre, d'une part, le montant des mises effectuées sur le jeu en France métropolitaine et dans les départements d'outre-mer et, d'autre part, le montant total des mises effectuées sur le jeu.
+
+Ce prélèvement est dû par la personne morale chargée de l'exploitation des jeux de paris sportifs commercialisés en réseau physique de distribution mentionnée au I de l'article 137 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises et par les personnes devant être soumises, en tant qu'opérateur de paris sportifs en ligne, à l'agrément mentionné à l'article 21 de la loi n° 2010-476 du 12 mai 2010 relative à l'ouverture à la concurrence et à la régulation du secteur des jeux d'argent et de hasard.
+
+Le taux de ce prélèvement est fixé à 6,6 % du produit des jeux pour les paris sportifs commercialisés en réseau physique de distribution et à 10,6 % pour les paris sportifs en ligne.
+
+L'affectation du prélèvement est déterminée par le 2° de l'article L. 112-11-1 du code du sport.
+
+L'exigibilité du prélèvement est constituée par la réalisation du ou des événements sur lesquels repose le jeu.
+
+**Notes :**
+
+> Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+>
+
+> Ordonnance n°2023-1210 du 20 décembre 2023 - art. 24
+
+#### Article 1609 untricies
+
+Les prélèvements mentionnés aux articles 1609 novovicies et 1609 tricies sont constatés dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 3 de l'ordonnance n° 2015-459 du 23 avril 2015, ces dispositions s'appliquent aux déclarations portant sur une période d'imposition postérieure au 1er janvier 2016.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+#### Article 1609 duotricies
+
+L'article L. 180-1 du code des impositions sur les biens et services est applicable aux prélèvements mentionnés aux articles 1609 novovicies et 1609 tricies.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+### Section XII : Redevance sur les paris hippiques en ligne perçue au profit des sociétés de courses
+
+
+### Section XIII : Prélèvements sociaux sur les jeux et paris perçus au profit d'organismes divers concourant au financement de la protection sociale
+
+
+#### Article 1609 quatertricies
+
+Les prélèvements sociaux sur les jeux et paris sont assis, déclarés, liquidés, recouvrés et contrôlés conformément aux dispositions des articles L. 137-20, L. 137-21, L. 137-22, L. 137-23, L. 137-25 et L. 137-26 du code de la sécurité sociale.
+
+> Décret n°2011-645 du 9 juin 2011 - art. 1
+
+### Section XIV : Contribution sur les activités privées de sécurité
+
+
+## Chapitre II : Taxes sur les boissons
+
+
+### Section III : Contributions perçues au profit de la Caisse nationale de l'assurance maladie
+
+
+#### Article 1613 bis
+
+I. – Les boissons constituées par :
+
+a) Un mélange préalable de boissons ayant un titre alcoométrique acquis n'excédant pas 1,2 % vol. et de boissons alcooliques au sens du 2° de l'article L. 111-4 du code des impositions sur les biens et services,
+
+ou
+
+b) Un ou plusieurs produits soumis à l'accise sur les alcools mentionnés à l'article L. 313-2 du code des impositions sur les biens et services qui ne répondent pas aux définitions prévues aux règlements (UE) n° 2019/787 du Parlement européen et du Conseil du 17 avril 2019 et (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013, à l'exclusion des produits mentionnés par le règlement (UE) n° 251/2014 du Parlement européen et du Conseil du 26 février 2014, ainsi que les cidres et poirés répondant à la définition légale de ces boissons et commercialisés dans les conditions fixées par arrêté du ministre chargé du budget pris après avis du ministre chargé de l'agriculture, qui ne bénéficient pas d'indications géographiques protégées ou d'attestations de spécificité au sens de la réglementation communautaire, et qui contiennent plus de 35 grammes de sucre ou une édulcoration équivalente par litre exprimée en sucre inverti,
+
+font l'objet d'une taxe perçue au profit de la Caisse nationale de l'assurance maladie dès lors que la boisson obtenue présente un titre alcoométrique acquis de plus de 1,2 % vol. et inférieur à 12 % vol.
+
+I bis. - Les boissons présentant un titre alcoométrique acquis de plus de 1,2 % vol. et comportant une adjonction de substances ayant un effet stimulant sur le corps, dont la liste est fixée par arrêté et comprend notamment la caféine, la taurine et la guaranine, sont soumises à la même taxe.
+
+II.-Le tarif de la taxe mentionnée au I est fixé à :
+
+1° 3 € par décilitre d'alcool pur pour les boissons relevant des catégories fiscales des vins ou des autres boissons fermentées au sens de l'article L. 313-15 du code des impositions sur les biens et services ;
+
+2° 11 € par décilitre d'alcool pur pour les autres boissons.
+
+Les produits exonérés de l'accise sur les alcools en application des articles L. 313-7 à L. 313-14, L. 313-32, L. 313-34, L. 313-36 et L. 313-36-1 du code des impositions sur les biens et services sont également exonérés de la taxe prévue au I du présent article.
+
+III. - Les règles relatives au fait générateur, à l'exigibilité, aux personnes soumises aux obligations fiscales et à la constatation et au paiement de la taxe sont celles applicables à l'accise sur les alcools à laquelle sont soumis les produits mentionnés au I et qui sont déterminées aux sections 2 et 4 à 7 du chapitre III du titre Ier du livre III du code des impositions sur les biens et services.
+
+IV. - Les règles relatives au contrôle, au recouvrement et au contentieux de la taxe sont celles applicables à l'accise sur les alcools mentionnées à la section 8 du chapitre III du titre Ier du livre III du code des impositions sur les biens et services.
+
+V. – Le produit de cette taxe est versé à l'Agence centrale des organismes de sécurité sociale.
+
+**Notes :**
+
+> Conformément à la formule exécutoire de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant de la loi précitée, entrent en vigueur immédiatement.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 34
+
+### Section IV : Taxe destinée au financement des prestations d’assurance maladie, invalidité et maternité du régime de protection sociale des non-salariés agricoles
+
+
+#### OA : Boissons non alcoolisées
+
+
+##### Article 1613 ter
+
+I. - Il est institué une contribution perçue sur les boissons et préparations liquides pour boissons destinées à la consommation humaine :
+
+1° Relevant des codes NC 2009 et NC 2202 du tarif des douanes ;
+
+2° Contenant des sucres ajoutés ;
+
+3° Conditionnées dans des récipients destinés à la vente au détail soit directement, soit par l'intermédiaire d'un professionnel ou préalablement assemblées et présentées dans des récipients non destinés à la vente au détail afin d'être consommables en l'état ;
+
+4° Qui ne sont pas des boissons alcooliques au sens du 2° de l'article L. 111-4 du code des impositions sur les biens et services.
+
+Sont exclus du périmètre de cette contribution les laits infantiles premier et deuxième âges, les laits de croissance, les produits de nutrition entérale pour les personnes malades et les boissons à base de soja avec au minimum 2,9 % de protéines issues de la graine de soja.
+
+I bis.-La contribution est due par la personne qui réalise la première livraison des produits mentionnés au I, à titre gratuit ou onéreux, en France, en dehors des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton, à raison de cette première livraison.
+
+Est assimilée à une livraison la consommation de ces produits dans le cadre d'une activité économique.
+
+La contribution est exigible lors de cette livraison.
+
+II. - Le tarif de la contribution mentionnée au I est le suivant :
+
+ |
+
+ Quantité de sucre
+
+ (en kilogrammes de sucre ajouté par hectolitre de boisson)
+ |
+
+ Tarif applicable
+
+ (en euros par hectolitre de boisson)
+
+ |
+
+ Inférieure à 5
+ |
+
+ 4,07
+
+ |
+
+ Entre 5 et 8
+ |
+
+ 21,38
+
+ |
+
+ Au-delà de 8
+ |
+
+ 35,63
+
+Les tarifs mentionnés dans le tableau du deuxième alinéa du présent II sont relevés au 1er janvier de chaque année, à compter du 1er janvier 2019, dans une proportion égale au taux de croissance de l'indice des prix à la consommation hors tabac de l'avant-dernière année. Ces montants sont exprimés avec deux chiffres après la virgule, le deuxième chiffre étant augmenté d'une unité si le chiffre suivant est égal ou supérieur à cinq.
+
+III. - (Abrogé).
+
+IV. - 1. Les livraisons de produits expédiés ou transportés hors de France par le redevable, ou pour son compte, sont exonérées.
+
+2. Les livraisons de produits en France par le redevable à une personne qui les destine, dans le cadre de son activité commerciale, à une expédition ou un transport hors de France peuvent être effectuées en suspension de contribution.
+
+A cette fin, l'acquéreur établit, au plus tard à la date de facturation, une attestation en double exemplaire certifiant que le produit est destiné à être expédié ou transporté hors de France et comportant la mention du recours au régime de suspension. Un exemplaire est remis au fournisseur.
+
+En cas de recours au régime de suspension, si les produits ne sont pas expédiés ou transportés hors de France, la contribution est exigible auprès de l'acquéreur dès que les produits sont affectés à une autre destination, au plus tard lors de leur livraison en France ou de tout événement rendant l'expédition ou le transport hors de France impossible.
+
+3. Pour l'application du présent IV, une expédition ou un transport hors de France s'entend de l'expédition ou du transport des produits en dehors du territoire national ou à destination des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton.
+
+V. - A. - La taxe est constatée et acquittée dans les conditions prévues aux article L. 161-1, L. 171-1 et L. 171-2 du code des impositions sur les biens et services
+
+B. - La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+C. - Les redevables conservent, à l'appui de leur comptabilité, l'information des volumes mensuels afférents à chacun des tarifs de la contribution, à chacune des exemptions mentionnées au dernier alinéa du I, à chacune des exonérations et livraisons en suspension mentionnées au IV ainsi qu'aux produits non livrés dont ils ne disposent plus.
+
+Ces informations et les attestations mentionnées au 2 du même IV sont tenues à la disposition de l'administration et lui sont communiquées à première demande.
+
+D. - Il appartient au redevable de démontrer que les quantités de sucres comprises dans les produits taxés et non prises en compte dans le calcul de l'impôt ne sont pas des sucres ajoutés. A défaut, le redevable est tenu au paiement du complément d'impôt, y compris dans les situations mentionnées au dernier alinéa du 2 du IV.
+
+E. - Les A à C du présent V s'appliquent également à toute personne acquérant les produits en suspension de contribution en application du 2 du IV, pour les quantités concernées.
+
+F. - Le redevable, ou la personne mentionnée au E, est soumise à obligation de représentation fiscale dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier du code des impositions sur les biens et services.
+
+VI. - Le produit de la contribution régie par le présent article est affecté à la branche mentionnée au 2° de l'article L. 722-8 du code rural et de la pêche maritime.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10 · Code général des impôts, CGI. - art. 520 B (T)
+
+#### J : Farines
+
+
+### Section V : Taxe affectée à l'Etablissement national des produits de l'agriculture et de la mer (FranceAgrimer)
+
+
 ## Chapitre III : Enregistrement, publicité foncière et timbre
 
 
 ### Section I : Taxes à percevoir pour l'alimentation du fonds commun des accidents du travail agricole
 
+
+#### Article 1622
+
+Les organismes assureurs contribuent au financement des dépenses mentionnées à l'article L. 753-1 du code rural et de la pêche maritime. Cette contribution est calculée au prorata du nombre de personnes assurées auprès de chacun d'eux à la date du 31 mars 2002, en application de l'article L. 752-1 du code rural, dans sa rédaction antérieure au 1er avril 2002, et au prorata du nombre de personnes assurées auprès de chacun d'eux à la date du 31 mars 2002 en application de l'article L. 752-22 du code rural dans sa rédaction antérieure au 1er avril 2002.
+
+Le montant total de ces contributions est égal à la moitié de la prévision de dépenses mentionnées au même article L. 753-1 au titre de l'année, corrigée de la moitié des insuffisances ou excédents constatés au titre de l'année précédente. Il est fixé chaque année par arrêté conjoint des ministres chargés du budget et de l'agriculture, dans la limite d'un plafond annuel de 24 millions d'euros.
+
+Le recouvrement de ces contributions forfaitaires est effectué auprès des organismes assureurs par l'Etat. Les organismes concernés effectuent avant le 30 juin de chaque année la déclaration du nombre de personnes assurées. Ces organismes acquittent et liquident les contributions selon les modalités suivantes :
+
+1° Ils acquittent deux acomptes correspondant chacun à 40 % de la contribution de l'année précédente, déclarés dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services ;
+
+ 2° Ils constatent la taxe annuellement dans les conditions prévues au même article L. 161-1.
+
+ L'article L. 180-1 du même code est applicable à la taxe.
+
+Les modalités de déclaration auxquelles sont astreints les organismes assureurs et les mesures nécessaires à l'application du présent article sont fixées par décret.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 #### Article 1623
 

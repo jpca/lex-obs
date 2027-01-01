@@ -2,8 +2,8 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-IV-les-etablissements-d-enseigneme — titre-II-les-colleges-et-les-lycees"
-version_du: 2026-12-30
-articles: 321
+version_du: 2027-01-01
+articles: 323
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -3143,6 +3143,47 @@ Sous réserve des dispositions des articles D. 422-46 à D. 422-53-10, les étab
 
 > Décret n°86-164 du 31 janvier 1986 - art. 34 (Ab) · Décret n°2008-263 du 14 mars 2008 (V) · Décret n°2017-1882 du 29 décembre 2017 - art. 1
 
+###### Article D422-46
+
+I.-Le budget de ces établissements, qui comprend une section de fonctionnement et une section d'investissement, est établi dans la limite de leurs recettes et dans le respect de la nomenclature fixée conjointement par le ministre chargé du budget et le ministre chargé de l'éducation prévue au I de l'article R. 421-58.
+
+II.-Les recettes comprennent :
+
+1° Des subventions de l'Etat ;
+
+2° Toute autre contribution d'une collectivité publique ;
+
+3° Des recettes propres, notamment les dons et legs, les recettes de pension et de demi-pension, le produit de la vente des objets confectionnés dans les ateliers, de la taxe d'apprentissage, des conventions de formation professionnelle et des conventions d'occupation des logements et locaux et le produit de l'aliénation des biens propres.
+
+III.-La section de fonctionnement retrace les recettes et les dépenses de fonctionnement du service général et des services spéciaux.
+
+Au titre du service général, elle individualise :
+
+-les activités pédagogiques ;
+
+-les actions éducatives liées à la vie scolaire, l'éducation à la santé et à la citoyenneté, la qualité de vie et les aides diverses des élèves et étudiants, à l'exception des bourses nationales ;
+
+-la viabilisation, l'entretien et le fonctionnement général de l'établissement.
+
+Au titre des services spéciaux, elle individualise notamment :
+
+-les missions de restauration et d'hébergement ;
+
+-les groupements de service créés en application de l'article L. 421-10.
+
+Le budget des établissements comporte en annexe un état récapitulatif faisant apparaître les emplois dont ils disposent à quelque titre que ce soit.
+
+IV.-L'établissement peut se doter d'un budget annexe pour tout service spécial comportant des dépenses d'investissement.
+
+Lorsqu'un centre de formation des apprentis au sens de l'article R. 431-1 est créé au sein de l'établissement, les recettes et les dépenses de ce centre sont retracées dans un budget annexe.
+
+**Notes :**
+
+> Conformément à l’article 2 du décret n° 2023-1217 du 19 décembre 2023, ces dispositions sont applicables aux établissements d'enseignement relevant du ministère de l'éducation nationale dont la responsabilité et la charge incombent entièrement à l'Etat, au plus tard au 1er janvier 2027, selon un échéancier fixé par arrêté conjoint des ministres chargés de l'éducation nationale et du budget.
+>
+
+> Décret n°86-164 du 31 janvier 1986 - art. 35 (Ab) · Décret n°2008-263 du 14 mars 2008 (V) · Décret n°2023-1217 du 19 décembre 2023 - art. 1
+
 ###### Article D422-47
 
 Le projet de budget est préparé par le chef d'établissement. Il doit être soumis au vote du conseil d'administration et adopté en équilibre réel dans le délai de trente jours suivant la notification de la subvention de l'Etat. Il est transmis à l'autorité académique dans les cinq jours suivant le vote. Il devient exécutoire dans un délai de trente jours à compter de la date de réception par l'autorité de tutelle, sauf si elle a fait connaître son désaccord motivé sur le budget. Dans ce cas ou lorsque le budget n'est pas adopté dans les trente jours suivant la notification de la subvention de l'Etat, il est réglé par l'autorité de tutelle.
@@ -3256,6 +3297,35 @@ En matière de dépenses, les dispositions de l'article R. 421-73 du code de l'�
 En matière d'ordres de dépenses et de pièces justificatives, les dispositions de l'article R. 421-74 du code de l'éducation s'appliquent.
 
 > Décret n°2017-1882 du 29 décembre 2017 - art. 6
+
+###### Article D422-53-9
+
+A la fin de chaque exercice, l'agent comptable en fonctions prépare le compte financier de l'établissement pour l'exercice écoulé.
+
+Le compte financier comprend :
+
+1° Le bilan, le compte de résultat et l'annexe ;
+
+ 2° La balance définitive des comptes ;
+
+ 3° Le développement des dépenses et des recettes budgétaires ;
+
+ 4° la balance des comptes des valeurs inactives.
+
+ Le compte financier est visé par l'ordonnateur, qui certifie que le montant des ordres de dépenses et des ordres de recettes est conforme à ses écritures. Il est accompagné d'un rapport de gestion rédigé par l'ordonnateur.
+
+Avant l'expiration du quatrième mois suivant la clôture de l'exercice, le conseil d'administration arrête le compte financier après avoir entendu l'agent comptable ou son représentant et affecte le résultat.
+
+Le compte financier accompagné éventuellement des observations du conseil d'administration et de celles de l'agent comptable est transmis à l'autorité académique dans les trente jours suivant son adoption.
+
+L'agent comptable produit, selon des modalités fixées par arrêté du ministre chargé du budget, le compte financier et les pièces annexes avant l'expiration du sixième mois suivant la clôture de l'exercice.
+
+**Notes :**
+
+> Conformément à l’article 2 du décret n° 2023-1217 du 19 décembre 2023, modifié par l'article 1er du décret n° 2024-1202 du 23 décembre 2024, ces dispositions sont applicables aux établissements d'enseignement relevant du ministère chargé de l'éducation nationale dont la responsabilité et la charge incombent entièrement à l'Etat, au plus tard au 1er janvier 2027, selon un échéancier fixé par arrêté conjoint des ministres chargés de l'éducation nationale et du budget.
+>
+
+> Décret n°2023-1217 du 19 décembre 2023 - art. 1
 
 ###### Article D422-53-10
 

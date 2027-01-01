@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-VIII-du-renseignement — titre-II-de-la-procedure-applicable-aux-techniques-de-recuei"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

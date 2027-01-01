@@ -1,5 +1,5 @@
 {
- "articles": 728,
+ "articles": 729,
  "cid": "LEGITEXT000006070987",
  "etat": "VIGUEUR",
  "fichiers": 23,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code des postes et des communications électroniques",
  "titrefull": "Code des postes et des communications électroniques",
- "version_du": "2026-12-25",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2027-12-23",
   "2029-01-01"
  ]

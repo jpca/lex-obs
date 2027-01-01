@@ -1,5 +1,5 @@
 {
- "articles": 1790,
+ "articles": 1793,
  "cid": "LEGITEXT000037701019",
  "etat": "VIGUEUR",
  "fichiers": 118,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de la commande publique",
  "titrefull": "Code de la commande publique",
- "version_du": "2026-10-10",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2030-12-31"
  ]
 }

@@ -2,8 +2,8 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-V-dispositions-applicables-dans-les-iles-wallis-et-fut"
-version_du: 2026-08-20
-articles: 22
+version_du: 2027-01-01
+articles: 25
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -187,8 +187,89 @@ Ordonnance n° 2026-265 du 8 avril 2026
 ### Section 1 : Conditions d'application du titre Ier du livre II
 
 
+#### Article L752-1
+
+I. - Sont applicables dans les îles et Futuna, sous réserve des adaptations prévues au II, les dispositions suivantes mentionnées dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ | Articles applicables
+ | Dans leur rédaction résultant de
+
+ | L. 211-1 et L. 211-2
+ |
+Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 211-3
+ |
+Ordonnance n° 2026-671 du 27 juillet 2026
+
+ | L. 211-4
+ |
+Ordonnance n° 2026-265 du 8 avril 2026
+
+II. - Pour l'application du I :
+
+1° L'article L. 211-3 est remplacé par les dispositions suivantes :
+
+"Art. L. 211-3. - Toute personne peut disposer des marchandises conduites dans les bureaux de douane ou dans les lieux désignés par l'administration des douanes dès lors que cette dernière en a donné l'autorisation et que les droits et taxes acquittés à l'importation ont été préalablement payés, consignés et garantis.
+
+"Sauf dispositions contraires ou délais spécialement accordés par l'administration des douanes, les marchandises conduites dans les bureaux de douane sont enlevées dès la délivrance de l'autorisation mentionnée au premier alinéa."
+
+2° A l'article L. 211-4 :
+
+a) Les mots : "le code des douanes de l'Union et" sont supprimés ;
+
+b) Les mots : "au titre V du livre Ier du" sont remplacés par les mots : "par le".
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-265 du 8 avril 2026 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 10
+
 ### Section 2 : Conditions d'application du titre II du livre II
 
+
+#### Article L752-2
+
+I. - Sont applicables dans les îles et Futuna, sous réserve des adaptations prévues au II, les dispositions suivantes mentionnées dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ | L. 221-4
+ |
+Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 222-1 à L. 222-4
+ |
+Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 222-5
+ |
+Ordonnance n° 2026-671 du 27 juillet 2026
+
+ | L. 222-6 à L. 221-9
+ | AncreOrdonnance n° 2026-265 du 8 avril 2026
+
+II. - Pour l'application du I :
+
+1° A l'article L. 222-1, les mots : "les articles L. 151-2, L. 151-3, L. 151-5 et L. 152-1 à L. 152-6 du" sont remplacés par le mot : "le" ;
+
+2° L'article L. 222-3 est remplacé par les dispositions suivantes :
+
+"Art. L. 222-3. - Les transports par porteur et les envois sans l'intervention d'un porteur d'argent liquide, au sens du règlement (UE) 2018/1672 du Parlement européen et du Conseil du 23 octobre 2018 relatif aux contrôles de l'argent liquide entrant dans l'Union ou sortant de l'Union, à destination ou en provenance d'un Etat membre de l'Union européenne, à destination ou en provenance de l'étranger, font l'objet d'une déclaration auprès de l'administration des douanes dans les conditions prévues aux articles L. 722-6 à L. 722-8 du code monétaire et financier."
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Alinéa 1er, ecqc. Wallis-et-Futuna, de l'article 23 de la loi n° 96-542 du 19 juin 1996 relative au contrôle de la fabrication et du commerce de certaines substances susceptibles d'être utilisées pour la fabrication illicite de stupéfiants ou de substances psychotropes (VT) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 10 (VD)
 
 ### Section 3 : Conditions d'application du titre III du livre II
 
@@ -706,6 +787,105 @@ II. - Pour l'application du I, à l'article L. 452-4, les mots : « du lieu de l
 
 ### Section 1 : Conditions d'application du titre Ier du livre V
 
+
+#### Article L755-1
+
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions suivantes mentionnées dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+Articles applicables
+
+ | Dans leur rédaction résultant de
+
+ |
+
+L. 511-1 à L. 512-7
+
+ |
+
+Ordonnance n° 2026-265 du 8 avril 2026
+
+ |
+
+L. 512-8
+
+ | Ordonnance n° 2026-671 du 27 juillet 2026
+
+ | L. 511-1 à L. 512-8
+ | Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 513-1 et L. 513-2
+ | Loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens
+
+ | L. 513-3 à L. 513-9
+ | Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 513-12 à L. 513-23
+ | Ordonnance n° 2026-265 du 8 avril 2026
+
+ | L. 514-1
+ | Loi n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens
+
+ | L. 514-2 à L. 515-2
+ | Ordonnance n° 2026-265 du 8 avril 2026
+
+II. - Pour l'application du I :
+
+1° A l'article L. 512-1, la référence aux articles 135, 139, 137, 267 et 140 du code des douanes de l'Union et L. 233-2 et L. 233-3 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+2° A l'article L. 512-2, la référence aux articles 226 à 230, 233 et 234 du code des douanes de l'Union est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+3° A l'article L. 512-3, les mots : "L. 232-6" sont remplacés par les mots : "L. 232-4 et celles soumises à des restrictions de circulation applicables localement" ;
+
+4° A l'article L. 512-4, la référence aux articles 135, 137, 139, 158, 167 et 214 à 217 du code des douanes de l'Union et L. 211-3 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+5° A l'article L. 512-5 :
+
+a) La référence aux articles 203 à 205, 259 à 262, 243 et 245 à 249 du code des douanes de l'Union et L. 123-2 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+b) Les mots : "de l'accise sur les énergies" sont remplacés par les mots : "d'une imposition ayant le même objet que l'accise sur les énergies applicable localement" ;
+
+6° A l'article L. 512-6 :
+
+a) Les 3° et 10° sont supprimés ;
+
+b) Au 4°, la référence aux articles 135, 137 et 139 du code des douanes de l'Union est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+c) Au 5°, la référence aux obligations prévues par le code des douanes de l'Union en matière de débarquement est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+d) Au 9°, les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence aux mesures de mesures de suivi et de gestion mentionnées à l'article L. 311-42 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+e) Les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence à l'article L. 311-36 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement.
+
+7° A l'article L. 512-7, la référence aux articles 158, 263, 270, 271, 267, 214 et 215 du code des douanes de l'Union est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+8° A l'article L. 512-8 :
+
+a) Le 3° est supprimé ;
+
+b) Les références aux articles 158 et 270 du code des douanes de l'Union sont remplacées par les références aux dispositions ayant le même objet applicables localement ;
+
+9° A l'article L. 513-2, les mots : "par le règlement" sont remplacés par les mots : "par les règles applicables en métropole en vertu du règlement" ;
+
+10° A l'article L. 513-6 :
+
+a) Les mots : "L. 232-5" sont remplacés par les mots : "celles qui sont soumises à des restrictions de circulation applicables localement" ;
+
+b) Les références aux articles L. 232-6 et L. 232-7 sont supprimées ;
+
+11° A l'article L. 513-18, les mots : "L. 513-1 à L. 513-21" sont remplacés par les mots : "L. 513-1 à L. 513-9 et L. 513-12 à L. 513-21" ;
+
+12° A l'article L. 513-20, la référence à l'article 1770 undecies du code général des impôts et à l'article L. 531-8 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+13° A l'article L. 514-4, la référence à l'article L. 513-11 est remplacée par la référence à l'article L. 513-9.
+
+**Notes :**
+
+> Conformément au IV de l’article 8 de l’ordonnance n° 2026-265 du 8 avril 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur à la date mentionnée au C du IX de l'article 80 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, soit le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-265 du 8 avril 2026 - art. 8 (VD) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 12 (V) · LOI n°2026-798 du 18 août 2026 - art. 64
 
 ### Section 2 : Conditions d'application du titre II du livre V
 

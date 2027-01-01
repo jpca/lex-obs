@@ -2,7 +2,7 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-legislative — livre-Ier-reglementation-de-l-urbanisme — titre-II-regles-specifiques-a-certaines-parties-du-territoir"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 134
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

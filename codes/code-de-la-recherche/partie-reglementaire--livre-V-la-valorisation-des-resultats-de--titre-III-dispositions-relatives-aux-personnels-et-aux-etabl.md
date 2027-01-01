@@ -2,8 +2,8 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-V-la-valorisation-des-resultats-de — titre-III-dispositions-relatives-aux-personnels-et-aux-etabl"
-version_du: 2026-09-01
-articles: 38
+version_du: 2027-01-01
+articles: 39
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -52,6 +52,21 @@ La quotité du temps de travail que le fonctionnaire peut consacrer à son activ
 Le montant annuel des rémunérations qu'un fonctionnaire peut percevoir d'une société commerciale en application de l'article L. 531-12, à l'exception des revenus issus de la cession de parts sociales, ne peut excéder le traitement brut annuel soumis à retenue pour pension correspondant à l'indice brut 931.
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
+
+#### Article R531-7
+
+Les autorisations mentionnées aux articles L. 531-1, L. 531-6, L. 531-8, L. 531-12 et L. 531-13 sont accordées aux fonctionnaires par période de trois ans maximum, dans la limite d'une durée totale de dix ans.
+
+L'autorité dont relève le fonctionnaire dispose d'un délai de quatre mois à compter de la réception de la demande pour se prononcer sur les autorisations mentionnées au premier alinéa.
+
+Lorsque l'agent est soumis aux dispositions de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense et envisage d'exercer une activité entrant dans le champ du IV de ce même article, les dispositions du présent chapitre s'appliquent conjointement avec celles de l'article 11 du décret n° 2026-1239 du 22 décembre 2026 relatif au contrôle des activités exercées pour le compte d'une entité étrangère et visant à éviter les détournements à des fins de terrorisme ou de prolifération Dans ce cas, le délai de naissance d'une décision implicite de refus est le délai de quatre mois mentionné au deuxième alinéa du présent article. L'autorité compétente refuse l'autorisation en cas d'avis défavorable du ministre mentionné au II de l'article 33 de la même loi.
+
+**Notes :**
+
+> Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1321 du 27 décembre 2023 - art · Décret n°2026-1239 du 22 décembre 2026 - art. 15
 
 #### Article R531-8
 

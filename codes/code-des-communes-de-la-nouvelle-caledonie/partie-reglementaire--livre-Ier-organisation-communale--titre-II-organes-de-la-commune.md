@@ -2,8 +2,8 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-reglementaire — livre-Ier-organisation-communale — titre-II-organes-de-la-commune"
-version_du: 2026-08-19
-articles: 107
+version_du: 2027-01-01
+articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -143,6 +143,29 @@ La tenue des registres est assurée sur papier et peut également être organis�
 Lorsque la tenue du registre est organisée sur support numérique et que les délibérations sont signées électroniquement, le maire et le ou les secrétaires de séance apposent leur signature manuscrite, pour chaque séance, sur le registre papier.
 
 > Décret n° 2001-579 du 29 juin 2001 · Décret n°2026-117 du 20 février 2026 - art. 3
+
+#### Article R121-8-1
+
+Pour l'application de l'article L. 121-27-1, les communes mettent à disposition de la base adresse nationale mentionnée au 6° de l'article R. 321-5 du code des relations entre le public et l'administration les données de référence suivantes :
+
+La dénomination de l'ensemble des voies, publiques et privées lorsque ces dernières sont ouvertes à la circulation, ainsi que des lieux-dits.
+
+La numérotation des maisons et autres constructions.
+
+Cette mise à disposition s'effectue au moyen d'un dispositif défini par arrêté du haut-commissaire de la République en Nouvelle-Calédonie. Cet arrêté détermine les modalités techniques de création, de publication et de modification des données par les communes.
+
+Toute modification apportée à la dénomination des voies et des lieux-dits mentionnés au deuxième alinéa ou à la numérotation des maisons et autres constructions mentionnées au troisième alinéa est renseignée par la commune dans le délai d'un mois suivant la date à laquelle a été prise la décision entraînant cette modification en application de l'article L. 121-27-1 ou L. 131-12.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2025-240 du 14 mars 2025, les dispositions dudit décret entrent en vigueur :
+>
+> - le 1er janvier 2027, pour les communes de 5 000 habitants et plus ;
+>
+> - le 1er janvier 2028, pour les communes de moins de 5 000 habitants.
+>
+
+> Décret n°2025-240 du 14 mars 2025 - art. 2
 
 ### Section 3 : Dispositions applicables aux membres des conseils municipaux
 
@@ -477,6 +500,21 @@ Toutefois, les deux derniers alinéas de l'article R. 121-31 ne sont pas applica
 #### Sous-Section 4 - Droit individuel à la formation
 
 
+##### Article R121-34
+
+Les formations éligibles au titre du droit individuel sont les formations relatives à l'exercice du mandat du membre du conseil municipal et les formations contribuant à l'acquisition des compétences nécessaires, le cas échéant, à sa réinsertion professionnelle à l'issue du mandat.
+
+Les formations relatives à l'exercice du mandat sont les formations dispensées par un organisme agréé par le ministre chargé des collectivités territoriales dans les conditions définies aux articles R. 1221-12 à R. 1221-22-1 du code général des collectivités territoriales, dans leur version résultant du décret n° 2026-117 du 20 février 2026 portant mesures de simplification de l'action publique locale et des normes applicables aux collectivités territoriales et à leurs groupements. L'organisme titulaire d'un agrément est tenu de déclarer et d'exercer son activité de formation liée à l'exercice des mandats locaux conformément aux dispositions applicables localement aux organismes de formation professionnelle.
+
+Les formations contribuant à la réinsertion professionnelle du membre du conseil municipal sont les formations qui entrent dans le champ d'application des dispositions prévues par le code du travail de Nouvelle-Calédonie relatives à la formation professionnelle continue.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du VII de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-117 du 20 février 2026 - art. 5 (V)
+
 ##### Article R121-34-1
 
 Le financement et la gestion du droit individuel à la formation s'effectuent dans les conditions prévues aux articles R. 1621-4 à D. 1621-13 et D. 1621-15 du code général des collectivités territoriales.
@@ -788,6 +826,17 @@ A l'issue de leur mandat, les personnes ayant exercé un des mandats électifs m
  Pour l'application des présentes dispositions, la condition de cessation de l'activité professionnelle s'apprécie à l'issue du mandat.
 
 > DÉCRET n°2015-1400 du 3 novembre 2015 - art. 4
+
+#### Article D122-12
+
+La demande, accompagnée des pièces justificatives permettant de déterminer le montant de l'allocation susceptible d'être attribuée, doit être adressée à l'opérateur France Travail au plus tard onze mois après l'issue du mandat.
+
+**Notes :**
+
+> Conformément à l’article 14 du décret n° 2026-1324 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du I de l’article 4 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1324 du 26 décembre 2026 - art. 4
 
 #### Article D122-13
 

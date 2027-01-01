@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-IV-autres-impositions-sectorielles — titre-VII-activites-industrielles-et-artisanales"
 version_du: 2026-10-10
-articles: 32
+articles: 63
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,214 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre Ier : TAXES SUR LES PRODUITS DE L'INDUSTRIE ET DE L'ARTISANAT
 
+
+### Section 1 : Champ d'application
+
+
+#### Article L471-1
+
+Les règles relatives au champ d'application pour les taxes sur les produits de l'industrie et de l'artisanat sont déterminées par les dispositions du titre Ier du livre Ier et par celles de la présente section.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 5
+
+#### Sous-section 1 : Biens taxables
+
+
+##### Article L471-2
+
+Sont soumis aux taxes sur les produits de l'industrie et de l'artisanat les biens suivants :
+1° Les biens des industries de l'horlogerie, de la bijouterie-joaillerie, de l'orfèvrerie et des arts de la table au sens de l'article L. 471-4 ;
+2° Les biens des industries du cuir, de la chaussure et de la maroquinerie au sens de l'article L. 471-5 ;
+3° Les biens des industries de l'habillement au sens de l'article L. 471-6 ;
+4° Les biens des industries de l'ameublement au sens de l'article L. 471-7 ;
+5° Les biens des industries du bois au sens de l'article L. 471-8 ;
+6° Les biens des industries du béton au sens de l'article L. 471-9 ;
+7° Les biens des industries des matériaux de construction en terre cuite au sens de l'article L. 471-10 ;
+8° Les biens des industries des roches ornementales et de construction au sens de l'article L. 471-11 ;
+9° Les biens des industries du papier au sens de l'article L. 471-12 ;
+10° Les biens des industries de la plasturgie et des composites au sens de l'article L. 471-13 ;
+11° Les biens des industries de la fonderie au sens de l'article L. 471-14 ;
+12° Les biens des industries de la soudure au sens de l'article L. 471-15 ;
+13° Les biens des industries aérauliques et thermiques au sens de l'article L. 471-16 ;
+14° Les biens des industries de la construction métallique au sens de l'article L. 471-17 ;
+15° Les biens des industries mécaniques au sens de l'article L. 471-18 ;
+16° Les biens des industries des corps gras au sens de l'article L. 471-19.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, I, al. 1, B, I, al. 1, C, I, al. 1, D, I, al. 1, E, I, al. 1 à 6, F, I, al. 1, G, al. 1, H, al. 1, I bis, al. 1, I, al. 1 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-3
+
+L'article L. 111-3 n'est pas applicable.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-4
+
+Les biens des industries de l'horlogerie, de la bijouterie-joaillerie, de l'orfèvrerie et des arts de la table s'entendent des biens déterminés par arrêté du ministre chargé de l'économie au sein des catégories suivantes :
+
+1° Les articles d'horlogerie ;
+
+2° Les articles de joaillerie, bijouterie et orfèvrerie ;
+
+3° Les articles de bijouterie fantaisie et articles similaires ;
+
+4° Les articles pour la table.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, C, II, al. 1, ph. 1, C, II, al. 1, ph. 2, C, II, al. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe C (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init
+
+##### Article L471-5
+
+Les biens des industries du cuir, de la chaussure et de la maroquinerie s'entendent des biens déterminés par arrêté du ministre chargé de l'économie au sein des catégories suivantes :
+
+1° Les cuirs et peaux destinés à la fabrication d'autre cuirs et peaux ou d'articles pour la consommation finale ;
+
+2° Les articles en cuir ;
+
+3° Les chaussures et articles chaussants ;
+
+4° Les articles de sellerie et de bourrellerie ainsi que les articles de voyage et de maroquinerie.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, B, II, al. 1, ph. 1, ph. 2, B, IV, al. 3 et 4 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe B (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init
+
+##### Article L471-6
+
+Les biens des industries de l'habillement s'entendent des biens déterminés par arrêté du ministre chargé de l'économie au sein des catégories suivantes :
+
+1° Les pelleteries, articles en fourrures et imitations de fourrures ;
+
+2° Les vêtements, articles d'habillement et parties de ces biens, à l'exception des vêtements en maille autres que les soutiens-gorge, corsets, gaines, bustiers, porte-jarretelles, jarretières et articles similaires ;
+
+3° Les parapluies, cannes et articles similaires.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, D, II, al. 1, ph. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, D (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init
+
+##### Article L471-7
+
+Les biens des industries de l'ameublement s'entendent des biens déterminés par arrêté du ministre chargé de l'économie au sein des catégories suivantes :
+
+1° Les meubles et leurs parties ;
+
+2° Les articles qui, par leurs caractéristiques physiques ou leur usage, sont similaires à ceux mentionnés au 1°.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, II, al. 1, ph. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, A, I (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init
+
+##### Article L471-8
+
+Les biens des industries du bois s'entendent des éléments et articles, déterminés par arrêté du ministre chargé de l'économie, constitués totalement ou principalement de bois.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, II, al. 1, ph. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, A, II (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-9
+
+Les biens des industries du béton s'entendent des articles, éléments et ouvrages, déterminés par arrêté du ministre chargé de l'économie, obtenus par le durcissement d'un mélange constitué d'un liant et d'un ou plusieurs des produits suivants, qu'ils soient naturels ou artificiels :
+1° Des granulats ;
+2° Des fibres de tous calibres.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, F, II, al. 1, ph. 1, ph. 2, al. 9 à 12 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-10
+
+Les biens des industries des matériaux de construction en terre cuite s'entendent des matériaux de construction en terre cuite et des argiles et schistes expansés, déterminés par arrêté du ministre chargé de l'économie.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, F, II, al. 1, ph. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, F, II (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-11
+
+Les biens des industries des roches ornementales et de construction s'entendent des biens, déterminés par arrêté du ministre chargé de l'économie, qui remplissent l'ensemble des conditions suivantes :
+
+1° Il s'agit soit de blocs bruts ou de tranches brutes soit de produits finis, taillés ou façonnés, en pierre ornementale ou de construction ;
+
+2° Ils sont issus des roches sédimentaires, des roches métamorphiques ou des roches magmatiques ;
+
+3° Ils relèvent des roches généralement utilisées en maçonnerie ou pour la construction des ouvrages de taille massive, les revêtements muraux ou des sols, la couverture de bâtiments, la voirie ou l'aménagement urbain, les activités funéraires ou la marbrerie de décoration.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, F, II, al. 1, ph. 1, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, F, 2 (VT) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+##### Article L471-12
+
+Les biens des industries du papier s'entendent de la pâte à papier, du papier et du carton.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, I bis, II, al. 1 et 2, al. 3, al. 4 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-13
+
+Les biens des industries de la plasturgie et des composites s'entendent des éléments, articles et parties d'articles en matières plastiques, déterminés par arrêté du ministre chargé de l'économie.
+Pour l'application du présent article, les matières plastiques comprennent les composites à matrice organique, en résine thermoplastique ou thermodurcissable.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, I, II, al. 2 à 7 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, I (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-14
+
+Les biens des industries de la fonderie s'entendent des biens, déterminés par arrêté du ministre chargé de l'économie, obtenus au moyen d'un procédé de formage des métaux consistant à couler un métal ou un alliage de métaux dans un moule pour reproduire, après refroidissement, un bien donné, y compris par centrifugation ou par coulée continue.
+Toutefois, ne sont pas des biens des industries de la fonderie les biens fabriqués exclusivement à partir de métaux précieux ou d'alliages de métaux précieux.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, H, II, al. 2, al. 4 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, H (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-15
+
+Les biens des industries de la soudure s'entendent des biens, déterminés par arrêté du ministre chargé de l'économie, dont les propriétés les destinent au soudage, au soudobrasage, au brasage, au brasage tendre, à la métallisation ou au découpage des métaux et autres matériaux par procédés thermiques et qui relèvent des catégories suivantes :
+1° Les fils et autres éléments d'apports de toutes formes ;
+2° Les matériels et équipements de toute nature et leurs parties.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, II, al. 2, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, E, II (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-16
+
+Les biens des industries aérauliques et thermiques s'entendent des biens, déterminés par arrêté du ministre chargé de l'économie, dont les principales propriétés ont pour objet d'assurer l'écoulement de l'air, le traitement de l'air, la génération d'énergie thermique ou frigorifique ou le transfert d'énergie thermique ou frigorifique.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, II, al. 2, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, E, VT (V) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-17
+
+Les biens des industries de la construction métallique s'entendent des éléments et articles, déterminés par arrêté du ministre chargé de l'économie, totalement ou principalement en métal, contribuant à la structure des bâtiments, des ouvrages de génie civil et des autres ouvrages.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, II, al. 2, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, E, IVT (V) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-18
+
+Les biens des industries mécaniques s'entendent des biens manufacturés, déterminés par arrêté du ministre chargé de l'économie, dont les propriétés techniques et mécaniques constituent l'une des caractéristiques essentielles, indépendamment de leur usage ou de leur destination, à l'exception des biens des industries de la soudure au sens de l'article L. 471-15, des industries aérauliques et thermiques au sens de l'article L. 471-16 et des industries de la construction métallique au sens de l'article L. 471-17.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, II, al. 2, ph. 2 (Ab) · Arrêté du 22 janvier 2004 - art. Annexe, E, I (VT) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-19
+
+Les biens des industries des corps gras s'entendent des biens suivants :
+
+1° Les huiles végétales vierges ou brutes qui ne sont pas destinées à être utilisées comme carburant ou combustible ;
+
+2° Les huiles végétales ou animales raffinées ;
+
+3° Les margarines et matières grasses à tartiner.
+
+**Notes :**
+
+> Conformément à 43 de l’ordonnance n° 2023-120, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, G, II, al. 2 à 4 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2023-1210 du 20 décembre 2023 - art. 6
+
+#### Sous-section 2 : Territoire de taxation et territoires tiers
+
+
+##### Article L471-20
+
+Par dérogation à l'article L. 112-2, ne sont pas considérés comme des territoires tiers et sont assimilés à des territoires d'autres Etats membres de l'Union européenne :
+1° Les territoires mentionnés aux 2° du même article L. 112-2 ;
+2° Les territoires des Etats parties à l'accord sur l'Espace économique européen ;
+3° Les territoires du Royaume-Uni de Grande-Bretagne et d'Irlande du Nord ;
+4° Pour les biens relevant des industries mentionnées aux 1° à 8° de l'article L. 471-2, les territoires couverts par l'union douanière de l'Union européenne.
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, IV, al. 1 et 2, A, IV, al. 4, B, IV, al. 5, C, IV, al. 1 et 2, C, IV, al. 3, D, IV, al. 4, E, IV, al. 3, F, III, al. 9, G, IV, al. 3 et 4, H, VI, I bis, VI, I, V (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
 
 ### Section 2 : Fait générateur
 
@@ -37,6 +245,33 @@ Les 1° et 2° ne sont pas applicables lorsque la personne qui y est mentionnée
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, V (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
 
+##### Article L471-23
+
+Les personnes qui participent à la fabrication d'un bien sur le territoire de taxation s'entendent des personnes suivantes :
+
+1° Les personnes qui produisent, fabriquent ou assemblent le bien sur le territoire de taxation ;
+
+2° Les personnes établies sur le territoire de taxation qui répondent à l'une des conditions suivantes relatives à la production, la fabrication ou l'assemblage du bien, quel qu'en soit le lieu :
+
+a) Elles font fabriquer le bien par un tiers et lui fournissent les matières premières ;
+
+b) Elles prescrivent les brevets, procédés, formules, plans, dessins, modèles, techniques ou technologies utilisés ou les spécifications ou dimensionnements du bien ;
+
+c) Elles apposent ou font apposer sur le bien des griffes ou marques dont elles ont la jouissance ou l'exclusivité ;
+
+3° Les personnes qui effectuent les prestations de services mentionnées au 4° de l'article L. 471-22.
+
+Pour les cuirs et peaux bruts, les personnes qui participent à la fabrication sur le territoire de taxation s'entendent de celles qui y produisent, collectent, conservent ou commercialisent ces biens.
+
+Pour les biens des industries des corps gras, les personnes qui participent à la fabrication sur le territoire de taxation s'entendent de celles qui commercialisent les biens depuis le territoire de taxation.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, II, al. 2 à 8, B, II, al. 2 à 8, C, II, al. 2 à 7, D, II, al. 2 à 8, E, II, al. 4 à 9, F, II, al. 2 à 8, G, II, al. 1, H, III, I bis, III, I, III (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
+
 ##### Article L471-24
 
 Par dérogation aux 3° et 4° de l'article L. 411-3, lorsqu'un bien taxable est incorporé dans un autre bien, les règles suivantes s'appliquent :
@@ -52,6 +287,19 @@ b) Le bien livré relève d'une catégorie différente de celle du bien incorpor
 
 ##### Paragraphe 1 : Reports de fait générateur
 
+
+###### Article L471-25
+
+Pour l'application du 1° de l'article L. 471-22 aux biens des industries de l'habillement au sens de l'article L. 471-6 et par dérogation au 1° de l'article L. 411-3, ne constitue pas une utilisation à des fins économiques la livraison effectuée entre deux entreprises ayant participé, sur le territoire de taxation, à la fabrication du bien livré et dont l'une détient plus de la moitié de l'autre ou qui sont les deux détenues, à plus de la moitié, par une même entreprise.
+
+Par dérogation au 4° du même article L. 471-22, les prestations de service effectuées entre ces entreprises et relatives aux mêmes biens ne constituent pas un fait générateur.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, D, IV, al. 5 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
 
 ###### Article L471-26
 
@@ -98,6 +346,23 @@ Pour les biens suivants, la mise en location d'un bien par une personne ayant pa
 Par dérogation au 2° de l'article L. 411-3, l'affectation par l'entreprise à la mise en location de ces biens ne constitue pas une utilisation à des fins économiques.
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, III, al. 1, H, IV, al. 1, I, VI, al. 3 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+###### Article L471-29-1
+
+Constitue également un fait générateur la livraison d'un bien qui remplit les conditions cumulatives suivantes :
+
+1° Le bien livré n'est pas un bien des industries mécaniques au sens de l'article L. 471-18 ;
+
+2° Au sein du bien livré, est incorporé un bien des industries mécaniques ;
+
+3° La personne qui effectue la livraison n'a pas participé à la fabrication, sur le territoire de taxation, du bien des industries mécaniques mentionné au 2° du présent article mais a effectué son incorporation au sein du bien livré mentionné au 1°.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
 
 ##### Paragraphe 3 : Exemptions
 
@@ -296,6 +561,23 @@ Pour chacune des catégories de biens mentionnées à l'article L. 471-2, le tau
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, VII, al. 1 et 2, B, VII, C, VII, D, VII, E, VII, F, VI, G, VI, H, V, I bis, V, I, VII, al. 1 et 2, I, VII, al. 5 et 6 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
 
+##### Article L471-39
+
+La valeur des opérations taxables est égale :
+
+1° Pour les livraisons de biens taxables et prestations de services, au prix de ces opérations tel qu'il est retenu pour déterminer le chiffre d'affaires de l'entreprise ;
+
+2° Pour les importations de biens, à la valeur statistique régie par la section 10 du chapitre II de l'annexe V du règlement d'exécution (UE) 2020/1197 de la Commission du 30 juillet 2020 établissant des spécifications techniques et des modalités d'exécution en application du règlement (UE) 2019/2152 du Parlement européen et du Conseil relatif aux statistiques européennes d'entreprises, abrogeant dix actes juridiques dans le domaine des statistiques d'entreprises ;
+
+3° Dans tous les autres cas, à la valeur vénale du bien taxable ou une valeur déterminée selon une autre méthode économiquement pertinente sur la base de la comptabilité de l'entreprise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, C, III, al. 2 à 4 (Ab) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 4 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
 #### Sous-section 2 : Dispositions particulières
 
 
@@ -304,6 +586,19 @@ Pour chacune des catégories de biens mentionnées à l'article L. 471-2, le tau
 Pour les livraisons au détail des biens des industries de l'habillement au sens de l'article L. 471-6, le montant de la taxe est minoré de 40 %.
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, D, III, al. 4 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-41
+
+Les entreprises dont l'activité dominante est la mise en œuvre de produits en bois de menuiserie, charpente ou agencement peuvent, pour les opérations mentionnées respectivement aux 1° et 4° de l'article L. 471-22 qui sont effectuées dans le cadre de cette mise en œuvre et qui sont relatives aux biens des industries de l'ameublement et du bois, retenir comme base d'imposition, le total des prix des ventes et services effectués dans le cadre cette mise en œuvre, y compris la fourniture et la pose des biens, minoré de 60 %.
+
+Lorsqu'une entreprise dont l'effectif salarié est inférieur à cinquante fait usage de la faculté mentionnée au premier alinéa, le taux appliqué est celui prévu pour les biens des industries du bois. Les règles de décompte des salariés et de franchissement du seuil d'effectifs sont celles prévues à l'article L. 130-1 du code de la sécurité sociale.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, VII, al. 3 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
 
 ##### Article L471-42
 
@@ -322,6 +617,49 @@ Pour l'application de ces dispositions, la base imposable est déterminée sur l
 Ces taux minorés sont déterminés par arrêté du ministre chargé de l'économie, s'agissant de la fraction mentionnée au 1°, entre 0,01 % et 0,02 % et, s'agissant de la fraction mentionnée au 2°, entre 0,005 % et 0,01 %.
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, I, VII, al. 3 et 4, I, VII, al. 7 et 8 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L471-44
+
+Le montant de la taxe est minoré de 40 % pour les opérations, autres que les importations, relatives aux biens suivants, lorsque leur fabrication nécessite l'utilisation de produits métallurgiques à hauteur de la moitié de leur valeur :
+
+1° Les biens des industries de la soudure au sens de l'article L. 471-15 ;
+
+2° Les biens des industries mécaniques au sens de l'article L. 471-18.
+
+La proportion mentionnée au premier alinéa est déterminée à partir du rapport entre le prix d'acquisition des produits métallurgiques et la valeur totale des opérations taxables relatives aux biens concernés déterminée dans les conditions prévues à l'article L. 471-40.
+
+Pour l'application du présent article, les produits métallurgiques s'entendent des produits classés comme tels au sein de la classification statistique des produits associée aux activités définie par le règlement (CE) n° 451/2008 du Parlement européen et du Conseil du 23 avril 2008 établissant une nouvelle classification statistique des produits associée aux activités (CPA) et abrogeant le règlement (CEE) n° 3696/93 du Conseil .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, III, al. 2 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 4 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
+##### Article L471-45
+
+Pour les biens des industries mécaniques au sens de l'article L. 471-18, sont exonérées les opérations, autres que les importations, effectuées par des entreprises dont l'effectif salarié est inférieur à onze.
+
+Les règles de décompte des salariés et de franchissement du seuil d'effectifs sont celles prévues à l'article L. 130-1 du code de la sécurité sociale.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, IV, al. 1 et 2 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
+
+##### Article L471-45-1
+
+Par dérogation au 3° de l'article L. 471-39, la valeur de l'opération mentionnée à l'article L. 471-29-1 est égale au coût de l'incorporation du bien taxable déterminé selon une méthode économiquement pertinente sur la base de la comptabilité de l'entreprise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 4
 
 ### Section 4 : Exigibilité
 
@@ -344,6 +682,18 @@ d) Les biens des industries mécaniques au sens de l'article L. 471-18.
 
 > Loi n° 2003-1312 du 30 décembre 2003 - art. 71, E, V, al. 2, H, VII (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art
 
+#### Article L471-48
+
+Par dérogation à l'article L. 141-2, pour les prestations de service autres que celles mentionnées au 2° de l'article L. 471-47, l'exigibilité intervient au moment de l'encaissement du prix.
+En cas de versements successifs, la taxe devient exigible à chaque encaissement à hauteur du montant concerné.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, A, VI, B, VI, C, VI, D, VI, E, VI, al. 3, H, VIII, al. 3, I bis, VIII, al. 3, I, VIII, al. 3 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
 ### Section 5 : Personnes soumises à obligations fiscales
 
 
@@ -352,6 +702,17 @@ d) Les biens des industries mécaniques au sens de l'article L. 471-18.
 Les règles relatives aux personnes soumises à obligation fiscale pour les taxes sur les produits de l'industrie et de l'artisanat sont déterminées par les dispositions du titre V du livre Ier et par celles de la présente section.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+#### Article L471-50
+
+Est redevable des taxes la personne qui effectue l'opération constituant le fait générateur.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, H, II, al. 1, al. 2, al. 3 (Ab) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
 
 ### Section 6 : Constatation des taxes
 
@@ -486,6 +847,59 @@ Pour les éléments mentionnés à l'article L. 180-1, les taxes exigibles lors 
 
 ### Section 9 : Affectation
 
+
+#### Article L471-58
+
+L'affectation du produit des taxes sur les produits de l'industrie et de l'artisanat aux personnes morales autres que l'Etat est déterminée par les dispositions suivantes :
+
+1° Les articles 5-1 et 5-5 de la loi n° 78-654 du 22 juin 1978 concernant les comités professionnels de développement économique pour les biens suivants :
+
+a) Les biens des industries de l'horlogerie, de la bijouterie-joaillerie, de l'orfèvrerie et des arts de la table au sens de l'article L. 471-4 ;
+
+b) Les biens des industries du cuir, de la chaussure et de la maroquinerie au sens de l'article L. 471-5 ;
+
+c) Sans préjudice du n du 2° du présent article, les biens des industries de l'habillement au sens de l'article L. 471-6 ;
+
+d) Sans préjudice du a du 2°, les biens des industries de l'ameublement au sens de l'article L. 471-7 ;
+
+e) Sans préjudice du b du 2°, les biens des industries du bois au sens de l'article L. 471-8 ;
+
+2° Les articles L. 521-8-1 et L. 521-8-6 du code de la recherche pour les biens suivants :
+
+a) Les biens des industries de l'ameublement au sens de l'article L. 471-7 ;
+
+b) Les biens des industries du bois au sens de l'article L. 471-8 ;
+
+c) Les biens des industries du béton au sens de l'article L. 471-9 ;
+
+d) Les biens des industries des matériaux de construction en terre cuite au sens de l'article L. 471-10 ;
+
+e) Les biens des industries des roches ornementales et de construction au sens de l'article L. 471-11 ;
+
+f) Les biens des industries du papier au sens de l'article L. 471-12 ;
+
+g) Les biens des industries de la plasturgie et des composites au sens de l'article L. 471-13 ;
+
+h) Les biens des industries de la fonderie au sens de l'article L. 471-14 ;
+
+i) Les biens des industries de la soudure au sens de l'article L. 471-15 ;
+
+j) Les biens des industries aérauliques et thermiques au sens de l'article L. 471-16 ;
+
+k) Les biens des industries de la construction métallique au sens de l'article L. 471-17 ;
+
+l) Les biens des industries mécaniques au sens de l'article L. 471-18 ;
+
+m) Les biens des industries des corps gras au sens de l'article L. 471-19 ;
+
+n) Les biens des industries de l'habillement au sens de l'article L. 471-6.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
 
 # PARTIE RÉGLEMENTAIRE
 

@@ -2,8 +2,8 @@
 code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-legislative — livre-IV-financement-de-l-acces-aux-vaca — titre-II-dispositions-fiscales-particulieres-aux-activites-t"
-version_du: 2026-09-03
-articles: 15
+version_du: 2027-01-01
+articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,6 +16,17 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Section 1 : Assujettissement des hébergements et aménagements touristiques à la taxe sur la valeur ajoutée
 
+
+#### Article L421-1
+
+Les règles de la taxe sur la valeur ajoutée spécifiques aux prestations d'hébergement à usage touristique sont prévues par l'article L. 213-260 du code des impositions sur les biens et services et les dispositions du paragraphe 3 de la sous-section 3, de la section 1 du chapitre I er du titre II du livre II du même code.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n° 2004-1391 du 20 décembre 2004 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 36
 
 ### Section 2 : Dispositions particulières à l'investissement dans l'immobilier de loisirs
 
@@ -34,6 +45,17 @@ Les règles applicables aux réductions d'impôt accordées au titre des travaux
 
 ### Section 3 : Dispositions particulières applicables aux agences de voyages et organisateurs de circuits touristiques
 
+
+#### Article L421-4
+
+Les règles de la taxe sur la valeur ajoutée spécifiques aux opérateurs de voyage sont prévues par les dispositions du chapitre III du titre V du livre II du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ## Chapitre 2 : Ressources des collectivités territoriales relatives au tourisme
 
@@ -83,6 +105,17 @@ Les syndicats mixtes qui ne comprennent que des collectivités territoriales ou 
 
 #### Sous-section 2 : Taxe communale sur les entreprises exploitant des engins de remontée mécanique
 
+
+##### Article L422-6
+
+Les règles relatives à l'assujettissement à une taxe communale des entreprises exploitant des engins de remontée mécanique sont déterminées par les articles L. 2333-49 à L. 2333-53 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 36 · Code général des collectivités territoriales - art. L2333-49 · Code général des collectivités territoriales - art. L2333-50 · Code général des collectivités territoriales - art. L2333-51 · Code général des collectivités territoriales - art. L2333-52 · Code général des collectivités territoriales - art. L2333-53
 
 ##### Article L422-7
 
@@ -192,3 +225,15 @@ Les règles relatives à la taxe additionnelle départementale à la taxe de sé
 > Ordonnance n° 2004-1391 du 20 décembre 2004 · ORDONNANCE n°2014-1335 du 6 novembre 2014 - art. 9
 
 #### Sous-section 2 : Taxe départementale sur les entreprises exploitant des engins de remontée mécanique
+
+
+##### Article L422-15
+
+Les règles relatives à la taxe départementale sur les entreprises exploitant des engins de remontée mécanique sont déterminées par les articles L. 3333-4 à L. 3333-7 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n° 2004-1391 du 20 décembre 2004 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 36 · Code général des collectivités territoriales - art. L3333-4 · Code général des collectivités territoriales - art. L3333-5 · Code général des collectivités territoriales - art. L3333-6 · Code général des collectivités territoriales - art. L3333-7

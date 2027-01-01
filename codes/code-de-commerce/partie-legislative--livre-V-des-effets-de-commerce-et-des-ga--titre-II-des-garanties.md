@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-V-des-effets-de-commerce-et-des-ga — titre-II-des-garanties"
-version_du: 2026-12-31
-articles: 75
+version_du: 2027-01-01
+articles: 76
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -280,6 +280,23 @@ A défaut de paiement à l'échéance, le porteur du warrant séparé du récép
  Dans le cas où le souscripteur primitif du warrant l'a remboursé, il peut faire procéder à la vente de la marchandise, comme il est dit à l'alinéa précédent, contre le porteur du récépissé, huit jours après l'échéance et sans qu'il soit besoin d'aucune mise en demeure.
 
 > Ordonnance n°45-1744 du 6 août 1945 - art. 27 (Ab) · Ordonnance 2000-912 2000-09-18 · Loi 2003-7 2003-01-03 art. 50 I (ratification)
+
+#### Article L522-32
+
+I. - Le créancier est payé de sa créance sur le prix, directement et sans formalité de justice, par privilège et préférence à tous créanciers, sans autre déduction que celles :
+
+1° Des impositions et droits de douane sur la marchandise ;
+
+2° Des frais de vente, de magasinage et autres frais pour la conservation de la chose.
+
+II. - Si le porteur du récépissé ne se présente pas lors de la vente de la marchandise, la somme excédant celle qui est due au porteur du warrant est consignée à l'administration du magasin général, comme il est dit à l'article L. 522-30.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°45-1744 du 6 août 1945 - art. 28 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 25
 
 #### Article L522-33
 

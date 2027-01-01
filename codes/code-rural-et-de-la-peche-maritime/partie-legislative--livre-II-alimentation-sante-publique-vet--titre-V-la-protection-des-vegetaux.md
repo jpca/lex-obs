@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-II-alimentation-sante-publique-vet — titre-V-la-protection-des-vegetaux"
 version_du: 2026-12-24
-articles: 116
+articles: 120
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -284,6 +284,37 @@ Les infractions au paiement de cette redevance sont recherchées, constatées et
 Les mesures de refoulement ou de destruction de produits contaminés ordonnées par les agents habilités mentionnés à l'article L. 250-3, sont exécutées aux frais des importateurs et sous le contrôle de l'administration des douanes. Les modalités d'application de ces mesures peuvent être précisées par des arrêtés concertés des ministres chargés de l'agriculture et des finances.
 
 > Code rural L951-17 · Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
+
+##### Article L251-17-1
+
+I.-La délivrance de documents administratifs et la mise en œuvre des contrôles liés à la circulation sur le territoire de l'Union européenne et à l'exportation vers des Etats non membres de l'Union européenne des végétaux, produits végétaux et autres objets mentionnés à l'article L. 201-2 et réalisés par les agents habilités mentionnés à l'article L. 250-3 ou par les organismes mentionnés à l'article L. 201-13 donnent lieu au paiement à l'Etat d'une redevance.
+
+II.-Tout contrôle administratif conduisant à la délivrance d'un certificat officiel en vue de l'exportation vers des Etats non membres de l'Union européenne des végétaux, produits végétaux et autres objets mentionnés au I donne lieu au paiement d'une redevance d'un montant de 15 €.
+
+III. - Tout contrôle administratif conduisant à la délivrance d'une attestation officielle à un opérateur ou à l'autorisation de délivrer des attestations officielles pour un opérateur établi en France aux fins de la mise en circulation de ces végétaux, produits végétaux et autres objets sur le territoire de l'Union européenne donne lieu au paiement d'une redevance de 15 €.
+
+IV.-Donne également lieu au paiement d'une redevance de 15 € tout contrôle tendant à la délivrance d'un des documents mentionnés aux I à III à l'issue duquel la demande de délivrance du document s'est vu opposer une décision de refus.
+
+V.-Toute opération de contrôle technique au lieu de production ou de détention de végétaux, produits végétaux et autres objets donne lieu au paiement d'une redevance qui ne peut excéder 1 500 € et dont le montant est calculé en fonction de la nature et de l'importance des contrôles, laquelle s'évalue sur la base de la quantité, des volumes, des surfaces ou de la masse de végétaux, produits végétaux et autres objets contrôlés mis en circulation sur le territoire de l'Union européenne ou expédiés à destination de pays tiers.
+
+Les modalités de calcul de la redevance sont précisées par arrêté des ministres chargés de l'agriculture et du budget, lequel peut fixer un barème de tarification dégressive lorsque le contrôle porte sur des quantités, surfaces ou volumes importants.
+
+VI.-Le cas échéant, une redevance forfaitaire équivalente à 45 € est due afin de couvrir les frais d'examens ou d'analyses de laboratoire réalisés dans le cadre de ces contrôles par un laboratoire officiel.
+
+VII.-La redevance est due par l'opérateur en charge des végétaux, produits végétaux et autres objets mis en circulation ou exportés. Elle est solidairement due par son représentant lorsque celui-ci agit dans le cadre d'un mandat de représentation indirecte.
+
+VIII.-La redevance est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+L'article L. 180-1 du même code est applicable à la redevance.
+
+IX.-Un décret fixe les conditions d'acquittement de la redevance.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
 
 ##### Article L251-18
 
@@ -593,6 +624,41 @@ Pour l'application du présent article, sont regardés comme incidents, accident
 Un décret en Conseil d'Etat précise les modalités de désignation des organismes auxquels les informations sont adressées, les obligations qui leur incombent ainsi que les modalités de transmission des informations et le contenu de celles-ci.
 
 > LOI n° 2014-1170 du 13 octobre 2014 - art. 50
+
+#### Article L253-8-2
+
+I.-Il est perçu une taxe sur les produits phytopharmaceutiques bénéficiant, en application du règlement (CE) n° 1107/2009 du Parlement européen et du Conseil, du 21 octobre 2009, concernant la mise sur le marché des produits phytopharmaceutiques et abrogeant les directives 79/117/ CEE et 91/414/ CEE du Conseil, et de l'article L. 253-1, d'une autorisation de mise sur le marché ou d'un permis de commerce parallèle.
+
+II.-Cette taxe est due chaque année par le titulaire de l'autorisation ou du permis de commerce parallèle valides au 1er janvier de l'année d'imposition.
+
+III.-Elle est assise, pour chaque produit phytopharmaceutique mentionné au I, sur le montant total, hors taxe sur la valeur ajoutée, des ventes réalisées au cours de l'année civile précédente, à l'exclusion des ventes des produits qui sont expédiés vers un autre Etat membre de l'Union européenne ou exportés hors de l'Union européenne.
+
+IV.-Le taux de la taxe, plafonné à 3,5 % du chiffre d'affaires mentionné au III, est fixé par arrêté conjoint des ministres chargés de l'agriculture et du budget. Le montant de la taxe est arrondi dans les conditions prévues à l'article 1724 du code général des impôts.
+
+V.-(abrogé)
+
+VI. - Le produit de la taxe est affecté :
+
+1° A l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, à hauteur d'un plafond annuel, pour financer la mise en place du dispositif de phytopharmacovigilance défini à l'article L. 253-8-1 du présent code et pour améliorer la prise en compte des préjudices en lien direct avec l'utilisation des produits phytopharmaceutiques ;
+
+2° Au fonds d'indemnisation des victimes de pesticides mentionné à l'article L. 723-13-3, aux fins de la prise en charge par celui-ci des réparations versées aux personnes mentionnées au 2° de l'article L. 491-1 du code de la sécurité sociale ainsi que du complément d'indemnisation mentionné au onzième alinéa du même article L. 491-1, pour sa part restante.
+
+VII.-La taxe est déclarée et liquidée par le redevable aux dates déterminées par arrêté du ministre chargé du budget. La périodicité des déclarations et paiements est au plus mensuelle et au moins annuelle.
+
+En cas de cessation d'activité du redevable, le montant dû au titre de l'année de cessation d'activité est établi immédiatement. La taxe est déclarée, acquittée et, le cas échéant, régularisée selon les modalités prévues pour la taxe sur la valeur ajoutée dont il est redevable ou, à défaut, dans les soixante jours suivant la cessation d'activité.
+
+VIII.-L'article L. 180-1 du code des impositions sur les biens et services est applicable à cette redevance.
+
+ IX.-Le redevable est soumis à obligation de représentation fiscale dans les conditions par les dispositions du chapitre II du titre V du livre I er du code des impositions sur les biens et services.
+
+X.-Le I de l'article 1647 du code général des impôts n'est pas applicable à la taxe prévue au présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
 
 #### Article L253-8-4
 
@@ -1209,6 +1275,27 @@ Les conditions dans lesquelles les autorisations et les permis prévus à la pr�
 
 > ORDONNANCE n°2015-615 du 4 juin 2015 - art. 1
 
+#### Article L255-13-1
+
+I.-Il est interdit aux personnes publiques mentionnées à l'article L. 1 du code général de la propriété des personnes publiques d'utiliser ou de faire utiliser des engrais de synthèse pour l'entretien des espaces relevant de leur domaine public ou privé, hors terrains à vocation agricole.
+
+II.-La mise sur le marché, la délivrance, l'utilisation et la détention d'engrais de synthèse pour un usage non professionnel sont interdites.
+
+III.-L'utilisation non agricole des engrais de synthèse est interdite dans les propriétés privées, hors terrains à vocation agricole définis au premier alinéa de l'article L. 143-1.
+
+IV.-L'interdiction prévue aux I et III du présent article ne s'applique pas aux équipements sportifs, y compris aux hippodromes et terrains d'entraînement de chevaux de courses, pour lesquels l'utilisation d'engrais de synthèse est nécessaire afin d'obtenir la qualité permettant la pratique sportive. Au plus tard le 1er janvier 2025, sous l'égide des ministres chargés des sports et de l'environnement, en concertation avec les acteurs concernés, est élaborée une feuille de route, basée sur un bilan de l'utilisation d'engrais de synthèse pour l'entretien des équipements sportifs et de ses impacts, qui définit une trajectoire, avec des échéances et des objectifs chiffrés, permettant une généralisation de bonnes pratiques environnementales en matière de gestion de la fertilisation des équipements sportifs.
+
+V.-Les interdictions mentionnées aux I à III ne s'appliquent pas aux engrais utilisables en agriculture biologique et pour l'entretien de monuments historiques.
+
+Un décret définit les modalités d'application du présent article.
+
+**Notes :**
+
+> Conformément au III de l’article 269 de la loi n° 2021-1104 du 22 août 2021, ces dispositions entrent en vigueur à la date prévue par le décret mentionné au dernier alinéa de l'article L. 255-13-1 du code rural et de la pêche maritime, et au plus tard le 1er janvier 2027.
+>
+
+> LOI n°2021-1104 du 22 août 2021 - art. 269 (V)
+
 ### Section 3 : Mesures de surveillance des effets et de l'efficacité des produits
 
 
@@ -1288,6 +1375,23 @@ Les organismes d'inspection chargés de ce contrôle ainsi que les organismes de
 Les agents qualifiés pour rechercher et constater les infractions à ces dispositions et aux textes pris pour leur application sont, outre les agents mentionnés aux 1° à 6° et au dernier tiret du dernier alinéa du I de l'article L. 205-1, ceux mentionnés au II de l'article L. 251-18 du présent code et les fonctionnaires et agents mentionnés à l'article L. 172-4 du code de l'environnement.
 
 > LOI n°2020-1525 du 7 décembre 2020 - art. 83
+
+### Article L256-2-1
+
+Un organisme apporte à l'autorité administrative son appui technique dans la définition et la mise en œuvre des procédures de contrôle prévues à l'article L. 256-2 ainsi que son expertise pour la recherche et la constatation des infractions aux prescriptions mentionnées à l'article L. 256-1.
+
+Les conditions dans lesquelles est désigné cet organisme et le contenu des missions qui lui sont confiées sont précisés par voie réglementaire.
+
+Les organismes d'inspection mentionnés à l'article L. 256-2 s'acquittent annuellement auprès de l'organisme mentionné au premier alinéa. L'article L. 180-1 du code des impositions sur les biens et services est, s'agissant du recouvrement et du contentieux, applicable à ces sommes.
+
+Le recouvrement de ces sommes est assuré par le comptable de l'organisme mentionné au même premier alinéa selon les procédures, sûretés, garanties et sanctions applicables aux taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées comme pour les taxes sur le chiffre d'affaires.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
 
 ### Article L256-3
 

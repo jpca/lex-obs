@@ -2,7 +2,7 @@
 code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-reglementaire-arretes — titre-IV-le-recouvrement-de-l-impot"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

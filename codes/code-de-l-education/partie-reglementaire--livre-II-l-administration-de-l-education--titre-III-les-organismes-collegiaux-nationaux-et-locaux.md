@@ -2,8 +2,8 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-II-l-administration-de-l-education — titre-III-les-organismes-collegiaux-nationaux-et-locaux"
-version_du: 2026-12-30
-articles: 209
+version_du: 2027-01-01
+articles: 210
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -142,6 +142,37 @@ Le remplacement d'un membre titulaire mentionné au 2° (e) de l'article R. 231-
 Un membre suppléant ne peut siéger qu'en l'absence du membre titulaire qu'il remplace. Les membres suppléants désignés, au titre d'un collège, pour représenter une organisation syndicale, une association de parents d'élèves, une association d'étudiants ou une association périscolaire peuvent siéger pour remplacer indifféremment tout membre titulaire du même collège et de la même organisation ou association.
 
 > Décret 90-468 1990-06-07 art. 3 · Décret n°90-468 du 7 juin 1990 - art. 3 (Ab) · Décret n°2004-703 du 13 juillet 2004 · DÉCRET n°2015-856 du 13 juillet 2015 - art. 1
+
+#### Article R231-4
+
+Le Conseil supérieur de l'éducation comprend une section permanente, composée de cinquante-trois membres du conseil, ainsi répartis :
+
+1° Vingt-quatre membres représentant les enseignants, les enseignants-chercheurs et les autres personnels de l'enseignement public ainsi que les établissements d'enseignement privés et leurs personnels, à savoir :
+
+a) Vingt et un membres représentant le personnel des établissements d'enseignement public élus par les représentants des catégories mentionnées au 1° (a, c, d, e et f) de l'article R. 231-2 ;
+
+b) Trois membres représentant les établissements d'enseignement privés et leurs personnels, élus par les membres mentionnés au 1° (g) de l'article R. 231-2 ;
+
+2° Quatorze membres représentant les usagers, élus par les membres mentionnés au 2° de l'article R. 231-2 ;
+
+3° Quinze membres représentant les collectivités territoriales, les associations périscolaires et les grands intérêts culturels, éducatifs, sociaux et économiques, à savoir :
+
+a) Six membres élus par les membres cités au 3° (a) de l'article R. 231-2 ;
+
+b) Neuf membres représentant les associations périscolaires, les grands intérêts culturels, éducatifs, sociaux et économiques élus par les membres mentionnés au 3° (b) et (c) de l'article R. 231-2.
+
+Chaque siège est occupé par un membre titulaire et deux membres suppléants. Les membres titulaires de la section permanente sont élus parmi les membres titulaires. Les membres suppléants sont élus parmi les membres titulaires ou suppléants du conseil.
+
+Le ministre chargé de l'éducation ou son représentant préside la section permanente du Conseil supérieur de l'éducation.
+
+En dehors des sessions plénières, la section permanente exerce l'ensemble des attributions dévolues au Conseil supérieur de l'éducation.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du l'article 2 du décret précité, entrent en vigueur à compter du prochain renouvellement général du Conseil supérieur de l'éducation.
+>
+
+> Décret 90-468 1990-06-07 art. 4 · Décret n°90-468 du 7 juin 1990 - art. 4 (Ab) · Décret n°2004-703 du 13 juillet 2004 · Décret n°2026-1166 du 11 décembre 2026 - art. 2
 
 #### Article R231-5
 

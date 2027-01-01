@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-II-des-societes-commerciales-et-de — titre-II-dispositions-particulieres-aux-diverses-societes-co"
-version_du: 2026-12-31
-articles: 400
+version_du: 2027-01-01
+articles: 410
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1076,6 +1076,77 @@ Le conseil de surveillance peut autoriser le remboursement des frais de voyage e
 Les dispositions des articles R. 225-34-2 à R. 225-34-6 sont applicables aux membres représentant les salariés et aux membres représentant les salariés actionnaires au conseil de surveillance. Pour l'application de ces dispositions le conseil de surveillance exerce les attributions dévolues au conseil d'administration.
 
 > Décret n°2019-1308 du 6 décembre 2019 - art. 1
+
+#### Sous-section 3 : Dispositions visant à un meilleur équilibre entre les femmes et les hommes
+
+
+##### Article R225-60-3
+
+En vue de respecter l'obligation de représentation équilibrée des femmes et des hommes prévue aux articles L. 225-27-2 et L. 225-79-3, le nombre minimal des administrateurs ou membres du conseil de surveillance salariés ou représentant les salariés du sexe sous-représenté est fixé conformément au tableau de l'annexe 2-3 du présent code.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 1
+
+##### Article R225-60-4
+
+Lorsque, dans les sociétés mentionnées au I de l'article L. 225-27-1 et au I de l'article L. 225-79-2, les statuts prévoient qu'un nombre d'administrateurs ou de membres du conseil de surveillance représentant les salariés sont désignés par les organisations syndicales, chacune d'elles désigne successivement par ordre décroissant des suffrages obtenus au premier tour des élections mentionnées aux articles L. 2122-1 et L. 2122-4 du code de travail, un administrateur ou un membre du conseil de surveillance dont le sexe est compatible avec l'exigence d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3, compte tenu des désignations déjà effectuées.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 1
+
+##### Article R225-60-5
+
+Lorsque deux collèges votent séparément pour l'élection des administrateurs ou membres du conseil de surveillance salariés en application du troisième alinéa de l'article L. 225-28, les statuts déterminent celui des collèges dont les élus devront, le cas échéant, être désignés en fonction des résultats de l'autre collège pour respecter la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3.
+
+Lorsqu'il y a un seul siège à pourvoir dans un collège électoral en application du cinquième alinéa du même article, et que le sexe du candidat susceptible d'être déclaré élu est de nature à compromettre le respect de la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3, en raison des résultats de l'élection dans l'autre collège électoral désigné prioritaire en application du précédent alinéa, ce candidat est désigné comme remplaçant et son remplaçant est déclaré élu.
+
+Lorsque l'élection a lieu au scrutin de liste en application du sixième alinéa du même article, et qu'au regard de ceux qui ont déjà été attribués, l'attribution d'un siège à un candidat susceptible d'être déclaré élu à la suite du vote dans un collège électoral est de nature à compromettre le respect de la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3 en raison du résultat de l'élection tenue au sein de l'autre collège électoral désigné prioritaire en application du premier alinéa, celui du sexe sous-représenté qui succède immédiatement à ce candidat sur la même liste est déclaré élu à sa place.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 1
+
+##### Article R225-60-6
+
+Lorsque la désignation du remplaçant en application du 1° du I de l'article L. 225-34 est de nature à compromettre le respect de la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3, une nouvelle élection est organisée dans le collège électoral concerné selon des modalités permettant de satisfaire à ladite règle d'équilibre.
+
+Lorsque la désignation prévue par le 2° du I de l'article L. 225-34 est de nature à compromettre le respect de la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3, le siège vacant est pourvu par le premier candidat du sexe sous-représenté figurant sur la même liste immédiatement après le dernier candidat élu. A défaut de candidat du sexe sous-représenté figurant sur la même liste, une nouvelle élection est organisée.
+
+Lorsque le siège vacant est pourvu par une nouvelle désignation selon les mêmes modalités en application du 3° du I de l'article L. 225-34, l'institution ou l'organisation chargée de cette désignation respecte la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3.
+
+Par dérogation aux modalités prévues par le premier alinéa et la seconde phrase du deuxième alinéa du présent article, les statuts peuvent prévoir que, en lieu et place d'une nouvelle élection, le siège vacant est pourvu selon l'une des modalités prévues aux 2° et 3° du III de l'article L. 225-27-1, sous réserve que l'administrateur ou le membre du conseil de surveillance représentant les salariés désigné remplisse les conditions d'éligibilité qui s'appliquent aux administrateurs ou membres du conseil de surveillance représentant les salariés élus et que cette désignation respecte la règle d'équilibre entre les femmes et les hommes fixée aux articles L. 225-27-2 et L. 225-79-3.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+> Conformément à l'article 3 du décret n° 2025-744 du 30 juillet 2025 :
+>
+> Lorsque, au regard de ceux qui ont déjà été attribués, l'attribution d'un siège d'administrateur ou de membre du conseil de surveillance représentant les salariés à un candidat élu selon les modalités prévues au quatrième alinéa du I de l'article 8 de l'ordonnance du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique susvisée ne permet pas de respecter la règle d'équilibre entre les femmes et les hommes fixée aux deuxième et troisième alinéas du même article, le candidat du sexe sous-représenté qui lui succède immédiatement sur la même liste est déclaré élu, sans préjudice de l'application du deuxième alinéa de l'article 16 de la loi du 26 juillet 1983 relative à la démocratisation du secteur public susvisée. Le cas échéant, cette opération est réitérée sur chaque liste successivement dans l'ordre décroissant des suffrages obtenus.
+>
+> Les dispositions de l'article R. 225-60-6 du code de commerce sont applicables au siège vacant pourvu en application du dernier alinéa du I de l'article 8 de la même ordonnance.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 1
 
 ### Section 3 : Des assemblées d'actionnaires
 
@@ -4188,6 +4259,17 @@ En application de l'article L. 22-10-21-1, afin de garantir l'identification et 
 #### Sous-section 3 : Des assemblées d'actionnaires
 
 
+##### Article R22-10-20
+
+Par dérogation au premier alinéa de l'article R. 225-67, lorsque les actions de la société sont admises aux négociations sur un marché réglementé, l'avis de convocation prévu à l'article R. 225-66 est inséré au seul Bulletin des annonces légales obligatoires.
+
+**Notes :**
+
+> Conformément à l'article 59 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 52 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 52
+
 ##### Article R22-10-21
 
 Les dispositions de l'article R. 225-72 ne s'appliquent pas lorsque les actions de la société sont admises aux négociations sur un marché réglementé.
@@ -4491,3 +4573,85 @@ I.-La politique de rémunération mentionnée au I de l'article L. 22-10-76 comp
  V.-La politique de rémunération, accompagnée de la date et du résultat du dernier vote de l'assemblée générale sur la résolution mentionnée au II de l'article L. 22-10-76, est rendue publique sur le site internet de la société le jour ouvré suivant celui du vote et restent gratuitement à la disposition du public au moins pendant la période où elle s'applique.
 
 > Décret n°2020-1742 du 29 décembre 2020 - art. 9
+
+### Section 4 : Dispositions communes visant à un meilleur équilibre entre les femmes et les hommes
+
+
+#### Article D22-10-40-1
+
+Dans les sociétés mentionnées aux articles L. 22-10-3 bis, L. 22-10-18-2, L. 22-10-21 bis et L. 22-10-74-1, un processus de sélection des candidats en vue de leur désignation ou de leur élection aux fonctions d'administrateur ou de membre du conseil de surveillance ou du directoire, reposant sur leurs qualifications, est mis en place, respectivement, par le conseil d'administration ou par le conseil de surveillance.
+
+Les critères de sélection sont définis préalablement à ce processus en termes clairs et précis en vue d'une appréciation comparative des qualifications de chaque candidat.
+
+Ces critères sont appliqués de manière non discriminatoire tout au long du processus de sélection, notamment lors de la préparation des avis de vacance, de la phase de présélection, de la constitution des listes restreintes de candidats et de l'établissement des réserves de candidats sélectionnés, le cas échéant.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 2
+
+#### Article D22-10-40-2
+
+Lorsque des candidats disposent de qualifications égales en termes d'aptitude, de compétence et de performances professionnelles, la priorité est accordée au candidat du sexe sous-représenté.
+
+Toutefois, les règles de procédure mises en place par le conseil d'administration ou le conseil de surveillance peuvent faire exception à cette priorité en faveur d'un candidat de l'autre sexe, pour des motifs d'une importance supérieure, tels que la poursuite d'autres politiques en matière de diversité, dans le cadre d'une appréciation objective tenant compte de la situation particulière du candidat de l'autre sexe et fondée sur des critères non discriminatoires.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 2
+
+#### Article D22-10-40-3
+
+Lorsqu'il en fait la demande, tout candidat ayant été admis au processus de sélection en vue d'une désignation aux fonctions d'administrateur, de membre du conseil de surveillance ou du directoire est informé :
+
+1° Des critères définis en application de l'article D. 22-10-40-1 ;
+
+2° De l'appréciation comparative objective des candidats qui a été opérée en fonction de ces critères ;
+
+3° Le cas échéant, des motifs exceptionnels ayant conduit à choisir un candidat de l'autre sexe au vu des règles fixées en application du second alinéa de l'article D. 22-10-40-2.
+
+Les informations mentionnées aux 1° à 3° sont communiquées sans préjudice du respect des secrets protégés par la loi et, le cas échéant, des règles fixées par le règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données et la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 2
+
+#### Article R22-10-40-4
+
+Lorsque, à l'occasion d'un litige impliquant une société mentionnée aux articles L. 22-10-3 bis, L. 22-10-18-2, L. 22-10-21 bis et L. 22-10-74-1, un candidat non retenu du sexe sous-représenté soumet au juge des éléments de fait susceptibles de faire présumer qu'il possédait des qualifications égales à celles du candidat du sexe sur-représenté sélectionné, il appartient à la société de prouver que le choix du candidat retenu était justifié par des motifs exceptionnels au vu des règles fixées en application du second alinéa de l'article D. 22-10-19-2. Le juge forme sa conviction après avoir ordonné, en cas de besoin, toutes les mesures d'instruction qu'il estime utiles.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 2
+
+#### Article D22-10-40-5
+
+Lorsque le processus de sélection des candidats en vue de la désignation à un poste d'administrateur ou de membre du conseil de surveillance ou du directoire se fait par un vote des actionnaires ou des salariés, les électeurs sont informés des mesures prises pour le respect de l'équilibre entre les femmes et les hommes, notamment celles prévues par la présente section, et des conséquences auxquelles s'expose la société en cas de non-respect de ses obligations à cet égard.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2025-744 du 30 juillet 2025, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur à compter du 1er janvier 2027.
+>
+> Toutefois, dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, dans sa rédaction résultant de l'ordonnance du 15 octobre 2024 portant transposition de la directive (UE) 2022/2381 du Parlement européen et du Conseil du 23 novembre 2022 relative à un meilleur équilibre entre les femmes et les hommes parmi les administrateurs des sociétés cotées et à des mesures connexes susvisée, les articles 1er, 3 et 4 du dudit décret sont applicables à compter du 1er janvier 2026, et l'article 2 est applicable à compter du 30 juin 2026.
+>
+
+> Décret n°2025-744 du 30 juillet 2025 - art. 2

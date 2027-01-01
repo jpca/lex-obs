@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-Ier-le-contrat — titre-II-regles-relatives-aux-assurances-de-dommages"
-version_du: 2026-12-13
-articles: 45
+version_du: 2027-01-01
+articles: 54
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -362,6 +362,37 @@ L'assuré ne peut souscrire un contrat d'assurance pour couvrir la part de risqu
 
 > Décret n°2022-1737 du 30 décembre 2022 - art. 1
 
+#### Article D125-5-1
+
+I. - Pour chaque évènement qui, dans une commune, a fait l'objet d'une décision de reconnaissance de l'état de catastrophe naturelle au sens de l'article L. 125-1, ou pour chaque succession d'aléas naturels lorsqu'ils sont intervenus sur une période courte au sens de l'article L. 125-2, le montant de cette franchise est appliqué pour chaque contrat :
+
+1° Une fois par véhicule terrestre à moteur ;
+
+2° Une fois par établissement professionnel ;
+
+3° Sur la totalité des dommages causés sur les biens couverts par un même contrat pour les autres biens ou par risque pour les contrats couvrant plusieurs risques, le cas échéant lors de la succession d'aléas au sens du premier alinéa.
+
+Au sens de la présence section, l'établissement professionnel recouvre l'ensemble des locaux professionnels couverts par un même contrat et sis à la même adresse.
+
+II. - Pour l'application de la présente section, et sans préjudice des dispositions des alinéas précédents, une succession d'aléas naturels intervenus sur une période courte au sens de l'article L. 125-2 est caractérisée lorsque les conditions suivantes sont réunies :
+
+ 1° Pour chacun des évènements composant la succession d'aléas naturels, une décision de reconnaissance de l'état de catastrophe naturelle a été prise sur la commune où les dommages ont eu lieu sur le fondement de l'article L. 125-1 ;
+
+ 2° Le délai séparant chacune des périodes de reconnaissance successives correspondant à ces évènements est inférieur à une durée fixée par arrêté conjoint des ministres chargés de l'économie, du budget, de l'intérieur, des outre-mer, de la transition écologique et de l'aménagement du territoire. Ce délai correspond à la durée séparant le dernier jour de chaque évènement de la succession d'aléas naturels et le premier jour de l'évènement suivant ;
+
+ 3° La période de reconnaissance de chacun de ces évènements est inférieure à une durée fixée par arrêté conjoint des ministres chargés de l'économie, des comptes publics, de l'intérieur, des outre-mer, de la transition écologique et de la cohésion des territoires ;
+
+ 4° Les évènements ayant fait l'objet d'une reconnaissance sont de la même nature, telle que mentionnée dans l'arrêté de reconnaissance prévu au quatrième alinéa de l'article L. 125-1 du présent code, ou ont pour origine le même évènement météorologique.
+
+ Lorsqu'une succession d'aléas naturels est constatée, le contrat servant de référence au calcul du montant et à l'application de la franchise est celui en vigueur lors du premier évènement reconnu comme une catastrophe naturelle.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1318 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027. Les dispositions du décret précité sont applicables aux sinistres survenus à compter de cette date. Pour l'appréciation de l'existence d'une succession d'évènements au sens de l'article D. 125-5-1, il ne peut être tenu compte d'évènements antérieurs à cette même date.
+>
+
+> Décret n°2026-1318 du 28 décembre 2026 - art. 1
+
 #### Article D125-5-2
 
 Pour l'application des articles D. 125-5-3, D. 125-5-4, D. 125-5-5, D. 125-5-6, D. 125-5-7 et D. 125-5-8, chaque contrat contient des indications suffisamment précises permettant d'identifier l'usage des biens couverts par ce contrat et prévoit, pour les biens à usage professionnel, la surface de l'établissement professionnel auxquels ils se rattachent.
@@ -479,6 +510,17 @@ Pour les biens autres que ceux visés aux articles D. 125-5-3 à D. 125-5-7-1, l
 >
 
 > Décret n°2025-613 du 1er juillet 2025 - art. 2
+
+#### Article D125-5-8
+
+En cas de perte d'exploitation, une franchise est applicable sur une partie de l'indemnité due au titre d'un évènement ayant fait l'objet d'une décision de reconnaissance de l'état de catastrophe naturelle au sens de l'article L. 125-1, ou sur une partie du montant total des indemnités perçues pour de tels évènements lorsqu'ils se sont succédés sur une période courte selon les modalités prévues par l'article D. 125-5-1. Les modalités de fixation de cette franchise sont déterminées par un arrêté conjoint des ministres chargés de l'économie, des comptes publics, de l'intérieur et des outre-mer et de la transition écologique et de la cohésion des territoires.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1318 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027. Les dispositions du décret précité sont applicables aux sinistres survenus à compter de cette date. Pour l'appréciation de l'existence d'une succession d'évènements au sens de l'article D. 125-5-1, il ne peut être tenu compte d'évènements antérieurs à cette même date.
+>
+
+> Décret n°2026-1318 du 28 décembre 2026 - art. 2
 
 #### Article D125-5-9
 
@@ -770,3 +812,159 @@ la victime est présumée avoir subi les dommages mentionnés au descriptif et l
 Les montants mentionnés au présent article sont révisés en fonction des variations de l'indice du coût de la construction publié par l'Institut national de la statistique et des études économiques constatées entre la date de publication du décret n° 2005-1466 du 28 novembre 2005 et la date de publication de l'arrêté mentionné à l'article R. 128-1.
 
 > Décret 90-697 1990-08-01 · Décret n°2005-1466 du 28 novembre 2005 - art. 1 () JORF 30 novembre 2005
+
+## Chapitre XI : L'assurance des dommages résultant d'émeutes
+
+
+### Article R12-11-1
+
+La commission mentionnée au II de l'article L. 12-11-1 constate l'existence d'une émeute au seul regard des critères définis aux I et II du même article, tels que précisés par le présent chapitre. Ce constat est sans incidence sur l'application des dispositions de l'article L. 211-10 du code de la sécurité intérieure.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-2
+
+Les services de l'Etat communiquent à la commission de qualification des émeutes tout élément utile à l'appréciation des événements dont elle est saisie.
+
+Les éléments qui lui sont communiqués sont confidentiels. Ils ne peuvent être ni diffusés ni utilisés dans un autre cadre que celui des travaux de la commission.
+
+Les entreprises d'assurance lui transmettent, de leur propre initiative ou à sa demande, dans les meilleurs délais, les estimations les plus fiables dont elles disposent quant aux dommages subis par leurs assurés, en indiquant, le cas échéant, le degré d'incertitude, ainsi que toute autre information utile. Le maire de la commune concernée, de sa propre initiative ou à la demande de la commission, lui transmet également tout élément utile à son appréciation.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-3
+
+I. - La qualification d'émeute vaut, sur le territoire d'une même commune, pour l'ensemble des faits s'y rattachant et ayant causé des dommages.
+
+Pour l'application du II de l'article L. 12-11-1, une action collective est qualifiée d'émeute, sur le territoire d'une commune, dès lors que les deux critères cumulatifs suivants sont réunis :
+
+1° Le nombre de personnes participant aux violences occasionnées par l'action collective est d'une importance suffisante. Ce critère est présumé rempli lorsque ce nombre est supérieur à 150 ;
+
+2° Le préjudice économique résultant de l'action collective excède, sur le territoire de la commune considérée, au moins un des seuils fixés par arrêté du ministre chargé de l'économie portant sur :
+
+a) Le montant des dommages matériels directs subis par les biens assurés, y compris les véhicules terrestres à moteur, tel qu'estimé par les assureurs dans les derniers documents transmis à la commission avant sa décision ;
+
+b) Le montant des dommages matériels directs affectant les bâtiments publics, tel que constaté par l'assureur ou l'architecte des Bâtiments de France ;
+
+c) Le nombre minimal, fixé par le même arrêté, de sinistres déclarés aux assureurs concernant des dommages matériels directs subis par les biens assurés, y compris les véhicules terrestres à moteur, d'un montant au moins égal au seuil que cet arrêté détermine ;
+
+Sont pris en compte pour l'application du présent 2° les dommages matériels directs causés par les participants à l'action collective comme par l'action en réponse des forces de l'ordre.
+
+La commission tient compte des mesures de maintien et de rétablissement de l'ordre mises en œuvre sur le territoire national pour contenir les troubles résultant de l'action collective.
+
+II. - Lorsque la commission constate l'existence d'une émeute dans une commune en application du I du présent article, elle peut décider d'étendre cette qualification aux communes contiguës.
+
+III. - Pour l'application du présent article, les arrondissements de Paris, de Lyon et de Marseille sont assimilés à des communes.
+
+IV. - Pour l'application du 2° du I en Guadeloupe, en Guyane, en Martinique, à la Réunion, à Mayotte, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, l'arrêté mentionné à ce 2° peut moduler les seuils qu'il fixe pour tenir compte des spécificités locales du recours à l'assurance.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-4
+
+La commission comprend :
+
+1° Un membre du Conseil d'Etat, désigné par le vice-président du Conseil d'Etat, qui en assure la présidence ;
+
+2° Le directeur du budget ou son représentant ;
+
+3° Le directeur général du Trésor ou son représentant ;
+
+4° Un expert en matière de sécurité publique, nommé par arrêté du ministre de l'intérieur, pour un mandat de trois ans renouvelable une fois ;
+
+5° Un expert en assurance et réassurance des risques extrêmes nommé par arrêté du ministre chargé de l'économie, pour un mandat de trois ans renouvelable une fois.
+
+Le directeur général de la caisse centrale de réassurance ou son représentant participe aux réunions de la commission, sans voix délibérative.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-5
+
+La commission peut être saisie par :
+
+1° Le ministre de l'intérieur ou le ministre chargé des collectivités locales ;
+
+2° Le ministre chargé de l'économie ou du budget ;
+
+3° Le préfet d'un département, ou le préfet de police à Paris, affecté par un événement susceptible d'être qualifié d'émeute ;
+
+4° Toute entreprise d'assurance ayant conclu un contrat mentionné au I de l'article L. 12-11-1 couvrant des biens ayant fait l'objet de dommages matériels directs résultant d'un événement susceptible d'être qualifié d'émeute.
+
+La saisine de la commission s'effectue auprès du secrétariat de la commission, assuré par la caisse centrale de réassurance ou l'une de ses filiales.
+
+Seules sont recevables les saisines intervenues avant l'expiration d'un délai de trois mois après la fin de l'événement susceptible d'être qualifié d'émeute.
+
+Lorsque la commission est saisie, son secrétariat informe par tout moyen le préfet de département ou le préfet de police à Paris. Ces derniers informent à leur tour les élus locaux des territoires concernés.
+
+La commission peut aussi être sollicitée par la caisse centrale de réassurance pour la réalisation des études dont elle est chargée conformément au cinquième alinéa de l'article L. 427-3.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-6
+
+La commission se réunit sur convocation de son président, qui fixe l'ordre du jour.
+
+Sauf urgence, les membres de la commission reçoivent, cinq jours ouvrés au moins avant la réunion, une convocation comportant la date, le lieu, l'ordre du jour et, le cas échéant, les documents nécessaires à l'examen des affaires qui y sont inscrites.
+
+La commission peut, sur décision de son président, entendre toute personne extérieure. Les échanges sont strictement confidentiels.
+
+La commission entend les représentants des entreprises d'assurance et de réassurance en faisant la demande.
+
+Le quorum est atteint lorsque la moitié au moins des membres composant la commission sont présents. Lorsque le quorum n'est pas atteint, la commission délibère valablement sans condition de quorum après une nouvelle convocation portant sur le même ordre du jour et spécifiant qu'aucun quorum ne sera exigé.
+
+La commission se prononce à la majorité des voix des membres présents. Le président a voix prépondérante en cas de partage égal des voix.
+
+Les membres de la commission ne peuvent prendre part aux délibérations lorsqu'ils ont, directement ou indirectement, un intérêt personnel à l'affaire qui en est l'objet.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1
+
+### Article R12-11-7
+
+La commission se prononce dans un délai d'un mois à compter de sa saisine.
+
+Ce délai peut être prorogé d'un mois par décision du président de la commission lorsque des compléments d'information sont nécessaires au regard de la durée de l'action considérée ou lorsque les événements les plus récents s'y rattachant se sont produits après la saisine de la commission.
+
+Lorsque la complexité des faits ou l'instruction de la demande le justifie, le délai peut faire l'objet de nouvelles prorogations par décision motivée du président de la commission, sans que la durée totale d'examen puisse excéder six mois à compter de la saisine.
+
+Les décisions de prorogation sont notifiées aux personnes ayant saisi la commission avant l'expiration du délai en cours.
+
+La décision de la commission précise, pour chaque commune concernée par la saisine, s'il y a lieu de reconnaître ou non l'existence d'une émeute au sens du I de l'article L. 12-11-1. Le cas échéant, elle précise la période couverte par l'émeute. La décision est motivée et mentionne les voies et délais de recours.
+
+La décision est publiée au bulletin officiel de l'administration centrale. Elle est notifiée à chaque personne ayant saisi la commission, aux maires des communes concernées et au préfet de département ou au préfet de police à Paris.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 1

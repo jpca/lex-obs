@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-IX-dispositions-relatives-a-l-outr — titre-V-dispositions-applicables-dans-les-iles-wallis-et-fut"
-version_du: 2026-12-31
-articles: 67
+version_du: 2027-01-01
+articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1403,6 +1403,21 @@ Les troisième et dernier alinéas du I de l'article L. 443-2 sont supprimés.
 Les deuxième et troisième alinéas du II de l'article L. 443-2 sont supprimés.
 
 > Ordonnance n°2019-359 du 24 avril 2019 - art. 4
+
+### Article L954-3-3
+
+L'article L. 441-9 est ainsi modifié :
+
+1° Les mots : “ dans les conditions prévues en application de l'article L. 216-34 du code des impositions sur les biens et services ” sont remplacés par les mots : “ dès la réalisation de la livraison ou de la prestation de services ” ;
+
+2° Les mots : “ des dérogations spécifiques aux opérations mentionnées à l'article L. 216-28 du code des impositions sur les biens et services prévues en application de l'article L. 216-33 du même code ” sont supprimés.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ### Article L954-3-4
 

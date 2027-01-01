@@ -2,8 +2,8 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-IV-les-personnels-de-la-recherche — titre-IV-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-09-01
-articles: 5
+version_du: 2027-01-01
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,6 +32,38 @@ Les dispositions statutaires relatives aux fonctionnaires de l'Etat et de ses é
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
 
+### Article R445-2
+
+Indépendamment des dispositions prévues à l'article R. 445-1 et sous réserve des adaptations prévues par le présent chapitre, sont applicables dans les îles Wallis et Futuna les dispositions des articles mentionnés dans le tableau ci-dessous, dans leur rédaction résultant du décret n° 2023-1321 du 27 décembre 2023 sauf mention contraire dans le même tableau :
+
+ | DISPOSITIONS APPLICABLES
+ | DANS LEUR RÉDACTION
+
+ | R. 411-1
+ |
+
+ | R. 411-2
+ | Résultant du décret n° 2026-1239 du 22 décembre 2026
+
+ | R. 411-3
+ |
+
+ | R. 411-4
+ | Résultant du décret n° 2026-1239 du 22 décembre 2026
+
+ | R. 412-22 à R. 412-26
+ |
+
+ | R. 431-30 à R. 431-39
+ |
+
+**Notes :**
+
+> Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1321 du 27 décembre 2023 - art · Décret n°2026-1239 du 22 décembre 2026 - art. 15
+
 ### Article R445-3
 
 Pour l'application des articles R. 412-22 et R. 431-31 dans les îles Wallis et Futuna, les références à la caisse primaire d'assurance maladie et aux indemnités journalières prévues par le code de la sécurité sociale sont remplacées par les références aux dispositions ayant le même objet applicables localement.
@@ -56,6 +88,38 @@ Pour l'application des articles R. 412-22 et R. 431-31, les références à la c
 Les dispositions statutaires relatives aux fonctionnaires de l'Etat et de ses établissements publics, fixées par le chapitre Ier du titre Ier et par le titre II, sont applicables de plein droit en Nouvelle-Calédonie.
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
+
+### Article R447-2
+
+Indépendamment des dispositions prévues à l'article R. 447-1 et sous réserve des adaptations prévues par le présent chapitre, sont applicables en Nouvelle-Calédonie les dispositions des articles mentionnés dans le tableau ci-dessous, dans leur rédaction résultant du décret n° 2023-1321 du 27 décembre 2023 sauf mention contraire dans le même tableau :
+
+ | DISPOSITIONS APPLICABLES
+ | DANS LEUR RÉDACTION
+
+ | R. 411-1
+ |
+
+ | R. 411-2
+ | Résultant du décret n° 2026-1239 du 22 décembre 2026
+
+ | R. 411-3
+ |
+
+ | R. 411-4
+ | Résultant du décret n° 2026-1239 du 22 décembre 2026
+
+ | R. 412-22 à R. 412-26
+ |
+
+ | R. 431-30 à R. 431-39
+ |
+
+**Notes :**
+
+> Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1321 du 27 décembre 2023 - art · Décret n°2026-1239 du 22 décembre 2026 - art. 15
 
 ### Article R447-3
 

@@ -2,7 +2,7 @@
 code: "Code de procédure civile"
 cid_texte: LEGITEXT000006070716
 section: "livre-Ier-dispositions-communes-a-toutes — titre-XI-les-incidents-d-instance"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

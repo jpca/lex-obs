@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-III-dividende-du-travail-interesse — titre-III-plans-d-epargne-salariale"
-version_du: 2026-12-26
-articles: 59
+version_du: 2027-01-01
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -268,6 +268,43 @@ Lorsqu'un fonds commun de placement d'entreprise mentionné au 2° de l'article 
 Dans ce dernier cas, la valeur liquidative du fonds commun de placement d'entreprise est publiée au moins une fois par an. Après communication de la valeur d'expertise de l'entreprise, les salariés disposent d'un délai de deux mois avant la publication de la valeur liquidative du fonds pour présenter leur demande de souscription, de rachat ou d'arbitrage de leurs avoirs.
 
 > LOI n°2023-1107 du 29 novembre 2023 - art. 18 (V) · LOI n°2024-537 du 13 juin 2024 - art. 7 · Code du travail - art. L443-4 (Ab) · Code du travail - art. L443-4 (AbD)
+
+#### Article L3332-17-1
+
+I. - Peut prétendre à l'agrément " entreprise solidaire d'utilité sociale " l'entreprise qui relève de l'article 1er de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire et qui remplit les conditions cumulatives suivantes :
+
+1° L'entreprise poursuit à titre principal l'un au moins des objectifs suivants :
+
+a) Elle exerce son activité en faveur de personnes fragilisées du fait de leur situation économique ou sociale au sens du 1° de l'article 2 de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire ;
+
+b) Elle poursuit un objectif défini aux 2°, 3°, 4° ou 5° de l'article 2 de la loi n° 2014-856 précitée ;
+
+2° La charge induite par ses activités d'utilité sociale a un impact significatif sur son compte de résultat ;
+
+3° La politique de rémunération de l'entreprise satisfait aux deux conditions suivantes :
+
+a) La moyenne des sommes versées, y compris les primes, aux cinq salariés ou dirigeants les mieux rémunérés n'excède pas, au titre de l'année pour un emploi à temps complet, un plafond fixé à sept fois la rémunération annuelle perçue par un salarié à temps complet sur la base de la durée légale du travail et du salaire minimum de croissance, ou du salaire minimum de branche si ce dernier est supérieur ;
+
+b) Les sommes versées, y compris les primes, au salarié ou dirigeant le mieux rémunéré n'excèdent pas, au titre de l'année pour un emploi à temps complet, un plafond fixé à dix fois la rémunération annuelle mentionnée au a ;
+
+4° Les titres de capital de l'entreprise, lorsqu'ils existent, ne sont pas admis aux négociations sur un marché d'instruments financiers, français ou étranger, dont le fonctionnement est assuré par une entreprise de marché ou un prestataire de services d'investissement autre qu'une société de gestion de portefeuille ou tout autre organisme similaire étranger ;
+
+5° La condition mentionnée au 1° figure dans les statuts.
+
+II. - Pour l'obtention de l'agrément mentionné au I, est présumée satisfaire aux conditions énoncées aux 1° et 2° du même I l'entreprise de l'économie sociale et solidaire qui exerce des activités poursuivant une utilité sociale, au sens de l'article 2 de la loi n° 2014-856 du 31 juillet 2014 précitée, et qui appartient à l'une des catégories fixées par décret.
+
+III. - Sont assimilés aux entreprises solidaires d'utilité sociale agréées en application du présent article les placements collectifs dont l'actif est composé pour au moins 50 % de titres émis par des entreprises solidaires d'utilité sociale définies au présent article ou par des entreprises qui leur sont assimilées sur le fondement du droit européen.
+
+IV. - Les entreprises solidaires d'utilité sociale ou celles qui sont déclarées assimilées à celles-ci sont agréées par l'autorité compétente.
+
+V. - Un décret en Conseil d'Etat précise les conditions d'application du présent article.
+
+**Notes :**
+
+> Conformément au second alinéa du XV de l'article 5 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du 7° du X de l'article précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-403 du 26 mai 2026 - art. 5 (V)
 
 ### Section 4 : Augmentation de capital
 

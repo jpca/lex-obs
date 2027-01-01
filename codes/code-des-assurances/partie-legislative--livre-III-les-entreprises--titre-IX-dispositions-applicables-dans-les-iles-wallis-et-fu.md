@@ -2,14 +2,47 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-legislative — livre-III-les-entreprises — titre-IX-dispositions-applicables-dans-les-iles-wallis-et-fu"
-version_du: 2026-12-13
-articles: 1
+version_du: 2027-01-01
+articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
 
 # Titre IX : Dispositions applicables dans les îles Wallis et Futuna
 
+
+## Article L390-1
+
+Le présent livre est applicable dans les îles Wallis et Futuna, à l'exception de l'article L. 322-3-2 et des titres V, VI et VII.
+
+Les dispositions du premier alinéa s'appliquent aux entreprises d'assurance établies dans les îles Wallis et Futuna, y compris à celles qui, par dérogation aux dispositions de l'article L. 310-3-1, sont susceptibles de relever du régime dit " Solvabilité II ".
+
+L'article L. 310-1-1-1 est applicable dans sa rédaction résultant de l'ordonnance n° 2023-1142 du 6 décembre 2023.
+
+L'article L. 310-2 est applicable dans sa rédaction résultant de l'ordonnance n° 2017-484 du 6 avril 2017 relative à la création d'organismes dédiés à l'exercice de l'activité de retraite professionnelle supplémentaire et à l'adaptation des régimes de retraite supplémentaire en unités de rente.
+
+Les articles L. 310-2-3 et L. 310-27 sont applicables dans leur rédaction résultant de l'ordonnance n° 2020-1595 du 16 décembre 2020 tirant les conséquences du retrait du Royaume-Uni de l'Union européenne en matière d'assurances, de placement collectifs et de plans d'épargne en actions.
+
+Les articles L. 321-1, L. 321-1-1, L. 321-11-2 et L. 321-11-3 sont applicables dans leur rédaction résultant de la loi n° 2021-1308 du 8 octobre 2021 portant diverses dispositions d'adaptation au droit de l'Union européenne dans le domaine des transports, de l'environnement, de l'économie et des finances.
+
+L'article L. 321-7 est applicable dans sa rédaction résultant de la loi n° 94-5 du 4 janvier 1994 modifiant le code des assurances (partie législative), en vue notamment de la transposition des directives n° 92-49 et n° 92-96 des 18 juin et 10 novembre 1992 du Conseil des communautés européennes.
+
+L'article L. 322-26-2-4 est applicable dans sa rédaction résultant de l'ordonnance n° 2017-1180 du 19 juillet 2017.
+
+L'article L. 322-26-7 est applicable dans sa rédaction résultant de l'ordonnance n° 2020-1142 du 16 septembre 2020.
+
+L'article L. 324-1 est applicable dans sa rédaction résultant de la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques.
+
+L'article L. 324-2 est applicable dans sa rédaction résultant de l'ordonnance n° 2023-393 du 24 mai 2023 portant réforme du régime des fusions, scissions apports partiels d'actifs et opérations transfrontalières des sociétés commerciales.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V) · Code des assurances - art. L380-2 (T)
 
 ## Livre IV : Organisations et régimes particuliers d'assurance
 

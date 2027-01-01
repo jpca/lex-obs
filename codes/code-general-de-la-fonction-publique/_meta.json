@@ -1,5 +1,5 @@
 {
- "articles": 4242,
+ "articles": 4247,
  "cid": "LEGITEXT000044416551",
  "etat": "VIGUEUR",
  "fichiers": 71,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code général de la fonction publique",
  "titrefull": "Code général de la fonction publique",
- "version_du": "2026-10-31",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2028-01-01",
   "2029-01-01"
  ]

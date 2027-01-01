@@ -2,8 +2,8 @@
 code: "Code de l'organisation judiciaire"
 cid_texte: LEGITEXT000006071164
 section: "partie-reglementaire — livre-II-juridictions-du-premier-degre — titre-Ier-le-tribunal-judiciaire"
-version_du: 2026-12-27
-articles: 208
+version_du: 2027-01-01
+articles: 210
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2196,6 +2196,25 @@ Le président du tribunal judiciaire peut déléguer les fonctions juridictionne
 #### Sous-section 2 : Le juge de la mise en état
 
 
+##### Article R213-7
+
+Le président du tribunal judiciaire désigne un ou plusieurs juges de la mise en état conformément aux dispositions de l'article L. 121-3, dans les conditions prévues par le code de procédure civile.
+
+Lorsque plusieurs juges sont chargés de la mise en état dans une même chambre, les affaires sont réparties entre eux par le président de la chambre.
+
+**Notes :**
+
+> Conformément au 1° de l’article 4 du décret n° 2026-964 du 18 octobre 2026, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027 et sont applicables aux instances introduites à compter de cette date. Par dérogation audit 1°, ce décret est applicable aux instances en cours :
+>
+> a) Lorsque le juge commis et le notaire commis n'ont pas été désignés et que l'ordonnance de clôture n'a pas été rendue ;
+>
+> b) Lorsque, alors même que le juge commis et le notaire commis ont déjà été désignés, les avocats des parties sollicitent conjointement sur présentation d'un accord écrit l'application du présent décret.
+>
+> Le délai mentionné au dernier alinéa du nouvel article 1364 court alors à compter de la nouvelle désignation des juge commis et notaire commis.
+>
+
+> Décret n°2026-964 du 18 octobre 2026 - art. 2 · Code de procédure civile - art. 817, alinéa 1, ecqc JME (Ab) · Code de procédure civile - art. 818 (Ab)
+
 #### Sous-section 3 : Le juge aux affaires familiales
 
 
@@ -2432,6 +2451,28 @@ Le président du tribunal judiciaire désigne un ou plusieurs magistrats du siè
 >
 
 > Décret n°2024-570 du 20 juin 2024 - art. 1
+
+#### Sous-section 7 : Le juge commis aux opérations de liquidation et partage
+
+
+##### Article R213-12-3
+
+Le président du tribunal judiciaire désigne un ou plusieurs magistrats du siège du tribunal judiciaire pour exercer les fonctions de juge commis aux opérations de liquidation et partage conformément aux dispositions de l'article L. 121-3, dans les conditions prévues par le code de procédure civile.
+
+Lorsque plusieurs juges sont chargés de ces fonctions dans une même chambre, les affaires sont réparties entre eux par le président de la chambre.
+
+**Notes :**
+
+> Conformément au 1° de l’article 4 du décret n° 2026-964 du 18 octobre 2026, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027 et sont applicables aux instances introduites à compter de cette date. Par dérogation audit 1°, ce décret est applicable aux instances en cours :
+>
+> a) Lorsque le juge commis et le notaire commis n'ont pas été désignés et que l'ordonnance de clôture n'a pas été rendue ;
+>
+> b) Lorsque, alors même que le juge commis et le notaire commis ont déjà été désignés, les avocats des parties sollicitent conjointement sur présentation d'un accord écrit l'application du présent décret.
+>
+> Le délai mentionné au dernier alinéa du nouvel article 1364 court alors à compter de la nouvelle désignation des juge commis et notaire commis.
+>
+
+> Décret n°2026-964 du 18 octobre 2026 - art. 2
 
 ### Section 2 : Fonctions particulières exercées en matière pénale
 

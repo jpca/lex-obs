@@ -2,8 +2,8 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-reglementaire — livre-III-aides-diverses-a-la-constructi — titre-V-conventions-a-l-aide-personnalisee-au-logement"
-version_du: 2026-10-09
-articles: 153
+version_du: 2027-01-01
+articles: 154
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -842,6 +842,19 @@ Pour l'exécution des travaux ne nécessitant pas le départ des occupants, le b
 Lorsque les travaux rendent inhabitable ce qui est nécessaire au logement de l'occupant et de sa famille et nécessitent l'évacuation temporaire des lieux, le bailleur met provisoirement à la disposition des occupants concernés des logements répondant aux conditions prévues par l'article 13 bis de la loi n° 48-1360 du 1er septembre 1948.
 
 > Code de la construction et de l'habitation. - art. R353-144 (T)
+
+#### Article D353-145
+
+Les bailleurs sont tenus envers les organismes chargés de la liquidation et du paiement de l'aide personnalisée au logement, de fournir toutes les informations et justifications nécessaires à l'établissement du droit à l'aide personnalisée au logement, ainsi qu'à la liquidation et au versement de celle-ci, dans les conditions définies par les directives du conseil de gestion du fonds national d'aide au logement, conformément aux dispositions de la convention nationale prévue à l'article L. 812-3 du code précité.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-84 du du 12 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, est applicable à compter du 1er janvier 2027 aux situations d'impayés de dépense de logement signalées à cette date.
+>
+> Se reporter aux modalités d'application prévues par ce même article.
+>
+
+> Décret n°2026-84 du 12 février 2026 - art. 4 · Code de la construction et de l'habitation. - art. R353-145 (T)
 
 #### Article D353-146
 

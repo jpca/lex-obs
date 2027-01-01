@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-Ier-dispositions-generales — titre-VI-constatation-de-l-impot"
 version_du: 2026-10-10
-articles: 5
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,19 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre Ier : DISPOSITIONS GÉNÉRALES
 
+
+### Article L161-1
+
+Les impositions sont constatées par le redevable au moyen d'une déclaration dont les éléments sont déterminés dans des conditions prévues par décret.
+
+Ce décret détermine également les situations dans lesquelles, par dérogation à l'article L. 133-2, le redevable d'un montant nul est dispensé de déclaration et celles dans lesquelles une demande de remboursement tient lieu de déclaration.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 1
 
 ### Article L161-2
 
@@ -71,3 +84,19 @@ Lorsque le redevable méconnaît ses obligations, l'imposition est constatée se
 >
 
 > Ordonnance n°2023-1210 du 20 décembre 2023 - art. 1
+
+## Chapitre II : RÉGIMES DE MUTUALISATION DES DÉCLARATIONS
+
+
+### Article L162-1
+
+Le régime simplifié de déclaration s'applique lorsque les conditions prévues par la présente section sont remplies.
+
+Un décret détermine les modalités selon lesquelles le régime cesse de produire ses effets lorsque ces conditions ne sont plus remplies.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, l'article précité entre en vigueur le 1er janvier 2027.
+>
+
+> Code des impositions sur les biens et services - art. L163-1 (VT) · LOI n°2025-127 du 14 février 2025 - art. 38 (V) · Code général des impôts, CGI. - art. 302 septies A (VT), I · Code général des impôts, CGI. - art. 302 septies-0 AA (Ab), al. 1 à 5

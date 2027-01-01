@@ -1,5 +1,5 @@
 {
- "articles": 177,
+ "articles": 178,
  "cid": "LEGITEXT000006070162",
  "etat": "VIGUEUR",
  "fichiers": 10,
@@ -8,8 +8,6 @@
  "nature": "CODE",
  "titre": "Code des communes",
  "titrefull": "Code des communes",
- "version_du": "2026-08-13",
- "versions_a_venir": [
-  "2027-01-01"
- ]
+ "version_du": "2027-01-01",
+ "versions_a_venir": []
 }

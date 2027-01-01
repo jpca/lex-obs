@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-principes-generaux-et-organisa — titre-II-role-des-regions-de-l-etat-et-des-institutions-de-l"
-version_du: 2026-12-26
-articles: 83
+version_du: 2027-01-01
+articles: 88
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1267,6 +1267,55 @@ d) Les dépenses d'intervention autres que celles gérées en compte de tiers.
 
 > Décret n°2025-558 du 21 juin 2025 - art. 1
 
+##### Article R6123-16
+
+Le budget de l'établissement comporte onze sections financières :
+
+1° Une section dédiée au financement de l'alternance, divisée en cinq sous-sections :
+
+a) Une sous-section dédiée à la péréquation entre les opérateurs de compétences mentionnée au 1° de l'article L. 6123-5 ;
+
+b) Une sous-section dédiée au financement de l'aide au permis de conduire mentionnée au 1° du même article ;
+
+c) Une sous-section dédiée au versement aux régions des fonds pour le financement des centres de formation d'apprentis au titre du 2° du même article ;
+
+d) une sous-section dédiée aux opérateurs de compétences pour le financement de l'alternance mentionné c du 3° de l'article L. 6123-5 ;
+
+e) Une sous-section dédiée au versement au centre national de la fonction publique territoriale de fonds pour le financement des frais de formation des apprentis qu'il prend en charge au titre du 1° de l'article L. 6123-5 ;
+
+2° Une section dédiée au financement du compte personnel de formation mentionné au a du 3° du même article ;
+
+3° Une section dédiée au financement de la formation des demandeurs d'emploi mentionné au b du 3° du même article ;
+
+4° Une section dédiée au financement de l'aide au développement des compétences au bénéfice des entreprises de moins de cinquante salariés mentionné au c du 3° du même article ;
+
+5° Une section dédiée au financement du conseil en évolution professionnelle au titre du 4° du même article ;
+
+6° Une section dédiée au financement des projets de transition professionnelle par l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 ;
+
+7° Une section dédiée à l'affectation des financements aux fonds d'assurance-formation de non-salariés mentionnés au h du 3° du même article ;
+
+8° Une section dédiée à l'affectation des financements au comité de concertation et de coordination de l'apprentissage du bâtiment et des travaux publics mentionné à l'article L. 6331-41 ;
+
+9° Une section dédiée au fonctionnement et aux investissements de l'établissement :
+
+a) Une sous-section dédiée aux dépenses de fonctionnement ;
+
+b) Une sous-section dédiée aux dépenses d'investissement ;
+
+10° Une section dédiée à l'affectation des contributions mentionnées au 15° de l'article L. 6123-5 ;
+
+11° Une section dédiée à la période de reconversion.
+
+France compétences peut créer toute autre section pour compte de tiers.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-378 du 13 mai 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-378 du 13 mai 2026 - art. 1
+
 ##### Article R6123-17
 
 France compétences tient une comptabilité analytique dont les principes de présentation sont fixés par le conseil d'administration.
@@ -1320,11 +1369,85 @@ Les montants et la répartition des fonds versés par France compétences aux r�
 
 > Décret n°2025-558 du 21 juin 2025 - art. 1
 
+###### Article R6123-25
+
+France compétences détermine pour chaque exercice budgétaire les montants des dotations mentionnées au 1°, aux a à c et e à g du 3° et au 5° de l'article L. 6123-5, ainsi qu'au deuxième alinéa de l'article L. 6123-12, en fonction des recettes prévisionnelles mentionnées au 1° de l'article R. 6123-15, des priorités qu'elle s'est fixées, de la soutenabilité financière du système de la formation professionnelle et de l'apprentissage ainsi que des besoins de financement des dispositifs.
+
+Les montants des dotations mentionnées aux c et g du 3° et au 5° de l'article L. 6123-5 sont déterminés en tenant compte des montants mobilisés au titre du compte personnel de formation dans le cadre d'une période de reconversion ou d'un projet de transition professionnelle.
+
+Ces montants sont fixés, chaque année, par délibération du conseil d'administration de France compétences et communiqués aux opérateurs de compétences et à l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 avant le 30 novembre de l'année précédant le versement. En l'absence d'adoption d'une délibération avant cette date, ils sont fixés par arrêté du ministre chargé de la formation professionnelle.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
+###### Article R6123-26
+
+I. - France compétences verse :
+
+1° La dotation relative à l'aide au développement des compétences des entreprises de moins de cinquante salariés, mentionnée au c du 3° de l'article L. 6123-5, aux opérateurs de compétences en fonction du nombre d'entreprises de moins de cinquante salariés adhérentes et de leur effectif salarié déterminé selon les modalités prévues au I de l'article L. 130-1 du code de la sécurité sociale, figurant dans la table de correspondance mentionnée à l'article R. 6123-34 ;
+
+2° La dotation relative au financement des projets de transition professionnelle, mentionnée au 5° de l'article L. 6123-5, à l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1, en fonction des besoins de financement et de la situation de trésorerie de l'instance et des commissions paritaires interprofessionnelles régionales transmis à France compétences. ;
+
+3° La dotation relative au financement des périodes de reconversions mentionnée au c du 3° de l'article L. 6123-5, aux opérateurs de compétences en fonction de l'effectif salarié de leurs entreprises adhérentes, déterminé selon les modalités prévues au I de l'article L. 130-1 du code de la sécurité sociale, figurant dans la table de correspondance mentionnée à l'article R. 6123-34 ;
+
+4° Les fonds affectés au financement de l'alternance mentionnés au c du 3° de l'article L. 6123-5 aux opérateurs de compétences, en fonction du montant des contributions des entreprises adhérentes de chaque opérateur de compétences figurant dans la table de correspondance mentionnée à l'article R. 6123-34.
+
+II. - France compétences fixe les modalités de répartition de la dotation mentionnée au 1° et au 3° du I, par délibération de son conseil d'administration.
+
+Ces dotations sont calculées sur la base des données du dernier exercice révolu au moment du vote de la délibération.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
+###### Article D6123-26-1
+
+I. - France compétences répartit la dotation du fonds d'investissement dans la prévention de l'usure professionnelle aux commissions paritaires interprofessionnelles régionales en application du troisième alinéa de l'article L. 6323-17-1 en fonction des statistiques régionales de sinistres des accidents du travail et des maladies professionnelles ayant entraîné un arrêt de travail d'au moins vingt-quatre heures, une incapacité permanente ou un décès au sens des articles L. 411-1, L. 411-2 et L. 461-1 du code de la sécurité sociale, de la masse salariale des établissements par région et du taux de consommation de la dotation versée au titre de l'année précédente.
+
+Les modalités de répartition et le calendrier de versement des dotations sont fixés par délibération du conseil d'administration de France compétences. France compétences verse les dotations en tenant compte notamment des besoins de financement transmis par les attributaires. Les crédits qui n'ont pas été engagés au cours de l'exercice sont reversés à France compétences qui les restitue au fonds d'investissement dans la prévention de l'usure professionnelle, conformément à l'article R. 251-6-4 du code de la sécurité sociale.
+
+II. - France compétences verse la dotation pour le financement des projets de reconversion financés par le compte professionnel de prévention, dans le cadre du 4° du I de l'article L. 4163-7, aux commissions paritaires interprofessionnelles régionales en tenant compte notamment des besoins de financement transmis par les attributaires à France compétences.
+
+III. - France compétences verse les fonds pour le financement de projets de transition professionnelle mentionnés à l'article L. 6323-17-1, qui incluent les montants des droits du compte personnel de formation, à l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1, en application du 5° de l'article L. 6123-5 en tenant compte notamment des besoins de financement et des situations de trésorerie des commissions paritaires interprofessionnelles régionales tels que transmis par l'instance paritaire nationale. France Compétences verse ces fonds après réception et vérification de ces besoins de financement et situations de trésorerie, dans la limite, pour chaque commission paritaire interprofessionnelle, du montant fixé conformément à l'article R. 6323-18-11-2.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1028 du 4 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le le 1er janvier 2027.
+>
+
+> Décret n°2026-1028 du 4 novembre 2026 - art. 2
+
 ###### Article R6123-27
 
 France compétences sélectionne tous les quatre ans, dans le cadre du marché public prévu par l'article L. 6111-6, les opérateurs chargés du conseil en évolution professionnelle susceptibles de bénéficier de ses dotations.
 
 > Décret n°2020-1739 du 29 décembre 2020 - art. 1
+
+###### Article R6123-28
+
+Les dotations aux régions mentionnées à l'article R. 6123-24 leur sont versées avant le 1 er juin de chaque année.
+
+La dotation au Centre national de la fonction publique territoriale prévue au 1° de l'article L. 6123-5 est versée selon des modalités fixées par décret.
+
+Les dotations mentionnées à l'article R. 6123-25 sont versées en tenant compte notamment des besoins de financement et des situations de trésorerie transmis par les attributaires à France compétences, à l'exception de la dotation mentionnée au b du 3° de l'article L. 6123-5, qui est versée selon un calendrier défini par convention entre l'Etat et France compétences, de la dotation mentionnée au f du 3° du même article, qui est versée selon les conditions prévues par le marché mentionné à l'article R. 6123-27, et des fonds mentionnés au 5° bis de l'article L. 6123-5, qui sont versés selon les modalités fixées par le décret prévu à ce 5° bis.
+
+En fonction des besoins de financement et des situations de trésorerie transmis par les attributaires à France compétences selon une périodicité fixée par délibération de son conseil d'administration, les versements des dotations mentionnées au troisième alinéa peuvent être inférieurs aux montants fixés en application de l'article R. 6123-25.
+
+Ces versements ne peuvent couvrir un montant excédant les besoins de trésorerie estimés pour une période de trois mois.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
 
 ###### Article R6123-28-1
 

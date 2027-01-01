@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-Ier-organisation-de-la-commune — titre-II-organes-de-la-commune"
-version_du: 2026-10-01
-articles: 149
+version_du: 2027-01-01
+articles: 150
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1025,6 +1025,17 @@ Sous le contrôle du conseil municipal et sous le contrôle administratif du rep
 Lorsqu'il n'est pas fait application du 4° de l'article L. 2122-22, la délibération du conseil municipal chargeant le maire de souscrire un marché ou un accord-cadre déterminé peut être prise avant l'engagement de la procédure de passation de ce marché ou de cet accord-cadre. Elle comporte alors obligatoirement la définition de l'étendue du besoin à satisfaire et le montant prévisionnel du marché ou de l'accord-cadre.
 
 > LOI n° 2015-991 du 7 août 2015 - art. 125
+
+##### Article L2122-21-2
+
+La répartition de la fraction mentionnée au 2° du a de l'article L. 2331-1 est effectuée en fonction de la longueur de voirie en gestion selon des modalités déterminées par décret entre les communes exerçant la compétence définie au 5° de l'article L. 2122-21 et les établissements publics de coopération intercommunale à fiscalité propre auxquels cette compétence a été transférée dans les conditions prévues au II de l'article L. 5214-16, au I de l'article L. 5215-20, au I de l'article L. 5215-20-1 ou au II de l'article L. 5216-5.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23
 
 ##### Article L2122-22
 

@@ -2,7 +2,7 @@
 code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-reglementaire — livre-III-dispositions-generales — titre-Ier-bis-remuneration-des-journalistes-et-autres-auteur"
-version_du: 2026-08-05
+version_du: 2027-01-01
 articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

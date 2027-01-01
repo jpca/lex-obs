@@ -2,8 +2,8 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-Ier-statut-general-des-militaires — titre-III-dispositions-statutaires-relatives-aux-deroulement"
-version_du: 2026-12-17
-articles: 68
+version_du: 2027-01-01
+articles: 69
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -939,6 +939,22 @@ Le cumul de cette activité avec l'activité principale des militaires est autor
 
 #### Sous-section 2 : Dispositions applicables aux militaires de carrière
 
+
+##### Article L4139-7
+
+Sont placés en congé du personnel navigant :
+
+1° Le militaire de carrière du personnel navigant, sur demande agréée, en cas de services aériens exceptionnels, dans la limite du nombre de congés fixé annuellement par arrêté ministériel. A l'expiration de ce congé d'une durée maximale de trois ans, l'intéressé est radié des cadres ou admis dans la deuxième section des officiers généraux. Le temps passé dans ce congé ne compte ni pour l'avancement, ni pour les droits à pension ;
+
+2° Le militaire de carrière de l'armée de l'air et de l'espace appartenant au personnel navigant, à l'exception de l'officier général, sur sa demande, dès qu'il a atteint sa limite d'âge. A l'expiration de ce congé d'une durée maximale de trois ans pour les officiers et d'un an pour les sous-officiers, l'intéressé est radié des cadres. Le temps passé dans ce congé est pris en compte pour l'avancement et pour les droits à pension. Toutefois, pour l'officier en congé promu au grade supérieur, les règles de détermination de la solde demeurent celles applicables en fonction du grade détenu au moment de la mise en congé et la pension est calculée sur la base de cette solde.
+
+Le militaire de carrière placé en congé du personnel navigant perçoit une rémunération réduite dans des conditions prévues par décret en Conseil d'Etat.
+
+Les bénéficiaires mentionnés au 1° peuvent être rappelés à l'activité lorsque les circonstances l'exigent, à l'exception des militaires ayant atteint la limite d'âge de leur grade.
+
+Le congé est alors suspendu et reprend, au terme de la période de rappel à l'activité, pour la durée du congé restant à courir.
+
+> Loi 2005-270 2005-03-24 art. 67 · Loi n°2005-270 du 24 mars 2005 - art. 67 (Ab) · LOI n°2018-607 du 13 juillet 2018 - art. 13 (V) · Ordonnance n°2021-860 du 30 juin 2021 - art. 1
 
 ##### Article L4139-8
 

@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-VIII-de-quelques-professions-regle — titre-II-des-commissaires-aux-comptes-des-organismes-tiers-i"
-version_du: 2026-12-31
-articles: 152
+version_du: 2027-01-01
+articles: 153
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -584,6 +584,19 @@ II. - Avant d'accepter une mission, une prestation ou leur renouvellement, le co
 III. - Lorsque le commissaire aux comptes certifie les comptes d'une entité d'intérêt public, il se conforme aux dispositions de l'article 6 du règlement (UE) n° 537/2014 du 16 avril 2014.
 
 > Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · LOI n°2025-391 du 30 avril 2025 - art. 8
+
+#### Article L821-5
+
+La nullité des décisions de l'organe mentionné au deuxième alinéa du I de l'article L. 821-40 est encourue en cas de défaut de désignation, de désignation ou de maintien, dans des conditions contraires aux dispositions du présent titre, d'un commissaire aux comptes ou d'un auditeur des informations en matière de durabilité, lorsque leur mission leur est confiée par la loi ou le règlement.
+
+L'action en nullité est exercée dans les conditions prévues par les articles 1844-10 à 1844-17 du code civil.
+
+**Notes :**
+
+> Conformément à l’article 70 de l’ordonnance n° 2025-229 du 12 mars 2025, les dispositions de l'article 67 de l’ordonnance précitée entrent en vigueur à compter du 1er janvier 2027.
+>
+
+> Ordonnance n°2025-229 du 12 mars 2025 - art. 67
 
 #### Article L821-6
 

@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-II-organismes-nationaux-competents — titre-II-le-conseil-national-de-la-formation-des-elus-locaux"
-version_du: 2026-10-01
-articles: 31
+version_du: 2027-01-01
+articles: 37
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -226,6 +226,27 @@ Les formations liées à l'exercice du mandat d'élu local, au sens du présent 
 
 > Décret n° 2000-318 du 7 avril 2000 · Décret n°2021-596 du 14 mai 2021 - art. 9 · Décret 924-1207 1992-11-16 art. 1
 
+#### Article R1221-13
+
+Cet organisme doit déposer auprès du ministre chargé des collectivités territoriales une demande d'agrément accompagnée des indications suivantes :
+
+1° Statut juridique de l'organisme ;
+
+2° Identité de ses dirigeants ou administrateurs responsables ;
+
+3° Moyens financiers, techniques et humains dont il dispose ;
+
+4° Diplômes, titres ou références des personnes chargées de définir et d'assurer les actions de formation ;
+
+5° Une copie de la pièce d'identité, de l'extrait d'acte de naissance ou du livret de famille de la personne qui exerce à titre individuel l'activité de formation, dirige ou gère l'organisme demandeur ou tout document nécessaire à la consultation du bulletin n° 2 du casier judiciaire ou de son équivalent à l'étranger.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du I de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 924-1207 1992-11-16 art. 2 · Décret n°2026-117 du 20 février 2026 - art. 5 (V)
+
 #### Article R1221-14
 
 L'organisme demandeur doit, en outre, présenter de manière détaillée et explicite les modalités d'organisation et de fonctionnement qui garantissent la régularité de sa gouvernance et de sa gestion ainsi que les actions qu'il est en mesure d'assurer en précisant leur objet, leur durée, leur contenu et leur effectif.
@@ -238,6 +259,28 @@ Il doit justifier qu'il offre des formations adaptées aux besoins des élus loc
 >
 
 > Décret 924-1207 1992-11-16 art. 3 · Décret n° 2000-318 du 7 avril 2000 · Décret n°2021-596 du 14 mai 2021 - art. 9
+
+#### Article R1221-15
+
+Le dossier de demande d'agrément est déposé contre récépissé au ministre chargé des collectivités territoriales qui, avant de prendre sa décision, doit le soumettre pour avis au Conseil national de la formation des élus locaux.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du II de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 924-1207 1992-11-16 art. 4 · Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-117 du 20 février 2026 - art. 5 (V)
+
+#### Article R1221-16
+
+La décision d'agrément ou de refus d'agrément est notifiée à l'organisme par le ministre chargé des collectivités territoriales.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du III de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 924-1207 1992-11-16 art. 5 · Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-117 du 20 février 2026 - art. 5 (V)
 
 #### Article R1221-17
 
@@ -274,6 +317,17 @@ Le renouvellement est accordé ou refusé au terme d'une procédure identique à
 
 > Décret 924-1207 1992-11-16 art. 8 · Décret n°2021-596 du 14 mai 2021 - art. 11
 
+#### Article R1221-20
+
+L'ensemble des documents prévus par l'article R. 1221-19 est adressé au ministre chargé des collectivités territoriales trois mois au moins avant l'expiration de l'agrément.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du III de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 924-1207 1992-11-16 art. 9 · Décret n°2026-117 du 20 février 2026 - art. 5 (V)
+
 #### Article R1221-21
 
 En l'absence d'une demande de renouvellement, l'agrément devient caduc à l'expiration de la période de deux ou de quatre ans pour laquelle il a été délivré.
@@ -284,6 +338,27 @@ En l'absence d'une demande de renouvellement, l'agrément devient caduc à l'exp
 >
 
 > Décret 924-1207 1992-11-16 art. 10 · Décret n°2009-8 du 5 janvier 2009 - art. 6
+
+#### Article R1221-21-1
+
+Un organisme de formation titulaire de l'agrément ne peut sous-traiter, en tout ou partie, à un organisme qui n'est pas titulaire de l'agrément, l'organisation ou la réalisation d'une formation liée à l'exercice du mandat d'élu local.
+
+Il peut cependant recourir à un formateur extérieur à l'organisme pour dispenser une formation. Le formateur est alors seul cosignataire du contrat qui le lie à l'organisme de formation pour cette intervention.
+
+L'organisme agréé peut sous-traiter l'organisation ou la réalisation d'une formation liée à l'exercice du mandat à un organisme de formation également titulaire de l'agrément, dans la limite d'un plafond exprimé en pourcentage du montant total des frais pédagogiques de la formation fixé par arrêté du ministre chargé des collectivités territoriales.
+
+Aucune formation liée à l'exercice du mandat d'élu local ne peut faire l'objet d'une sous-traitance de second rang.
+
+Le ministre chargé des collectivités territoriales peut, sur proposition ou après avis du conseil national, définir par arrêté les obligations s'imposant aux titulaires d'un agrément.
+
+L'organisme de formation titulaire de l'agrément est tenu de faire connaître au ministre chargé des collectivités territoriales, dans les trois mois, tous les changements survenus dans son administration, ainsi que toutes les modifications apportées à ses statuts. Le changement de la personne qui dirige ou gère la personne morale exerçant l'activité de formation nécessite le dépôt d'une demande de renouvellement d'agrément.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du I de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-117 du 20 février 2026 - art. 5 (V)
 
 #### Article R1221-21-2
 
@@ -330,6 +405,29 @@ A l'issue du stage ou de la session de formation, l'organisme délivre à l'élu
 >
 
 > Décret 924-1207 1992-11-16 art. 11 · Décret n° 2000-318 du 7 avril 2000 · Décret n°2021-596 du 14 mai 2021 - art. 12
+
+#### Article R1221-22-1
+
+I.-Chaque année, avant le 30 juin, le titulaire d'un agrément transmet au ministre chargé des collectivités territoriales et au Conseil national de la formation des élus locaux un rapport d'activité couvrant l'ensemble de l'année civile précédente. Ce rapport comprend la liste des formations liées à l'exercice du mandat d'élu local qu'il a organisées, ainsi que, pour chacune d'elles :
+
+1° Le lieu, la date, la durée en heures, le prix et l'intitulé de la formation ;
+
+2° Le nombre de participants ;
+
+3° L'identité des formateurs ;
+
+4° Le cas échéant, le nom de l'organisme sous-traitant titulaire de l'agrément ayant participé à la formation ainsi que le pourcentage des frais pédagogiques de la formation que représente le coût de sa prestation.
+
+Ce rapport présente en outre une synthèse globale de l'activité annuelle de l'organisme en matière de formations liées à l'exercice du mandat d'élu local, ainsi que les changements intervenus dans sa gouvernance ou son administration. Il comprend ses comptes relatifs à la formation des élus locaux, et distingue, au sein de ses recettes, celles qui ont été financées par le droit individuel à la formation, de celles qui ont été financées par les collectivités territoriales.
+
+II.-Le ministre chargé des collectivités territoriales peut se faire communiquer tout document permettant de s'assurer du respect des obligations liées à l'agrément par son titulaire, de la réalité ou de la qualité de ses prestations.
+
+**Notes :**
+
+> Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du IV de l'article 8 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-117 du 20 février 2026 - art. 5 (V)
 
 ### Section 3 : Composition et fonctionnement du conseil d'orientation
 

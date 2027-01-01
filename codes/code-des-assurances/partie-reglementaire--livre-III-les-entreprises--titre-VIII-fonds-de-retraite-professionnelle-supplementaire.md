@@ -2,7 +2,7 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-III-les-entreprises — titre-VIII-fonds-de-retraite-professionnelle-supplementaire"
-version_du: 2026-12-13
+version_du: 2027-01-01
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

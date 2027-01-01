@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-etablissements-services-et-org — titre-II-autres-etablissements-et-services"
-version_du: 2026-12-24
-articles: 128
+version_du: 2027-01-01
+articles: 130
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1346,6 +1346,40 @@ III.-Selon l'organisation interne de l'établissement, les éducateurs de jeunes
 Pour les professions autres que celles de médecin, d'infirmier et d'assistant de service social, couvertes par les articles L. 4111-2, L. 4311-3 et L. 4331-4 et par l'article L. 411-1 du code de l'action sociale et des familles, l'employeur peut procéder, dans le respect de la libre circulation des travailleurs et, le cas échéant, des dispositions statutaires ou conventionnelles applicables à l'emploi considéré, au recrutement de toute personne justifiant d'un diplôme de l'Union européenne permettant d'occuper un emploi équivalent dans son pays d'obtention.
 
 > Décret 2003-462 2003-05-21 · Décret n°2007-230 du 20 février 2007 - art. 17 () JORF 22 février 2007
+
+##### Article R2324-42
+
+I.-Dans les établissements d'accueil collectif mentionnés aux 1° et 2° du II de l'article R. 2324-17, le personnel de l'établissement chargé de l'encadrement des enfants est composé :
+
+1° D'auxiliaires de puériculture diplômés d'Etat, de titulaires du titre professionnel de niveau équivalent qualifiant pour l'encadrement des enfants dans les établissements d'accueil des jeunes enfants, délivré par le ministre chargé de l'emploi et enregistré au répertoire national des certifications professionnelles mentionné à l'article L. 6113-1 du code du travail, de psychomotriciens diplômés d'Etat, d'éducateurs de jeunes enfants diplômés d'Etat, d'infirmiers diplômés d'Etat et de puériculteurs diplômés d'Etat ;
+
+2° De personnes ayant une qualification ou une expérience, définies par arrêté du ministre chargé de la famille.
+
+Dans les établissements mentionnés au 1° du I de l'article R. 2324-46, le personnel de l'établissement chargé de l'encadrement des enfants est composé d'au moins un professionnel mentionné au 1° à hauteur d'un équivalent temps plein.
+
+II. - Le nombre d'équivalents temps plein de professionnels mentionnés au 1° du I est au moins égal au produit de 0,1 par le nombre de places prévues par la capacité d'accueil autorisée mentionnée au 6° de l'article R. 2324-20 sans prise en compte des capacités d'accueil supplémentaires prévues par l'article R. 2324-27, ou par le nombre maximal d'enfants simultanément accueillis au cours du mois civil s'il est inférieur à la capacité d'accueil autorisée. Le résultat de cette opération est arrondi au 0,5 le plus proche.
+
+Les modalités d'application du présent article, s'agissant notamment de la composition de l'équipe au regard des diplômes, qualifications et expériences requises, sont précisées par un arrêté du ministre chargé de la famille.
+
+**Notes :**
+
+> Conformément à l’article 2 du décret n° 2026-731 du 1er août 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-731 du 1er août 2026 - art. 1 · Code de la santé publique - art. R180-21 (Ab)
+
+##### Article R2324-43
+
+I.-Tout établissement d'accueil collectif mentionné au 1° ou au 2° du II de l'article R. 2324-17 assure au sein de l'établissement la présence auprès des enfants effectivement accueillis d'un effectif de professionnels mentionnés à l'article R. 2324-42 conforme aux exigences respectivement fixées aux articles R. 2324-46-4 et R. 2324-47-4. L'effectif minimal du personnel de l'établissement chargé de l'encadrement des enfants, qui résulte de l'application au nombre d'enfants effectivement accueillis des taux d'encadrement mentionnés aux articles R. 2324-46-4 et R. 2324-47-4, doit être respecté à chaque instant.
+
+II.-Les enfants et les assistants maternels qui les accompagnent, présents occasionnellement dans un établissement d'accueil collectif, notamment dans le cadre d'une structure multi-accueil, ne sont pas comptés dans les effectifs des enfants et des personnels retenus pour le calcul des taux d'encadrement prévus au I du présent article.
+
+**Notes :**
+
+> Conformément à l’article 2 du décret n° 2026-731 du 1er août 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-731 du 1er août 2026 - art. 1 · Code de la santé publique - art. R180-22 (Ab)
 
 ##### Article R2324-43-1
 

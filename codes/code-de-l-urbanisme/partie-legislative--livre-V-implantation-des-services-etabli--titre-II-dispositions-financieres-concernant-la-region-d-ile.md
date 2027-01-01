@@ -2,8 +2,8 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-legislative — livre-V-implantation-des-services-etabli — titre-II-dispositions-financieres-concernant-la-region-d-ile"
-version_du: 2026-09-01
-articles: 23
+version_du: 2027-01-01
+articles: 24
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -92,6 +92,21 @@ Sont exonérés de la taxe prévue à l'article L. 520-1 :
 
 ### Section 4 : Assiette
 
+
+#### Article L520-7
+
+I. - La taxe est assise sur la surface de construction définie à l'article 1635 quater H du code général des impôts.
+
+II. - Les opérations de reconstruction d'un immeuble, en ce compris les opérations de réhabilitation aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services, ne sont assujetties à la taxe qu'à raison des mètres carrés de surface de construction qui excèdent la surface de construction de l'immeuble avant reconstruction ou réhabilitation.
+
+III. - Ne sont pas pris en considération pour établir l'assiette de la taxe les locaux de caractère social ou sanitaire mis à la disposition du personnel.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> LOI 60-790 1960-08-02 ART. 7-1 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ### Section 5 : Tarifs
 

@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-III-finances-communales — titre-III-recettes"
-version_du: 2026-10-01
-articles: 156
+version_du: 2027-01-01
+articles: 163
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,6 +16,39 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Section 1 : Recettes de la section de fonctionnement
 
+
+#### Article L2331-1
+
+Les recettes fiscales de la section de fonctionnement comprennent :
+
+a) Le produit des impôts et des taxes dont l'assiette est établie et le recouvrement a lieu dans les formes prévues au code général des impôts et au code des impositions sur les biens et services, à savoir :
+
+1° Le produit de la redevance communale des mines ;
+
+2° (Abrogé) ;
+
+3° Le produit de l'impôt sur les spectacles, jeux et divertissements, ainsi que des majorations de l'impôt sur les spectacles, jeux et divertissements ;
+
+4° Le produit de la taxe additionnelle aux droits d'enregistrement ou à la taxe de publicité foncière sur les mutations à titre onéreux ;
+
+5° Le produit de la portion accordée aux communes dans certains des impôts et droits perçus pour le compte de l'Etat conformément au code général des impôts, notamment dans la taxe de protection sanitaire et d'organisation du marché des viandes ;
+
+6° Le produit de l'imposition forfaitaire sur les pylônes électriques.
+
+b) Le produit des taxes dont la perception est autorisée par des lois dans l'intérêt des communes, en particulier :
+
+1° La part revenant à la commune du prélèvement progressif opéré par l'Etat sur le produit des jeux dans les casinos ;
+
+2° (Abrogé) ;
+
+3° Jusqu'au 31 décembre 1995, le produit de la taxe d'usage des abattoirs publics.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · CODE DES COMMUNES. - art. L231-2 (M) · CODE DES COMMUNES. - art. L231-2 (Ab)
 
 #### Article L2331-2
 
@@ -657,6 +690,17 @@ Les conditions d'application du présent article sont précisées par décret en
 
 > Loi n°96-142 du 21 février 1996 · LOI n°2018-1317 du 28 décembre 2018 - art. 162 (V) · CODE DES COMMUNES. - art. L233-42-1 (Ab)
 
+###### Article L2333-39
+
+Les contentieux relatifs à la taxe de séjour sont présentés et jugés comme en matière de droits d'enregistrement, de taxe de publicité foncière, de droits de timbre et de taxes assimilées à ces droits.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23 · CODE DES COMMUNES. - art. L233-43 (M) · CODE DES COMMUNES. - art. L233-43 (Ab) · Code du tourisme. - art. L422-3 (M)
+
 ##### Paragraphe 4 : Assiette et tarif de la taxe de séjour forfaitaire
 
 
@@ -853,8 +897,36 @@ Les conditions d'application du présent article sont précisées par décret en
 
 > Loi n°96-142 du 21 février 1996 · LOI n°2018-1317 du 28 décembre 2018 - art. 162 (V) · CODE DES COMMUNES. - art. L233-44-6 (Ab) · Code du tourisme. - art. L422-3 (M)
 
+###### Article L2333-47
+
+Les contentieux relatifs à la taxe de séjour forfaitaire sont présentés et jugés comme en matière de droits d'enregistrement, de taxe de publicité foncière, de droits de timbre et de taxes assimilées à ces droits.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 1942-04-03 art. 5 al. 2 · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23
+
 #### Sous-section 3 : Taxe communale sur les entreprises exploitant des engins de remontées mécaniques
 
+
+##### Article L2333-49
+
+Les entreprises exploitant des engins de remontée mécanique peuvent être assujetties en zone de montagne à une taxe communale portant sur les recettes brutes provenant de la vente des titres de transport et dont le produit est versé au budget communal.
+
+Le montant de la taxe est inclus dans le prix du titre de transport et perçu sur l'usager.
+
+L'assiette de la taxe ne comprend ni le montant de celle-ci, ni celui de la taxe départementale prévue à l'article L. 3333-4.
+
+Elle est recouvrée par la commune dans les conditions prévues par les dispositions du livre II du code général des impôts et celles du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services. Un décret en conseil d'Etat précise les modalités d'application du présent alinéa.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 85-30 1985-01-09 art. 85 ecqc la commune · Loi n°85-30 du 9 janvier 1985 - art. 85 (Ab) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Code du tourisme. - art. L422-6 (VD)
 
 ##### Article L2333-50
 
@@ -969,6 +1041,132 @@ Pour le calcul du prélèvement mentionné à l'article L. 2333-56, il est appli
 >
 
 > Ordonnance n°2019-1015 du 2 octobre 2019 - art. 26 · Code du tourisme. - art. L422-12 (M)
+
+##### Article L2333-55-2
+
+Les prélèvements opérés au profit de l'Etat, des communes, des établissements publics de coopération intercommunale, de la métropole de Lyon et des organismes sociaux et spécifiques aux jeux des casinos exploités en application des articles L. 321-1 et suivants du code de la sécurité intérieure sont liquidés et payés mensuellement auprès d'un comptable public.
+
+Les prélèvements sont acquittés par virement directement opéré sur le compte du Trésor ouvert dans les écritures de la Banque de France.
+
+Les prélèvements sont soldés par saison des jeux qui court du 1er novembre au 31 octobre de l'année suivante. Aucune compensation n'est admise entre le montant des prélèvements dû au titre d'une saison des jeux en cours et celui dont le casino est redevable pour une saison des jeux antérieure.
+
+L'article L. 180-1 du code des impositions sur les biens et services est applicables à ces prélèvements.
+
+Un décret fixe les conditions d'application du présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23 · Code du tourisme. - art. L422-12 (M)
+
+##### Article L2333-55-3
+
+I. – Les casinos régis par les articles L. 321-1 et suivants du code de la sécurité intérieure, détenant un récépissé de déclaration d'entrepreneur de spectacles vivants valant licence, peuvent bénéficier d'un crédit d'impôt au titre des manifestations artistiques de qualité qu'ils ont directement organisées ou ont contractuellement fait organiser à leur nom et pour leur compte durant la saison des jeux définie à l'article L. 2333-55-2.
+
+II. – Les manifestations artistiques de qualité mentionnées au I du présent article répondent aux conditions cumulatives suivantes :
+
+1° Elles relèvent du secteur du spectacle vivant ou enregistré et des arts graphiques, plastiques ou photographiques ;
+
+2° Elles sont organisées sur le territoire de la commune siège du casino ou de l'établissement public de coopération intercommunale bénéficiant du reversement, en tout ou partie, du prélèvement mentionné à l'article L. 2333-54 ;
+
+3° Elles répondent à au moins trois des quatre objectifs suivants :
+
+a) Contribuer à la promotion et à la diffusion de spectacles ou d'œuvres accessibles au public le plus large et le plus diversifié ;
+
+b) Mettre en œuvre une programmation de manifestations réalisées avec le concours d'artistes du spectacle, au sens des articles L. 7121-1 et suivants du code du travail, et percevant une rémunération ou avec le concours d'artistes auteurs d'arts graphiques, plastiques ou photographiques, au sens des articles L. 382-1 et suivants du code de la sécurité sociale ;
+
+c) Accorder une place significative aux créations, commandes d'œuvres, nouvelles productions, coproductions ou coréalisations ;
+
+d) Disposer d'une notoriété internationale ou nationale.
+
+Le bénéfice du crédit d'impôt est subordonné à la décision préalable de l'autorité compétente de l'Etat, qui atteste du respect de la condition mentionnée au 1° et apprécie les critères mentionnés au 3° du présent II au moyen d'un barème de points dont le contenu est fixé par le décret prévu au VIII.
+
+III. – Le crédit d'impôt mentionné au I est égal à 77 % de la différence entre les dépenses mentionnées au IV supportées par le casino et les recettes mentionnées au V encaissées par celui-ci.
+
+Il est plafonné à 4 % du produit brut des jeux, défini à l'article L. 2333-55-1, de la saison des jeux au cours de laquelle les manifestations artistiques de qualité se sont déroulées.
+
+IV. – Sont prises en compte dans le calcul du crédit d'impôt les dépenses suivantes :
+
+A. – Les dépenses des personnels recrutés exclusivement dans le cadre de la manifestation en cause et afférentes aux artistes mentionnés à l'article L. 7121-2 du code du travail et à l'article L. 212-1 du code de la propriété intellectuelle et aux ouvriers et techniciens relevant des professions du spectacle vivant et occupant un des emplois définis par l'accord relatif à l'application pour ces professions du régime d'assurance chômage prévu à l'article L. 5422-20 du code du travail.
+
+Elles comprennent :
+
+1° Les salaires ;
+
+2° Les charges sociales afférentes aux salaires dès lors qu'elles constituent des cotisations sociales obligatoires ;
+
+3° Les frais de déplacement, d'hébergement et de restauration de ces personnels ;
+
+B. – Les dépenses des personnels du casino autres que ceux mentionnés au A et relevant des emplois suivants : régie lumière et son, assistant opérateur, opérateur, animateur et présentateur de spectacle, musicien, artiste, ouvreur, aide-accessoiriste, accessoiriste, régisseur, directeur artistique et agent en charge de la sécurité et de la sécurité incendie.
+
+Elles comprennent :
+
+1° Les salaires ;
+
+2° Les charges sociales afférentes aux salaires, dès lors qu'elles constituent des cotisations sociales obligatoires ;
+
+3° Les avantages en nature et primes accordés à ces personnels.
+
+Ces dépenses sont retenues pour leur montant réel par spectacle, dans la limite d'un plafond déterminé à partir d'un nombre maximal d'heures, fixé par le décret prévu au VIII, pour chacun des emplois et en fonction du tarif horaire fixé par la convention collective nationale des casinos ;
+
+C. – Pour les seuls exploitants de salles de spectacles, les autres dépenses de fonctionnement exposées dans le cadre de l'organisation de la manifestation en cause. Elles sont retenues :
+
+1° Pour les salles de spectacles dont la jauge en configuration assise est supérieure ou égale à mille places, à hauteur du montant des dépenses mentionnées aux A et B multiplié par un taux, exprimé en pourcentage et arrondi à la première décimale, égal au nombre de manifestations éligibles multiplié par un coefficient de 0,4 ;
+
+2° Pour les salles de spectacles dont la jauge en configuration assise est inférieure à mille places, à hauteur du montant des dépenses mentionnées aux A et B multiplié par un taux, exprimé en pourcentage et arrondi à la première décimale, égal au nombre de manifestations éligibles multiplié par un coefficient de 0,2 ;
+
+D. – Les dépenses liées à l'exploitation de la manifestation :
+
+1° Les dépenses d'acquisition du droit de représentation ou d'exploitation du spectacle ainsi que les dépenses de déplacement, d'hébergement et de restauration des artistes et techniciens qui y sont attachées ;
+
+2° Les dépenses d'hébergement et de restauration des membres du jury, des artistes, des journalistes, des photographes et des critiques d'art participant aux galas d'ouverture et de clôture de festivals de cinéma et de vernissages d'exposition. Les dépenses d'hébergement sont comprises dans l'assiette du crédit d'impôt, dans la limite de 200 € par nuitée ;
+
+3° Les dépenses de prestations de création artistique ;
+
+4° Les dépenses de location de lieux loués spécifiquement pour l'organisation de la manifestation ;
+
+5° Les dépenses de matériels ou de prestations de services relatives spécifiquement à la représentation de la manifestation, soit celles afférentes aux costumes, à la coiffure et au maquillage des artistes, aux accessoires de scène, aux décors, aux sons et lumière, à la machinerie, à l'accueil du public et à la sécurité de la manifestation ;
+
+6° Les dépenses de publicité, dès lors que leur objet principal est de promouvoir la manifestation éligible au crédit d'impôt ;
+
+7° Les dépenses d'électricité et de chauffage, déterminées au regard de la superficie de la salle de spectacle et du nombre de jours durant lesquels s'y sont déroulées la ou les manifestations en cause ;
+
+E. – Les dépenses engagées par la société mère mentionnée à l'article 223 A du code général des impôts, sous réserve qu'elles respectent les conditions fixées par le décret prévu au VIII du présent article.
+
+Les dépenses prévues aux A à E ne doivent ni avoir été ni être comprises dans la base de calcul d'un crédit ou d'une réduction d'impôt sur le revenu ou d'impôt sur les sociétés.
+
+V. – Sont prises en compte dans le calcul du crédit d'impôt les recettes suivantes :
+
+1° Les recettes de billetterie ;
+
+2° Les recettes de vente de programmes ou de produits dérivés liés à la manifestation ;
+
+3° Les subventions publiques non remboursables versées au casino par l'Etat ou les collectivités territoriales et directement affectées aux dépenses mentionnées au IV ;
+
+4° Les subventions privées ;
+
+5° Les recettes de mécénat et de sponsoring.
+
+VI. – Le montant du crédit d'impôt est imputé sur les prélèvements mentionnés aux articles L. 2333-54 et L. 2333-56, dus au titre de la saison des jeux échue au cours de laquelle se sont déroulées les manifestations artistiques de qualité.
+
+VII. – Le montant du crédit d'impôt donne lieu à un remboursement dont la demande est présentée, instruite et jugée selon dispositions du livre des procédures fiscales applicables aux taxes sur les biens et services..
+
+VIII. – Un décret en Conseil d'Etat précise les conditions d'application du présent article, notamment les obligations déclaratives.
+
+IX. – Le crédit d'impôt est supporté par :
+
+1° Le budget de l'Etat, à hauteur du rapport entre le montant du prélèvement mentionné à l'article L. 2333-56 affecté à l'Etat et la somme des prélèvements mentionnés aux articles L. 2333-54 et L. 2333-56 recouvrés au titre de la saison des jeux sur laquelle s'impute le crédit d'impôt ;
+
+2° La collectivité bénéficiaire des prélèvements mentionnés aux mêmes articles L. 2333-54 et L. 2333-56, à hauteur du solde.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23
 
 ##### Article L2333-56
 
@@ -2574,7 +2772,7 @@ Un décret en Conseil d'Etat fixe les modalités d'application du présent artic
 > Conformément au II de l'article 7 de la loi n° 2025-1249 du 22 décembre 2025, ces dispositions, dans leur rédaction issue du I du même article 7 de la loi précitée, entrent en vigueur le 1er janvier 2026.
 >
 
-> Loi 92-108 1992-02-03 art. 42 · Loi n°92-108 du 3 février 1992 - art. 42 (Ab) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2025-1249 du 22 décembre 2025 - art. 7 (V)
+> Loi 92-108 1992-02-03 art. 42 · Loi n°92-108 du 3 février 1992 - art. 42 (Ab) · LOI n°2025-1249 du 22 décembre 2025 - art. 7 (V)
 
 #### Article L2335-1-1
 
@@ -2693,7 +2891,7 @@ Les attributions individuelles au titre de cette dotation peuvent être constat�
 > Conformément au III de l’article 244 de la loi n° 2023-1322 du 29 décembre 2023, ce présent article s'applique aux circonscriptions territoriales des îles Wallis et Futuna dans sa rédaction résultant de ladite loi.
 >
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 244 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 244 (V)
 
 ### Section 7 : Dotation de soutien aux communes pour les aménités rurales
 
@@ -2736,6 +2934,81 @@ II. – 1. Les ressources de ce fonds national de péréquation en 2012, 2013, 2
 III. – Pour la mise en œuvre de ce fonds national de péréquation, un ensemble intercommunal est constitué d'un établissement public de coopération intercommunale à fiscalité propre et de ses communes membres au 1er janvier de l'année de répartition des ressources dudit fonds.
 
 > Loi n°96-142 du 21 février 1996 · LOI n°2026-103 du 19 février 2026 - art. 196 (V) · Code général des collectivités territoriales - art. L2337-1 (V) · Loi 1930-04-16 art. 131 Loi 46-2921 1946-12-23 art. 12 ecqc la commune
+
+### Article L2336-2
+
+I. – A compter de 2012, le potentiel fiscal agrégé d'un ensemble intercommunal est déterminé en additionnant les montants suivants :
+
+1° Le produit déterminé par l'application aux bases d'imposition communales de la taxe d'habitation sur les résidences secondaires et de la taxe foncière sur les propriétés non bâties du taux moyen national d'imposition à chacune de ces taxes ;
+
+1° bis Le produit déterminé par l'application aux bases communales d'imposition de taxe foncière sur les propriétés bâties de la somme des taux de taxe foncière sur les propriétés bâties communal et départemental appliqués sur le territoire de la commune en 2020 multipliée par le coefficient correcteur mentionné au B du IV de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 ;
+
+1° ter Le produit déterminé par l'application aux bases communales d'imposition de taxe foncière sur les propriétés bâties de la différence entre le taux moyen national d'imposition de cette taxe et la somme des taux de taxe foncière sur les propriétés bâties communal et départemental appliqués sur le territoire de la commune en 2020 ;
+
+1° quater (Abrogé) ;
+
+2° La somme :
+
+a) Du produit déterminé par l'application aux bases d'imposition communales de cotisation foncière des entreprises du taux moyen national d'imposition à cette taxe ;
+
+b) Et des produits des impositions forfaitaires sur les entreprises de réseaux, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties prévus aux articles 1379 et 1379-0 bis du code général des impôts, ainsi que de la taxe sur les surfaces commerciales prévue au 6° de l'article L. 2331-3 du présent code perçus par le groupement et ses communes membres ;
+
+3° La somme des montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, y compris les montants prévus au VIII du même 2.1, perçus ou supportés par le groupement et ses communes membres l'année précédente ;
+
+4° La somme des produits perçus par le groupement et ses communes membres au titre des prélèvements sur le produit brut des jeux mentionnés aux articles L. 2333-54 à L. 2333-56 du présent code, et des produits perçus par les communes au titre de la contribution sur les eaux minérales prévue à l'article 1582 du code général des impôts, de la majoration prévue à l'article 1407 ter du même code, de l'imposition forfaitaire prévue à l'article 1519 A dudit code et du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services ;
+
+4° bis La somme des produits, constatés dans le compte financier unique afférent à l'avant-dernier exercice, perçus par les communes membres au titre de la redevance des mines mentionnée à l'article 1519 du code général des impôts et de la taxe locale sur la publicité extérieure prévue à l'article L. 2333-6 du présent code ;
+
+4° ter La somme, divisée par trois, des produits perçus par les communes membres au titre de la taxe additionnelle aux droits d'enregistrement ou à la taxe de publicité foncière exigibles sur les mutations à titre onéreux prévue à l'article 1584 du code général des impôts et au titre du fonds de péréquation prévu à l'article 1595 bis du même code au cours de la pénultième année et des deux années précédentes ;
+
+5° Les montants perçus l'année précédente par les communes appartenant au groupement au titre de leur part de la dotation forfaitaire définie au 3° du I de l'article L. 2334-7 du présent code et indexée, à compter de 2014, sur le taux d'évolution de la dotation forfaitaire de la commune l'année précédant la répartition, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003), et par le groupement au titre de la dotation de compensation prévue à l'article L. 5211-28-1 du présent code, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 précitée.
+
+6° La fraction du produit net de la taxe sur la valeur ajoutée prévue au B du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 perçue par le groupement l'année précédente ;
+
+7° La somme des produits perçus par le groupement et ses communes membres l'année précédente au titre du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. La part du prélèvement compensant la perte de recettes de taxe foncière sur les propriétés bâties résultant des dispositions du 1° du I du même article 29 prise en compte est, pour chaque commune, multipliée par le coefficient mentionné au B du IV de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 ;
+
+8° La somme des produits perçus par le groupement et ses communes membres l'année précédente au titre de la fraction du produit net de la taxe sur la valeur ajoutée perçue en application des A à C du XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
+
+Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l'assiette des impositions communales. Les produits retenus sont, sauf mention contraire, les produits bruts de la dernière année dont les résultats sont connus. Les taux moyens nationaux retenus sont ceux constatés lors de la dernière année dont les résultats sont connus. Pour les communes membres de la métropole de Lyon, le taux départemental d'imposition à la taxe foncière sur les propriétés bâties s'entend du taux de taxe foncière sur les propriétés bâties adopté en 2014 par le département du Rhône.
+
+Le potentiel financier agrégé d'un ensemble intercommunal est égal à son potentiel fiscal agrégé, majoré de la somme des dotations forfaitaires définies à l'article L. 2334-7 du présent code perçues par les communes membres l'année précédente, hors la part mentionnée au 3° du I du même article L. 2334-7 et indexée à compter de 2014 sur le taux d'évolution de la dotation forfaitaire de la commune l'année précédant la répartition. Il est également majoré du montant perçu par les communes membres l'année précédente au titre de la dotation en faveur des communes nouvelles prévue à l'article L. 2113-22-1. Il est minoré, le cas échéant, des minorations mentionnées à l'article L. 2334-7-3.
+
+Le potentiel fiscal et le potentiel financier des communes n'appartenant à aucun établissement public de coopération intercommunale à fiscalité propre sont calculés selon les modalités définies à l'article L. 2334-4.
+
+II. – Pour les ensembles intercommunaux et les communes n'appartenant à aucun groupement à fiscalité propre de la région d'Ile-de-France, le potentiel financier agrégé ou le potentiel financier est minoré ou majoré, respectivement, de la somme des montants prélevés ou perçus l'année précédente par les communes en application des articles L. 2531-13 et L. 2531-14.
+
+III. – Le potentiel financier agrégé par habitant d'un ensemble intercommunal et le potentiel financier par habitant d'une commune n'appartenant à aucun groupement à fiscalité propre sont égaux, respectivement, au potentiel financier agrégé de l'ensemble intercommunal et au potentiel financier de la commune calculés selon les modalités de l'article L. 2334-4, divisés par le nombre d'habitants constituant la population de cet ensemble ou de la commune, corrigé par un coefficient logarithmique dont la valeur varie de 1 à 2 en fonction de la population de l'ensemble ou de la commune dans des conditions fixées par décret en Conseil d'Etat.
+
+IV. – Le potentiel financier agrégé moyen par habitant est égal à la somme des potentiels financiers agrégés des ensembles intercommunaux et des potentiels financiers des communes n'appartenant à aucun groupement à fiscalité propre rapportée à la somme des populations des ensembles intercommunaux et des communes n'appartenant à aucun groupement à fiscalité propre, corrigées par les coefficients définis au III.
+
+V. – L'effort fiscal d'un ensemble intercommunal est déterminé par le rapport entre :
+
+1° D'une part, la somme des produits des impôts définis au 1° de l'article L. 2334-5, perçus par l'établissement public de coopération intercommunale à fiscalité propre et ses communes membres ;
+
+2° D'autre part, la part du potentiel fiscal agrégé mentionnée aux 1° à 1° ter du I du présent article.
+
+Les bases et les produits pris en compte le sont dans les conditions prévues au quinzième alinéa du I.
+
+L'effort fiscal d'une commune n'appartenant à aucun établissement public de coopération intercommunale à fiscalité propre est calculé dans les conditions prévues aux six premiers alinéas de l'article L. 2334-5.
+
+VI. – L'effort fiscal moyen est égal à la somme des produits des impôts tels que définis au 1° de l'article L. 2334-5, perçus par les ensembles intercommunaux et les communes n'appartenant à aucun établissement public de coopération intercommunale à fiscalité propre, rapportée à la somme des montants pris en compte au dénominateur du calcul de leur effort fiscal.
+
+VII.-En cas de division d'une commune n'appartenant à aucun groupement à fiscalité propre, les indicateurs financiers prévus au présent article applicables aux communes n'appartenant à aucun groupement à fiscalité propre issues de la division sont ceux calculés pour l'ancienne commune l'année précédant la division, répartis entre elles au prorata de leur population.
+
+Les autres critères utilisés pour la répartition du fonds applicables aux communes n'appartenant à aucun groupement à fiscalité propre issues de la division d'une commune n'appartenant à aucun groupement à fiscalité propre sont ceux retenus pour l'ancienne commune l'année précédant la division, répartis entre elles au prorata de leur population.
+
+En cas de division d'un établissement public de coopération intercommunale à fiscalité propre, les indicateurs financiers prévus au présent article applicables aux ensembles intercommunaux issus de la division sont ceux calculés pour l'ancien ensemble intercommunal l'année précédant la division, répartis entre eux au prorata de leur population.
+
+Les autres critères utilisés pour la répartition du fonds applicables aux ensembles intercommunaux issus de la division d'un établissement public de coopération intercommunale à fiscalité propre sont ceux retenus pour l'ancien ensemble intercommunal l'année précédant la division, répartis entre eux au prorata de leur population.
+
+Les quatre premiers alinéas du présent VII sont applicables tant qu'il n'existe pas de données relatives au périmètre des nouvelles communes ou des nouveaux établissements publics de coopération intercommunale à fiscalité propre disponibles dans les conditions légales et réglementaires prévues pour la prise en compte de chacune de ces données.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 6 · CODE DES COMMUNES. - art. L236-3 (M) · CODE DES COMMUNES. - art. L236-3 (Ab) · Code général des collectivités territoriales - art. L2337-2 (V)
 
 ### Article L2336-3
 
@@ -2783,7 +3056,7 @@ III. – Les deux cent cinquante premières communes classées l'année précéd
 
 IV. – Le prélèvement individuel calculé pour chaque commune et chaque établissement public de coopération intercommunale est effectué sur les douzièmes, prévus à l'article L. 2332-2 et au II de l'article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, de la collectivité concernée.
 
-> Loi n°96-142 du 21 février 1996 · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2025-127 du 14 février 2025 - art. 186 (V) · LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V) · CODE DES COMMUNES. - art. L236-5 (M)
+> Loi n°96-142 du 21 février 1996 · LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V) · CODE DES COMMUNES. - art. L236-5 (M) · CODE DES COMMUNES. - art. L236-5 (Ab) · Code général des collectivités territoriales - art. L2337-3 (V)
 
 ### Article L2336-4
 
@@ -2848,7 +3121,7 @@ Pour l'application du présent II bis, l'attribution calculée pour chaque ensem
 
 III. – (Abrogé).
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2026-103 du 19 février 2026 - art. 192
+> LOI n°2026-103 du 19 février 2026 - art. 192
 
 ### Article L2336-6
 

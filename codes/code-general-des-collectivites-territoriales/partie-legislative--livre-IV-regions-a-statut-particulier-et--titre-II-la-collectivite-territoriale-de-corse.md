@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-IV-regions-a-statut-particulier-et — titre-II-la-collectivite-territoriale-de-corse"
-version_du: 2026-10-01
-articles: 127
+version_du: 2027-01-01
+articles: 128
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -406,6 +406,27 @@ Il élabore, en concertation avec les collectivités locales de l'île, et met e
 
 #### Sous-Section 4 : Attributions du président du conseil exécutif
 
+
+##### Article L4422-25
+
+Le président du conseil exécutif prépare et exécute les délibérations de l'Assemblée.
+
+Il est l'ordonnateur des dépenses et prescrit l'exécution des recettes de la collectivité territoriale de Corse, sous réserve des dispositions particulières du code général des impôts ou du code des impositions sur les biens et services relatives au recouvrement des recettes fiscales des collectivités locales.
+
+Il est le chef des services de la collectivité territoriale de Corse. Il gère les personnels de la collectivité dans les conditions prévues par l'article 16-3 de la loi n° 72-619 du 5 juillet 1972 portant création et organisation des régions et la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale. Il peut, sous sa surveillance et sa responsabilité, donner une délégation de signature aux responsables desdits services.
+
+Il gère le patrimoine de la collectivité territoriale de Corse. A ce titre, il exerce les pouvoirs de police afférents à cette gestion.
+
+Il délègue par arrêté, sous sa surveillance et sa responsabilité, l'exercice d'une partie de ses attributions aux conseillers exécutifs. Ces délégations subsistent tant qu'elles n'ont pas été rapportées.
+
+En cas d'empêchement pour quelque cause que ce soit, le président du conseil exécutif de Corse est provisoirement remplacé par un conseiller exécutif dans l'ordre de la liste élue.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 91-428 1991-05-13 art. 47 al. 1, 3 et 4 · Loi n°91-428 du 13 mai 1991 - art. 47 (Ab) · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23 · Code général des collectivités territoriales - art. L4422-38 (V) · Code général des collectivités territoriales - art. L4424-4 (T)
 
 ##### Article L4422-26
 

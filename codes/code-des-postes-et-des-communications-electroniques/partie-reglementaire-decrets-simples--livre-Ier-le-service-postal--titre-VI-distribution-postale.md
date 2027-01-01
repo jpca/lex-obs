@@ -2,7 +2,7 @@
 code: "Code des postes et des communications électroniques"
 cid_texte: LEGITEXT000006070987
 section: "partie-reglementaire-decrets-simples — livre-Ier-le-service-postal — titre-VI-distribution-postale"
-version_du: 2026-12-25
+version_du: 2027-01-01
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

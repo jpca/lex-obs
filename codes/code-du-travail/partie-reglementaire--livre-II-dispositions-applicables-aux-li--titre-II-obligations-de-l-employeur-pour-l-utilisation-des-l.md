@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-dispositions-applicables-aux-li — titre-II-obligations-de-l-employeur-pour-l-utilisation-des-l"
-version_du: 2026-12-26
-articles: 188
+version_du: 2027-01-01
+articles: 190
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -914,6 +914,23 @@ Elles ne s'appliquent pas aux immeubles de grande hauteur, au sens de l'article 
 
 > Décret n°2021-872 du 30 juin 2021 - art. 7 · Code du travail - art. R232-12 al 1 et 2 (Ab)
 
+#### Article R4227-2
+
+L'application des dispositions relatives à la prévention des incendies et à l'évacuation, prévues pour les nouvelles constructions ou les nouveaux aménagements au chapitre IV du titre IV du livre Ier du code de la construction et de l'habitation, dispense de l'application des mesures équivalentes du présent chapitre.
+
+**Notes :**
+
+> Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Ils s'appliquent :
+>
+> 1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+>
+> 2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.
+>
+
+> Décret n°2025-1100 du 19 novembre 2025 - art. 3 · Code du travail - art. R232-12 al 3 (Ab)
+
 #### Article R4227-3
 
 L'effectif théorique des personnes susceptibles d'être présentes à prendre en compte pour l'application du présent chapitre comprend l'effectif des travailleurs, majoré, le cas échéant, de l'effectif du public susceptible d'être admis et calculé suivant les règles relatives à la protection du public contre les risques d'incendie et de panique pour les établissements recevant du public.
@@ -1226,6 +1243,29 @@ Le signal sonore d'alarme générale est tel qu'il ne permet pas la confusion av
 
 #### Sous-section 3 : Consigne de sécurité incendie
 
+
+##### Article R4227-37
+
+Dans les établissements mentionnés à l'article R. 4227-34, une consigne de sécurité incendie est établie et affichée de manière très apparente :
+
+1° Dans chaque local pour les locaux dont l'effectif est supérieur à cinq personnes et pour les locaux mentionnés à l'article R. 4227-24 ;
+
+2° Dans chaque local ou dans chaque dégagement desservant un groupe de locaux dans les autres cas.
+
+Dans les autres établissements, des instructions sont établies, permettant d'assurer l'évacuation des personnes présentes dans les locaux dans les conditions prévues au deuxième alinéa de l'article R. 141-7 du code de la construction et de l'habitation.
+
+**Notes :**
+
+> Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Ils s'appliquent :
+>
+> 1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+>
+> 2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.
+>
+
+> Décret n°2025-1100 du 19 novembre 2025 - art. 3 · Code du travail - art. R232-12-20 (Ab)
 
 ##### Article R4227-38
 

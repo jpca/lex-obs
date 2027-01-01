@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-VIII-dispositions-particulieres — titre-IV-dispositions-applicables-en-polynesie-francaise"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 39
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -445,7 +445,7 @@ Le prélèvement au titre de la dotation d'intercommunalité de la Polynésie fr
 
 La population à prendre en compte pour l'application du présent article est celle résultant des conditions prévues à l'article L. 2334-2.
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2020-1721 du 29 décembre 2020 - art. 252 (M)
+> LOI n°2020-1721 du 29 décembre 2020 - art. 252 (M)
 
 ###### Article L5842-9
 

@@ -2,8 +2,8 @@
 code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-legislative — titre-III-le-contentieux-de-l-impot"
-version_du: 2026-10-01
-articles: 64
+version_du: 2027-01-01
+articles: 75
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,25 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre premier : Le contentieux de l'établissement de l'impôt et les dégrèvements d'office
 
+
+### Article L190
+
+Les réclamations relatives aux impôts, contributions, droits, taxes, redevances, soultes et pénalités de toute nature, établis ou recouvrés par les agents de l'administration, relèvent de la juridiction contentieuse lorsqu'elles tendent à obtenir soit la réparation d'erreurs commises dans l'assiette ou le calcul des impositions, soit le bénéfice d'un droit résultant d'une disposition législative ou réglementaire.
+
+Relèvent de la même juridiction les réclamations qui tendent à obtenir la réparation d'erreurs commises par l'administration dans la détermination d'un résultat déficitaire ou d'un excédent de taxe sur la valeur ajoutée déductible sur la taxe sur la valeur ajoutée collectée au titre d'une période donnée, même lorsque ces erreurs n'entraînent pas la mise en recouvrement d'une imposition supplémentaire. Les réclamations peuvent être présentées à compter de la réception de la réponse aux observations du contribuable mentionnée à l'article L. 57, ou à compter d'un délai de 30 jours après la notification prévue à l'article L. 76 ou, en cas de saisine de la commission des impôts directs et des taxes sur les biens et services compétente, à compter de la notification de l'avis rendu par cette commission.
+
+Sont instruites et jugées selon les règles du présent chapitre toutes actions tendant à la décharge ou à la réduction d'une imposition ou à l'exercice de droits à déduction ou à la restitution d'impositions indues, fondées sur la non-conformité de la règle de droit dont il a été fait application à une règle de droit supérieure, révélée par une décision juridictionnelle ou par un avis rendu au contentieux.
+
+Ces actions sont introduites selon les règles de délais applicables aux réclamations mentionnées au premier alinéa et se prescrivent par deux ans, selon le cas, à compter de la mise en recouvrement du rôle, de la notification de l'avis de mise en recouvrement ou du titre de perception émis en application de l'article L. 255 A ou de l'article L. 256 B, de la date à laquelle le titre émis en application de l'article L. 256 D est rendu exécutoire ou, en l'absence de mise en recouvrement, du versement de l'impôt contesté ou de la naissance du droit à déduction.
+
+Pour l'application du troisième alinéa, sont considérés comme des décisions juridictionnelles ou des avis rendus au contentieux les décisions du Conseil d'Etat ainsi que les avis rendus en application de l'article L. 113-1 du code de justice administrative, les arrêts de la Cour de cassation ainsi que les avis rendus en application de l'article L. 441-1 du code de l'organisation judiciaire (2), les arrêts du Tribunal des conflits et les arrêts de la Cour de justice de l'Union européenne se prononçant sur un recours en annulation, sur une action en manquement ou sur une question préjudicielle.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n°48-1268 du 17 août 1948 - art. 5, v. init · Loi 63-1316 1963-12-27 art. 3 I · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14 · Code général des impôts, CGI. - art. 1930 (T) 1 · Décret 1948-12-09 art. 2065
 
 ### Article L190 A
 
@@ -55,11 +74,49 @@ Dans tous les cas où une imposition a été établie d'office la charge de la p
 
 > CGI 181 B (P.) · CGI 288 (P.) · LOI 77-1453 1977-12-29 ART. 3 II · Décret 81-859 1981-09-15 · Edition du 1er juillet 1981
 
+#### Article L195 A
+
+En cas de contestation des pénalités fiscales appliquées à un contribuable au titre des impôts directs, de la taxe sur la valeur ajoutée et des autres taxes sur les biens et services, des droits d'enregistrement, de la taxe de publicité foncière et du droit de timbre, la preuve de la mauvaise foi et des manoeuvres frauduleuses incombe à l'administration.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1731 A · Loi n°77-1453 du 29 décembre 1977 - art. 19 (V) · Décret n° 81-859 du 15 septembre 1981 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
 ### Section I : Procédure préalable auprès de l'administration
 
 
 #### III : Instruction des réclamations
 
+
+##### Article L198 A
+
+I. – En vue d'instruire les demandes contentieuses de remboursement de crédits de taxe sur la valeur ajoutée, les agents des impôts ayant au moins le grade de contrôleur peuvent se rendre sur place après l'envoi d'un avis d'instruction sur place pour procéder à des constats matériels et consulter les livres ou documents comptables dont la présentation est prévue par le code général des impôts ou le code des impositions sur les biens et services ainsi que toutes les pièces justificatives qui sont afférents à cette demande. Dans le cadre de l'intervention sur place, ces agents peuvent avoir accès, de 8 heures à 20 heures et durant les heures d'activité professionnelle de l'assujetti, aux locaux à usage professionnel, à l'exclusion des parties de ces locaux affectées au domicile privé, ainsi qu'aux terrains, aux entrepôts, aux moyens de transport à usage professionnel et à leur chargement. Ils peuvent recueillir sur place des renseignements et justifications.
+
+Lorsque la demande est déposée par le représentant d'un assujetti unique au sens de l'article L. 234-2 du même code, l'avis d'instruction sur place est adressé à un ou plusieurs membres de l'assujetti unique dont les opérations ont concouru à la formation du crédit de taxe sur la valeur ajoutée. Dans ce cas, le représentant est informé de l'engagement de la ou des procédures d'instruction sur place.
+
+II. – L'administration dispose d'un délai de soixante jours à compter de la première intervention sur place pour prendre sa décision. La décision rejetant tout ou partie de la demande de remboursement est motivée.
+
+Lorsque la demande est déposée par le représentant d'un assujetti unique au sens de l'article L. 234-2 du même code, les membres de l'assujetti unique ayant fait l'objet de la procédure prévue au I du présent article sont informés de la décision transmise au représentant.
+
+III. – Lorsque, du fait du contribuable, l'administration n'a pas pu procéder aux constats matériels ou consulter sur place les livres, documents et pièces justificatives mentionnés au I dans un délai de soixante jours à compter de la date de notification de l'avis d'instruction sur place, elle peut rejeter la demande de remboursement pour défaut de justification. Cette faculté est mentionnée dans l'avis d'instruction.
+
+IV. – La décision de l'administration ne peut en aucun cas intervenir après l'expiration d'un délai de quatre mois à compter de la notification au contribuable de l'avis d'instruction sur place mentionné au I.
+
+V. – En l'absence de décision de l'administration dans les délais prévus aux II et IV du présent article, il est fait droit à la demande de remboursement.
+
+Les délais prévus aux II et IV du présent article ne sont pas applicables à l'instruction d'une demande de remboursement de crédit de taxe sur la valeur ajoutée déposée par le représentant d'un assujetti unique au sens de l'article L. 234-2 du même code.
+
+VI. – Les opérations réalisées en application du présent article ne constituent pas une vérification de comptabilité au sens de l'article L. 13.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ### Section II : Procédure devant les tribunaux
 
@@ -72,6 +129,17 @@ Dans tous les cas où une imposition a été établie d'office la charge de la p
 
 ##### A : Dispositions générales
 
+
+###### Article L199 B
+
+Les affaires portées devant les juridictions de l'ordre judiciaire ou de l'ordre administratif, relatives au contentieux des impôts, droits, taxes et redevances prévus au code général des impôts ou au code des impositions sur les biens et services ainsi que des amendes fiscales correspondantes, sont jugées en séances publiques.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 84-876 1984-10-01 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
 
 ###### Article L199 C
 
@@ -172,6 +240,19 @@ Les sommes remboursées à la suite d'une réclamation présentée sur le fondem
 
 > Loi - art. 27 (V) JORF 31 décembre 2003 · Loi 2003-1312 2003-12-30 art. 27 III · Edition du 1er janvier 2004
 
+#### Article L208 B
+
+Un assujetti non établi en France mais établi dans un autre Etat membre reçoit le paiement d'intérêts moratoires calculés sur le montant de la taxe sur la valeur ajoutée déductible en application de l'article L. 221-2 du code des impositions sur les biens et services obtenu par remboursement, lorsque le droit à déduction est réglé par un paiement du Trésor public qui intervient après l'expiration d'un délai fixé par décret en Conseil d'Etat. Les intérêts, calculés au taux prévu à l'article L. 208, courent du lendemain de l'expiration de ce délai. Ils ne sont pas capitalisés.
+
+Les intérêts ne sont pas dus si l'assujetti n'a pas fourni l'ensemble des informations complémentaires prévues par les articles 20 et 21 de la directive 2008/9/CE du Conseil, du 12 février 2008, définissant les modalités du remboursement de la taxe sur la valeur ajoutée, prévu par la directive 2006/112/CE, en faveur des assujettis qui ne sont pas établis dans l'Etat membre du remboursement, mais dans un autre Etat membre. Si les documents à transmettre par voie électronique, dans des conditions fixées par décret en Conseil d'Etat, ne l'ont pas été dans le délai prévu au premier alinéa, les intérêts ne courent qu'à compter de la date de leur réception.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### Article L209
 
 Lorsque le tribunal administratif rejette totalement ou partiellement la demande d'un contribuable tendant à obtenir l'annulation ou la réduction d'une imposition établie en matière d'impôts directs à la suite d'une rectification ou d'une taxation d'office, les cotisations ou fractions de cotisations maintenues à la charge du contribuable et pour lesquelles celui-ci avait présenté une réclamation assortie d'une demande de sursis de paiement donnent lieu au paiement d'intérêts moratoires au taux de l'intérêt de retard prévu à l'article 1727 du code général des impôts. Ces intérêts moratoires ne sont pas dus sur les cotisations ou fractions de cotisations d'impôts soumises à l'intérêt de retard mentionné à l'article 1727 du code général des impôts.
@@ -196,6 +277,27 @@ Les intérêts courent du premier jour du treizième mois suivant celui de la da
 #### I : Infractions constatées par procès-verbal
 
 
+##### Article L212
+
+Peuvent être constatées par procès-verbal :
+
+a) (Abrogé).
+
+b) Les infractions en matière de taxes sur les biens et services ;
+
+c) Les infractions aux dispositions du 2 des articles 119 bis et 1672 du code général des impôts en matière de retenue à la source afférente aux revenus de capitaux mobiliers et à celles qui fixent les modalités et conditions d'application de ces articles ;
+
+d) Les infractions aux dispositions du code général des impôts ou du code des impositions sur les biens et services relatives aux ventes publiques de meubles et par enchères, aux droits de timbre à l'exception de celles relatives aux droits de timbre perçus sur états ou sur déclarations ;
+
+e) (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1765 bis (al. 1 P.) (c du L212) · CGI 1788 (e du L212) · CGI 1852 1 (1re, 2ème, 4ème lignes) (b du L212) · CGI 1854 1 (al. 1 P.), 2 (6ème ligne) (a du L212) · CGI 1887 (P.) · CGI 874 (al. 2 1er membre de phrase) (d du L212)
+
 #### II : Agents compétents pour constater les infractions par procès-verbal
 
 
@@ -204,6 +306,17 @@ Les intérêts courent du premier jour du treizième mois suivant celui de la da
 Les procès-verbaux constatant les infractions en matière de retenue à la source prévues par l'article L. 212, peuvent être établis par les officiers de police judiciaire et les agents de la force publique.
 
 > CGI 1765 bis (AL. 1 P.) · Décret 81-859 1981-09-15 · LOI 1914-03-29 ART. 38 · LOI 65-566 1965-07-12 ART. 4 4
+
+##### Article L216
+
+Les procès-verbaux constatant des infractions aux dispositions relatives aux taxes sur les biens et services, peuvent être établis par les agents des douanes, les agents de la répression des fraudes et les officiers de police judiciaire.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1852 1 (3 DERNIERES LIGNES) · Décret n° 81-859 du 15 septembre 1981 · LOI 1920-06-25 ART. 70 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ##### Article L217
 
@@ -256,6 +369,17 @@ Toutefois, les plaintes présentant un lien de connexité peuvent être déposé
 
 > CGI 1780 al. 1 · Décret 1934-07-20 annexe art. 146 · Décret 1948-12-09 art. 1966 · Loi 1934-07-06 art. 13 · Loi 48-23 1948-01-06 art. 47 · Loi n°48-1268 du 17 août 1948 - art. 5, v. init
 
+##### Article L232
+
+Lorsqu'une information est ouverte par l'autorité judiciaire sur la plainte de l'administration fiscale en matière de droits, taxes, redevances et impositions de toute nature mentionnés au code général des impôts ou au code des impositions sur les biens et services, cette administration peut se constituer partie civile.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1753 bis · Décret 1934-07-20 ART. 150 (LOI 1934-07-06 ART. 13) · Décret 48-1986 1948-12-09 ART. 115 (LOI 48-1268 1948-08-17 ART. 5) · LOI 64-1278 1964-12-23 ART. 36 · Décret n°2007-485 du 30 mars 2007 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
+
 ##### Article L233
 
 Les syndicats et organismes professionnels ou interprofessionnels peuvent exercer les droits réservés à la partie civile dans les poursuites engagées par les administrations fiscales soit par voie de plainte sur le fondement des articles 1741 et 1743 du code général des impôts, soit par voie de citation directe.
@@ -264,6 +388,17 @@ Les syndicats et organismes professionnels ou interprofessionnels peuvent exerce
 
 #### II : Dispositions particulières aux taxes et droits perçus à l'importation ou sur les produits pétroliers
 
+
+##### Article L234
+
+Les infractions relatives à l'application des taxes sur les biens et services, lorsqu'elles sont recouvrées et contrôlées selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les droits de douanes, sont poursuivies et jugées selon la procédure et par les tribunaux compétents en matière douanière.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1698 B (AL. 2 2EME PHRASE P.) · CGI 1790 (AL. 1 P., AL. 2 P.) · Décret-loi 1934-07-24 ART. 14 · LOI 1920-06-25 ART. 72 (AL. 1) · LOI 1928-08-01 ART. 13 · LOI 1936-12-31 ART. 10
 
 #### III : Dispositions particulières aux contributions indirectes
 
@@ -279,6 +414,33 @@ Les infractions aux règles de la facturation constatées dans les conditions pr
 
 ## Chapitre III : Les remises et transactions à titre gracieux
 
+
+### Article L247
+
+L'administration peut accorder sur la demande du contribuable ;
+
+1° Des remises totales ou partielles d'impôts directs régulièrement établis lorsque le contribuable est dans l'impossibilité de payer par suite de gêne ou d'indigence ;
+
+2° Des remises totales ou partielles d'amendes fiscales ou de majorations d'impôts lorsque ces pénalités et, le cas échéant, les impositions auxquelles elles s'ajoutent sont définitives ;
+
+2° bis Des remises totales ou partielles des frais de poursuites mentionnés à l'article 1912 du code général des impôts et des intérêts moratoires prévus à l'article L. 209 du présent livre ;
+
+3° Par voie de transaction, une atténuation d'amendes fiscales ou de majorations d'impôts lorsque ces pénalités et, le cas échéant, les impositions auxquelles elles s'ajoutent ne sont pas définitives.
+
+Les dispositions des 2° et 3° sont le cas échéant applicables s'agissant des sommes dues au titre de l'intérêt de retard visé à l'article 1727 du code général des impôts.
+
+L'administration peut également décharger de leur responsabilité les personnes tenues au paiement d'impositions dues par un tiers. Peut être considérée comme une personne tenue au paiement d'impositions dues par un tiers la personne remplissant les conditions fixées aux 1 et 3 du II de l'article 1691 bis du même code.
+
+Aucune autorité publique ne peut accorder de remise totale ou partielle de taxes sur les biens et services ou de taxes relevant du second alinéa de l'article L. 199. Par dérogation, l'administration fiscale peut accorder une remise totale ou partielle des rappels de taxe sur la valeur ajoutée résultant de la caractérisation d'un établissement stable en France d'une entreprise étrangère, sous réserve que le montant de la taxe sur la valeur ajoutée rappelé ait été acquitté au titre des mêmes opérations par le preneur des biens et services fournis et n'ait pas été contesté par celui-ci dans le délai imparti pour l'introduction d'un recours contentieux.
+
+L'administration ne peut transiger lorsque le contribuable met en œuvre des manœuvres dilatoires visant à nuire au bon déroulement du contrôle.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 1938-06-25 ART. 1 · LOI 63-1316 1963-12-27 ART. 3 1, ART. 11 1, 2 · Loi n°69-1168 du 26 décembre 1969 - art. 5, v. init · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14 · Code général des impôts, CGI. - art. 1930 (T) 2 (al. 1) 3
 
 ### Article L247-0 A
 
@@ -313,6 +475,17 @@ Les administrations financières peuvent, lorsqu'un plan de sauvegarde prévu à
 Conformément au I de l'article L. 631-19 du code de commerce, les dispositions de l'article L. 626-6 du même code sont applicables au plan de redressement.
 
 > Décret 2006-357 2006-03-24 · Décret n°2006-357 du 24 mars 2006 - art. 1 () JORF 26 mars 2006
+
+### Article L250
+
+Les demandes présentées par les contribuables en vue d'obtenir la remise des majorations prévues par l'article 1729 du code général des impôts sont soumises pour avis à la commission des impôts directs et des taxes sur les biens et services compétente lorsque ces majorations sont consécutives à des rectifications relevant de la compétence de l'une ou l'autre de ces commissions, telle qu'elle est définie aux articles L. 59, L. 59 A et L. 59 C.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1965 G bis · Décret 55-467 1955-04-30 ART. 10 (LOI 55-349 1955-04-02 ART. UNIQUE I b 4°) · LOI 63-1316 1963-12-27 ART. 26 3 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ### Article L251
 

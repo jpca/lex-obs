@@ -3,7 +3,7 @@ code: "Code du sport"
 cid_texte: LEGITEXT000006071318
 section: "partie-reglementaire-decrets — livre-II-acteurs-du-sport — titre-Ier-formation-et-enseignement"
 version_du: 2026-12-19
-articles: 175
+articles: 176
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1030,6 +1030,89 @@ L'Ecole nationale des sports de montagne est administrée par un conseil d'admin
 Un conseil d'orientation est constitué pour chacun des sites de l'établissement.
 
 > Décret n°2007-1133 du 24 juillet 2007 · DÉCRET n°2014-783 du 7 juillet 2014 - art. 1 · Art. 2 du décret n° 81-302 du 30 mars 1981 relatif au régime administratif et financier de l'Ecole nationale de ski et d'alpinisme
+
+###### Article D211-55
+
+Le conseil d'administration comprend :
+
+1° Six représentants de l'Etat :
+
+a) Le directeur des sports et deux autres représentants du ministre chargé des sports ;
+
+b) Les délégués régionaux académiques à la jeunesse, à l'engagement et aux sports d'Auvergne-Rhône-Alpes et de Bourgogne-Franche-Comté ;
+
+c) Un représentant du ministre chargé de l'éducation ;
+
+2° Quatre représentants du mouvement sportif :
+
+a) Le président de la Fédération française de ski ;
+
+b) Le président de la Fédération française de la montagne et de l'escalade ;
+
+c) Le président de la Fédération française des clubs alpins et de montagne ;
+
+d) Le président de l'Union nationale des centres sportifs de plein air ;
+
+3° Trois représentants des professionnels des sports de montagne :
+
+a) Le président de l'organisation professionnelle la plus représentative des moniteurs de ski ;
+
+b) Le président de l'organisation professionnelle la plus représentative des guides de haute montagne ;
+
+c) Le président de l'organisation professionnelle la plus représentative des accompagnateurs en moyenne montagne ;
+
+4° Cinq représentants des collectivités territoriales :
+
+a) Le président du conseil régional de Rhône-Alpes ;
+
+b) Le président du conseil régional de Franche-Comté ;
+
+c) Le président du conseil général de Haute-Savoie ;
+
+d) Le président du conseil général du Jura ;
+
+e) Le président de l'Association nationale des élus de la montagne ;
+
+5° Deux personnalités qualifiées désignées par le ministre chargé des sports ;
+
+6° Neuf membres élus selon les modalités fixées par arrêté du ministre chargé des sports :
+
+a) Un représentant du personnel enseignant de l'Ecole nationale de ski et d'alpinisme ;
+
+b) Un représentant du personnel enseignant du Centre national de ski nordique et de moyenne montagne ;
+
+c) Un représentant du personnel administratif de l'Ecole nationale de ski et d'alpinisme ;
+
+d) Un représentant du personnel administratif du Centre national de ski nordique et de moyenne montagne ;
+
+e) Un représentant des personnels ouvriers et des personnels techniques et de service de l'Ecole nationale de ski et d'alpinisme ;
+
+f) Un représentant des personnels ouvriers et des personnels techniques et de service du Centre national de ski nordique et de moyenne montagne ;
+
+g) Un représentant des personnels médicaux, de recherche et techniciens du sport de haut niveau ;
+
+h) Un représentant des stagiaires de l'école ;
+
+i) Un représentant des sportifs de haut niveau.
+
+Les membres mentionnés du 1° au 4° ci-dessus peuvent se faire représenter.
+
+Les membres mentionnés au 5° ci-dessus empêchés d'assister à tout ou partie d'une séance peuvent donner procuration à un autre membre du conseil. Un membre du conseil ne peut être porteur de plus d'une procuration.
+
+Les membres mentionnés au 6° ci-dessus peuvent se faire représenter par leur suppléant élu dans les mêmes conditions que le titulaire.
+
+Les représentants de l'Etat sont désignés par le ministre qu'ils représentent.
+
+Les membres suppléants ne peuvent siéger qu'en l'absence des membres titulaires.
+
+Un arrêté du ministre chargé des sports publié au Bulletin officiel du ministère chargé des sports constate la composition du conseil d'administration telle qu'elle résulte du présent article. Le directeur général, le directeur adjoint de l'Ecole nationale de ski et d'alpinisme, le directeur du Centre national de ski nordique et de moyenne montagne, l'agent comptable et le contrôleur budgétaire assistent avec voix consultative aux séances du conseil, ainsi que toute personne dont il paraîtrait utile au président de recueillir l'avis. Le directeur général peut se faire accompagner par toute personne de son choix appartenant à l'établissement.
+
+**Notes :**
+
+> Conformément à l’article 2 du décret n° 2026-957 du 13 octobre 2026, ces dispositions, dans leur version issue de l'article 1er dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Art. 3 du décret n° 81-302 du 30 mars 1981 relatif au régime administratif et financier de l'Ecole nationale de ski et d'alpinisme · Décret n°2026-957 du 13 octobre 2026 - art. 1
 
 ###### Article D211-55-1
 

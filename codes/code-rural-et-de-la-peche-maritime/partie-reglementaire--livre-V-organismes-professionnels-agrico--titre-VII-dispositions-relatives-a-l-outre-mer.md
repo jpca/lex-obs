@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-V-organismes-professionnels-agrico — titre-VII-dispositions-relatives-a-l-outre-mer"
 version_du: 2026-12-24
-articles: 60
+articles: 63
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -63,8 +63,26 @@ Pour l'application du présent livre (partie réglementaire) à Mayotte :
 
 > Décret n°2016-781 du 10 juin 2016 - art. 6
 
+#### Article R571-6
+
+Ne sont pas applicables à Mayotte :
+
+1° (Abrogé) ;
+
+2° A l'article R. 511-11, l'avant-dernière phrase du troisième alinéa et les quatrième et cinquième alinéas ;
+
+3° Les articles R. 511-47 et R. 511-48.
+
+> Décret n°81-277 du 18 mars 1981 · Décret n°2026-1276 du 26 décembre 2026 - art. 1
+
 ### Section 2 : Dispositions relatives aux chambres d'agriculture de Guadeloupe, Guyane, Martinique et La Réunion
 
+
+#### Article D571-7 A
+
+Pour son application en Guadeloupe, en Guyane, en Martinique et à La Réunion, le deuxième alinéa du III de l'article D. 511-4 est ainsi rédigé : “Il est transmis au préfet.”
+
+> Décret n°2026-1276 du 26 décembre 2026 - art. 2
 
 #### Article R571-7
 
@@ -207,6 +225,12 @@ Le contrat d'objectifs et de performance est conclu pour une durée maximale de 
 Outre les missions dévolues en métropole aux chambres départementales d'agriculture, et sous réserve des dispositions des articles L. 571-4 à L. 571-9, la chambre de l'agriculture, de la pêche et de l'aquaculture de Mayotte exerce les missions énumérées au chapitre II du titre Ier du livre IX relatif à l'organisation interprofessionnelle des pêches maritimes et des élevages marins et à l'organisation de la conchyliculture.
 
 > Décret n°2016-781 du 10 juin 2016 - art. 6
+
+##### Article D571-16-1
+
+Pour son application à Mayotte, le deuxième alinéa du III de l'article D. 511-4 est ainsi rédigé : “Il est transmis au préfet de Mayotte.”
+
+> Décret n°2026-1276 du 26 décembre 2026 - art. 3
 
 ##### Article R571-17
 

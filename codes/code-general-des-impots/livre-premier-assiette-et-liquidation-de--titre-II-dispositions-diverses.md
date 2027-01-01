@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-II-dispositions-diverses"
 version_du: 2026-10-31
-articles: 225
+articles: 260
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -100,6 +100,160 @@ Les modalités d'application du présent article sont fixées par décret en Con
 
 > LOI n° 2019-1479 du 28 décembre 2019 - art. 146 (V)
 
+### II : Commission départementale des impôts directs et des taxes sur les biens et services
+
+
+#### Article 1651
+
+Il est institué, dans le ressort de chaque tribunal administratif, une commission des impôts directs et des taxes sur les biens et services. Elle est présidée par le président du tribunal administratif, par un membre de ce tribunal désigné par lui ou par un membre de la cour administrative d'appel désigné, à la demande du président du tribunal, par le président de la cour. Elle comprend en outre trois représentants des contribuables et deux représentants de l'administration ayant au moins le grade d'inspecteur divisionnaire ou d'inspecteur régional. Pour les matières visées aux articles 1651 A et 1651 B, l'un des représentants des contribuables est un expert-comptable.
+
+Le président a voix prépondérante.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Décret n°2006-356 du 24 mars 2006 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+#### Article 1651 A
+
+I. – Pour la détermination du bénéfice industriel et commercial, et sous réserve des dispositions du II les représentants des contribuables sont désignés par les chambres de commerce et d'industrie ou les chambres de métiers et de l'artisanat compétentes dans le ressort du tribunal administratif.
+
+Pour la détermination du bénéfice agricole, les représentants des contribuables sont désignés par les fédérations départementales des syndicats d'exploitants agricoles compétentes dans le ressort du tribunal administratif.
+
+Pour la détermination du bénéfice non commercial, les représentants des contribuables sont désignés par l'organisation ou l'organisme professionnel intéressé.
+
+Pour la détermination du chiffre d'affaires, les mêmes règles sont applicables par catégorie professionnelle.
+
+Les représentants des contribuables, autres que l'expert-comptable mentionné à l'article 1651, sont choisis parmi les professionnels de leur catégorie.
+
+II. – Pour les associations régies par la loi du 1er juillet 1901 ou la loi locale maintenue en vigueur dans les départements de la Moselle, du Bas-Rhin et du Haut-Rhin et pour les fondations, deux représentants des contribuables sont désignés par les organismes représentatifs de ces associations ou fondations compétents dans le ressort du tribunal administratif et le troisième par les chambres de commerce et d'industrie ou les chambres de métiers et de l'artisanat compétentes dans le ressort du tribunal administratif.
+
+Le contribuable peut demander que l'un des représentants désignés par les organismes représentatifs des associations ou fondations soit remplacé par un expert-comptable.
+
+III. – Le contribuable peut demander que l'un des représentants des contribuables soit désigné par une organisation ou un organisme professionnel ou interprofessionnel, national, régional ou local, de son choix. Ce représentant doit être membre de cette organisation ou de cet organisme ou, à défaut, y exercer des fonctions salariées.
+
+> Décret n°2006-356 du 24 mars 2006 · LOI n°2016-1918 du 29 décembre 2016 - art. 90 (V)
+
+#### Article 1651 B
+
+Pour l'examen des différends relatifs à la déduction des rémunérations visées au 1° du 1 de l'article 39 ou à l'imposition des rémunérations visées au d de l'article 111, les représentants des contribuables comprennent deux membres désignés par les chambres de commerce et d'industrie ou par les chambres de métiers et de l'artisanat compétentes dans le ressort du tribunal administratif et un salarié désigné par les organisations ou organismes les plus représentatifs des ingénieurs et des cadres supérieurs.
+
+> Décret n°2006-356 du 24 mars 2006 · LOI n°2016-1918 du 29 décembre 2016 - art. 90 (V)
+
+#### Article 1651 C
+
+Pour la détermination de la valeur vénale retenue pour l'assiette de la taxe sur la valeur ajoutée, dans les cas prévus au 4° du 1 de l'article L. 59 A du livre des procédures fiscales, la commission comprend, outre le président, trois agents de l'administration, un notaire désigné par les chambres des notaires compétentes dans le ressort du tribunal administratif et trois représentants des contribuables.
+
+Les représentants des contribuables sont désignés respectivement par les fédérations départementales des syndicats d'exploitants agricoles compétentes dans le ressort du tribunal administratif, les organisations ou organismes représentatifs des propriétaires d'immeubles bâtis et les chambres de commerce et d'industrie ou les chambres de métiers et de l'artisanat compétentes dans le même ressort.
+
+Le contribuable peut demander que l'un des représentants des contribuables soit désigné par une organisation ou un organisme professionnel ou interprofessionnel, national, régional ou local de son choix. Ce représentant doit être membre de cette organisation ou de cet organisme ou, à défaut, y exercer des fonctions salariées.
+
+> Décret n°2006-356 du 24 mars 2006 · LOI n°2016-1918 du 29 décembre 2016 - art. 90 (V)
+
+#### Article 1651 D
+
+Pour la fixation des tarifs des évaluations foncières des propriétés non bâties ou des coefficients d'actualisation, la commission comprend, outre le président, quatre représentants des contribuables désignés par les chambres d'agriculture compétentes dans le ressort du tribunal administratif et trois représentants de l'administration.
+
+> LOI n°2016-1918 du 29 décembre 2016 - art. 90 (V)
+
+#### Article 1651 E
+
+Pour la fixation des valeurs locatives des propriétés bâties autres que celles mentionnées au I de l'article 1498 et des coefficients d'actualisation, la commission comprend, outre le président, quatre représentants de l'administration, un conseiller départemental parmi ceux élus dans le ressort du tribunal administratif, deux représentants des communes et des établissements publics de coopération intercommunale à fiscalité propre et quatre représentants de contribuables. Parmi ces derniers, trois sont désignés par les organisations ou organismes représentatifs des propriétaires d'immeubles bâtis compétents dans le ressort du tribunal administratif, le quatrième par les organisations ou organismes représentatifs des locataires compétents dans le ressort du même tribunal.
+
+En Corse, chaque commission comprend, outre le président, quatre représentants de l'administration, un conseiller à l'Assemblée de Corse élu en son sein, un représentant des communes et des établissements publics de coopération intercommunale à fiscalité propre et quatre représentants de contribuables.
+
+> LOI n°2022-217 du 21 février 2022 - art. 19
+
+#### Article 1651 F
+
+Lorsqu'elle est saisie en application du premier alinéa de l'article L. 76 du livre des procédures fiscales, la commission des impôts directs et des taxes sur les biens et services comprend, outre le président, deux représentant des contribuables, choisis par le président parmi ceux visés aux trois premiers alinéas du I de l'article 1651 A et à l'article 1651 B, et un représentant de l'administration.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+#### Article 1651 G
+
+Pour des motifs de confidentialité, le contribuable peut demander la saisine d'une autre commission relevant du ressort de la cour administrative d'appel territorialement compétente. Cette commission est choisie par le président de la cour administrative d'appel.
+
+Lorsque des rehaussements fondés sur les mêmes motifs sont notifiés à des sociétés membres d'un groupe au sens de l'article 223 A ou de l'article 223 A bis, les contribuables peuvent demander la saisine de la commission compétente pour la société mère.
+
+Les contribuables dont les bases d'imposition ont été rehaussées en vertu du d de l'article 111 peuvent demander la saisine de la commission compétente pour l'entreprise versante.
+
+> LOI n°2016-1918 du 29 décembre 2016 - art. 90 (V)
+
+### II bis : Commission nationale des impôts directs et des taxes sur les biens et services
+
+
+#### Article 1651 H
+
+1. Il est institué une Commission nationale des impôts directs et des taxes sur les biens et services.
+
+Cette commission est présidée par un membre du Conseil d'Etat désigné par le vice-président du Conseil d'Etat. Le président de la commission peut être suppléé par un magistrat administratif nommé dans les mêmes conditions. Elle comprend en outre trois représentants des contribuables et deux représentants de l'administration ayant au moins le grade d'inspecteur divisionnaire ou d'inspecteur régional. Pour les matières mentionnées aux articles 1651 I et 1651 J, l'un des représentants des contribuables est un expert-comptable.
+
+Le président a voix prépondérante.
+
+2. Cette commission est compétente pour les litiges relatifs à la détermination du bénéfice ainsi que du chiffre d'affaires des entreprises qui exercent une activité industrielle ou commerciale et dont les biens et services hors taxes excède 50 000 000 € s'il s'agit d'entreprises dont le commerce principal est de vendre des marchandises, objets, fournitures et denrées à emporter ou à consommer sur place ou de fournir le logement, ou de 25 000 000 € s'il s'agit d'autres entreprises.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
+#### Article 1651 I
+
+I. – Pour la détermination du bénéfice industriel et commercial et du chiffre d'affaires, les représentants des contribuables, autres que l'expert-comptable, de la commission nationale visée à l'article 1651 H sont désignés par CCI France.
+
+II. – Le contribuable peut demander que l'un des représentants des contribuables soit désigné par une organisation ou un organisme professionnel ou interprofessionnel, national, régional ou local de son choix. Ce représentant doit être membre de cette organisation ou de cet organisme ou, à défaut, y exercer des fonctions salariées.
+
+**Notes :**
+
+> Dispositions applicables aux propositions de rectifications adressées à compter du 1er juillet 2008.
+>
+
+> DÉCRET n°2015-536 du 15 mai 2015 - art. 5
+
+#### Article 1651 J
+
+Pour l'examen des différends relatifs à la déduction des rémunérations visées au 1° du 1 de l'article 39 ou à l'imposition des rémunérations visées au d de l'article 111, les représentants des contribuables de la commission nationale visée à l'article 1651 H comprennent deux membres désignés par CCI France et un salarié désigné par les organisations ou organismes nationaux représentatifs des ingénieurs et des cadres supérieurs.
+
+**Notes :**
+
+> dispositions applicables aux propositions de rectifications adressées à compter du 1er juillet 2008.
+>
+
+> DÉCRET n°2015-536 du 15 mai 2015 - art. 5
+
+#### Article 1651 K
+
+Pour la détermination de la valeur vénale retenue pour l'assiette de la taxe sur la valeur ajoutée, dans le cas prévu au 4° du I de l'article L. 59 A du livre des procédures fiscales, la commission comprend, par dérogation à l'article 1651 H, outre le président, trois agents de l'administration, un notaire et trois représentants des contribuables.
+
+Les représentants des contribuables sont désignés respectivement par les fédérations nationales des syndicats d'exploitants agricoles, les organisations ou organismes représentatifs des propriétaires d'immeubles bâtis et par CCI France.
+
+Le contribuable peut demander que l'un des représentants des contribuables soit désigné par une organisation ou un organisme professionnel ou interprofessionnel national, régional ou local de son choix. Ce représentant doit être membre de cette organisation ou de cet organisme ou, à défaut, y exercer des fonctions salariées.
+
+**Notes :**
+
+> dispositions applicables aux propositions de rectifications adressées à compter du 1er juillet 2008.
+>
+
+> DÉCRET n°2015-536 du 15 mai 2015 - art. 5
+
+#### Article 1651 L
+
+Lorsque des rehaussements fondés sur les mêmes motifs sont notifiés à des sociétés membres d'un groupe au sens de l'article 223 A ou de l'article 223 A bis, chaque contribuable peut demander la saisine de la commission nationale mentionnée à l'article 1651 H si au moins l'une de ces sociétés réunit les conditions fixées au 2 de cet article. La commission nationale est alors compétente sur l'ensemble des désaccords persistant sur les rehaussements notifiés à ce contribuable et relevant de ses attributions.
+
+Les contribuables dont les bases d'imposition ont été rehaussées en vertu du d de l'article 111 peuvent demander la saisine de la commission nationale visée à l'article 1651 H si l'entreprise versante relève de cette dernière.
+
+> LOI n°2014-891 du 8 août 2014 - art. 20
+
 ### II bis A : Commission nationale des taxes aéronautiques
 
 
@@ -122,6 +276,21 @@ Il est institué une Commission nationale des taxes aéronautiques compétente p
 
 ### II ter : Dispositions communes aux commissions mentionnées aux articles 1651, 1651 H et 1651 L bis
 
+
+#### Article 1651 M
+
+Le président de la commission des impôts directs et des taxes sur les biens et services prévue à l'article 1651, de la Commission nationale des impôts directs et des taxes sur les biens et services prévue à l'article 1651 H ou de la Commission nationale des taxes aéronautiques prévue à l'article 1651 L bis peut solliciter, à la demande du contribuable et aux frais de celui-ci, toute personne dont l'expertise est susceptible d'éclairer la commission.
+
+La commission peut communiquer à cette personne, sans méconnaître la règle du secret professionnel, les renseignements destinés à lui permettre de remplir sa mission.
+
+Les personnes consultées sont tenues au secret professionnel dans les conditions prévues par l'article L. 103 du livre des procédures fiscales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 ### III : Commissions centrales des impôts directs
 
@@ -473,6 +642,33 @@ IV. – Les commissions permanentes chargées des finances et les commissions pe
 ## Chapitre III : Métropole de Lyon
 
 
+### Article 1656
+
+I. – Les dispositions du présent code applicables aux établissements publics de coopération intercommunale soumis à l'article 1609 nonies C s'appliquent à la métropole de Lyon.
+
+Pour l'application de ces dispositions, la référence au conseil communautaire est remplacée par la référence au conseil de la métropole de Lyon.
+
+I bis.– Pour l'application des dispositions relatives à la taxe d'aménagement, la métropole de Lyon est assimilée à une métropole.
+
+II. – Les dispositions du présent code applicables aux départements s'appliquent à la métropole de Lyon.
+
+Pour l'application de ces règles, la référence au conseil départemental est remplacée par la référence au conseil de la métropole de Lyon.
+
+III. – 1. Pour l'application des dispositions du présent code, les communes situées sur le territoire de la métropole de Lyon sont assimilées à des communes membres d'un établissement public de coopération intercommunale soumis à l'article 1609 nonies C.
+
+2. Pour l'application de l'article 1382-0, du douzième alinéa du 1° de l'article 1382, des articles 1388-0 et 1518 quater et des articles 1530 bis et 1636 B octies, la référence au taux départemental appliqué en 2020 est remplacée par la référence au taux appliqué en 2014 au profit du département du Rhône.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
+
 ## Chapitre IV : Métropole du Grand Paris
 
 
@@ -516,6 +712,37 @@ Sauf dispositions contraires, les dispositions du présent code applicables aux 
 
 ## Chapitre VI : Ville de Paris
 
+
+### Article 1656 quater
+
+I. – Les dispositions du présent code applicables aux communes, à l'exception des I, IV et V de l'article 1636 B septies, s'appliquent à la Ville de Paris.
+
+Pour l'application de ces dispositions :
+
+1° La référence au conseil municipal est remplacée par la référence au conseil de Paris ;
+
+2° La Ville de Paris est assimilée à une commune membre d'un établissement public de coopération intercommunale à fiscalité professionnelle unique.
+
+II. – Les dispositions du présent code applicables aux départements s'appliquent à la Ville de Paris.
+
+Pour l'application de ces dispositions, la référence au conseil départemental est remplacée par la référence au conseil de Paris.
+
+III. – Pour l'application des articles 1382 et 1394, la Ville de Paris est assimilée à un département. Toutefois, les propriétés de la Ville de Paris qui, au 31 décembre 2018 appartenaient à la commune ou au département de Paris et étaient exonérées de taxe foncière sur les propriétés bâties ou de taxe foncière sur les propriétés non bâties en application des articles 1382 et 1394, continuent de bénéficier de ces exonérations dans les mêmes conditions lorsqu'elles sont affectées à un service public ou d'utilité générale et non productives de revenus.
+
+IV.-Les articles 1382-0 et 1388-0 ne s'appliquent pas à la Ville de Paris.
+
+A compter de 2022, l'avant-dernier alinéa du III de l'article 1530 bis, le cinquième alinéa de l'article 1599 quater D, l'avant-dernier alinéa de l'article 1609 G ainsi que le dernier alinéa du II et l'avant-dernier alinéa du IV de l'article 1636 B octies ne s'appliquent pas à la Ville de Paris.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
 
 # Livre II : Recouvrement de l'impôt
 
@@ -794,6 +1021,37 @@ II. – Les modalités d'application du présent article sont fixées par décre
 
 ##### 3 : Retenue à la source sur les salaires, pensions et rentes viagères à titre gratuit
 
+
+###### Article 1671
+
+1. La retenue à la source prévue au 1° du 2 de l'article 204 A est effectuée par le débiteur lors du paiement des sommes et avantages mentionnés à l'article 204 F.
+
+Lorsque le débiteur de la retenue à la source n'est pas établi en France, il est tenu de faire accréditer auprès de l'administration fiscale un représentant établi en France, qui s'engage à remplir les formalités lui incombant et, le cas échéant, à acquitter les prélèvements à sa place.
+
+L'obligation de désigner un représentant fiscal ne s'applique pas au débiteur établi dans un autre Etat membre de l'Union européenne ou dans un Etat non membre de l'Union européenne avec lequel la France dispose d'un instrument juridique relatif à l'assistance mutuelle ayant une portée similaire à celle prévue par la directive 2010/24/UE du Conseil du 16 mars 2010 concernant l'assistance mutuelle en matière de recouvrement des créances relatives aux taxes, impôts, droits et autres mesures et par le règlement (UE) n° 904/2010 du Conseil du 7 octobre 2010 concernant la coopération administrative et la lutte contre la fraude dans le domaine de la taxe sur la valeur ajoutée. La liste de ces Etats est fixée par arrêté du ministre chargé du budget.
+
+2. Le débiteur de la retenue à la source prévue au 1° du 2 de l'article 204 A applique le taux calculé par l'administration fiscale, au plus tard le deuxième mois suivant sa transmission par l'administration. A défaut de taux transmis par l'administration, le débiteur applique le taux mentionné au III de l'article 204 H.
+
+Les sommes prélevées en application de la retenue à la source prévue au 1° du 2 de l'article 204 A sont déclarées dans les conditions prévues à l'article 87 A et versées au comptable public compétent désigné par arrêté du ministre chargé du budget.
+
+Ce versement intervient à une date fixée par décret le mois suivant celui au cours duquel a eu lieu le prélèvement ou, si le débiteur est un employeur dont la paie est effectuée après la période mensuelle d'emploi, le mois au cours duquel a eu lieu le prélèvement.
+
+Par dérogation au troisième alinéa du présent 2, l'employeur dont l'effectif est de moins de onze salariés peut opter, dans des conditions fixées par décret, pour un versement au plus tard le premier mois du trimestre suivant celui au cours duquel ont eu lieu les prélèvements.
+
+3. Par dérogation au 2, lorsque les employeurs ont recours aux dispositifs simplifiés prévus à l'article L. 133-5-6 du code de la sécurité sociale ou à l'article L. 7122-23 du code du travail, la retenue à la source est reversée au comptable public par l'intermédiaire des organismes mentionnés aux articles L. 133-5-10 ou L. 133-9 du code de la sécurité sociale, dans les conditions prévues par ces mêmes articles.
+
+4. Sauf dans les cas mentionnés à l'article L. 133-5-6 du code de la sécurité sociale ou à l'article L. 7122-23 du code du travail, la retenue à la source prévue au 2 du présent article est acquittée par télérèglement.
+
+5. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la retenue à la source.
+
+Par dérogation au premier alinéa du présent 5, lorsque la retenue à la source prévue au 2 a été avancée par les institutions de garantie mentionnées à l'article L. 3253-14 du code du travail, elle est garantie par un privilège de même rang que celui des revenus sur lesquels elle a été précomptée.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
 
 ##### 3 bis : Retenues à la source sur les salaires, rémunérations, pensions, rentes, produits, et gains versés à des personnes non-domiciliés fiscalement en France
 
@@ -1497,6 +1755,20 @@ Les ayants droit peuvent renoncer au bénéfice des dispositions prévues au 2°
 
 > LOI n° 2019-1479 du 28 décembre 2019 - art. 16 (M) · LOI n°2022-1157 du 16 août 2022 - art. 6 (V)
 
+### Section III : Garantie d'accise sur les alcools et droit de licence des débitants de tabacs
+
+
+#### Article 1698 D
+
+Les opérateurs soumis à l'obligation de télédéclaration prévue au VII de l'article 1649 quater B quateracquittent le droit de licence par télérèglement.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
+
 ### Section IV : Enregistrement, publicité foncière, impôt sur la fortune immobilière, timbre
 
 
@@ -1854,6 +2126,79 @@ IV. – Un décret fixe les modalités d'application du présent article.
 #### A : Intérêt de retard
 
 
+##### Article 1727
+
+I. – Toute créance de nature fiscale, dont l'établissement ou le recouvrement incombe aux administrations fiscales, qui n'a pas été acquittée dans le délai légal donne lieu au versement d'un intérêt de retard. A cet intérêt s'ajoutent, le cas échéant, les sanctions prévues au présent code.
+
+Le premier alinéa est également applicable à la sortie de biens d'un régime fiscal autorisé d'exonération de la taxe sur la valeur ajoutée au sens de l'article L. 211-59 du code des impositions sur les biens et services, lorsque les conditions de placement et de maintien sous ce régime n'ont pas été respectés.
+
+II. – L'intérêt de retard n'est pas dû :
+
+1. Au titre des éléments d'imposition pour lesquels un contribuable fait connaître, par une indication expresse portée sur la déclaration ou l'acte, ou dans une note annexée, les motifs de droit ou de fait qui le conduisent à ne pas les mentionner en totalité ou en partie, ou à leur donner une qualification qui entraînerait, si elle était fondée, une taxation atténuée, ou fait état de déductions qui sont ultérieurement reconnues injustifiées ;
+
+2. Au titre des éléments d'imposition afférents à une déclaration souscrite dans les délais prescrits, lorsque le principe ou les modalités de la déclaration de ces éléments se heurtent, soit à une difficulté d'interprétation d'une disposition fiscale entrée en vigueur à compter du 1er janvier de l'année précédant l'échéance déclarative, soit à une difficulté de détermination des incidences fiscales d'une règle comptable, et que les conditions suivantes sont remplies :
+
+1° Le contribuable de bonne foi a joint à sa déclaration la copie de la demande, déposée avant l'expiration du délai de déclaration, par laquelle il a sollicité de l'administration, de manière précise et complète, une prise de position sur la question sans obtenir de réponse ;
+
+2° L'administration n'a pas formellement pris position sur la question avant l'expiration du délai de déclaration ;
+
+2 bis. Si la cause du rehaussement poursuivi par l'administration est un différend sur la valeur locative des biens mentionnés au I de l'article 1496 et à l'article 1498 et s'il est démontré, d'une part, que le contribuable de bonne foi a acquitté l'imposition sur la base du rôle établi par l'administration et, d'autre part, que celui-ci ne résultait ni d'un défaut ni d'une inexactitude de déclaration ;
+
+3. Sauf manquement délibéré, lorsque l'insuffisance des chiffres déclarés, appréciée pour chaque bien, n'excède pas le dixième de la base d'imposition en ce qui concerne les droits d'enregistrement ou la taxe de publicité foncière ;
+
+4. Sauf manquement délibéré, lorsque l'insuffisance des chiffres déclarés n'excède pas le vingtième de la base d'imposition en ce qui concerne l'impôt sur le revenu et l'impôt sur les sociétés.
+
+Sont assimilées à une insuffisance de déclaration lorsqu'elles ne sont pas justifiées :
+
+a. (Abrogé) ;
+
+b. les charges ouvrant droit aux réductions d'impôt prévues à l'article 199 septies ;
+
+c. les dépenses ouvrant droit aux crédits d'impôts prévus aux articles 200 quater et 200 quater A ;
+
+d. les dépenses de recherche ouvrant droit au crédit d'impôt prévu à l'article 244 quater B ;
+
+e. Les dépenses de recherche collaborative ouvrant droit au crédit d'impôt prévu à l'article 244 quater B bis.
+
+En cas de rectifications apportées aux résultats des sociétés appartenant à des groupes mentionnés à l'article 223 A ou à l'article 223 A bis, l'insuffisance des chiffres déclarés s'apprécie pour chaque société.
+
+III. – Le taux de l'intérêt de retard est de 0,20 % par mois. Il s'applique sur le montant des créances de nature fiscale mises à la charge du contribuable ou dont le versement a été différé.
+
+IV. – 1. L'intérêt de retard est calculé à compter du premier jour du mois suivant celui au cours duquel l'impôt devait être acquitté jusqu'au dernier jour du mois du paiement.
+
+Pour l'application du premier alinéa du présent 1 au cas mentionné au second alinéa du I du présent article, la date à laquelle l'impôt devait être acquitté est remplacée par celle de l'exigibilité de la taxe sur la valeur ajoutée à laquelle est soumise l'opération exonérée
+
+Toutefois, en matière d'impôt sur le revenu et à l'exception de l'impôt afférent aux plus-values réalisées sur les biens mentionnés aux articles 150 U à 150 UC, le point de départ du calcul de l'intérêt de retard est le 1er juillet de l'année suivant celle au titre de laquelle l'imposition est établie.
+
+En matière d'impôt sur la fortune immobilière, le point de départ du calcul de l'intérêt de retard est le 1er juillet de l'année au titre de laquelle l'imposition est établie.
+
+En cas d'imposition établie dans les conditions fixées aux articles 201 à 204, le point de départ du calcul de l'intérêt de retard est le premier jour du quatrième mois suivant celui de l'expiration du délai de déclaration.
+
+2. L'intérêt de retard cesse d'être décompté lorsque la majoration prévue à l'article 1730 est applicable.
+
+3. Lorsqu'il est fait application de l'article 1728, le décompte de l'intérêt de retard est arrêté au dernier jour du mois de la proposition de rectification ou du mois au cours duquel la déclaration ou l'acte a été déposé.
+
+4. Lorsqu'il est fait application de l'article 1729, le décompte de l'intérêt de retard est arrêté au dernier jour du mois de la proposition de rectification ou, en cas d'échelonnement des impositions supplémentaires, du mois au cours duquel le rôle doit être mis en recouvrement.
+
+5. En cas de retard de paiement d'une créance de nature fiscale devant être acquittée auprès d'un comptable des administrations fiscales, l'intérêt de retard est calculé à compter du premier jour du mois qui suit la date limite de dépôt de la déclaration ou de l'acte comportant reconnaissance par le contribuable de sa dette ou, à défaut, la réception de l'avis de mise en recouvrement émis par le comptable. Pour toute créance de nature fiscale devant être acquittée sans déclaration préalable, l'intérêt est calculé à partir du premier jour du mois suivant celui au cours duquel le principal aurait dû être acquitté jusqu'au dernier jour du mois du paiement.
+
+6. Lorsqu'il est fait application de l'article L. 188 A du livre des procédures fiscales, le décompte de l'intérêt de retard est arrêté au dernier jour du mois de la proposition de rectification intervenue dans le délai initial de reprise ou, à défaut, au dernier jour de ce délai.
+
+7. En cas de manquement aux engagements pris en application des b du 2° et 7° du 2 de l'article 793, l'intérêt de retard est décompté au taux prévu au III pour les cinq premières annuités de retard, ce taux étant pour les annuités suivantes réduit respectivement d'un cinquième, d'un quart ou d'un tiers selon que le manquement est constaté avant l'expiration de la dixième, vingtième ou trentième année suivant la mutation.
+
+8. Lorsque la convention prévue au premier alinéa de l'article 795 A prend fin dans les conditions définies par les dispositions types mentionnées au même alinéa, l'intérêt de retard est calculé à compter du premier jour du mois suivant celui au cours duquel la convention a pris fin.
+
+V. – Le montant dû au titre de l'intérêt de retard est réduit de 50 % en cas de dépôt spontané par le contribuable, avant l'expiration du délai prévu pour l'exercice par l'administration de son droit de reprise, d'une déclaration rectificative à condition, d'une part, que la régularisation ne concerne pas une infraction exclusive de bonne foi et, d'autre part, que la déclaration soit accompagnée du paiement des droits simples ou, s'agissant des impositions recouvrées par voie de rôle, que le paiement soit effectué au plus tard à la date limite de paiement portée sur l'avis d'imposition.
+
+A défaut de paiement immédiat des droits simples ou, s'agissant des impositions recouvrées par voie de rôle, de paiement effectué au plus tard à la date limite de paiement portée sur l'avis d'imposition, le bénéfice de la réduction de 50 % de l'intérêt de retard prévu au premier alinéa du présent V est conservé en cas d'acceptation par le comptable public d'un plan de règlement des droits simples.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
+
 ##### Article 1727 A
 
 Pour l'accise sur l'électricité constatée dans les conditions définies à l'article L. 312-99-1 du code des impositions sur les biens et services, l'article 1727 du présent code s'applique au titre de la période entre l'exigibilité et la facturation au consommateur d'électricité, lorsque le gestionnaire de réseau est en mesure de répercuter l'accise sur celui-ci.
@@ -1977,6 +2322,27 @@ III. – Un décret en Conseil d'Etat précise les conditions d'application du p
 
 ##### 2 : Infractions relatives aux autres documents
 
+
+###### Article 1729 B
+
+1. Le défaut de production dans les délais prescrits d'un document qui doit être remis à l'administration fiscale, autre que ceux mentionnés aux articles 1728 et 1729, entraîne l'application d'une amende de 150 €.
+
+L'amende est portée à 1 500 € s'agissant de la déclaration prévue à l'article 242 sexies et de l'état prévu au premier alinéa du III bis de l'article 244 quater B. Elle est également portée à 1 500 € en cas d'infraction pour la deuxième année consécutive à l'obligation de dépôt de la déclaration prévue à l'article 222 bis.
+
+2. Sauf cas de force majeure, les omissions ou inexactitudes constatées dans un document mentionné au 1 entraînent l'application d'une amende de 15 € par omission ou inexactitude, sans que le total des amendes applicables aux documents devant être produits simultanément puisse être inférieur à 60 € ni supérieur à 10 000 €.
+
+L'amende est portée à 150 € s'agissant de la déclaration prévue à l'article 242 sexies.
+
+3. Les amendes prévues aux 1 et 2 ne sont pas applicables, en cas de première infraction commise au cours de l'année civile en cours et des trois années précédentes, lorsque l'intéressé a réparé l'infraction, soit spontanément, soit dans les trente jours suivant une demande de l'administration.
+
+4. Les amendes prévues aux 1 et 2 du présent article ne sont pas applicables aux déclarations de changement de situation mentionnées au 2 de l'article 204 I.
+
+**Notes :**
+
+> Conformément au III de l'article 6 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-403 du 26 mai 2026 - art. 6 (V)
 
 ###### Article 1729 C
 
@@ -2422,6 +2788,25 @@ III. – La personne sanctionnée par l'amende prévue au II n'est pas admise à
 ##### 10 : Flagrance fiscale
 
 
+###### Article 1740 B
+
+I. – L'ensemble des faits constatés par un procès-verbal de flagrance fiscale, mentionnés aux I à I ter de l'article L. 16-0 BA du livre des procédures fiscales, entraîne l'application d'une amende égale à 5 000 €.
+
+Le montant de cette amende est porté à 10 000 € si, à la date du constat de flagrance fiscale, le chiffre d'affaires hors taxes ou le montant des recettes brutes excède les limites prévues au 1 des articles 50-0 ou 102 ter ou au I de l'article 69, selon la nature de l'activité. Il est également porté à 10 000 € si, à cette même date, le revenu imposable établi dans les conditions prévues à l'article 1649 quater-0 B bis excède le seuil de la troisième tranche du barème de l'impôt sur le revenu fixé au I de l'article 197.
+
+Ce même montant est porté à 20 000 € si, à la date du constat de flagrance fiscale, le chiffre d'affaires hors taxes ou le montant des recettes brutes excède les seuils prévus au c du III de l'article 302 septies A bis ou au b du II de l'article 69, selon la nature de l'activité. Il est également porté à 20 000 € si, à cette même date, le revenu imposable établi dans les conditions prévues à l'article 1649 quater-0 B bis excède le seuil de la quatrième tranche du barème de l'impôt sur le revenu fixé au I de l'article 197.
+
+Ce même montant est porté à 30 000 € si, à la date du constat de flagrance fiscale, le revenu imposable établi dans les conditions prévues à l'article 1649 quater-0 B bis excède le seuil de la cinquième tranche du barème de l'impôt sur le revenu fixé au I de l'article 197.
+
+II. – Lorsque les pénalités prévues au c du 1 de l'article 1728 et aux b et c de l'article 1729 et l'amende prévue à l'article 1737 sont encourues pour les mêmes faits que ceux visés aux I à I ter de l'article L. 16-0 BA du livre des procédures fiscales constitutifs d'une flagrance fiscale et au titre de la même période, celles-ci ne sont appliquées que si leur montant est supérieur à celui de l'amende visée au I du présent article. Dans ce cas, le montant de cette amende s'impute sur celui de ces pénalités et amende.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 38 (V)
+
 ##### 11 : Infractions commises par les titulaires de compte
 
 
@@ -2435,6 +2820,41 @@ Le premier alinéa du présent article n'est pas applicable pour la mise en œuv
 
 ##### 12 : Opérateurs de plateforme non coopératifs
 
+
+###### Article 1740 D
+
+I.-Si un opérateur de plateforme au sens du I de l'article 1649 ter A fait l'objet, en moins de douze mois, d'au moins deux mesures parmi celles mentionnées au II du présent article, la mise en œuvre de la seconde mesure peut être accompagnée de la publication, sur une liste des opérateurs de plateformes non coopératifs, de la dénomination commerciale de l'opérateur de plateforme ainsi que, le cas échéant, de son activité professionnelle et de son Etat ou territoire de résidence.
+
+II.-Les mesures mentionnées au I consistent en la mise en recouvrement :
+
+1° De la taxe dont l'opérateur est solidairement redevable en application de l'article L. 217-8 du code des impositions sur les biens et services. La mise en demeure prévue au IV de l'article L. 80 PA du livre des procédures fiscales mentionne la sanction de publication prévue au présent article ;
+
+2° De l'amende prévue au premier alinéa de l'article 1734 pour absence de réponse à une demande de communication d'informations fondée sur le deuxième alinéa de l'article L. 81 ou sur l'article L. 82 AA du livre des procédures fiscales. La demande de communication d'informations mentionne la sanction de publication prévue au présent article ;
+
+3° De l'amende prévue au XI de l'article 1736 ;
+
+4° D'une imposition résultant de l'application de la procédure de taxation d'office prévue au 3° de l'article L. 66 du livre des procédures fiscales, lorsque la taxe sur la valeur ajoutée est due par le facilitateur numérique au titre de l'opération mentionnée au 2° de l'article L. 211-150 du code des impositions sur les biens et services ou de l'importation mentionnée à l'article L. 215-22 du même code. La notification prévue à l'article L. 76 du livre des procédures fiscales mentionne la sanction de publication prévue au présent article ;
+
+5° D'une imposition résultant de l'application de la procédure de taxation d'office prévue à l'article L. 70 A du livre des procédures fiscales.
+
+III.-La décision de publication prévue au I du présent article est prise par l'administration après avis conforme et motivé de la commission prévue au II de l'article L. 228 du livre des procédures fiscales qui apprécie, au vu des manquements et des circonstances dans lesquels ils ont été commis, si la publication est justifiée. Lorsque la commission est saisie, une copie de la saisine de la commission est adressée à l'opérateur de plateforme, qui est invité à présenter à la commission ses observations écrites dans un délai de trente jours.
+
+La décision de publication prise par l'administration est notifiée à l'opérateur de plateforme. La notification mentionne à l'opérateur de plateforme concerné la sanction que l'administration se propose d'appliquer, les motifs de la sanction et la possibilité dont dispose l'intéressé de présenter ses observations dans un délai de soixante jours à compter de la notification.
+
+La publication ne peut être effectuée avant l'expiration du délai prévu au deuxième alinéa du présent III.
+
+La publication est effectuée sur le site internet de l'administration fiscale pendant une durée qui ne peut excéder un an. Lorsque l'opérateur de plateforme a acquitté l'intégralité des impositions ou amendes ayant motivé la publication, celle-ci est retirée sans délai du site internet de l'administration fiscale.
+
+L'administration est tenue de rendre publique sur son site internet toute décision juridictionnelle prononçant la décharge d'une imposition ou annulant une amende ayant fait l'objet d'une publication.
+
+IV.-Un décret en Conseil d'Etat précise les conditions d'application du présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article 1740 E
 
@@ -2516,6 +2936,37 @@ Quiconque, dans le même but, a tenté d'effectuer l'une quelconque des opérati
 
 > LOI n°2022-1726 du 30 décembre 2022 - art. 14 (V) · Livre des procédures fiscales L230 (dernier al. du CGI 1743)
 
+##### Article 1744
+
+I. - Est punie de cinq ans d'emprisonnement et d'une amende de 500 000 € la mise à disposition, à titre gratuit ou onéreux, d'un ou de plusieurs moyens, services, actes ou instruments juridiques, fiscaux, comptables ou financiers ayant pour but de permettre à un ou plusieurs tiers de se soustraire frauduleusement à l'établissement ou au paiement total ou partiel des impositions prévues par le présent code et, lorsque les dispositions du présent livre leur sont applicables, de celles prévues par le code des impositions sur les biens et services. Ces moyens, services, actes ou instruments consistent en :
+
+1° L'ouverture de comptes ou la souscription de contrats auprès d'organismes établis à l'étranger ;
+
+2° L'interposition de personnes physiques ou morales ou d'organismes, de fiducies ou d'institutions comparables établis à l'étranger ;
+
+3° La fourniture d'une fausse identité ou de faux documents, au sens de l'article 441-1 du code pénal, ou de toute autre falsification ;
+
+4° La mise à disposition ou la justification d'une domiciliation fiscale fictive ou artificielle à l'étranger ;
+
+5° La réalisation de toute autre manœuvre destinée à égarer l'administration.
+
+Les peines sont portées à sept ans d'emprisonnement et à une amende de trois millions d'euros lorsque la mise à disposition mentionnée au premier alinéa du présent I est commise en utilisant un service de communication au public en ligne ou en bande organisée.
+
+II. - Les articles L. 227 à L. 233 du livre des procédures fiscales ne sont pas applicables.
+
+III. - Les personnes physiques coupables des infractions définies au I du présent article encourent également les peines complémentaires prévues aux articles 1741 et 1750.
+
+IV. - Les personnes morales déclarées responsables pénalement, dans les conditions prévues à l'article 121-2 du code pénal, des infractions définies au I du présent article encourent, outre l'amende régie par les articles 131-37 et 131-38 du code pénal, les peines prévues aux 1° à 6°, 9° et 12° de l'article 131-39 du même code.
+
+L'interdiction mentionnée au 2° du même article 131-39 porte sur l'activité dans l'exercice ou à l'occasion de laquelle l'infraction a été commise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Livre des procédures fiscales - art. L. 233
+
 ##### Article 1745
 
 Tous ceux qui ont fait l'objet d'une condamnation définitive, prononcée en application des articles 1741, 1742 ou 1743 peuvent être solidairement tenus, avec le redevable légal de l'impôt fraudé, au paiement de cet impôt ainsi qu'à celui des pénalités fiscales y afférentes.
@@ -2535,6 +2986,21 @@ Sera puni d'une amende de 3 750 € et d'un emprisonnement de six mois quiconque
 La procédure de mise en demeure préalable instituée par les trois derniers alinéas de l'article 52 de la loi du 22 mars 1924 n'est pas applicable aux poursuites correctionnelles prévues par les lois en vigueur, en ce qui concerne les impôts perçus par l'administration fiscale.
 
 > Edition du 1er janvier 2006 · Ordonnance n°2005-1512 du 7 décembre 2005 - art. 14 () JORF 8 décembre 2005 en vigueur le 1er janvier 2006
+
+##### Article 1750
+
+Les personnes physiques coupables de l'une des infractions en matière d'impôts directs, de taxe sur la valeur ajoutée et autres taxes sur les biens et services, de droit d'enregistrement, de taxe de publicité foncière et de droit de timbre encourent les peines complémentaires suivantes :
+
+1° L'interdiction, suivant les modalités prévues par l'article 131-27 du code pénal, d'exercer directement ou indirectement, pour son propre compte ou pour le compte d'autrui, une profession libérale, commerciale ou industrielle, de diriger, d'administrer, de gérer ou de contrôler à un titre quelconque, directement ou indirectement, pour son propre compte ou pour le compte d'autrui, une entreprise commerciale ou industrielle ou une société commerciale ;
+
+2° La suspension, pour une durée de trois ans au plus, ou de six ans au plus en cas de récidive, du permis de conduire, la juridiction pouvant limiter cette peine à la conduite en dehors de l'activité professionnelle.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
 
 ##### Article 1753
 
@@ -2565,8 +3031,62 @@ Tout contrevenant à l'obligation prévue au deuxième alinéa de l'article L. 2
 #### D : Recouvrement et contentieux des pénalités et solidarité
 
 
+##### Article 1754
+
+I. – Le recouvrement et le contentieux des pénalités calculées sur un impôt sont régis par les dispositions applicables à cet impôt.
+
+II. – Le recouvrement et le contentieux des autres pénalités sont régis par les dispositions du présent livre et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
+
+III. – Par dérogation aux dispositions du I :
+
+1. (Abrogé).
+
+2. En cas de non-respect de l'un des engagements prévus à l'article 1137, les infractions sont constatées par des procès-verbaux dressés par les agents du service départemental de l'agriculture.
+
+III bis. – Par dérogation au II du présent article, le recouvrement et le contentieux des amendes prévues aux articles 1729 C et 1770 terdecies sont régis par les dispositions applicables aux taxes foncières.
+
+III ter. – (Abrogé).
+
+IV. – En cas de décès du contrevenant ou s'il s'agit d'une société, en cas de dissolution, les amendes, majorations et intérêts dus par le défunt ou la société dissoute constituent une charge de la succession ou de la liquidation.
+
+V. – 1. En cas d'abus de droit ou de dissimulation d'une partie du prix stipulé dans un contrat, toutes les parties à l'acte ou à la convention sont tenues solidairement, avec le redevable de la cotisation d'impôt ou de la restitution d'une créance indue, au paiement de l'intérêt de retard et de la majoration prévue à l'article 1729.
+
+2. Les dirigeants de droit ou de fait des personnes morales émettrices des documents mentionnés à l'article 1740 A, qui étaient en fonction au moment de la délivrance, sont solidairement responsables du paiement de l'amende, en cas de manquement délibéré.
+
+3. Les dirigeants sociaux mentionnés à l'article 62 et aux 1°, 2° et 3° du b de l'article 80 ter ainsi que les dirigeants de fait gestionnaires de la société à la date du versement ou, à défaut de connaissance de cette date, à la date de déclaration des résultats de l'exercice au cours duquel les versements ont eu lieu, sont solidairement responsables du paiement de l'amende prévue à l'article 1759.
+
+4. Le prétendu créancier qui a faussement attesté l'existence d'une dette dont la déduction est demandée pour la perception des droits de mutation par décès est tenu, solidairement avec le déclarant, au paiement de l'intérêt de retard et de la majoration prévue à l'article 1729.
+
+5. En cas de dissimulation d'une partie du prix stipulé dans un contrat, celui qui s'est rendu complice de manoeuvres destinées à éluder le paiement des droits d'enregistrement ou de la taxe de publicité foncière est solidairement tenu avec les contractants au paiement des droits, de l'intérêt de retard et de la majoration prévue à l'article 1729.
+
+6. Sont solidaires pour le paiement des sanctions fiscales encourues en matière de droits de timbre toutes les parties à un acte ou écrit non timbré ou insuffisamment timbré, les prêteurs et les emprunteurs, pour les obligations, les officiers ministériels qui ont reçu ou rédigé des actes énonçant des actes ou livres non timbrés.
+
+7. Lorsque la déchéance du bénéfice du taux réduit prévue par le 2° du I du D de l'article 1594 F quinquies est encourue du fait du sous-acquéreur, ce dernier est tenu solidairement avec l'acquéreur d'acquitter sans délai le complément de taxe.
+
+8. Le constituant et les bénéficiaires soumis au prélèvement de l'article 990 J sont solidairement responsables avec l'administrateur du trust du paiement de l'amende prévue au IV bis de l'article 1736.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
+
 #### E : Mesures diverses
 
+
+##### Article 1756
+
+I. – En cas de sauvegarde ou de redressement ou de liquidation judiciaires, les frais de poursuite et les pénalités fiscales encourues en matière d'impôts directs et taxes assimilées, de taxes sur les biens et services de droits d'enregistrement, taxe de publicité foncière, droits de timbre et autres droits et taxes assimilés, de retenue à la source prévue à l'article 204 A, dus à la date du jugement d'ouverture, sont remis, à l'exception des majorations prévues aux b et c du 1 de l'article 1728 et aux articles 1729 et 1732 et des amendes mentionnées aux articles 1737 et 1740 A ainsi qu'aux 3° et 4° de l'article 1759-0 A.
+
+II. – En cas de mise en œuvre de la procédure de rétablissement personnel prévue aux articles L. 741-1 à L. 741-3 et L. 742-3 à L. 742-7 du code de la consommation, les majorations, frais de poursuites et pénalités fiscales encourus en matière d'impôts directs dus à la date à laquelle la commission recommande un rétablissement personnel sans liquidation judiciaire ou à la date du jugement d'ouverture d'une procédure de rétablissement personnel avec liquidation judiciaire sont remis, à l'exception des majorations prévues aux b et c du 1 de l'article 1728 ainsi qu'aux articles 1729 et 1732.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
 
 ### Section II : Dispositions particulières
 
@@ -2866,6 +3386,21 @@ II. – Les personnes mentionnées au I sont solidairement responsables du paiem
 
 > Décret n°2014-549 du 26 mai 2014 - art. 1
 
+###### Article 1770 duodecies
+
+Le fait, pour une personne assujettie à la taxe sur la valeur ajoutée qui effectue des livraisons de biens et des prestations de services non soumises à l'obligation de facturation résultant des articles L. 216-30 et L. 216-31 du code des impositions sur les biens et services et enregistre ces opérations au moyen d'un logiciel ou d'un système de caisse, de ne pas produire le certificat prévu en application de l'article L. 216-40 du même code attestant que le ou les logiciels ou systèmes de caisse qu'elle détient satisfont aux obligations prévues par ce même article est sanctionné par une amende de 7 500 € par logiciel ou système de caisse concerné.
+
+Lorsqu'il lui est fait application de l'amende mentionnée au premier alinéa du présent article, l'assujetti dispose d'un délai de soixante jours pour se mettre en conformité avec les obligations prévues en application du même article L. 216-40. Ce délai court à compter de la remise ou de la réception du procès-verbal mentionné à l'article L. 80 O du livre des procédures fiscales, de la proposition prévue au premier alinéa de l'article L. 57 du même livre ou de la notification mentionnée au premier alinéa de l'article L. 76 de ce livre.
+
+Passé ce délai, l'assujetti qui ne s'est pas mis en conformité est passible à nouveau de l'amende mentionnée au premier alinéa du présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue desdites ordonnances, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ###### Article 1770 terdecies
 
 La méconnaissance de l'obligation prévue au I de l'article 1418 entraîne l'application d'une amende de 150 € par local pour lequel les informations requises n'ont pas été communiquées à l'administration. La même amende est due en cas d'omission ou d'inexactitude. Cette amende n'est pas applicable lorsqu'il est fait application à raison des mêmes faits d'une autre amende ou majoration plus élevée.
@@ -2975,6 +3510,139 @@ Quiconque a tiré ou tenté de tirer profit de l'infraction commise est, aussi, 
 
 ##### 4 : Autres sanctions et mesures diverses
 
+
+#### B : Taxes sur les biens et services
+
+
+##### 1 : Sanctions fiscales
+
+
+###### Article 1786
+
+Pour l'application des sanctions prévues en cas de manoeuvres frauduleuses, tout achat pour lequel il n'est pas représenté de facture régulière et conforme à la nature, à la quantité et à la valeur des marchandises cédées est réputé avoir été effectué en fraude des taxes sur les biens et services, quelle que soit la qualité du vendeur au regard desdites taxes. En pareil cas, l'acheteur est, soit personnellement, soit solidairement avec le vendeur si celui-ci est connu, tenu de payer lesdites taxes sur le montant de cet achat, ainsi que la pénalité exigible.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
+
+###### Article 1788 bis
+
+Lorsque les personnes mentionnées aux 1° à 3° du II de l'article L. 80 P du livre des procédures fiscales s'abstiennent de mettre en œuvre, dans le délai prévu au dernier alinéa du même II, les mesures que l'administration leur demande de prendre en application dudit II, il leur est appliqué une amende de 500 euros par jour de retard, au plus tard jusqu'à l'expiration de la durée de quatre mois, portée le cas échéant à huit mois, mentionnée au même II.
+
+**Notes :**
+
+> Conformément au V de l’article 112 de la loi n° 2023-1322 du 29 décembre 2023 : Un décret en Conseil d'Etat précise les modalités d'application.
+>
+
+> LOI n°2023-1322 du 29 décembre 2023 - art. 112 (V)
+
+###### Article 1788 C
+
+I. – Le défaut de transmission des informations mentionnées au VII de l'article 235 ter ZD entraîne l'application d'une majoration de 40 % du montant de la taxe due qui ne peut être inférieure à 1 000 € ou, lorsqu'aucune taxe n'est due, d'une amende de 1 000 €.
+
+II. – Le retard de transmission des informations mentionnées au VII de l'article 235 ter ZD entraîne l'application d'une majoration de 20 % du montant de la taxe due qui ne peut être inférieure à 500 € ou, lorsqu'aucune taxe n'est due, d'une amende de 500 €.
+
+III. – Les inexactitudes ou les omissions relevées dans les informations mentionnées au VII de l'article 235 ter ZD entraînent l'application d'une amende de 150 € par omission ou inexactitude relevée dans la déclaration, qui ne peut pas excéder 40 % de la taxe omise.
+
+**Notes :**
+
+> Loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012 article 5 I B : Les présentes dispositions s'appliquent aux acquisitions réalisées à compter du 1er août 2012.
+>
+> Pour les acquisitions réalisées entre le 1er août et le 31 octobre 2012, la taxe est déclarée, liquidée et acquittée avant le 30 novembre 2012. Les redevables sont tenus de conserver les informations nécessaires à la liquidation de la taxe sur ces opérations. Ils transmettent au dépositaire central teneur du compte d'émission, avant le 10 novembre 2012, les informations mentionnées au VII du présent article.
+>
+
+> LOI n°2012-354 du 14 mars 2012 - art. 5 (V)
+
+###### Article 1788 D
+
+I. - Le non-respect par l'assujetti des obligations prévues à l'article 290 donne lieu à l'application d'une amende égale à 500 € par transmission, sans que le total des amendes appliquées au titre d'une même année civile puisse être supérieur à 15 000 €.
+
+ II. - Le non-respect par l'assujetti des obligations prévues à l'article 290 A donne lieu à l'application d'une amende égale à 500 € par transmission, sans que le total des amendes appliquées au titre d'une même année civile puisse être supérieur à 15 000 €.
+
+ III. - Le non-respect par une plateforme agréée des obligations de transmission prévues au III de l'article 290 donne lieu à une amende de 750 € par transmission, sans que le total des amendes appliquées au titre d'une même année civile puisse être supérieur à 100 000 €.
+
+ IV. - Le non-respect par une plateforme agréée des obligations de transmission prévues au I de l'article 290 A donne lieu à une amende de 750 € par transmission, sans que le total des amendes appliquées au titre d'une même année civile puisse être supérieur à 100 000 €.
+
+ V. - Les amendes mentionnées au présent article ne sont pas applicables en cas de première infraction commise au cours de l'année civile en cours et des trois années précédentes si l'infraction a été réparée spontanément ou dans les trente jours suivant une première demande de l'administration.
+
+**Notes :**
+
+> Conformément au B du V de l'article 123 de la loi n° 2026-103 du 19 févrirer 2026, ces dispositions, dans leur rédaction résultant du H du I de l'article précité, s'appliquent aux factures émises ou, à défaut, aux opérations réalisées à compter de la date prévue, en fonction de la catégorie d'entreprises d'appartenance, à la première phrase des premier ou second alinéas du B du III de l'article 26 de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et, le cas échéant, à la date fixée par décret en application de la seconde phrase des mêmes alinéas.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 123 (V)
+
+###### Article 1788 E
+
+I.-Le numéro d'immatriculation délivré en application de l'article L. 215-39 du code des impositions sur les biens et services peut être retiré :
+
+1° Lorsqu'une plateforme agréée a été sanctionnée au titre du IV de l'article 1737 ou des III et IV de l'article 1788 D à au moins trois reprises au cours de deux années consécutives pour un montant cumulé au moins égal à 60 000 € et qu'il commet une nouvelle infraction prévue aux mêmes articles 1737 ou 1788 D au cours de la deuxième année ou au cours de l'année suivante ;
+
+2° Lorsque l'administration a constaté le non-respect par une plateforme agréée des conditions auxquelles est subordonné la délivrance ou le renouvellement du numéro d'immatriculation prévu à l'article L. 215-39 du code des impositions sur les biens et services ou des obligations de transmission d'informations prévues en application de l'article L. 216-36 du même code et que, l'administration l'ayant mise en demeure de se conformer à ses obligations dans un délai de trois mois, cette plateforme ne lui a pas communiqué dans ce délai tout élément de preuve de nature à établir qu'elle s'est conformée à ses obligations ou qu'elle a pris les mesures nécessaires pour assurer sa mise en conformité dans un délai raisonnable ;
+
+3° Lorsque l'administration a constaté le non-respect par la plateforme agréée de ses obligations relatives à l'actualisation, dans l'annuaire central prévu au III de l'article 289 bis, des informations nécessaires à l'adressage des factures à recevoir, au changement de plateforme agréée de réception des factures ainsi qu'aux services minimaux devant être fournis par l'ancienne plateforme agréée en cas de changement et que, l'administration l'ayant mise en demeure de se conformer à ses obligations dans un délai de quinze jours ouvrés, cette plateforme agréée ne lui a pas communiqué dans ce délai tout élément de preuve de nature à établir qu'elle s'est conformée à ses obligations ou qu'elle a pris les mesures nécessaires pour assurer sa mise en conformité dans un délai raisonnable.
+
+II.-Le retrait prononcé en application du I du présent article prend effet à l'expiration d'un délai de trois mois à compter de sa notification à la plateforme agréée.
+
+Le retrait prononcé en application du 1° du même I exclut l'application des amendes prévues au IV de l'article 1737 et aux III et IV de l'article 1788 D.
+
+La plateforme agréée dont le numéro d'immatriculation est retiré en informe ses clients dans un délai d'un mois à compter de la notification de la décision de retrait. L'administration y procède également dans le même délai.
+
+III.-A l'expiration d'un délai de six mois, la plateforme agréée dont le numéro d'immatriculation a été retiré peut déposer une nouvelle demande d'immatriculation dans les conditions prévues à l'article L. 215-39 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+###### Article 1788 F
+
+I. - Pour l'application du présent article, l'agrément s'entend de celui mentionné au 1° de l'article L. 215-40 du code des impositions sur les biens et services prévu pour personnes qui interviennent en tant qu'intermédiaire dans la production ou la transmission de la preuve de l'exportation pour l'application de l'exonération propre aux biens à emporter dans les bagages des voyageurs prévue au 2° de l'article L. 213-12 du même code.
+
+ II. - L'autorité administrative peut, après application de la procédure prévue aux articles L. 122-1 et L. 122-2 du code des relations entre le public et l'administration, prononcer les sanctions prévues aux III à V.
+
+ III. - Entraînent la caducité de l'agrément :
+
+ 1° La cession du fonds de commerce du titulaire de l'agrément ;
+
+ 2° La prise de contrôle de la société titulaire de l'agrément.
+
+ La société acquéreuse est présumée exercer ce contrôle lorsqu'elle dispose, directement ou indirectement, d'une fraction des droits de vote ou des titres égale ou supérieure à 33,33 % et qu'aucun autre associé ou actionnaire ne détient, directement ou indirectement, une fraction supérieure à la sienne.
+
+ IV. - Lorsqu'une personne agit ou tente d'agir en qualité d'opérateur agréé, notamment en se présentant comme tel, sans disposer d'un agrément, l'administration peut prononcer à son encontre une amende dont le montant ne peut excéder 300 000 €. Cette personne ne peut solliciter la délivrance d'un tel agrément pendant une durée de trois ans à compter de la constatation des faits par l'administration.
+
+ V. - Le non-respect par un opérateur agréé des obligations résultant de l'article L. 215-40 du code des impositions sur les biens et services, constaté par l'administration, entraîne, après un délai de trente jours laissé à l'opérateur de détaxe pour présenter ses observations, l'application d'une amende dont le montant ne peut excéder 300 000 €.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 7 · Code général des impôts, CGI. - art. 262-0 bis, III et III bis, sanctions (VT)
+
+##### 2 : Sanctions pénales
+
+
+##### 3 : Importation
+
+
+###### Article 1790
+
+Les sanctions relatives aux infractions commises en matière de taxes recouvrées et contrôlées selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les droits de douanes sont définies par le code des douanes.
+
+**Notes :**
+
+> Conformément aux dispositions du VI de l'article 193 de la loi n° 2018-1317 du 28 décembre 2018, les dispositions de l'article 1790 telles qu'elles résultent du 10° du II dudit article entrent en vigueur le 1er janvier 2020.
+>
+> Conformément au b du 3° du III de l’article 181 de la loi n° 2019-1479 du 29 décembre 2019, l'article 1790, dans sa rédaction résultant du 10° du II de l'article 193 de la loi n° 2018-1317 du 28 décembre 2018, entre en vigueur le 1er janvier 2021. Il est applicable aux opérations pour lesquelles l'exigibilité de la taxe sur la valeur ajoutée intervient à compter de cette même date.
+>
+
+> Décret n°81-866 du 15 septembre 1981 · LOI n°2018-1317 du 28 décembre 2018 - art. 193 (V) · Livre des procédures fiscales L234 (al. 1 et al. 2 du CGI 1790)
 
 #### D : Enregistrement et publicité foncière
 
@@ -3396,6 +4064,22 @@ A défaut des indications ou justifications prescrites par l'article 763, les dr
  b. Aux sommes stipulées au profit de l'assureur et à leurs accessoires qui, ayant donné lieu à un paiement effectif de la taxe, bien que n'ayant pas encore été payées à l'assureur, ne peuvent plus, d'après les dispositions de la décision judiciaire, être exigées par lui de l'assuré.
 
 > Décret 72-1116 1972-12-08 art. 4 JORF 17 décembre 1972 · Décret 81-866 1981-09-15
+
+#### 9 : Dispositions particulières aux impositions sur les biens et services
+
+
+##### Article 1965 FA
+
+Lorsqu'une personne a indûment acquitté une imposition régie par le code des impositions sur les biens et services ou une imposition sur un bien ou service pour laquelle les règles relatives au contentieux sont celles prévues pour les taxes sur les biens et services, le remboursement est limité aux montants qui n'ont pas été répercutés sur une autre personne à l'occasion de la cession du bien ou services taxé, sans préjudice de la faculté pour ce dernier d'obtenir ce remboursement auprès de l'administration.
+
+ Le premier alinéa n'est pas applicable à la taxe sur la valeur ajoutée.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 11
 
 ### Section IV : Dispositions communes
 

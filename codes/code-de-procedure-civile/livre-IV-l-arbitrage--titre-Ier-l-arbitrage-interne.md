@@ -2,8 +2,8 @@
 code: "Code de procédure civile"
 cid_texte: LEGITEXT000006070716
 section: "livre-IV-l-arbitrage — titre-Ier-l-arbitrage-interne"
-version_du: 2026-10-01
-articles: 38
+version_du: 2027-01-01
+articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -76,6 +76,25 @@ La convention d'arbitrage est indépendante du contrat auquel elle se rapporte. 
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 7 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
 
+### Article 1448
+
+Lorsqu'un litige relevant d'une convention d'arbitrage est porté devant une juridiction de l'Etat, celle-ci se déclare incompétente sauf si :
+
+ 1° Le tribunal arbitral n'est pas encore saisi à la date à laquelle la juridiction de l'Etat est saisie et ;
+
+ 2° La convention d'arbitrage est manifestement nulle ou manifestement inapplicable.
+
+ Toute stipulation contraire à la règle édictée aux alinéas précédents doit être expresse et non équivoque.
+
+La juridiction de l'Etat ne peut relever d'office son incompétence.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 1° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque la convention d'arbitrage a été conclue après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 8 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 2
+
 ### Article 1449
 
 L'existence d'une convention d'arbitrage ne fait pas obstacle, tant que le tribunal arbitral n'est pas constitué, à ce qu'une partie saisisse une juridiction de l'Etat aux fins d'obtenir une mesure d'instruction ou une mesure provisoire ou conservatoire.
@@ -92,6 +111,19 @@ Sous réserve des dispositions régissant les saisies conservatoires et les sûr
 ## Chapitre II : Le tribunal arbitral
 
 
+### Article 1450
+
+La mission d'arbitre ne peut être exercée que par une personne physique jouissant du plein exercice de ses droits.
+
+Si la convention d'arbitrage désigne un centre d'arbitrage ou une autre personne morale, ce centre ou cette personne ne dispose que du pouvoir d'organiser l'arbitrage.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 10 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 3
+
 ### Article 1451
 
 Le tribunal arbitral est composé d'un ou de plusieurs arbitres en nombre impair.
@@ -102,11 +134,76 @@ Si les parties ne s'accordent pas sur la désignation d'un arbitre complémentai
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 11 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
 
+### Article 1452
+
+En l'absence d'accord des parties sur les modalités de désignation du ou des arbitres :
+
+1° En cas d'arbitrage par un arbitre unique, si les parties ne s'accordent pas sur le choix de l'arbitre, celui-ci est désigné par le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, par le juge d'appui ;
+
+2° En cas d'arbitrage par trois arbitres, chaque partie en choisit un et les deux arbitres ainsi choisis désignent le troisième ; si une partie ne choisit pas d'arbitre dans un délai d'un mois à compter de la réception de la demande qui lui en est faite par l'autre partie ou si les deux arbitres ne s'accordent pas sur le choix du troisième dans un délai d'un mois à compter de l'acceptation de leur désignation, le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, le juge d'appui procède à cette désignation.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret 80-354 1980-05-04 ART. 12 · Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 3
+
+### Article 1453
+
+Lorsque le litige oppose plus de deux parties et que celles-ci ne s'accordent pas sur les modalités de constitution du tribunal arbitral, le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, le juge d'appui, désigne le ou les arbitres.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 13 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 3
+
+### Article 1454
+
+Tout autre différend lié à la constitution du tribunal arbitral est réglé, faute d'accord des parties, par le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, tranché par le juge d'appui.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 14 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 3
+
 ### Article 1455
 
 Si la convention d'arbitrage est manifestement nulle ou manifestement inapplicable, le juge d'appui déclare n'y avoir lieu à désignation.
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 15 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+### Article 1456
+
+Le tribunal arbitral est constitué lorsque le ou les arbitres ont accepté la mission qui leur est confiée. A cette date, il est saisi du litige.
+
+Il appartient à l'arbitre, avant d'accepter sa mission, de révéler toute circonstance susceptible d'affecter son indépendance ou son impartialité. Il lui est également fait obligation de révéler sans délai toute circonstance de même nature qui pourrait naître après l'acceptation de sa mission.
+
+En cas de différend sur le maintien de l'arbitre, la difficulté est réglée par le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, tranchée par le juge d'appui, saisi dans le mois qui suit la révélation ou la découverte du fait litigieux.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 16 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 3
+
+### Article 1457
+
+Il appartient à l'arbitre de poursuivre sa mission jusqu'au terme de celle-ci à moins qu'il justifie d'un empêchement ou d'une cause légitime d'abstention ou de démission.
+
+En cas de différend sur la réalité du motif invoqué, la difficulté est réglée par le centre d'arbitrage ou une autre personne chargée par les parties d'organiser l'arbitrage ou, à défaut, tranchée par le juge d'appui saisi dans le mois qui suit l'empêchement, l'abstention ou la démission.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 17 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 3
 
 ### Article 1458
 
@@ -164,6 +261,19 @@ Le litige est soumis au tribunal arbitral soit conjointement par les parties, so
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 22 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
 
+### Article 1462-1
+
+Lorsque l'arbitrage est soumis à un règlement d'arbitrage, le tribunal arbitral peut être saisi dans une procédure arbitrale unique de demandes relatives à plusieurs contrats, en application d'une ou de plusieurs conventions d'arbitrage, dans les conditions prévues par ce règlement.
+
+ A défaut de règlement d'arbitrage le permettant, le tribunal arbitral peut néanmoins être saisi dans une procédure arbitrale unique de demandes relatives à plusieurs contrats, sauf opposition d'une partie et à condition que les conventions d'arbitrage soient compatibles.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 4 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 4
+
 ### Article 1463
 
 Si la convention d'arbitrage ne fixe pas de délai, la durée de la mission du tribunal arbitral est limitée à six mois à compter de sa saisine.
@@ -171,6 +281,23 @@ Si la convention d'arbitrage ne fixe pas de délai, la durée de la mission du t
  Le délai légal ou conventionnel peut être prorogé par accord des parties ou, à défaut, par le juge d'appui.
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 23 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+### Article 1464
+
+A moins que les parties n'en soient convenues autrement, le tribunal arbitral détermine la procédure arbitrale sans être tenu de suivre les règles établies pour les tribunaux étatiques.
+
+Toutefois, sont toujours applicables les principes directeurs du procès énoncés aux articles 4 à 10, au premier alinéa de l'article 11, aux deuxième et troisième alinéas de l'article 12 et aux articles 13 à 21,23 et 23-1.
+
+Les parties et les arbitres agissent avec célérité et loyauté dans la conduite de la procédure et s'efforcent d'adapter la procédure à la complexité et aux enjeux du litige.
+
+Sous réserve des obligations légales et à moins que les parties n'en disposent autrement, la procédure arbitrale est soumise au principe de confidentialité.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 5 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 24 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 5
 
 ### Article 1465
 
@@ -193,6 +320,55 @@ Le tribunal arbitral procède aux actes d'instruction nécessaires à moins que 
  Si une partie détient un élément de preuve, le tribunal arbitral peut lui enjoindre de le produire selon les modalités qu'il détermine et au besoin à peine d'astreinte.
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 27 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+### Article 1468
+
+Le tribunal arbitral peut ordonner aux parties, dans les conditions qu'il détermine et au besoin à peine d'astreinte, toute mesure conservatoire ou provisoire qu'il juge opportune. Toutefois, la juridiction de l'Etat est seule compétente pour ordonner des saisies conservatoires et sûretés judiciaires.
+
+Le tribunal arbitral peut modifier ou compléter la mesure provisoire ou conservatoire qu'il a ordonnée.
+
+Toute partie peut saisir le juge d'appui afin qu'il confère force exécutoire, à titre provisoire, à une mesure conservatoire ou provisoire décidée par le tribunal arbitral en application des deux premiers alinéas.
+
+ Il statue selon la procédure accélérée au fond.
+
+ Le juge d'appui fait droit à la demande, sauf si l'exécution de la mesure est susceptible de léser gravement les droits de l'une des parties ou si la mesure est contraire à l'ordre public.
+
+ Par exception à l'article 1460, il statue par jugement susceptible d'appel dans un délai de quinze jours suivant la signification de la décision. Ce jugement n'a pas autorité de chose jugée au principal.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 8 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 28 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 8
+
+### Article 1468-1
+
+Tant qu'il est saisi, le tribunal arbitral peut liquider, par une sentence, l'astreinte qu'il a prononcée.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 2° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 6 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent lorsque le tribunal arbitral a été constitué postérieurement à cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 6
+
+### Article 1469
+
+Si une partie à l'instance arbitrale entend faire état d'un acte authentique ou sous seing privé auquel elle n'a pas été partie ou d'une pièce détenue par un tiers, elle peut, sur invitation du tribunal arbitral, faire assigner ce tiers devant le juge d'appui aux fins d'obtenir la délivrance d'une expédition ou la production de l'acte ou de la pièce.
+
+Le juge d'appui, s'il estime la demande fondée, ordonne la délivrance ou la production de l'acte ou de la pièce, en original, en copie ou en extrait, selon le cas, dans les conditions et sous les garanties qu'il fixe, au besoin à peine d'astreinte.
+
+Cette décision n'est pas exécutoire de plein droit.
+
+Le juge d'appui statue selon la procédure accélérée au fond par jugement susceptible d'appel dans un délai de quinze jours suivant la signification de la décision.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 8 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°80-354 du 14 mai 1980 - art. 29 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 8
 
 ### Article 1470
 
@@ -257,6 +433,69 @@ L'expiration du délai d'arbitrage entraîne la fin de l'instance arbitrale.
 ## Chapitre IV : La sentence arbitrale
 
 
+### Article 1478
+
+La sentence arbitrale est l'acte du tribunal arbitral qui tranche de manière définitive, en tout ou en partie, le litige qui lui est soumis, que ce soit sur la compétence, sur un moyen de procédure susceptible de mettre fin à l'instance ou sur le fond.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°80-354 du 14 mai 1980 - art. 38 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 7 · Code de procédure civile - art. 1479 (VD)
+
+### Article 1479
+
+Le tribunal arbitral tranche le litige conformément aux règles de droit, à moins que les parties lui aient confié la mission de statuer en amiable composition.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°80-354 du 14 mai 1980 - art. 39 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 7 · Code de procédure civile - art. 1478 (VT) · Code de procédure civile - art. 1480 (VD)
+
+### Article 1480
+
+Les délibérations du tribunal arbitral sont secrètes.
+
+La sentence arbitrale est rendue à la majorité des voix.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°80-354 du 14 mai 1980 - art. 40 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 7 · Code de procédure civile - art. 1479 (VT)
+
+### Article 1480-1
+
+La sentence peut être établie sur support papier ou numériquement.
+
+ Lorsqu'elle est établie numériquement, les procédés utilisés doivent en garantir l'intégrité et la conservation.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 7
+
+### Article 1480-2
+
+La sentence arbitrale est signée par tous les arbitres.
+
+ Si une minorité d'entre eux refuse de la signer, la sentence en fait mention et celle-ci produit le même effet que si elle avait été signée par tous les arbitres.
+
+ Lorsque la sentence est établie numériquement, elle est signée au moyen d'un procédé de signature électronique qualifiée.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 7
+
 ### Article 1481
 
 La sentence arbitrale contient l'indication :
@@ -280,6 +519,32 @@ La sentence arbitrale expose succinctement les prétentions respectives des part
  Elle est motivée.
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 42 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+### Article 1483
+
+Les dispositions du second alinéa de l'article 1480 et de l'article 1480-2, celles de l'article 1481 relatives au nom des arbitres et à la date de la sentence et celles de l'article 1482 concernant la motivation de la sentence sont prescrites à peine de nullité de celle-ci.
+
+Toutefois, l'omission ou l'inexactitude d'une mention destinée à établir la régularité de la sentence ne peut entraîner la nullité de celle-ci s'il est établi, par les pièces de la procédure ou par tout autre moyen, que les prescriptions légales ont été, en fait, observées.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 43 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 7 · Décret n°2026-741 du 6 août 2026, v. init
+
+### Article 1484
+
+La sentence arbitrale a, dès qu'elle est rendue, l'autorité de la chose jugée relativement à la contestation qu'elle tranche.
+
+Elle est notifiée par voie de signification à moins que les parties en conviennent autrement.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 12 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 44 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 12
 
 ### Article 1485
 
@@ -305,6 +570,52 @@ La sentence rectificative ou complétée est notifiée dans les mêmes formes qu
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 46 (Ab) · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+## Chapitre V : L'exequatur ou la reconnaissance
+
+
+### Article 1487
+
+La sentence arbitrale n'est susceptible d'exécution forcée qu'en vertu d'une ordonnance d'exequatur émanant du tribunal judiciaire dans le ressort duquel cette sentence a été rendue.
+
+La procédure relative à la demande d'exequatur n'est pas contradictoire.
+
+La requête est déposée par la partie la plus diligente au greffe de la juridiction accompagnée d'un exemplaire de la sentence et de la convention d'arbitrage réunissant les conditions requises pour leur authenticité.
+
+L'exequatur est apposé sur l'exemplaire produit de la sentence arbitrale répondant aux conditions prévues à l'alinéa précédent.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°80-354 du 14 mai 1980 - art. 47 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 7
+
+### Article 1487-1
+
+La sentence peut aussi être reconnue, en vertu d'une ordonnance émanant du tribunal judiciaire dans le ressort duquel cette sentence a été rendue, selon la procédure définie par les deuxième et troisième alinéas de l'article 1487, ou par voie incidente.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 9
+
+### Article 1488
+
+La sentence est déclarée exécutoire ou reconnue si son existence est établie par celui qui s'en prévaut et si cette exécution ou cette reconnaissance n'est pas manifestement contraire à l'ordre public.
+
+ L'existence d'une sentence arbitrale est établie par la production d'un exemplaire de la sentence et de la convention d'arbitrage réunissant les conditions requises pour leur authenticité.
+
+ Le refus de l'exequatur ou de la reconnaissance est motivé.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°80-354 du 14 mai 1980 - art. 48 (Ab) · Décret n°2026-741 du 6 août 2026 - art. 9
 
 ## Chapitre VI : Les voies de recours
 
@@ -360,6 +671,17 @@ Le recours en annulation n'est ouvert que si :
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2011-48 du 13 janvier 2011 - art. 2
 
+#### Article 1493
+
+A moins que les parties n'en conviennent autrement, lorsque la juridiction annule la sentence arbitrale pour un autre motif que la compétence ou l'incompétence du tribunal arbitral, elle statue sur le fond du litige dans les limites de la mission de l'arbitre.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 11 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 11
+
 ### Section 3 : Dispositions communes à l'appel et au recours en annulation
 
 
@@ -370,6 +692,94 @@ L'appel et le recours en annulation sont portés devant la cour d'appel dans le 
  Ces recours sont recevables dès le prononcé de la sentence. Ils cessent de l'être s'ils n'ont pas été exercés dans le mois de la notification de la sentence.
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2011-48 du 13 janvier 2011 - art. 2
+
+#### Article 1495
+
+L'appel et le recours en annulation sont formés, instruits et jugés selon les règles relatives à la procédure en matière contentieuse prévues aux articles 900 à 930-1, sous réserve des dispositions prévues à l'article 1495-1.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 11 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 11
+
+#### Article 1495-1
+
+Lorsqu'il est fait application de la procédure décrite aux articles 917 et suivants et par dérogation au quatrième alinéa de l'article 920, l'auteur du recours communique les pièces visées au bordereau annexé à l'assignation dès la constitution de l'avocat du défendeur au recours.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 11 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n°2026-741 du 6 août 2026 - art. 11
+
+#### Article 1496
+
+L'appel ou le recours en annulation formé contre la sentence ne sont pas suspensifs.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 12 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 12
+
+#### Article 1497
+
+Le premier président statuant en référé ou, dès qu'il est saisi, le conseiller de la mise en état peut, par une ordonnance non susceptible de recours, suspendre l'exécution de la sentence si cette exécution est susceptible de léser gravement les droits de l'une des parties.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 12 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 12
+
+#### Article 1498
+
+Dès lors que la cour d'appel est saisie d'un appel ou d'un recours en annulation, le premier président ou, dès qu'il est saisi, le conseiller de la mise en état peut, par une ordonnance non susceptible de recours, conférer l'exequatur à la sentence arbitrale ou la reconnaître, si son exécution ou sa reconnaissance n'est pas manifestement contraire à l'ordre public.
+
+ La procédure relative à cette demande d'exequatur ou de reconnaissance est contradictoire.
+
+ Le rejet au fond de l'appel ou du recours en annulation confère l'exequatur ou, si son exécution ne peut pas être poursuivie, sa reconnaissance à la sentence arbitrale ou à celles de ses dispositions qui ne sont pas atteintes par la censure de la cour.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 10 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 10
+
+### Section 4 : Recours contre l'ordonnance statuant sur la demande d'exequatur ou de reconnaissance
+
+
+#### Article 1499
+
+L'ordonnance qui accorde l'exequatur ou la reconnaissance n'est susceptible d'aucun recours.
+
+Toutefois, l'appel ou le recours en annulation de la sentence emporte de plein droit, dans les limites de la saisine de la cour, recours contre l'ordonnance du juge ayant statué sur l'exequatur ou la reconnaissance ou dessaisissement de ce juge.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 13 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 13
+
+#### Article 1500
+
+L'ordonnance qui refuse l'exequatur ou la reconnaissance de la sentence peut être frappée d'appel dans le délai d'un mois à compter de sa notification.
+
+Dans ce cas, la cour d'appel connaît, à la demande d'une partie, de l'appel ou du recours en annulation formé à l'encontre de la sentence arbitrale, si le délai pour l'exercer n'est pas expiré.
+
+**Notes :**
+
+> Conformément au premier alinéa et au 3° de l'article 22 du décret n° 2026-741 du 6 août 2026, ces dispositions, dans leur rédaction issue de l'article 13 du décret précité, entrent en vigueur le 1er janvier 2027 et s'appliquent aux sentences arbitrales rendues après cette date.
+>
+
+> Décret n° 75-1123 du 5 décembre 1975 · Décret n°2026-741 du 6 août 2026 - art. 13
 
 ### Section 5 : Autres voies de recours
 

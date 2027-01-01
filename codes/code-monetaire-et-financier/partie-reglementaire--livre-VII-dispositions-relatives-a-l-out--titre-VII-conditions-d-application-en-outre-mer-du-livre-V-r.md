@@ -2,7 +2,7 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-VII-conditions-d-application-en-outre-mer-du-livre-V-r"
-version_du: 2026-11-20
+version_du: 2027-01-01
 articles: 131
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

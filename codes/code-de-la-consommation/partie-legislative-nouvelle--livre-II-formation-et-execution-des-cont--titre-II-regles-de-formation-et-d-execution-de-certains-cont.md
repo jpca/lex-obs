@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-II-formation-et-execution-des-cont — titre-II-regles-de-formation-et-d-execution-de-certains-cont"
-version_du: 2026-11-20
-articles: 218
+version_du: 2027-01-01
+articles: 220
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -618,6 +618,25 @@ La charge de la preuve du respect des exigences en matière d'information prévu
 
 ### Section 3 : Formation et exécution du contrat
 
+
+#### Article L222-6
+
+I. - Sous réserve des modalités particulières applicables en cas de communication par téléphonie vocale, le consommateur reçoit, par écrit ou sur un autre support durable à sa disposition et auquel il a accès en temps utile et avant tout engagement, les conditions contractuelles ainsi que les informations mentionnées à l'article L. 222-5. Elles sont fournies au consommateur conformément aux dispositions législatives et réglementaires spécifiques à chaque produit, instrument financier ou service proposé.
+
+II. - Lorsqu'un contrat est conclu à la suite d'une prise de contact par tout moyen de communication par téléphonie vocale, y compris à l'initiative du consommateur, le fournisseur adresse au consommateur, sur papier ou tout autre support durable, une confirmation de l'offre qu'il a faite.
+
+Le consommateur n'est engagé par cette offre qu'après l'avoir signée sur papier ou tout autre support durable.
+
+III. - A tout moment au cours de la relation contractuelle, le consommateur a le droit, s'il en fait la demande, de recevoir les conditions contractuelles sur un support papier. En outre, le consommateur a le droit de changer les techniques de communication à distance utilisées, à moins que cela ne soit incompatible avec le contrat à distance conclu ou avec la nature du service financier fourni.
+
+**Notes :**
+
+> Conformément au I de l’article 26 de l’ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'article 9 de l’ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+> Conformément au II de l’article 26 de l’ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de la présente ordonnance.
+>
+
+> Ordonnance n°2026-2 du 5 janvier 2026 - art. 9 · Code de la consommation - art. L121-28 (Ab)
 
 ### Section 4 : Délai de rétractation
 
@@ -2680,6 +2699,35 @@ Tout professionnel proposant des opérations d'achat de métaux précieux, notam
 Toute opération d'achat de métaux précieux, notamment d'or, d'argent ou de platine, sous quelque forme que ce soit, par un professionnel auprès d'un consommateur fait l'objet d'un contrat écrit dont un exemplaire est remis au consommateur-vendeur au moment de sa conclusion.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L121-100 (Ab)
+
+#### Article L224-98
+
+Le contrat prévu à l'article L. 224-97 comporte les mentions suivantes :
+
+1° Le nom et l'adresse complète du professionnel-acheteur ou, s'il s'agit d'une personne morale, sa raison sociale et l'adresse de son siège social ;
+
+2° Le numéro unique d'identification, ainsi que, si le professionnel est immatriculé au registre du commerce et des sociétés, la mention RCS suivi du nom de la ville où se trouve le greffe où il est immatriculé ;
+
+3° Le cas échéant, le numéro individuel d'identification, si le professionnel est assujetti à la taxe sur la valeur ajoutée et identifié à ce titre en application de l'article L. 215-27 du code des impositions sur les biens et services ;
+
+4° Le nom et l'adresse complète du consommateur-vendeur ;
+
+5° La date et l'adresse du lieu de conclusion du contrat ;
+
+6° La désignation précise de la nature et des caractéristiques des biens objets du contrat, dont le poids et, le cas échéant, la pureté exprimée en millièmes ;
+
+7° Le prix de vente ainsi que toutes taxes ou tous frais éventuels à la charge du consommateur-vendeur.
+
+Le contrat comprend un formulaire détachable destiné à faciliter l'exercice du droit de rétractation dans les conditions prévues à l'article L. 224-99.
+
+Les conditions de présentation de ce formulaire et les mentions devant figurer sur ce dernier sont précisées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 26 · Code de la consommation - art. L121-101, hors sanction (Ab)
 
 #### Article L224-99
 

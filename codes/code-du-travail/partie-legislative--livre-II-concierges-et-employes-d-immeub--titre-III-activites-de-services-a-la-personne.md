@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-II-concierges-et-employes-d-immeub — titre-III-activites-de-services-a-la-personne"
-version_du: 2026-12-26
-articles: 17
+version_du: 2027-01-01
+articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -51,6 +51,17 @@ Toute personne morale ou entreprise individuelle qui exerce les activités de se
 2° Les activités relevant du 2° de l'article L. 7231-1, à l'exception des activités dont la liste est définie par décret et qui ne mettent pas en cause la sécurité des personnes.
 
 > LOI n°2010-853 du 23 juillet 2010 - art. 31 (V) · Code du travail - art. L129-1 (AbD) · Code du travail L129-1 alinéas 1 et 2 V2
+
+#### Article L7232-1-1
+
+A condition qu'elle exerce son activité à titre exclusif ou lorsqu'elle est dispensée du respect de cette condition en application de l'article L. 7232-1-2, toute personne morale ou entreprise individuelle qui souhaite bénéficier du 2° de l'article L. 7233-2 et de l'article L. 7233-3 déclare son activité auprès de l'autorité compétente dans des conditions et selon des modalités prévues par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 38
 
 #### Article L7232-1-2
 
@@ -157,6 +168,23 @@ Outre les agents de contrôle de l'inspection du travail mentionnés à l'articl
 La personne morale ou l'entreprise individuelle qui assure le placement de travailleurs auprès de personnes physiques employeurs ou qui, pour le compte de ces dernières, accomplit des formalités administratives et des déclarations sociales et fiscales liées à l'emploi de ces travailleurs peut demander aux employeurs une contribution représentative de ses frais de gestion.
 
 > LOI n°2010-853 du 23 juillet 2010 - art. 31 (V) · Code du travail - art. L129-2 (AbD) · Code du travail L129-2 alinéa 5 phrase 1
+
+#### Article L7233-2
+
+La personne morale ou l'entreprise individuelle déclarée qui exerce, à titre exclusif ou est dispensée du respect de cette condition en application de l'article L. 7232-1-2, une activité de services à la personne rendus aux personnes physiques bénéficie :
+
+1° (Abrogé) ;
+
+2° De l'aide sous les conditions prévues à l'article 199 sexdecies du code général des impôts.
+
+La fourniture de services à la personne relève de taux dérogatoires de taxe sur la valeur ajoutée dans les conditions prévues aux articles L. 213-187 et L. 213-188 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 38 · Code du travail - art. L129-3 (AbD) · Code du travail - art. L129-3 (M)
 
 ### Section 2 : Aide financière en faveur des salariés, du chef d'entreprise ou des dirigeants sociaux
 

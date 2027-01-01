@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-VII-des-juridictions-commerciales — titre-V-de-l-amenagement-commercial"
-version_du: 2026-12-31
-articles: 101
+version_du: 2027-01-01
+articles: 102
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -512,6 +512,17 @@ Pour tout projet d'équipement commercial portant sur une surface de vente compr
 
 #### Sous-section 3 : Du dépôt des demandes d'autorisation d'exploitation commerciale ne nécessitant pas un permis de construire
 
+
+##### Article R752-11
+
+Pour les projets ne nécessitant pas de permis de construire, la demande accompagnée du dossier est adressée au secrétariat de la commission départementale. Par voie électronique au moyen de la plateforme sécurisée l'accusé de réception électronique est adressé sans délai.
+
+**Notes :**
+
+> Conformément à l'article 59 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 26 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 26
 
 ##### Article R752-12
 

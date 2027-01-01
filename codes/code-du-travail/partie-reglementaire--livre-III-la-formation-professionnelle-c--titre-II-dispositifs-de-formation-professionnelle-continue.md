@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-la-formation-professionnelle-c — titre-II-dispositifs-de-formation-professionnelle-continue"
-version_du: 2026-12-26
-articles: 176
+version_du: 2027-01-01
+articles: 180
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -980,6 +980,60 @@ Les membres du conseil d'administration peuvent se faire représenter par un sup
 
 > Décret n°2026-378 du 13 mai 2026 - art. 1
 
+###### Article R6323-18-11-1
+
+Le conseil d'administration de l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 délibère sur :
+
+1° Les critères de répartition entre les commissions paritaires interprofessionnelles régionales de la dotation mentionnée au 5° de l'article L. 6123-5, et la détermination d'un montant plancher pour chaque commission paritaire interprofessionnelle de Guadeloupe, de Guyane, de la Martinique, de Mayotte, et de la Réunion, ainsi que pour celles qui assurent la gestion de la dotation pour Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon ;
+
+2° Les montants des dotations de chaque commission paritaire interprofessionnelle régionale déterminés en fonction des critères de répartition mentionnés au 1° et des priorités que l'instance paritaire nationale se fixe ;
+
+3° Les orientations nationales en matière de financement des transitions professionnelles mentionnées au 2° de l'article L. 6323-17-5-1, portant sur :
+
+a) Les critères cumulatifs au regard desquels les commissions paritaires interprofessionnelles régionales apprécient la pertinence du projet professionnel mentionné à l'article R. 6323-14 ;
+
+b) Le référentiel de priorités dans la satisfaction des demandes de prise en charge mentionné à l'article R. 6323-14-2 ;
+
+c) Les règles de prise en charge du projet de transition professionnelle ;
+
+4° La réallocation, à la fin du troisième trimestre de l'année, au profit des autres commissions paritaires interprofessionnelles régionales, des montants mentionnés au 2°, non engagés. Les montants réalloués doivent être engagés dans l'année en cours ;
+
+5° La convention triennale d'objectifs et de moyens prévue à l'article L. 6323-17-5-1 ;
+
+6° Le budget initial de l'instance paritaire nationale et les budgets rectificatifs ;
+
+7° Le bilan annuel, le compte de résultat, les principes de comptabilité analytique et les décisions relatives à la fixation, à l'affectation des résultats de l'exercice et à la constitution de réserves de l'instance paritaire nationale ;
+
+8° Les marchés et autres contrats comportant, de la part de l'instance paritaire nationale, un engagement financier dont la valeur excède un seuil défini par le règlement du conseil d'administration ;
+
+9° Le règlement du conseil d'administration de l'instance paritaire nationale ;
+
+10° La charte déontologique applicable aux membres du conseil d'administration et au personnel de l'instance paritaire nationale ;
+
+11° La désignation des commissaires aux comptes prévus à l'article R. 6323-18-22.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
+###### Article R6323-18-11-2
+
+Les montants mentionnés au 2° de l'article R. 6328-18-11-1 sont communiqués aux commissions paritaires interprofessionnelles régionales, à France compétences et au ministre chargé de la formation professionnelle avant le 15 décembre de l'année précédant leur versement. En l'absence d'adoption d'une délibération du conseil d'administration de l'instance paritaire nationale fixant ces montants avant cette date, ceux-ci sont fixés par arrêté du ministre chargé de la formation professionnelle.
+
+L'instance paritaire nationale verse les montants à chaque commission paritaire interprofessionnelle régionale, en fonction de leurs besoins de financement et de leurs situations de trésorerie dans les quinze jours suivant la date de réception des fonds mentionnés au 5° de l'article L. 6123-5.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+> Conformément au second alinéa du II de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, par dérogation au premier alinéa du présent article, s'agissant des montants des dotations relatives à l'année 2027, l'échéance est fixée au 31 janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
 ###### Article R6323-18-12
 
 Les statuts de l'instance nationale paritaire peuvent préciser les délais de convocation du commissaire du Gouvernement aux séances du conseil d'administration et les modalités de transmission des délibérations et des documents relatifs à la gestion de l'association mentionnés sixième alinéa de l'article L. 6323-17-5-1.
@@ -987,6 +1041,17 @@ Les statuts de l'instance nationale paritaire peuvent préciser les délais de c
 Lorsque le commissaire du Gouvernement estime qu'une délibération du conseil d'administration ou un document relatif à la gestion de l'association n'est pas conforme aux dispositions de la présente section, ou à d'autres dispositions légales ou réglementaires, il saisit le président du conseil d'administration, qui lui adresse une réponse motivée.
 
 > Décret n°2026-378 du 13 mai 2026 - art. 1
+
+###### Article R6323-18-11-3
+
+L'instance paritaire nationale transmet à France compétences, selon une périodicité définie par celle-ci, les informations des commissions paritaires interprofessionnelles régionales relatives à leurs besoins de financement et à leurs situations de trésorerie. Elle lui communique également ses propres besoins de financement et sa situation de trésorerie. L'instance paritaire nationale et France compétences sont respectivement chargées du contrôle de ces informations.
+
+**Notes :**
+
+> Conformément au I de l'article 2 du décret n° 2026-1027 du 4 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
 
 ###### Article R6323-18-11-4
 
@@ -998,6 +1063,17 @@ Les orientations nationales mentionnées au 3° du même article sont applicable
 
 ##### Paragraphe 5 : Gestion des fonds et frais de gestion de l'instance paritaire nationale
 
+
+###### Article R6323-18-13
+
+L'instance paritaire nationale gère les fonds mentionnés au premier alinéa de l'article L. 6323-17-1 au sein d'une section financière spécifique. Ces fonds font l'objet d'un suivi comptable qui lui est propre.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-378 du 13 mai 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-378 du 13 mai 2026 - art. 1
 
 ###### Article R6323-18-13-1
 

@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-legislative — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-12-25
-articles: 410
+articles: 416
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2492,6 +2492,19 @@ Un décret prévoit la durée pendant laquelle les dispositions prises en applic
 #### Sous-section 3 : Dispositions diverses
 
 
+##### Article L162-5-10
+
+Les honoraires, rémunérations et frais accessoires des médecins qui n'adhèrent pas à la convention nationale des médecins ou qui ne sont pas régis par le règlement mentionné à l'article L. 162-14-2 donnent lieu à remboursement par les organismes d'assurance maladie sur la base d'un tarif d'autorité fixé par arrêté interministériel.
+
+Les produits de santé, les actes et les prestations prescrits par les médecins mentionnés au premier alinéa du présent article ne donnent pas lieu à remboursement par les organismes d'assurance maladie, à l'exception de ceux prescrits par ces médecins à titre gracieux, pour eux-mêmes et pour leurs proches.
+
+**Notes :**
+
+> Conformément au II de l'article 76 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant du I de l'article 76 précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-1403 du 30 décembre 2025 - art. 76 (V)
+
 ##### Article L162-5-11
 
 I.-Lors de leur stage réalisé en application du premier alinéa du II de l'article L. 632-2 du code de l'éducation, les étudiants en médecine générale facturent les soins qu'ils délivrent pour le compte du praticien agréé maître de stage ou de la structure agréée comme lieu de stage. Ils sont tenus d'appliquer, pour la tarification des soins qu'ils délivrent, les règles fixées par la convention mentionnée à l'article L. 162-5 du présent code. Ces tarifs ne peuvent donner lieu à dépassement et les assurés qu'ils prennent en charge sont dispensés de l'avance de frais pour leur part prise en charge par les régimes obligatoires d'assurance maladie.
@@ -4327,6 +4340,29 @@ Pour les activités de soins mentionnées au 1° de l'article L. 162-22, les ét
 
 > Décret n°2000-7 du 6 janvier 2000 · LOI n°2023-1250 du 26 décembre 2023 - art. 49 (V)
 
+##### Article L162-22-3
+
+Pour leur valorisation, les prestations mentionnées au 1° de l'article L. 162-22-2 font l'objet de tarifs nationaux.
+
+Un décret en Conseil d'Etat, pris après avis des organisations nationales les plus représentatives des établissements de santé, précise :
+
+1° Les catégories de prestations d'hospitalisation sur la base desquelles les ministres chargés de la santé et de la sécurité sociale arrêtent la classification des prestations donnant lieu à une prise en charge par les régimes obligatoires de sécurité sociale. La détermination de ces catégories et de ces prestations tient compte notamment des moyens techniques, matériels et humains mis en œuvre pour la prise en charge des patients. Elle est opérée notamment à partir des données mentionnées aux articles L. 6113-7 et L. 6113-8 du code de la santé publique. La prise en charge des prestations d'hospitalisation peut être assurée par des forfaits déterminés en fonction de la nature de la prise en charge, des techniques utilisées et des caractéristiques des patients. Cette prise en charge forfaitaire s'applique aux activités de traitement du cancer par radiothérapie et aux activités de traitement de l'insuffisance rénale chronique par épuration extrarénale ;
+
+Par exception au premier alinéa du présent article, la prestation relevant de l'activité de traitement du cancer par radiothérapie ne fait pas l'objet d'une valorisation par les établissements de santé mentionnés au a de l'article L. 162-22 lorsqu'elle est effectuée par un praticien hospitalier dans le cadre de son activité libérale dans les conditions définies à l'article L. 6154-1 du code de la santé publique ;
+
+2° Les catégories de prestations pour exigence particulière des patients, sans fondement médical, qui donnent lieu à une facturation sans prise en charge par les régimes obligatoires de sécurité sociale ;
+
+3° Les modalités de facturation des prestations d'hospitalisation faisant l'objet d'une prise en charge par l'assurance maladie.
+
+Les modalités de facturation des actes des praticiens hospitaliers exerçant une activité libérale et les catégories déterminées au 2° du présent article tiennent compte des honoraires des praticiens et des moyens humains, notamment médicaux, mis en œuvre pour la prise en charge des patients dans les établissements mentionnés au a de l'article L. 162-22.
+
+**Notes :**
+
+> Conformément au II de l'article 73 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 73 (V)
+
 ##### Article L162-22-3-1
 
 I.-Chaque année, l'Etat fixe, dans le respect du montant de l'objectif de dépenses mentionné à l'article L. 162-22-1 et selon les modalités prévues au même article L. 162-22-1, les éléments suivants :
@@ -4389,6 +4425,19 @@ Ces coefficients prennent effet le 1er janvier de l'année en cours.
 >
 
 > LOI n°2023-1250 du 26 décembre 2023 - art. 49 (V) · LOI n°2025-199 du 28 février 2025 - art. 72
+
+##### Article L162-22-4
+
+Les dotations relatives aux objectifs territoriaux et nationaux de santé publique mentionnées au 2° de l'article L. 162-22-2 concourent au financement des actions visant à promouvoir, à protéger et à améliorer la santé de la population, en particulier par la prévention, ou des actions visant à développer la qualité, la pertinence et la sécurité des soins. Elles comprennent notamment les financements définis à l'article L. 162-22-7-4, au 3° de l'article L. 162-22-8-2 et aux articles L. 162-23-13, L. 162-23-14 et L. 162-23-15.
+
+Un décret, pris après avis des organisations nationales les plus représentatives des établissements de santé, fixe la liste des activités susceptibles de donner lieu à l'allocation de ces dotations. Un décret fixe les modalités de leur allocation par l'autorité compétente de l'Etat.
+
+**Notes :**
+
+> Conformément au III de l'article 79 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 79 précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 79 (V)
 
 ##### Article L162-22-5
 
@@ -4850,6 +4899,46 @@ Un décret précise les conditions d'application du présent article.
 
 > LOI n°2023-1250 du 26 décembre 2023 - art. 49 (V)
 
+##### Article L162-23-14
+
+Les établissements de santé exerçant les activités mentionnées aux 1°, 2° et 4° de l'article L. 162-22 sont intéressés financièrement à l'efficience et à la pertinence des soins qu'ils délivrent ou des prescriptions des professionnels de santé exerçant en leur sein.
+
+En fonction des résultats obtenus par les établissements au regard des objectifs fixés au niveau national ou régional, qui peuvent être exprimés en volume ou en taux d'évolution et qui sont mesurés à partir d'indicateurs relatifs à l'efficience et à la pertinence des soins et des prescriptions, le directeur général de l'agence régionale de santé peut leur :
+
+1° Attribuer une dotation complémentaire calculée en fonction des économies constatées sur les dépenses d'assurance maladie ;
+
+2° Appliquer une pénalité financière par la minoration des financements de l'assurance maladie auxquels ils sont éligibles, pour un montant ne pouvant excéder 2 % du total de ces financements.
+
+La décision du directeur général de l'agence régionale de santé tient compte, le cas échéant, des caractéristiques du territoire de santé mentionné à l'article L. 1434-9 du code de la santé publique et de l'établissement.
+
+Un décret en Conseil d'Etat précise les modalités d'application du présent article, notamment les catégories d'objectifs qui relèvent du niveau national et celles qui relèvent du niveau régional, les modalités selon lesquelles le directeur général de l'agence régionale de santé arrête les objectifs régionaux ainsi que, selon les catégories d'objectifs, les modalités de détermination et de mise en œuvre des 1° et 2°.
+
+Un arrêté des ministres chargés de la santé et de la sécurité sociale dresse la liste des objectifs nationaux et régionaux et celle des indicateurs permettant de mesurer les résultats des établissements. Il définit le dispositif d'incitation applicable à chacun de ces objectifs.
+
+**Notes :**
+
+> Conformément au III de l'article 79 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 79 précité, entrent en vigueur le 1er janvier 2026, à l’exception du 2° qui entre en vigueur au 1er janvier 2027.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 79 (V)
+
+##### Article L162-23-14-1
+
+Si le directeur général de l'agence régionale de santé constate que les pratiques d'un établissement présentent un écart significatif, supérieur en nombre ou en taux d'évolution, d'actes, de prestations ou de prescriptions par rapport aux moyennes régionales ou nationales, il peut fixer à cet établissement, après avis de l'organisme local d'assurance maladie, un objectif de volume ou d'évolution d'actes, de prestations ou de prescriptions annuel sur une période donnée.
+
+Au terme de cette période, si l'établissement réalise toujours un volume d'actes, de prescriptions ou de prestations supérieur à l'objectif fixé ou si leur évolution n'est pas conforme à l'évolution attendue, le directeur général de l'agence régionale de santé peut, en tenant compte des caractéristiques du territoire de santé mentionné à l'article L. 1434-9 du code de la santé publique et de l'établissement et après que celui-ci a été mis en mesure de présenter ses observations, lui infliger la pénalité financière mentionnée à l'article L. 162-23-14 du présent code.
+
+La décision du directeur général de l'agence régionale de santé est prise après avis de l'organisme local d'assurance maladie et de la conférence régionale de la santé et de l'autonomie mentionnée à l'article L. 1432-4 du code de la santé publique.
+
+Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au III de l'article 79 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 79 précité, entrent en vigueur le 1er janvier 2026, à l’exception du deuxième alinéa qui entre en vigueur au 1er janvier 2027.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 79 (V)
+
 ##### Article L162-23-15
 
 Les établissements de santé exerçant les activités mentionnées aux 1°, 2° et 4° de l'article L. 162-22 peuvent être incités financièrement à la qualité et la sécurité des soins.
@@ -4991,6 +5080,17 @@ Les frais de séjour sont supportés par l'établissement sur ses ressources pro
 Conformément aux dispositions du quatrième alinéa de l'article L. 710-2 du code de la santé publique, les médecins membres de l'inspection générale des affaires sociales, les médecins inspecteurs de la santé publique, les inspecteurs de l'agence régionale de santé ayant la qualité de médecin et les médecins conseils des organismes d'assurance maladie ont accès, dans le respect des règles de déontologie médicale, aux informations médicales visées audit article lorsqu'elles sont nécessaires à l'exercice de leurs missions.
 
 > Ordonnance n°2010-177 du 23 février 2010 - art. 19
+
+##### Article L162-30-3
+
+L'agence régionale de santé élabore un plan d'actions pluriannuel régional d'amélioration de la pertinence des soins, qui définit les domaines d'actions prioritaires en matière d'amélioration de la pertinence des soins dans la région. Ce plan identifie les écarts significatifs entre le nombre ou l'évolution du nombre d'actes, de prestations ou de prescriptions réalisés par les établissements de la région ou les professionnels y exerçant et les moyennes régionales ou nationales pour une activité comparable.
+
+**Notes :**
+
+> Conformément au III de l'article 79 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 79 précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-1403 du 30 décembre 2025 - art. 79 (V)
 
 ##### Article L162-30-4-1
 

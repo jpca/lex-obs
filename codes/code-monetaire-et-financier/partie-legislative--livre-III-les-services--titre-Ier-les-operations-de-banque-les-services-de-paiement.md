@@ -2,8 +2,8 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-III-les-services — titre-Ier-les-operations-de-banque-les-services-de-paiement"
-version_du: 2026-11-20
-articles: 141
+version_du: 2027-01-01
+articles: 142
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1740,6 +1740,17 @@ Les stipulations des conventions de compte de dépôt mentionnées au I de l'art
 Les dispositions du présent chapitre ne s'appliquent pas aux opérations de paiement effectuées entre prestataires de services de paiement pour leur propre compte.
 
 > Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2009-866 du 15 juillet 2009 - art. 5
+
+#### Article L314-5
+
+Sauf dans les cas où l'utilisateur est une personne physique agissant pour des besoins non professionnels, il peut être dérogé à tout ou partie des sections 3 et 4 du présent chapitre, à l'exception des III et V de l'article L. 314-7 et du I de l'article L. 314-13.
+
+**Notes :**
+
+> Conformément au premier alinéa du II de l'article 29 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du 2° du I du même article, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · LOI n°2026-403 du 26 mai 2026 - art. 29 (V)
 
 #### Article L314-6
 

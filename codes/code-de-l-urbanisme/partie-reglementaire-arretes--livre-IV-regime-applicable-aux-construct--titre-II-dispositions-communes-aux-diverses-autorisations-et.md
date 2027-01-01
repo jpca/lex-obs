@@ -2,7 +2,7 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-arretes — livre-IV-regime-applicable-aux-construct — titre-II-dispositions-communes-aux-diverses-autorisations-et"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 26
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

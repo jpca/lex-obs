@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-Ier-collectivite-territoriale-de-g — titre-II-organes-de-la-collectivite-territoriale-de-guyane"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-legislative — livre-I-generalites-dispositions-commune — titre-III-dispositions-communes-relatives-au-financement"
 version_du: 2026-12-25
-articles: 146
+articles: 155
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -387,6 +387,31 @@ L'intégralité des dépenses exposées à l'occasion des interruptions volontai
 
 ### Section 1 : Recouvrement des créances en matière de travail illégal
 
+
+#### Article L133-1
+
+I. - Lorsqu'un procès-verbal de travail dissimulé a été établi par les agents chargés du contrôle mentionnés au premier alinéa de l'article L. 243-7 du présent code ou à l'article L. 724-7 du code rural et de la pêche maritime ou a été transmis aux organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1 du présent code et à l'article L. 723-3 du code rural et de la pêche maritime en application de l'article L. 8271-6-4 du code du travail, l'agent chargé du contrôle peut, en cas de circonstances susceptibles de menacer le recouvrement de la créance sociale, dresser à l'encontre de la personne contrôlée un procès-verbal de flagrance sociale.
+
+ Ce procès-verbal comporte l'évaluation du montant des cotisations et des contributions éludées, des majorations mentionnées à l'article L. 243-7-7 du présent code et, le cas échéant, des majorations et des pénalités afférentes ainsi que du montant des réductions ou des exonérations de cotisations ou de contributions sociales dont a pu bénéficier le débiteur et qui sont annulées en application du II de l'article L. 133-4-2. Il précise que le directeur de l'organisme de recouvrement peut décider de la mise en œuvre d'une ou de plusieurs mesures conservatoires mentionnées au II du présent article et indique les voies et délais de recours applicables à cette décision.
+
+ Le procès-verbal de flagrance sociale est signé par l'agent chargé du contrôle.
+
+ L'original de ce procès-verbal est conservé par l'organisme de recouvrement et une copie est notifiée à la personne contrôlée.
+
+II. - Après la notification du procès-verbal de flagrance sociale, le directeur de l'organisme de recouvrement peut procéder, sans solliciter l'autorisation du juge prévue au premier alinéa de l'article L. 511-1 du code des procédures civiles d'exécution, à une ou plusieurs des mesures conservatoires mentionnées aux articles L. 521-1 à L. 533-1 du même code, dans la limite des montants mentionnés au I du présent article.
+
+A tout moment de la procédure, la personne contrôlée peut solliciter la mainlevée des mesures conservatoires prises à son encontre en apportant auprès du directeur de l'organisme des garanties suffisantes de paiement.
+
+III. - La décision du directeur de l'organisme peut être contestée selon les dispositions applicables à la saisine en urgence du juge de l'exécution prévues au code des procédures civiles d'exécution. Le juge statue au plus tard dans un délai de quinze jours. Le juge peut donner mainlevée de la mesure conservatoire, notamment s'il apparaît que les conditions de mise en œuvre des mesures ne sont pas respectées ou s'il estime que les garanties produites par la personne contrôlée sont suffisantes. Le recours n'a pas d'effet suspensif.
+
+IV. - Les modalités d'application du présent article sont déterminées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au III de l'article 93 de la loi n° 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction résultant du 1° du I de l'article précité, entrent en vigueur selon des modalités précisées par décret, et au plus tard le 1er janvier 2027.
+>
+
+> LOI n°2026-534 du 25 juin 2026 - art. 93 (V) · Code de la sécurité sociale L166 al. 2 ELEMENTS LEGISLATIFS, L169 pour partie
 
 ### Section 3 : Dispositions diverses
 
@@ -2525,8 +2550,87 @@ Dans le cas d'un jeu ou d'un pari en ligne, le prélèvement est dû au titre de
 
 > LOI n°2010-476 du 12 mai 2010 - art. 48
 
+#### Article L137-26
+
+L'exigibilité des prélèvements mentionnés aux articles L. 137-20 et L. 137-21 est constituée par la réalisation du ou des événements sur lesquels repose le jeu. L'exigibilité du prélèvement mentionné à l'article L. 137-22 est constituée par l'encaissement des sommes engagées par les parieurs ou joueurs.
+
+Ces prélèvements sont constatés dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+ L'article L. 180-1 du même code est applicable à ces prélèvements.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 34
+
+#### Article L137-27
+
+Il est institué, au profit de la Caisse nationale de l'assurance maladie, une contribution à la charge des opérateurs se livrant à l'exploitation des activités mentionnées à l'article L. 320-6 du code de la sécurité intérieure, à l'exception des activités mentionnées aux 5° et 7° du même article L. 320-6 ainsi que des activités d'exploitation des paris hippiques en ligne mentionnées au 6° dudit article L. 320-6.
+
+La contribution est assise sur les charges comptabilisées au cours du ou des exercices clos depuis la dernière échéance au titre :
+
+1° Des frais de publication et des achats d'espaces publicitaires, quelle que soit la nature du support retenu, ainsi que des frais engagés auprès de personnes morales ou physiques assurant la promotion de l'opérateur, à l'exception des personnes morales mentionnées aux articles L. 122-1, L. 122-2, L. 131-1 et L. 132-1 du code du sport ;
+
+2° Des prestations externalisées de même nature que celles mentionnées au 1° du présent article, à hauteur du montant hors taxes facturé.
+
+Pour les établissements titulaires d'une autorisation mentionnée à l'article L. 321-1 du code de la sécurité intérieure, seules les dépenses de publicité afférentes à l'activité de jeux d'argent et de hasard sont incluses dans l'assiette de la contribution prévue au présent article.
+
+Le taux de la contribution est fixé à 15 %.
+
+La contribution est due annuellement. Elle est constatée par les opérateurs mentionnés au premier alinéa dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+L'article L. 180-1 du même code est applicable à cette contribution.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 34
+
 ### Section 13 : Contribution sociale de solidarité à la charge des sociétés
 
+
+#### Article L137-30
+
+Il est institué une contribution sociale de solidarité à la charge :
+
+1°) Des sociétés anonymes et des sociétés par actions simplifiées, quelles que soient, le cas échéant, la nature et la répartition de leur capital ;
+
+2°) Des sociétés à responsabilité limitée ;
+
+3°) Des sociétés en commandite ;
+
+4°) Des personnes morales de droit public dans les limites de leur activité concurrentielle ;
+
+4° bis) Des groupements d'intérêt public assujettis à la taxe sur la valeur ajoutée en application de dispositions de la section 2 du chapitre I er du titre I er du livre II du code des impositions sur les biens et services, à l'exception des articles L. 211-18 à L. 211-20 du même code ;
+
+5°) Des personnes morales dont le siège est situé hors du territoire de la France métropolitaine ou des départements d'outre-mer, à raison des affaires réalisées sur ce territoire et le rendant passibles de l'impôt sur les sociétés ;
+
+6°) Des sociétés en nom collectif ;
+
+7°) Des groupements d'intérêt économique ;
+
+8°) Des groupements européens d'intérêt économique à raison des affaires réalisées sur le territoire de la France métropolitaine ou des départements d'outre-mer ;
+
+9°) Indépendamment de leur forme juridique, des établissements et entreprises mentionnés aux I et II de l'article L. 511-1 du code monétaire et financier et relevant des chapitres Ier à VII ainsi que de la section 2 du chapitre VIII du titre Ier du livre V du même code ;
+
+9° bis) Indépendamment de leur forme juridique, des entreprises ou sociétés d'assurance, de capitalisation et de réassurance de toute nature régies par le code des assurances, des mutuelles et unions de mutuelles relevant du livre II du code de la mutualité, des institutions de prévoyance et unions d'institutions de prévoyance relevant du titre III du livre IX du présent code ou du titre VII du livre VII du code rural et de la pêche maritime ;
+
+9° ter Indépendamment de leur forme juridique, des fonds de retraite professionnelle supplémentaire mentionnés à l'article L. 381-1 du code des assurances, des mutuelles ou unions de retraite professionnelle supplémentaire mentionnées à l'article L. 222-12 du code de la mutualité et des institutions de retraite professionnelle supplémentaire ;
+
+10°) Des sociétés ou organismes non visés aux 1° à 9° bis qui sont régis par la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération, à l'exception de ceux visés à l'article L. 521-1 du code rural et de la pêche maritime, au titre Ier de la loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale, aux articles L. 3441-2 et L. 4431-2 du code des transports et aux articles L. 931-5, L. 931-24 et L. 931-28 du code rural et de la pêche maritime ;
+
+11°) Des sociétés européennes au sens de l'article L. 229-1 du code de commerce et des sociétés coopératives européennes, au sens du règlement (CE) 1435/2003 du Conseil du 22 juillet 2003 relatif au statut de la société coopérative européenne.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 34 · Code de la sécurité sociale. - art. L651-1 (T)
 
 #### Article L137-31
 
@@ -2557,6 +2661,29 @@ Sont exonérées de la contribution sociale de solidarité :
 12° Les sociétés de libre partenariat régies par l'article L. 214-154 du code monétaire et financier.
 
 > LOI n°2018-1021 du 23 novembre 2018 - art. 88 (V) · Code de la sécurité sociale. - art. L651-2 (T)
+
+#### Article L137-32
+
+La contribution sociale de solidarité est annuelle. Son fait générateur est constitué par l'existence de l'entreprise débitrice au 1er janvier de l'année au titre de laquelle elle est due. Son taux est fixé à 0,16 %. Elle est assise sur le chiffre d'affaires défini à l'article L. 137-33 réalisé l'année précédant celle au titre de laquelle elle est due, après application d'un abattement égal à 19 millions d'euros. Elle est recouvrée par une union de recouvrement des cotisations de sécurité sociale et d'allocations familiales désignée par le directeur de l'Agence centrale des organismes de sécurité sociale. Elle est exigible au 15 mai de l'année qui suit la réalisation de ce chiffre d'affaires. Des décrets peuvent prévoir un plafonnement en fonction de la marge pour les entreprises de commerce international et intracommunautaire fonctionnant avec une marge brute particulièrement réduite et pour les entreprises du négoce en l'état des produits du sol et de l'élevage, engrais et produits connexes, achetant ou vendant directement à la production et pour les entreprises du négoce en gros des combustibles et de commerce de détail de carburants.
+
+Pour les sociétés ou groupements mentionnés aux 4° bis, 6°, 7° et 8° de l'article L. 137-30 ainsi que les groupements d'intérêt public assujettis à la taxe sur la valeur ajoutée qui sont des personnes morales de droit public, la part du chiffre d'affaires correspondant à des refacturations de prestations de services à leurs membres ou associés n'est pas soumise à la contribution.
+
+En outre, les redevables mentionnés aux 1° à 3°, 4°, sauf s'il s'agit de groupements d'intérêt public assujettis à la taxe sur la valeur ajoutée qui sont des personnes morales de droit public, 5°, 10° et 11° de l'article L. 137-30 ne tiennent pas compte, pour la détermination de leur contribution, de la part du chiffre d'affaires correspondant à des ventes de biens réalisées avec les sociétés ou groupements visés à l'alinéa précédent et acquittant la contribution, dans lesquels ils détiennent une participation au moins égale à 20 %, à condition que ces biens soient utilisés pour les besoins d'opérations de production effectuées par ces sociétés ou groupements.
+
+La contribution des organismes coopératifs relevant du chapitre Ier du titre III de la loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale est établie sans tenir compte du chiffre d'affaires qu'ils réalisent, au titre des opérations de vente de produits issus des entreprises exploitées par leurs membres, avec d'autres organismes coopératifs régis par les mêmes dispositions et dont ils sont associés coopérateurs.
+
+Pour la détermination de leur contribution, les sociétés ou groupements visés au deuxième alinéa ne tiennent pas compte des ventes de biens réalisées à ceux de leurs membres ou associés acquittant la contribution et détenant au moins 20 % des droits à leurs résultats, à condition que ces biens soient vendus à l'issue d'opérations de production effectuées par ces sociétés ou groupements.
+
+Pour les redevables visés à l'article L. 137-30 affiliés à l'un des organes centraux mentionnés à l'article L. 511-30 du code monétaire et financier, la part du chiffre d'affaires correspondant à des intérêts reçus à raison d'opérations de centralisation, à l'échelon régional ou national, de leurs ressources financières n'est pas soumise à la contribution dans la limite du montant des intérêts servis en contrepartie de ces mêmes opérations.
+
+Les dispositions du premier alinéa sont applicables aux entreprises de négoce en l'état des produits du sol et de l'élevage, engrais et produits connexes, achetant et vendant directement aux coopératives agricoles.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 34 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35 · Code de la sécurité sociale. - art. L651-3 (T)
 
 #### Article L137-34
 
@@ -2814,11 +2941,171 @@ V. - Le produit de la taxe est affecté à la Caisse nationale de l'assurance ma
 
 > LOI n°2025-1403 du 30 décembre 2025 - art. 29
 
+#### Article L138-11
+
+L'assiette de la contribution définie à l'article L. 138-10 est égale au montant remboursé par l'assurance maladie déterminé dans les conditions prévues au I du même article L. 138-10, à l'exclusion de toutes autres remises mentionnées à l'article L. 138-9. Si la différence entre le chiffre d'affaires d'une entreprise et le montant de ces remises est négative, elle n'est pas déduite de l'assiette de la contribution.
+
+La Caisse nationale de l'assurance maladie, l'Agence technique de l'information sur l'hospitalisation et l'Agence nationale de santé publique transmettent à l'Agence centrale des organismes de sécurité sociale, selon des modalités définies par décret, les éléments permettant le calcul de cette assiette ainsi que celui du montant remboursé par l'assurance maladie, déterminé dans les mêmes conditions, pour chaque entreprise mentionnée au même I.
+
+Le comité économique des produits de santé transmet à l'Agence centrale des organismes de sécurité sociale, selon des modalités définies par décret, les montants des remises mentionnées au premier alinéa dudit I pour les entreprises redevables.
+
+**Notes :**
+
+> Conformément au VII de l’article 28 de la loi n° 2023-1250 du 26 décembre 2023, au VI et au VIII de l'article 29 de la loi n° 2025-199 du 28 février 2025, ces dispositions, dans leur rédaction résultant du même article 28 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2023-1250 du 26 décembre 2023 - art. 28 (V)
+
+#### Article L138-12
+
+I.-Le montant total de la contribution prévue à l'article L. 138-10 est égal à 90 % de la différence entre le montant remboursé par l'assurance maladie et le montant M définis au I du même article L. 138-10.
+
+II.-Le montant de la contribution due par chaque entreprise mentionnée au I de l'article L. 138-10 est déterminé :
+
+1° A concurrence de 50 %, au prorata du montant remboursé par l'assurance maladie au titre des médicaments qu'elle exploite, importe ou distribue au sein du montant total remboursé par l'assurance maladie défini au même I ;
+
+2° A concurrence de 30 %, en fonction de la progression du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue par rapport à l'année précédente défini audit I ;
+
+3° A concurrence de 20 %, en fonction du lieu de production des médicaments que l'entreprise exploite, importe ou distribue au sein du montant total remboursé par l'assurance maladie défini au même I.
+
+La fraction de la part de la contribution due en fonction du lieu de production est ainsi déterminée :
+
+ |
+
+ Part des médicaments mentionnés
+
+ à l'article L. 138-10 produits dans l'Union européenne
+ |
+
+ Coefficient
+ |
+
+ Part de la contribution de l'entreprise
+
+ |
+
+ Inférieure ou égale à 20 %
+ |
+
+ 4
+ |
+
+ Coefficient de l'entreprise/ somme des coefficients
+
+ de l'ensemble des entreprises redevables
+
+ |
+
+ Supérieure à 20 % et inférieure ou égale à 40 %
+ |
+
+ 3
+ |
+
+ Coefficient de l'entreprise/ somme des coefficients
+
+ de l'ensemble des entreprises redevables
+
+ |
+
+ Supérieure à 40 % et inférieure ou égale à 60 %
+ |
+
+ 2
+ |
+
+ Coefficient de l'entreprise/ somme des coefficients
+
+ de l'ensemble des entreprises redevables
+
+ |
+
+ Supérieure à 60 % et inférieure ou égale à 80 %
+ |
+
+ 1
+ |
+
+ Coefficient de l'entreprise/ somme des coefficients
+
+ de l'ensemble des entreprises redevables
+
+ |
+
+ Supérieure à 80 %
+ |
+
+ 0
+ |
+
+ Coefficient de l'entreprise/ somme des coefficients
+
+ de l'ensemble des entreprises redevables
+
+III.- Par dérogation au II du présent article :
+
+1° Le montant de la contribution due par l'entreprise redevable est nul lorsque le montant remboursé par l'assurance maladie aux assurés sociaux au titre d'un ou de plusieurs médicaments mentionnés au II de l'article L. 138-10 dont l'entreprise assure l'exploitation, l'importation ou la distribution parallèle, minoré des marges, des honoraires de dispensation et des taxes mentionnés au I du même article L. 138-10, est inférieur au montant des remises déductibles mentionnées au même I ;
+
+2° Les entreprises créées depuis moins d'un an ne sont pas redevables de la part mentionnée au 2° du II du présent article, sauf si leur création résulte de la scission ou de la fusion d'une entreprise ou d'un groupe dans les conditions mentionnées à l'article L. 138-14.
+
+IV.-Lorsque l'entreprise exploitant une spécialité mentionnée au II de l'article L. 138-10 cesse l'exploitation de cette spécialité et la transfère à une autre entreprise, la date d'entrée en vigueur de l'arrêté déterminant le changement d'exploitant publié au Journal officiel est retenue comme la date de référence pour le calcul des montants remboursés par l'assurance maladie imputés à chaque entreprise au titre de la spécialité concernée.
+
+V.-Le montant de la contribution due par chaque entreprise redevable est plafonné selon les modalités définies au E du III de l'article L. 245-6.
+
+**Notes :**
+
+> Conformément au VII de l’article 28 de la loi n° 2023-1250 du 26 décembre 2023, au VI et au VIII de l'article 29 de la loi n° 2025-199 du 28 février 2025, au 4° du I de l'article 28 de la loi et au I de l'article 32 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant des dispositions précitées, entrent en vigueur le 1er janvier 2027.
+>
+> Conformément à la seconde phrase du VI de l'article 28 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant de la loi précitée, sont applicables à partir des contributions dues au titre de l'année 2026.
+>
+
+> LOI n°2023-1250 du 26 décembre 2023 - art. 28 (V) · LOI n°2025-199 du 28 février 2025 - art. 29 (M) · LOI n°2025-1403 du 30 décembre 2025 - art. 28 (M) · LOI n°2025-1403 du 30 décembre 2025 - art. 32 (V)
+
+#### Article L138-13
+
+Les entreprises redevables de la contribution qui, en application des articles L. 162-16-4, L. 162-16-4-1, L. 162-16-5 et L. 162-16-6, ont conclu avec le Comité économique des produits de santé, pour au moins 90 % du montant remboursé par l'assurance maladie au cours de l'année civile au titre des médicaments mentionnés à l'article L. 138-10 qu'elles exploitent, une convention en cours de validité au 31 décembre de l'année civile au titre de laquelle la contribution est due et conforme aux modalités définies par un accord conclu, le cas échéant, en application du premier alinéa de l'article L. 162-17-4 peuvent être exonérées de tout ou partie du montant dû au titre de la contribution. Les entreprises assurant l'exploitation, l'importation parallèle ou la distribution parallèle des médicaments mentionnés à l'article L. 138-10 bénéficiant d'une autorisation ou d'un cadre de prescription compassionnelle mentionnés aux articles L. 5121-12 et L. 5121-12-1 du code de la santé publique et de la prise en charge associée mentionnée aux articles L. 162-16-5-1 et L. 162-16-5-2 du présent code, d'une prise en charge au titre de l'article L. 162-16-5-1-2 ou du dispositif de prise en charge d'accès direct prévu à l'article 62 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, dont le syndicat représentatif est signataire de l'accord mentionné au premier alinéa de l'article L. 162-17-4, peuvent également signer avec le comité un accord prévoyant le versement d'une remise.
+
+Une entreprise signataire d'un tel accord est exonérée de la contribution si la remise qu'elle verse en application de l'accord est supérieure ou égale à 95 % du montant dont elle est redevable au titre de la contribution.
+
+Par dérogation au deuxième alinéa, pour une entreprise redevable de la contribution qui a accepté, par convention conclue avec le Comité économique des produits de santé au titre des articles L. 162-16-4, L. 162-16-4-1, L. 162-16-5 ou L. 162-16-6, une baisse du prix net d'une ou plusieurs spécialités qu'elle exploite, prenant effet au cours de l'année au titre de laquelle la contribution est due, le taux mentionné au deuxième alinéa du présent article peut être fixé entre 80 % et 95 %. Le taux mentionné à la première phrase du présent alinéa applicable à chaque entreprise est déterminé selon un barème fixé par arrêté des ministres chargés de la santé et de la sécurité sociale en fonction du montant des économies réalisées par l'assurance maladie du fait de la baisse du prix net de ces spécialités pour l'année au titre de laquelle la contribution est due ainsi que du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, calculé selon les modalités prévues au I de l'article L. 138-10.
+
+Le prix net mentionné au troisième alinéa du présent article est calculé en défalquant les remises mentionnées aux articles L. 162-17-5, L. 162-18 et L. 162-22-7-1 du prix de vente au public mentionné aux articles L. 162-16-4 et L. 162-16-4-1, minoré des marges prévues par la décision mentionnée à l'article L. 162-38 et des taxes en vigueur, du prix de cession au public mentionné à l'article L. 162-16-5 ou du tarif de responsabilité mentionné à l'article L. 162-16-6.
+
+Avant la date prévue au II de l'article L. 138-15, le Comité économique des produits de santé notifie à chaque entreprise le montant de la remise exonératoire dont elle est redevable.
+
+**Notes :**
+
+> Conformément au VII de l’article 28 de la loi n° 2023-1250 du 26 décembre 2023, au VI et au VIII de l'article 29 de la loi n° 2025-199 du 28 février 2025, ces dispositions, dans leur rédaction résultant du même article 28 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-199 du 28 février 2025 - art. 29 (M)
+
 #### Article L138-14
 
 En cas de scission ou de fusion d'une entreprise, le champ des éléments pris en compte pour le calcul de la contribution est défini à périmètre constant.
 
 > LOI n°2018-1203 du 22 décembre 2018 - art. 21 (V)
+
+#### Article L138-15
+
+I. - Avant le 15 juin de l'année suivant celle pour laquelle la contribution est due, la Caisse nationale de l'assurance maladie, l'Agence technique de l'information sur les hospitalisations et l'Agence nationale de santé publique communiquent à l'Agence centrale des organismes de sécurité sociale le montant total remboursé par l'assurance maladie au titre des médicaments que chaque entreprise assujettie exploite, importe ou distribue.
+
+L'Agence centrale des organismes de sécurité sociale communique sans délai aux entreprises assujetties concernées la liste des médicaments pris en compte dans le calcul du montant total remboursé par l'assurance maladie au titre des médicaments qu'elles exploitent, importent ou distribuent. Les entreprises concernées sont réputées avoir accepté cette liste en l'absence de demande de rectification de leur part dans un délai de vingt jours à compter de la réception de cette communication.
+
+Avant le 31 juillet, le Comité économique des produits de santé communique à l'organisme mentionné au deuxième alinéa, pour chaque entreprise assujettie, le montant des remises mentionnées aux articles L. 162-16-5-1-1, L. 162-16-5-2, L. 162-17-5, L. 162-18, L. 162-18-1, L. 162-18-2 et L. 162-22-7-1.
+
+II. - Au plus tard le 1er octobre de l'année suivant l'année au titre de laquelle la contribution est due, les organismes chargés du recouvrement de la contribution notifient à chaque entreprise le montant de la contribution dont elle est redevable.
+
+III. - La contribution est intégralement versée par chaque entreprise redevable au plus tard le 1er novembre de l'année suivant celle au titre de laquelle la contribution est due.
+
+IV. - Lorsque la date du 15 juin mentionnée au I ne peut être respectée du fait d'un défaut ou d'une absence de transmission des données, la date de notification mentionnée au II est retardée à due concurrence et la date de versement de la contribution mentionnée au III est reportée à un mois après cette notification.
+
+**Notes :**
+
+> Conformément au VII de l’article 28 de la loi n° 2023-1250 du 26 décembre 2023, au VI et au VIII de l'article 29 de la loi n° 2025-199 du 28 février 2025, ces dispositions, dans leur rédaction résultant du même article 28 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2023-1250 du 26 décembre 2023 - art. 28 (V) · LOI n°2025-199 du 28 février 2025 - art. 29 (M)
 
 #### Article L138-16
 

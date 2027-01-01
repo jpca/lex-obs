@@ -3,7 +3,7 @@ code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-reglementaire — livre-III-les-aerodromes — titre-IV-surete-aeroportuaire"
 version_du: 2026-11-04
-articles: 106
+articles: 111
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -517,11 +517,44 @@ Le secrétariat de la commission de sûreté est assuré par les services de la 
 #### Sous-section 1 : Agrément de sûreté
 
 
+##### Article R6342-1
+
+Les entreprises, personnes et organismes devant être titulaires de l'autorisation administrative individuelle prévue par l'article L. 6342-1 sont les exploitants d'aérodrome, les transporteurs aériens, les agents habilités, les chargeurs connus, les transporteurs agréés mentionnés au point 6.5 du règlement d'exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 et les fournisseurs habilités.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2025-1086 du 17 novembre 2025 - art. 2 · Code de l'aviation civile - art. R213-2, I
+
 ##### Article R6342-2
 
 L'autorisation administrative individuelle délivrée en application de l'article L. 6342-1 se traduit par un agrément de sûreté.
 
 > Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2023-1008 du 31 octobre 2023 - art · Code de l'aviation civile - art. R213-2, II, alinéa 1
+
+##### Article R6342-3
+
+La délivrance d'un agrément de sûreté aux exploitants d'aérodrome, aux transporteurs aériens, aux agents habilités, aux chargeurs connus, aux transporteurs agréés mentionnés au point 6.5 du règlement d'exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 et aux fournisseurs habilités est subordonnée à l'élaboration, à l'application et au maintien par ceux-ci d'un programme de sûreté décrivant les mesures de sûreté qu'ils mettent en œuvre conformément aux exigences du droit de l'Union européenne ainsi que des lois et des règlements auxquels ils sont soumis en fonction de leur activité.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2025-1086 du 17 novembre 2025 - art. 2 · Code de l'aviation civile - art. R213-2, II, alinéa 2
+
+##### Article R6342-4
+
+La délivrance d'un agrément de sûreté aux agents habilités, aux chargeurs connus et aux transporteurs agréés mentionnés au point 6.5 du règlement d'exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 est subordonnée à la vérification sur site du respect des dispositions prévues par le droit de l'Union européenne ainsi que par les lois et les règlements qui leur sont applicables et notamment la liste de contrôle de validation.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2025-1086 du 17 novembre 2025 - art. 2 · Code de l'aviation civile - art. R213-2, II, alinéa 3
 
 ##### Article R6342-5
 
@@ -540,6 +573,36 @@ Le contenu des programmes de sûreté est précisé par un arrêté conjoint du 
 Un arrêté du ministre chargé de l'aviation civile fixe les délais dans lesquels les exploitants d'aérodrome et les transporteurs aériens sont tenus, en fonction des caractéristiques de leurs activités, de déposer une demande d'agrément de sûreté ou de renouvellement d'agrément de sûreté.
 
 > Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2023-1008 du 31 octobre 2023 - art · Code de l'aviation civile - art. R213-2, III
+
+##### Article R6342-8
+
+Après instruction par les services de l'aviation civile, l'agrément de sûreté prévu par l'article R. 6342-2 est délivré, pour une durée maximale de cinq ans, par :
+
+1° Le ministre chargé de l'aviation civile, pour l'agrément de sûreté de transporteur aérien, d'agent habilité, de chargeur connu, de transporteur agréé mentionné au point 6.5 du règlement d'exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 et de fournisseur habilité ;
+
+2° Le préfet exerçant les pouvoirs de police sur l'aérodrome, pour l'agrément de sûreté d'exploitant d'aérodrome.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2025-1086 du 17 novembre 2025 - art. 2 · Code de l'aviation civile - art. R213-2-1, I à III
+
+##### Article R6342-9
+
+En cas de non-conformité relevée aux obligations auxquelles sont soumis les transporteurs aériens, les exploitants d'aérodrome, les agents habilités, les chargeurs connus, les transporteurs agréés mentionnés au point 6.5 du règlement d'exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 et les fournisseurs habilités, ou lorsque l'organisme ou l'entreprise présente, par ses méthodes de travail, le comportement de ses dirigeants ou de ses agents ou les matériels utilisés, un risque pour la sûreté, l'autorité administrative ayant délivré l'agrément peut :
+
+1° Suspendre ou retirer l'agrément de sûreté. Sauf en cas d'urgence, le titulaire de l'agrément de sûreté est préalablement avisé de la mesure de suspension ou de retrait envisagée et dispose d'un délai d'un mois pour présenter ses observations écrites ou orales. En cas d'urgence, la suspension immédiate de l'agrément de sûreté peut être prononcée pour une durée maximale d'un mois, reconductible une fois au cas où les circonstances l'exigent après que le titulaire de l'agrément de sûreté a été invité à présenter ses observations écrites ou orales ;
+
+2° Imposer des mesures restrictives d'exploitation ou des mesures correctives ou de nature à compenser la non-conformité relevée. Sauf en cas d'urgence, le titulaire de l'agrément de sûreté est préalablement avisé de la mesure envisagée et dispose d'un délai de dix jours ouvrés pour présenter ses observations écrites ou orales.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1008 du 31 octobre 2023 - art. Annexe · Décret n°2025-1086 du 17 novembre 2025 - art. 2 · Code de l'aviation civile - art. R213-2-1, IV
 
 ##### Article R6342-10
 

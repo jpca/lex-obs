@@ -2,8 +2,8 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-legislative — livre-Ier-organisation-communale — titre-II-organes-de-la-commune"
-version_du: 2026-08-19
-articles: 149
+version_du: 2027-01-01
+articles: 150
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1503,6 +1503,17 @@ Les modalités d'application du présent article sont fixées par décret.
 >
 
 > Ordonnance n°2026-468 du 10 juin 2026 - art. 20
+
+#### Article L123-2-2 A
+
+Les membres du conseil municipal en situation de handicap bénéficient de la part de la commune d'un aménagement de leur poste de travail adapté à leur handicap, dans les conditions prévues par la réglementation applicable localement.
+
+**Notes :**
+
+> Conformément à l'article 55 de l'ordonnance n° 2026-468 du 10 juin 2026, ces dispositions, dans leur rédaction issue de l'article 21 de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-468 du 10 juin 2026 - art. 21
 
 #### Article L123-2-2
 

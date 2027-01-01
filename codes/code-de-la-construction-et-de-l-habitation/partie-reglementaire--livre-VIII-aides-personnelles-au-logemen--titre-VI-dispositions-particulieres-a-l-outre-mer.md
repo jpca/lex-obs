@@ -2,8 +2,8 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-reglementaire — livre-VIII-aides-personnelles-au-logemen — titre-VI-dispositions-particulieres-a-l-outre-mer"
-version_du: 2026-10-09
-articles: 34
+version_du: 2027-01-01
+articles: 37
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -193,6 +193,72 @@ b) A Saint-Barthélemy, dans les conditions prévues par le troisième alinéa d
 
 ### Section 1 : Dispositions communes aux aides personnelles au logement
 
+
+#### Article R862-2
+
+Pour leur application à Saint-Barthélemy et à Saint-Martin :
+
+1° L'article R. 822-24 est remplacé par les dispositions suivantes :
+
+" Art. R. 822-24.-Pour le versement de l'aide personnelle au logement, les caractéristiques de décence que doit remplir le logement sont celles prévues par le décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du logement décent. " ;
+
+2° Le deuxième alinéa de l'article R. 823-4 est remplacé par les dispositions suivantes :
+
+" 1° Les enfants de moins de vingt-deux ans et considérés comme enfants à charge au sens des 1° et 2° de l'article L. 512-3 du code de la sécurité sociale et de l'article L. 823-2 du présent code " ;
+
+3° Au 2° de l'article R. 823-11, les mots : " définies au I de l'article L. 521-2 du présent code " sont remplacés par les mots : " prévues par la réglementation applicable localement ".
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-84 du du 12 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, est applicable à compter du 1er janvier 2027 aux situations d'impayés de dépense de logement signalées à cette date.
+>
+> Se reporter aux modalités d'application prévues par ce même article.
+>
+
+> Décret n°2026-84 du 12 février 2026 - art. 2 · Code de la sécurité sociale. - art. D755-12 alinéa ‎6 Saint-Barthélemy et Saint-Martin (Ab)
+
+#### Article R862-3
+
+Le chapitre IV du titre II du présent livre est applicable à Saint-Barthélemy et à Saint-Martin sous réserve des adaptations suivantes :
+
+1° En cas d'existence d'une structure locale équivalente à celle mentionnée au 1° de l'article L. 824-2, les échanges mentionnés au chapitre IV ont lieu entre la caisse locale compétente pour la gestion des aides personnelles au logement mentionnée au 1° de l'article R. 862-1 et cette structure.
+
+En l'absence d'une telle structure locale, la caisse locale se substitue à la commission de coordination des actions de prévention des expulsions locatives pour décider du maintien des allocations de logement.
+
+La suspension du droit prend effet le premier jour du mois suivant celui où la caisse locale prend la décision de suspension de l'aide.
+
+Le maintien de l'allocation de logement est réputé acquis pour tout allocataire dans l'impossibilité manifeste de faire face à sa dépense de logement, même lorsque le bail a été résilié et que l'occupant du logement s'acquitte d'une indemnité d'occupation et des charges fixées par le juge jusqu'à son départ effectif, sauf si la structure locale mentionnée au premier alinéa adresse une décision de suspension à l'organisme payeur.
+
+De manière limitative, l'impossibilité manifeste pour un allocataire de faire face à sa dépense de logement ne peut être remise en cause que par :
+
+a) Une décision judiciaire d'expulsion passée en force de chose jugée ayant constaté la présence de troubles de jouissance ;
+
+b) Tout document ou information attestant de la capacité financière de l'allocataire à régler cette dépense sans compromettre ses conditions de subsistance ou celles de sa famille.
+
+La structure locale équivalente à la commission mentionnée au 1° de l'article L. 824-2 suspend le versement de l'aide personnelle au logement lorsqu'elle est informée de l'un des motifs mentionnés aux 1° et 2° du présent article.
+
+A défaut d'être saisie d'une demande de suspension fondée sur l'un de ces motifs, le versement de l'aide personnelle au logement est maintenu par défaut pour tout allocataire en situation d'impayé signalée par les organismes payeurs ;
+
+2° A l'article R. 824-13 :
+
+a) Les mots : “le fonds départemental de solidarité pour le logement mentionné à l'article 6 de la loi n° 90-449 du 31 mai 1990” sont remplacés par les mots : “un fonds de solidarité pour le logement applicable localement” ;
+
+b) Les mots : “la commission de médiation de son département dans les conditions prévues au II de l'article L. 441-2-3” sont remplacés par les mots : “une commission de médiation si elle existe localement” ;
+
+3° A l'article R. 824-14, les mots : “L. 712-1 du code de la consommation” sont remplacés par les mots : “L. 771-8 du code de la consommation” ;
+
+4° A l'article R. 824-15, les mots : “conformément au III de l'article 24 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs. L'organisme adresse le diagnostic à la commission de coordination au plus tard cinq jours ouvrés avant l'audience” sont supprimés ;
+
+5° L'article R. 824-16 est remplacé par les dispositions suivantes :
+
+“Art. R. 824-16. - L'organisme payeur et la structure locale de prévention des expulsions, si elle existe, échangent tout au long de la procédure les mises à jour de la situation du bénéficiaire.”
+
+**Notes :**
+
+> Conformément au second alinéa de l'article 3 du décret n° 2026-596 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant de l''article 2 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-596 du 6 juillet 2026 - art. 2
 
 #### Article D862-4
 
@@ -523,6 +589,53 @@ La section 2 du chapitre III du titre II du présent livre n'est pas applicable 
 
 #### Sous-section IV : Impayés de dépenses de logement
 
+
+##### Article R863-9
+
+Le chapitre IV du titre II du présent livre est applicable à Saint-Pierre-et-Miquelon sous réserve des adaptations suivantes :
+
+1° En cas d'existence d'une structure locale équivalente à celle mentionnée au 1° de l'article L. 824-2, les échanges mentionnés au chapitre IV ont lieu entre la caisse de prévoyance sociale de Saint-Pierre-et-Miquelon et cette structure.
+
+En l'absence d'une telle structure, la caisse de prévoyance sociale se substitue à la commission de coordination des actions de prévention des expulsions locatives pour décider du maintien des allocations de logement.
+
+La suspension du droit prend effet le premier jour du mois suivant celui où la caisse locale prend la décision de suspension de l'aide.
+
+Le maintien de l'allocation de logement est réputé acquis pour tout allocataire dans l'impossibilité manifeste de faire face à sa dépense de logement même lorsque le bail a été résilié et que l'occupant du logement s'acquitte d'une indemnité d'occupation et des charges fixées par le juge jusqu'à son départ effectif, sauf si la commission de coordination des actions de prévention des expulsions locatives, saisie en application de l'article L. 824-2, adresse une décision de suspension à l'organisme payeur.
+
+De manière limitative, l'impossibilité manifeste pour un allocataire de faire face à sa dépense de logement ne peut être remise en cause que par :
+
+a) Une décision judiciaire d'expulsion passée en force de chose jugée statuant sur la présence de troubles de jouissance ;
+
+b) Tout document ou information attestant de la capacité financière de l'allocataire à régler cette dépense sans compromettre ses conditions de subsistance ou celles de sa famille.
+
+La structure locale équivalente à la commission mentionnée au 1° de l'article L. 824-2 décide automatiquement de la suspension du versement de l'aide personnelle au logement lorsqu'elle est informée de l'un des motifs mentionnés aux 1° et 2° du présent article.
+
+A défaut d'être saisie d'une demande de suspension fondée sur l'un de ces motifs, le versement de l'aide personnelle au logement est maintenu par défaut pour tout allocataire en situation d'impayé signalée par les organismes payeurs ;
+
+2° Le deuxième alinéa de l'article R. 824-12 est ainsi rédigé :
+
+L'organisme payeur propose un accompagnement social aux ménages en situation d'impayé, lorsque l'impayé est constitué dans les conditions prévues au 2° de l'article R. 824-2 ;
+
+3° A l'article R. 824-13 :
+
+a) Les mots : “le fonds départemental de solidarité pour le logement mentionné à l'article 6 de la loi n° 90-449 du 31 mai 1990” sont remplacés par les mots : “un fonds de solidarité pour le logement applicable localement” ;
+
+b) Les mots : “la commission de médiation de son département dans les conditions prévues au II de l'article L. 441-2-3” sont remplacés par les mots : “une commission de médiation si elle existe localement” ;
+
+4° A l'article R. 824-14, les mots : “L. 712-1 du code de la consommation” sont remplacés par les mots : “L. 771-10 du code de la consommation” ;
+
+5° A l'article R. 824-15, les mots : “conformément au III de l'article 24 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs. L'organisme adresse le diagnostic à la commission de coordination au plus tard cinq jours ouvrés avant l'audience” sont supprimés ;
+
+6° L'article R. 824-16 est remplacé par les dispositions suivantes :
+
+“Art. R. 824-16. - La caisse de prévoyance sociale de Saint-Pierre-et-Miquelon et la structure locale de prévention des expulsions, si elle existe, échangent tout au long de la procédure les mises à jour de la situation du bénéficiaire.”
+
+**Notes :**
+
+> Conformément au second alinéa de l'article 3 du décret n° 2026-596 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-596 du 6 juillet 2026 - art. 2
 
 #### Sous-section V : Contentieux
 

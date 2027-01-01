@@ -2,8 +2,8 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-III-dispositions-applicables-a-saint-martin"
-version_du: 2026-08-20
-articles: 25
+version_du: 2027-01-01
+articles: 26
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -300,6 +300,27 @@ Les dispositions du titre V du livre IV sont applicables de plein droit à Saint
 
 ### Section 1 : Conditions d'application du titre Ier du livre V
 
+
+#### Article L735-1
+
+I. - Les dispositions du titre Ier du livre V sont applicables de plein droit à Saint-Martin.
+
+II. - Pour l'application du I :
+
+1° A l'article L. 512-5, les mots : "de l'accise sur les énergies" sont remplacés par les mots : "d'une imposition ayant le même objet que l'accise sur les énergies applicable localement" ;
+
+2° Au 9°, les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence aux mesures de mesures de suivi et de gestion mentionnées à l'article L. 311-42 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+ 3° Les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence à l'article L. 311-36 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+4° A l'article L. 513-20, la référence à l'article 1770 undecies du code général des impôts et à l'article L. 531-8 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement.
+
+**Notes :**
+
+> Conformément au IV de l’article 8 de l’ordonnance n° 2026-265 du 8 avril 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur à la date mentionnée au C du IX de l'article 80 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, soit le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-265 du 8 avril 2026 - art. 8 (VD)
 
 ### Section 2 : Conditions d'application du titre II du livre V
 

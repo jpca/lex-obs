@@ -2,8 +2,8 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-IV-les-personnels-de-la-recherche — titre-Ier-dispositions-generales"
-version_du: 2026-09-01
-articles: 32
+version_du: 2027-01-01
+articles: 34
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -24,11 +24,51 @@ Cette activité doit être compatible avec les fonctions qui leur sont confiées
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
 
+#### Article R411-2
+
+I. - L'agent qui envisage d'exercer une activité accessoire présente une déclaration écrite à l'autorité hiérarchique dont il relève, au plus tard quinze jours avant le début de cette activité.
+
+Cette déclaration comporte les informations suivantes :
+
+1° Identité de l'employeur ou nature de l'organisme pour le compte duquel s'exercera l'activité accessoire envisagée ;
+
+2° Nature, durée, périodicité et conditions de rémunération de cette activité accessoire.
+
+L'intéressé accompagne sa demande de toute autre information de nature à éclairer l'autorité compétente sur l'activité accessoire envisagée.
+
+Lorsque l'autorité compétente estime qu'elle ne dispose pas des informations nécessaires, elle invite l'agent à compléter sa déclaration.
+
+II. - Lorsque l'agent est soumis aux dispositions de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense et envisage d'exercer une activité entrant dans le champ du IV de ce même article, les dispositions de l'article 11 du décret n° 2026-1239 du 22 décembre 2026 relatif au contrôle des activités exercées pour le compte d'une entité étrangère et visant à éviter les détournements à des fins de terrorisme ou de prolifération sont également applicables.
+
+Par dérogation aux dispositions du I, les déclarations exigées en application du I et du présent II sont présentées au plus tard trois mois avant le début de l'activité envisagée.
+
+**Notes :**
+
+> Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1321 du 27 décembre 2023 - art · Décret n°2026-1239 du 22 décembre 2026 - art. 15
+
 #### Article R411-3
 
 Tout changement substantiel intervenant dans les conditions d'exercice ou de rémunération d'une activité exercée à titre accessoire est assimilé à l'exercice d'une nouvelle activité et soumis à une nouvelle déclaration, dans les conditions prévues à l'article R. 411-2.
 
 > Décret n°2023-1321 du 27 décembre 2023 - art
+
+#### Article R411-4
+
+L'autorité compétente peut faire part à l'agent de recommandations visant à assurer le respect de ses obligations déontologiques et le fonctionnement normal du service.
+
+Elle peut s'opposer à l'exercice de l'activité accessoire ou à sa poursuite, si l'intérêt du service le justifie, si l'activité déclarée n'entre pas dans le champ de la dérogation prévue par l'article L. 411-3-1 du présent code et par l'article L. 951-5 du code de l'éducation, si les informations communiquées dans la déclaration sont incomplètes ou inexactes ou si ce cumul est incompatible avec les fonctions exercées par l'agent ou l'emploi qu'il occupe au regard des obligations déontologiques mentionnées au titre II du livre Ier du code général de la fonction publique ou des dispositions de l'article 432-12 du code pénal.
+
+Lorsque l'agent est soumis aux dispositions de l'article 33 de la loi du 16 août 2026 mentionnée ci-dessus et envisage d'exercer une activité entrant dans le champ du IV de ce même article, l'autorité compétente s'oppose à l'exercice de l'activité accessoire en cas d'avis défavorable du ministre mentionné au II de l'article 33 de la même loi.
+
+**Notes :**
+
+> Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2023-1321 du 27 décembre 2023 - art · Décret n°2026-1239 du 22 décembre 2026 - art. 15
 
 ### Section 2 : Déclaration d'intérêts préalable à l'exercice d'une mission d'expertise
 

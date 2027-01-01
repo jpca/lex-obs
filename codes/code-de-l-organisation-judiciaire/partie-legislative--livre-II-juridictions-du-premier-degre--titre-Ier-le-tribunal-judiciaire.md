@@ -2,8 +2,8 @@
 code: "Code de l'organisation judiciaire"
 cid_texte: LEGITEXT000006071164
 section: "partie-legislative — livre-II-juridictions-du-premier-degre — titre-Ier-le-tribunal-judiciaire"
-version_du: 2026-12-27
-articles: 76
+version_du: 2027-01-01
+articles: 77
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -655,6 +655,19 @@ Lorsque le tribunal judiciaire est saisi d'un litige entre citoyens de statut ci
 
 ### Section 1 : Les parquets spécialisés près le tribunal judiciaire de Paris
 
+
+#### Article L217-1
+
+Sont placés auprès du tribunal judiciaire de Paris, aux côtés du procureur de la République, un procureur de la République financier, un procureur de la République antiterroriste et un procureur de la République anti-criminalité organisée, dont les attributions sont fixées par le code de procédure pénale.
+
+Les attributions du procureur de la République antiterroriste en matière civile sont définies par le présent code.
+
+**Notes :**
+
+> Conformément au IV de l'article 12 de la loi n° 2026-651 du 23 juillet 2026, ces dispositions, dans leur rédaction issue de l'article 7 de la loi précitée, entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2027.
+>
+
+> LOI n°2026-651 du 23 juillet 2026 - art. 7
 
 #### Article L217-2
 

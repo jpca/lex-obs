@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-III-finances-de-la-region — titre-III-recettes"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -319,7 +319,7 @@ III.-Sont éligibles au reversement des ressources du fonds les collectivités q
 
 IV.-Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat.
 
-> LOI n°2025-127 du 14 février 2025 - art. 186 (V) · LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V)
+> LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V)
 
 ### Section 5 : Subventions de fonctionnement sans affectation spéciale
 

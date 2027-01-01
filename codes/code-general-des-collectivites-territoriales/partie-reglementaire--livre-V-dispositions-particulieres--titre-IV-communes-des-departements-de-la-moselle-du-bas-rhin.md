@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-V-dispositions-particulieres — titre-IV-communes-des-departements-de-la-moselle-du-bas-rhin"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

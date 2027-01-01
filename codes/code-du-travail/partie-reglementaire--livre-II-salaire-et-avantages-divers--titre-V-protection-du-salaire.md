@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-salaire-et-avantages-divers — titre-V-protection-du-salaire"
-version_du: 2026-12-26
-articles: 16
+version_du: 2027-01-01
+articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -25,6 +25,50 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 Le créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut faire procéder à la saisie des sommes dues à titre de rémunération par un employeur à son débiteur.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R145-1 (Ab)
+
+#### Article R3252-2
+
+La proportion dans laquelle les sommes dues à titre de rémunération sont saisissables ou cessibles, en application de l'article L. 3252-2, est fixée comme suit :
+
+1° Le vingtième, sur la tranche inférieure ou égale à 4 600 € ;
+
+2° Le dixième, sur la tranche supérieure à 4 600 € et inférieure ou égale à 8 960 € ;
+
+3° Le cinquième, sur la tranche supérieure à 8 960 € et inférieure ou égale à 13 330 € ;
+
+4° Le quart, sur la tranche supérieure à 13 330 € et inférieure ou égale à 17 670 € ;
+
+5° Le tiers, sur la tranche supérieure à 17 670 € et inférieure ou égale à 22 020 € ;
+
+6° Les deux tiers, sur la tranche supérieure à 22 020 € et inférieure ou égale à 26 470 € ;
+
+7° La totalité, sur la tranche supérieure à 26 470 €.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1240 du 22 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1240 du 22 décembre 2026 - art. 1 · Code du travail - art. R145-2 al 1 à 8 (Ab)
+
+#### Article R3252-3
+
+Les seuils déterminés à l'article R. 3252-2 sont augmentés d'un montant de 1 790 € par personne à la charge du débiteur saisi ou du cédant, sur justification présentée par l'intéressé.
+
+Pour l'application du premier alinéa, sont considérés comme personnes à charge :
+
+1° Le conjoint, le partenaire lié par un pacte civil de solidarité ou le concubin du débiteur, dont les ressources personnelles sont inférieures au montant forfaitaire du revenu de solidarité active mentionné à l'article L. 262-2 du code de l'action sociale et des familles, fixé pour un foyer composé d'une seule personne tel qu'il est fixé chaque année par décret ;
+
+2° L'enfant ouvrant droit aux prestations familiales en application des articles L. 512-3 et L. 512-4 du code de la sécurité sociale et se trouvant à la charge effective et permanente du débiteur au sens de l'article L. 513-1 du même code. Est également considéré comme étant à charge l'enfant à qui ou pour l'entretien duquel le débiteur verse une pension alimentaire ;
+
+3° L'ascendant dont les ressources personnelles sont inférieures au montant forfaitaire du revenu de solidarité active mentionné à l'article L. 262-2 du code de l'action sociale et des familles, fixé pour un foyer composé d'une seule personne et qui habite avec le débiteur ou auquel le débiteur verse une pension alimentaire.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1240 du 22 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1240 du 22 décembre 2026 - art. 2 · Code du travail - art. R145-2 al 9 à 13 (Ab)
 
 #### Article R3252-4
 

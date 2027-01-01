@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-III-energies-alcools-et-tabacs — titre-II-taxes-ne-relevant-pas-du-regime-general-d-accise"
 version_du: 2026-10-10
-articles: 49
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,39 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre Ier : Dispositions générales
 
+
+### Section unique : Champ d'application
+
+
+#### Article L321-1
+
+Les articles L. 311-1, L. 312-3, L. 313-2 et L. 314-3 à L. 314-6 sont applicables aux taxes régies par le présent titre.
+
+**Notes :**
+
+> Conformément au IV de l’article 17 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Elles sont applicables à l'ensemble des transactions, opérations, actes et contrats relatifs à une livraison d'électricité qui intervient physiquement à compter de cette date, y compris si leur date de conclusion ou de réalisation est antérieure à cette dernière.
+>
+> La Commission de régulation de l'énergie réalise la première évaluation des coûts complets de production de l'électricité au moyen des centrales électronucléaires historiques mentionnés à l'article L. 336-3 du même code au plus tard le 1er juillet 2025.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 17 (V)
+
+#### Article L321-2
+
+Pour l'application du présent titre, les cinq territoires mentionnés à l'article L. 112-4 sont regardés comme un territoire de taxation unique.
+
+**Notes :**
+
+> Conformément au IV de l’article 17 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Elles sont applicables à l'ensemble des transactions, opérations, actes et contrats relatifs à une livraison d'électricité qui intervient physiquement à compter de cette date, y compris si leur date de conclusion ou de réalisation est antérieure à cette dernière.
+>
+> La Commission de régulation de l'énergie réalise la première évaluation des coûts complets de production de l'électricité au moyen des centrales électronucléaires historiques mentionnés à l'article L. 336-3 du même code au plus tard le 1er juillet 2025.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 17 (V)
 
 ## Chapitre II : Énergies
 
@@ -373,6 +406,147 @@ L'affectation de la taxe de répartition des coûts du mécanisme de capacité e
 #### Sous-section 1 : Taxe sur les installations nucléaires de base relevant du secteur énergétique et assimilées
 
 
+##### Paragraphe 1 : Champ d'application
+
+
+###### Article L322-39
+
+Les règles relatives aux éléments taxables et aux territoires de la taxe sur les installations nucléaires de base relevant du secteur énergétique et assimilées sont déterminées par le titre Ier du livre Ier du présent titre, par la section 1 du présent chapitre et par le présent paragraphe.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3
+
+###### Article L322-40
+
+Les textes réglementaires pris en application ou pour l'application de la présente sous-section ne sont soumis à aucune obligation de consultation.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-41
+
+Est soumise à la taxe l'installation qui remplit l'ensemble des conditions suivantes :
+
+1° Elle constitue une installation nucléaire de base, au sens de l'article L. 593-2 du code de l'environnement, qui relève de l'une des catégories suivantes :
+
+a) Les réacteurs nucléaires, dans les conditions prévues à l'article L. 322-42 du présent code ;
+
+b) Les installations concourant à la production du combustible nucléaire au sens de l'article L. 322-43 ;
+
+c) Les installations de retraitement du combustible nucléaire usé au sens de l'article L. 322-44 ;
+
+d) Les autres installations nucléaires de base relevant du secteur énergétique et assimilées au sens de l'article L. 322-45 ;
+
+2° Elle est en activité ou à l'arrêt au sens de l'article L. 322-46 ;
+
+3° Elle est située sur le territoire de taxation mentionné à l'article L. 321-2.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-42
+
+Les réacteurs nucléaires sont distingués selon les catégories suivantes :
+
+1° Réacteurs nucléaires de production d'énergie, autres que ceux mentionnés au 2° ;
+
+2° Réacteurs nucléaires de production d'énergie consacrés à titre principal à la recherche ;
+
+3° Réacteurs nucléaires ne relevant pas des 1° ou 2°.
+
+Lorsqu'une installation comprend plusieurs réacteurs nucléaires, la taxe est déterminée séparément pour chacun d'entre eux.
+
+Ne sont pas soumis à la taxe les réacteurs nucléaires transformés mentionnés au 1° de l'article L. 433-10.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
+###### Article L322-43
+
+Les installations concourant à la production du combustible nucléaire comprennent :
+
+1° Les usines de conversion en hexafluorure d'uranium ;
+
+2° Les installations de séparation des isotopes des combustibles nucléaires ;
+
+3° Les installations de fabrication de combustibles nucléaires.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-44
+
+Les installations de retraitement du combustible nucléaire usé s'entendent des installations de gestion du combustible usé qui assurent son retraitement, au sens du dixième alinéa de l'article L. 542-1-1 du code de l'environnement.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-45
+
+Les autres installations nucléaires de base relevant du secteur énergétique et assimilées comprennent :
+
+1° Les accélérateurs de particules et les irradiateurs ;
+
+2° Les usines de préparation et de transformation de substances radioactives ;
+
+3° Les laboratoires et les ateliers de maintenance ou d'expertise de pièces radioactives.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-46
+
+L'installation est réputée être en activité à compter de la publication de l'autorisation de création prévue au I de l'article L. 593-7 du code de l'environnement et jusqu'à la veille de son arrêt définitif déterminé dans les conditions prévues au premier alinéa de l'article L. 593-26 du même code.
+
+L'installation est réputée être à l'arrêt à compter de son arrêt définitif jusqu'à la veille de son déclassement résultant de la décision prévue à l'article L. 593-30 dudit code.
+
+**Notes :**
+
+> Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
 ##### Paragraphe 2 : Fait générateur
 
 
@@ -463,6 +637,51 @@ Les tarifs annuels sont déterminés pour chaque catégorie d'installations ment
 **Notes :**
 
 > Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
+>
+> Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
+>
+
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
+
+###### Article L322-57
+
+Le tarif de base est, pour chaque catégorie d'installations autres que les réacteurs nucléaires et les installations de retraitement du combustible nucléaire usé, compris entre les limites minimales et maximales suivantes, exprimées en millions d'euros :
+
+(En millions d'euros)
+
+ | Limites minimale et maximale du tarif de base
+
+ | Catégorie de l'installation
+ | En activité
+ | A l'arrêt
+
+ | Usines de conversion en hexafluorure d'uranium
+ | de 0,23 à 2,3
+ | de 0,17 à 1,7
+
+ | Installations de séparation des isotopes des combustibles nucléaires
+ | de 0,22 à 2,2
+ | de 0,07 à 0,7
+
+ | Installations de fabrication de combustibles nucléaires
+ | de 0,23 à 2,3
+ | de 0,18 à 1,8
+
+ | Accélérateurs de particules et irradiateurs
+ | de 0,02 à 0,2
+ | de 0,02 à 0,2
+
+ | Usines de préparation et de transformation des substances radioactives
+ | de 0,15 à 1,5
+ | de 0,09 à 0,9
+
+ | Laboratoires et ateliers de maintenance ou d'expertise de pièces radioactives
+ | de 0,09 à 0,9
+ | de 0,05 à 0,5
+
+**Notes :**
+
+> Conformément au 4° du I de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2027.
 >
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >

@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-IX-procedures-contentieuses-devant — titre-II-procedures-a-juge-unique"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 33
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

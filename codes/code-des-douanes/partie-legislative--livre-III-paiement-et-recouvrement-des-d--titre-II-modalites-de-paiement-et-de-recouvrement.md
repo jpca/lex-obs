@@ -2,8 +2,8 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-legislative — livre-III-paiement-et-recouvrement-des-d — titre-II-modalites-de-paiement-et-de-recouvrement"
-version_du: 2026-08-20
-articles: 33
+version_du: 2027-01-01
+articles: 34
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -82,6 +82,17 @@ Lorsqu'il est prévu la souscription d'un engagement pour garantir l'arrivée à
 >
 
 > Ordonnance n°2026-265 du 8 avril 2026 - art · Code des douanes - art. 114, al. 1 (VT)
+
+##### Article L321-7
+
+Par dérogation aux dispositions de l'article L. 321-6, les redevables de la taxe sur la valeur ajoutée et des taxes pour lesquelles les règles régissant le contrôle, le recouvrement et le contentieux sont celles applicables aux taxes sur les biens et services ou, le cas échéant, les personnes qui, pour leur compte, acquittent cette taxe auprès de l'administration des douanes ou communiquent les informations prévues en application de l'article L. 216-24 du code des impositions sur les biens et services, sont dispensés de fournir une garantie.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-265 du 8 avril 2026 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 10 · Code des douanes - art. 114, al. 2 (VT)
 
 ##### Article L321-8
 

@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-II-milieux-physiques — titre-Ier-eau-et-milieux-aquatiques-et-marins"
 version_du: 2026-12-30
-articles: 615
+articles: 617
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -5816,6 +5816,33 @@ Lorsque le bassin comporte une zone de montagne au sens de l'article D. 113-14 d
 
 > Décret n°2020-1062 du 17 août 2020 - art. 5
 
+##### Article D213-19-2
+
+I.-Dans chaque comité de bassin, le collège prévu au 2° de l'article L. 213-8 comprend au moins un représentant :
+
+1° Des associations agréées de protection de la nature, dont une ayant compétence dans le domaine du littoral ou des milieux marins lorsque le bassin a une façade littorale, proposé par les instances représentatives de ces associations présentes sur le bassin ;
+
+2° Des conservatoires régionaux d'espaces naturels mentionnés à l'article L. 414-11 présents sur le bassin, proposé par la Fédération des conservatoires d'espaces naturels ;
+
+3° Des associations actives en matière d'activités nautiques, proposé par la Fédération française de canoë kayak et sports de pagaie ;
+
+4° Des associations agréées de pêche et de protection du milieu aquatique, proposé par la Fédération nationale de la pêche et de la protection du milieu aquatique ;
+
+5° Des instances cynégétiques, proposé par la Fédération nationale des chasseurs ;
+
+6° Des associations agréées de défense des consommateurs, proposé par les instances représentatives des associations de consommateurs présentes sur le bassin ;
+
+7° Des présidents des conseils économiques, sociaux et environnementaux régionaux concernés, proposé par l'Assemblée des conseils économiques, sociaux et environnementaux régionaux s'il existe plusieurs conseils sur le bassin ou par le président du conseil économique, social et environnemental régional s'il n'en existe qu'un.
+
+II.-Dans chaque comité de bassin, le collège prévu au 2° de l'article L. 213-8 comprend au moins deux personnes qualifiées, désignées par le préfet coordonnateur de bassin.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-557 du 29 juin 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-557 du 29 juin 2026 - art. 1
+
 ##### Article D213-19-3
 
 Dans chaque comité de bassin, le collège prévu au 2° bis de l'article L. 213-8 comprend au moins un représentant :
@@ -5872,6 +5899,25 @@ Le préfet coordonnateur de bassin invite chaque organisme ou instance mentionn�
 >
 
 > Décret n°2020-1062 du 17 août 2020 - art. 5
+
+##### Article D213-20
+
+La durée du mandat des membres des collèges visés mentionnés aux 1°, 2° et 2° bis de l'article L. 213-8 est de six ans. Ce mandat est renouvelable deux fois.
+
+En cas d'absence non justifiée d'un membre lors de trois séances consécutives du comité de bassin, le secrétariat du comité de bassin saisit l'instance ou l'organisme ayant procédé à la proposition de ce membre et lui demande, dans un délai de trois mois, soit de la confirmer, soit de procéder à la proposition d'un nouveau membre. Le membre du comité de bassin dont l'absentéisme est ainsi porté à la connaissance de l'instance qui l'a proposé est simultanément informé de la procédure engagée.
+
+A défaut de réponse dans le délai imparti de l'instance sollicitée dans le cadre de la procédure décrite à l'alinéa précédent ou en cas de réponse négative, le membre du comité de bassin est déchu de son mandat.
+
+La désignation d'un membre du comité de bassin qui intervient à l'issue d'une période de vacance après l'achèvement du mandat d'un membre auquel il succède est prononcée, pour la durée du mandat restant à courir des membres déjà nommés, dans les conditions prévues aux articles D. 213-19-1 à D. 213-19-3 et D. 213-19-5.
+
+Lorsqu'un membre qui, au cours de son mandat, décède, démissionne, perd la qualité au titre de laquelle il a été désigné ou est déchu de son mandat au sein du comité de bassin, il est procédé, pour la durée du mandat restant à courir, à une désignation dans les conditions décrites prévues aux articles D. 213-19-1 à D. 213-19-3 et D. 213-19-5.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-557 du 29 juin 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2007-397 du 22 mars 2007 · Décret n°2026-557 du 29 juin 2026 - art. 1
 
 ##### Article D213-20-1
 

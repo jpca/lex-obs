@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-premier-impositions-communales"
 version_du: 2026-10-31
-articles: 206
+articles: 224
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -237,6 +237,37 @@ Sont également soumis à la taxe foncière sur les propriétés bâties :
 
 ##### A bis : Correction appliquée aux exonérations lors du transfert de la taxe foncière sur les propriétés bâties
 
+
+###### Article 1382-0
+
+I. - Pour chaque commune, le taux de chacune des exonérations de taxe foncière sur les propriétés bâties prévues aux articles 1382 B, 1382 C, 1382 C bis, 1382 D, 1382 E, 1382 G, 1382 H, 1383-0 B, 1383-0 B bis, 1383 C ter, 1383 D, 1383 E, 1383 E bis, 1383 F, 1383 G, 1383 G bis, 1383 G ter, 1383 H, 1383 İ et 1383 J, au IV de l'article 1384 A, aux premier et quatrième alinéas de l'article 1384 B, au III de l'article 1384 C ainsi qu'aux articles 1384 E, 1384 F, 1586 A et 1586 B dans leur version en vigueur au 31 décembre 2020, est égal au rapport entre :
+
+1° D'une part, la somme des produits, calculés respectivement pour la commune et le département, du taux d'exonération par le taux d'imposition appliqués en 2020 sur le territoire de la commune ;
+
+2° D'autre part, la somme des taux d'imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020 sur le territoire de la commune.
+
+II. - Pour les locaux professionnels existant au 1er janvier 2020 et évalués en application de l'article 1498, pour l'application du I du présent article, le taux d'exonération est égal, pour chaque local, au rapport entre :
+
+1° D'une part, la somme des produits, calculés respectivement pour la commune et le département, de la base d'imposition à la taxe foncière sur les propriétés bâties déterminée au titre de 2020, après application de l'article 1388, par le produit des taux d'exonération et d'imposition appliqués en 2020 sur le territoire de la commune ;
+
+2° D'autre part, le produit de la somme des taux d'imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020 sur le territoire de la commune et de la base communale d'imposition à la taxe foncière sur les propriétés bâties déterminée au titre de 2020 après application de l'article 1388 et, le cas échéant, du 3 des I et III de l'article 1518 A quinquies, dans sa rédaction antérieure à la loi n° 2026-103 du 19 février 2026 de finances pour 2026.
+
+III. - Les I et II cessent de s'appliquer, pour une exonération, dès que la commune délibère pour la modifier en application des articles 1639 A bis ou 1640.
+
+Toutefois, en cas d'application du premier alinéa du présent III, les exonérations applicables en exécution des délibérations prises par les communes et départements, ainsi que les exonérations applicables en l'absence de délibérations contraires adoptées par ces collectivités, en application des articles 1382 C bis, 1382 D, 1383-0 B, 1383-0 B bis, 1383 C ter, 1383 D, 1383 E, 1383 F, 1383 G, 1383 G bis, 1383 G ter, 1383 H, 1383 İ et 1383 J, au IV de l'article 1384 A, aux premier et quatrième alinéas de l'article 1384 B, au III de l'article 1384 C ainsi qu'aux articles 1384 E, 1384 F, 1586 A et 1586 B dans leur version applicable au 31 décembre 2020, sont maintenues pour leur durée et quotité initialement prévues.
+
+IV. - Les I et II ne s'appliquent pas pour l'établissement des bases d'imposition aux taxes prévues aux articles 1520 et 1530.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
 
 ##### B : Exonérations permanentes
 
@@ -502,6 +533,27 @@ IV. – Le bénéfice de l'exonération est subordonné au respect des dispositi
 
 ###### 01° : Economies d'énergie
 
+
+###### Article 1383-0 B
+
+I.-A.-Les communes et les établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions prévues au I de l'article 1639 A bis, exonérer de la taxe foncière sur les propriétés bâties, à concurrence d'un taux compris entre 50 % et 100 % et pour la part qui leur revient, les logements qui ont fait l'objet, par le propriétaire, de dépenses de prestations de rénovation énergétique et d'équipements associés qui remplissent les conditions prévues en application de l'article L. 213-248 du code des impositions sur les biens et services, autres que les prestations d'entretien, lorsque l'ensemble des conditions suivantes sont remplies :
+
+1° Les logements sont achevés depuis plus de dix ans au 1er janvier de la première année au titre de laquelle l'exonération est applicable ;
+
+2° Le montant total des dépenses payées au cours de l'année qui précède la première année d'application de l'exonération est supérieur à 10 000 € par logement ou le montant total des dépenses payées au cours des trois années qui précèdent la première année d'application de l'exonération est supérieur à 15 000 € par logement.
+
+B.-L'exonération s'applique pour une durée de trois ans à compter de l'année qui suit celle du paiement du montant total des dépenses prévu au 2° du A du présent I. Elle ne peut pas être renouvelée au cours des dix années suivant celle de l'expiration d'une période d'exonération.
+
+II.-Pour bénéficier de l'exonération prévue au I du présent article, le propriétaire adresse au service des impôts du lieu de situation du bien, avant le 1er janvier de la première année au titre de laquelle l'exonération est applicable, une déclaration comportant tous les éléments d'identification des biens, dont la date d'achèvement des logements. Cette déclaration doit être accompagnée de tous les éléments justifiant de la nature des dépenses et de leur montant.
+
+III.-Lorsque les conditions requises pour bénéficier de l'exonération prévue à l'article 1383 E et de celle prévue au I du présent article sont remplies, l'exonération prévue à l'article 1383 E est applicable. Toutefois, le bénéfice du I du présent article est accordé à l'expiration de la période d'application de l'exonération prévue à l'article 1383 E pour la période restant à courir.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 ###### Article 1383-0 B bis
 
@@ -869,8 +921,60 @@ III. – L'exonération cesse de plein droit si par suite de transformations ou 
 ###### 2° bis Logements intermédiaires
 
 
+###### Article 1384-0 A
+
+Les logements neufs affectés à l'habitation principale et achevés avant le 1er janvier 2023 sont exonérés de taxe foncière sur les propriétés bâties pendant une durée de vingt ans à compter de l'année qui suit celle de leur achèvement lorsqu'ils ont bénéficié de l'article L. 231-74 du code des impositions sur les biens et services.
+
+Cette exonération ne s'applique qu'aux logements loués dans les conditions prévues aux 1° et 2° de l'article L. 231-66 du même code.
+
+L'exonération cesse de s'appliquer à tous les logements des opérations de construction concernées à compter de l'année suivant celle au cours de laquelle le complément de taxe sur la valeur ajoutée devient exigible conformément à l'article L. 231-100 du même code.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ###### 3° : Constructions financées au moyen des prêts aidés par l'État
 
+
+###### Article 1384 A
+
+I. – Les constructions neuves affectées à l'habitation principale et financées à concurrence de plus de 50 % au moyen des prêts aidés par l'Etat, prévus aux articles L. 301-1 et suivants du code de la construction et de l'habitation, sont exonérées de la taxe foncière sur les propriétés bâties pendant une durée de quinze ans à compter de l'année qui suit celle de leur achèvement.
+
+L'exonération s'applique aux constructions de logements locatifs sociaux, au sens de l'article L. 231-62 du code des impositions sur les biens et services, neufs et affectés à l'habitation principale, lorsqu'ils sont financés à concurrence de plus de 50 % au moyen d'un prêt réglementé, au sens de l'article L. 231-63 du même code. Ce seuil est abaissé à 30 % lorsque ces logements ont fait l'objet d'une cession de droits immobiliers dans les conditions mentionnées au 2° de l'article L. 231-69 du même code. En Guadeloupe, en Guyane, à la Martinique, à Mayotte et à La Réunion, l'exonération s'applique aux constructions de logements neufs à usage locatif et affectés à l'habitation principale lorsqu'elles sont financées à concurrence de plus de 50 % au moyen d'un prêt prévu à l'article R. 372-1 du code de la construction et de l'habitation. Pour les constructions financées dans les conditions prévues aux articles D. 331-14 à R. 331-16 ou aux articles D. 372-9 à D. 372-12 du code de la construction et de l'habitation, la condition de financement s'apprécie en tenant compte des subventions versées par l'Etat, L'Agence nationale pour la rénovation urbaine, les collectivités territoriales et les établissements publics de coopération intercommunale ainsi que des subventions ou prêts consentis au titre de la participation des employeurs à l'effort de construction.
+
+Toutefois, la durée de l'exonération est ramenée à dix ans pour les logements en accession à la propriété pour la réalisation desquels aucune demande de prêt n'a été déposée avant le 31 décembre 1983.
+
+Cette exonération ne s'applique pas aux logements financés au moyen de l'avance remboursable ne portant pas intérêt prévue par l'article D. 317-1 du code de la construction et de l'habitation.
+
+I bis. - Pour les constructions de logements mentionnées au deuxième alinéa du I, la durée de l'exonération est portée à vingt ans lorsque ces constructions satisfont à des critères de performance énergétique et environnementale supérieurs à ceux prévus au titre VII du livre Ier du code de la construction et de l'habitation.
+
+Pour bénéficier de cette durée d'exonération, le redevable de la taxe doit joindre à la déclaration prévue par l'article 1406 un certificat établi au niveau départemental par l'administration chargée de l'équipement constatant le respect des critères de performance énergétique et environnementale de la construction.
+
+La définition technique de ces critères, le contenu ainsi que les modalités de délivrance du certificat sont fixés par décret en Conseil d'Etat.
+
+I ter. – Pour les constructions de logements mentionnées au deuxième alinéa du I, la durée de l'exonération est portée à vingt-cinq ans, lorsqu'elles bénéficient d'une décision d'octroi de subvention ou de prêt aidé prise entre le 1er juillet 2004 et le 31 décembre 2026.
+
+La durée d'exonération mentionnée au I bis est portée à trente ans pour les constructions qui bénéficient d'une décision d'octroi de subvention ou de prêt aidé prise entre le 1er juillet 2004 et le 31 décembre 2026.
+
+I quater. – Sont exonérées de taxe foncière sur les propriétés bâties pendant une durée de quinze ans à compter de l'année qui suit celle de leur achèvement les constructions de logements neufs à usage locatif et affectés à l'habitation principale appartenant à l'association mentionnée à l'article L. 313-34 du code de la construction et de l'habitation ou aux sociétés civiles immobilières dont cette association détient la majorité des parts lorsqu'elles sont financées à concurrence de plus de 50 % par des subventions versées au titre de la participation des employeurs à l'effort de construction et qu'elles bénéficient des dispositions du second alinéa de l'article L. 231-72 du code des impositions sur les biens et services. La durée d'exonération est portée à vingt-cinq ans pour les constructions qui bénéficient d'une décision d'octroi de subvention prise entre le 1er mars 2007 et le 31 décembre 2018.
+
+II. – Pour les logements en accession à la propriété situés dans un groupe d'immeubles ou un ensemble immobilier faisant l'objet des mesures de sauvegarde prévues aux articles L. 615-1 à L. 615-5 du code de la construction et de l'habitation, la durée d'exonération mentionnée au I est prolongée de cinq ans.
+
+Avant le 31 décembre de chaque année, la commission mentionnée à l'article L. 615-1 du code de la construction et de l'habitation adresse à l'autorité compétente de l'Etat du lieu de situation de ces logements la liste des logements et de leurs propriétaires répondant aux conditions mentionnées au premier alinéa.
+
+III. – Les constructions de logements neufs affectés à l'habitation principale faisant l'objet d'un contrat de location-accession en application de la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière sont exonérées de taxe foncière sur les propriétés bâties pendant une durée de quinze ans à compter de l'année suivant celle de leur achèvement lorsqu'elles font l'objet, dans des conditions fixées par décret, d'une convention et d'une décision d'agrément prise par le représentant de l'Etat dans le département. L'exonération est maintenue pour la période restant à courir lorsque le locataire-accédant lève l'option, le cas échéant jusqu'à la date de cession du logement, ou lorsque le logement fait l'objet d'un nouveau contrat de location-accession respectant les mêmes conditions que le précédent contrat ou qu'il est remis en location en faisant l'objet d'une convention prévue par l'article L. 353-2 du code de la construction et de l'habitation.
+
+IV. - Sur délibération des communes et des établissements publics de coopération intercommunale à fiscalité propre, prise dans les conditions prévues à l'article 1639 A bis, les logements anciens réhabilités affectés à l'habitation principale et faisant l'objet d'un contrat de location-accession en application de la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière sont exonérés de taxe foncière sur les propriétés bâties pendant une durée de quinze ans à compter de l'année suivant celle de l'achèvement des travaux de réhabilitation lorsqu'ils font l'objet, dans des conditions fixées par décret, d'une convention et d'une décision d'agrément prise par le représentant de l'Etat dans le département. L'exonération est maintenue pour la période restant à courir lorsque le locataire-accédant lève l'option, le cas échéant jusqu'à la date de cession du logement, ou lorsque le logement fait l'objet d'un nouveau contrat de location-accession respectant les mêmes conditions que le précédent contrat ou qu'il est remis en location en faisant l'objet d'une convention prévue à l'article L. 353-2 du code de la construction et de l'habitation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article 1384 B
 
@@ -1018,6 +1122,35 @@ Les dispositions du premier alinéa s'appliquent aux opérations de reconstituti
 
 ##### C bis : Correction appliquée aux abattements lors du transfert de la taxe foncière sur les propriétés bâties
 
+
+###### Article 1388-0
+
+I. - Pour chaque commune, le taux de chacun des abattements de taxe foncière sur les propriétés bâties prévus aux articles 1388 ter, 1388 quinquies, 1388 quinquies A, 1388 quinquies B, 1388 quinquies C, 1388 sexies et 1388 octies est égal au rapport entre :
+
+1° D'une part, la somme des produits, calculés respectivement pour la commune et le département, du taux d'abattement par le taux d'imposition appliqués en 2020 sur le territoire de la commune ;
+
+2° D'autre part, la somme des taux d'imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020 sur le territoire de la commune.
+
+II. - Pour les locaux professionnels existants au 1er janvier 2020 et évalués en application de l'article 1498, pour l'application du I du présent article, le taux d'abattement est égal, pour chaque local, au rapport entre :
+
+1° D'une part, la somme des produits, calculés respectivement pour la commune et le département, de la base d'imposition à la taxe foncière sur les propriétés bâties déterminée au titre de 2020 sur le territoire de la commune, après application de l'article 1388, par le produit des taux d'abattement et d'imposition appliqués en 2020 ;
+
+2° D'autre part, le produit de la somme des taux d'imposition de la taxe foncière sur les propriétés bâties de la commune et du département appliqués en 2020 par la base communale d'imposition à la taxe foncière sur les propriétés bâties déterminée au titre de 2020 après application de l'article 1388 et, le cas échéant, du 3 des I et III de l'article 1518 A quinquies, dans sa rédaction antérieure à la loi n° 2026-103 du 19 février 2026 de finances pour 2026.
+
+III. - Les I et II cessent de s'appliquer, pour un abattement, dès que la commune délibère pour le modifier en application des articles 1639 A bis ou 1640.
+
+Toutefois, en cas d'application du premier alinéa du présent III, les abattements applicables en exécution des délibérations prises par les communes et départements ainsi que ceux applicables en l'absence de délibérations contraires adoptées par ces collectivités, en application des articles 1388 ter, 1388 quinquies, 1388 quinquies A, 1388 sexies et 1388 octies, sont maintenus pour leur durée et quotité initialement prévues.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
 
 ##### D : Base d'imposition
 
@@ -1331,6 +1464,39 @@ Lorsque l'imputation des dépenses ne peut être effectuée dans sa totalité su
 Le dégrèvement est accordé sur réclamation présentée dans le délai indiqué par l'article R. 196-2 du livre des procédures fiscales et dans les formes prévues par ce même livre.
 
 > LOI n°2017-86 du 27 janvier 2017 - art. 97 (V)
+
+###### Article 1391 E
+
+Il est accordé un dégrèvement sur la cotisation de taxe foncière sur les propriétés bâties afférente à des immeubles affectés à l'habitation, appartenant aux organismes d'habitations à loyer modéré visés à l'article L. 411-2 du code de la construction et de l'habitation ou aux sociétés d'économie mixte ayant pour objet statutaire la réalisation ou la gestion de logements, ainsi qu'aux organismes mentionnés à l'article L. 365-1 du même code.
+
+Ce dégrèvement est égal au quart du montant hors taxe des dépenses de travaux de rénovation, déduction faite des subventions perçues afférentes à ces dépenses, payées au cours de l'année précédant celle au titre de laquelle l'imposition est due, lorsque ces travaux portent sur les locaux mentionnés aux articles L. 231-69 à L. 231-73, L. 231-77 à L. 231-79, L. 231-84, et L. 231-92 à L. 231-99 du code des impositions sur les biens et services, ont pour objet de concourir directement à la réalisation d'économies d'énergie et de fluides et concernent :
+
+1° Les éléments constitutifs de l'enveloppe du bâtiment ;
+
+2° Les systèmes de chauffage ;
+
+3° Les systèmes de production d'eau chaude sanitaire ;
+
+4° Les systèmes de refroidissement dans les départements d'outre-mer ;
+
+5° Les équipements de production d'énergie utilisant une source d'énergie renouvelable ;
+
+6° Les systèmes de ventilation ;
+
+7° Les systèmes d'éclairage des locaux ;
+
+8° Les systèmes de répartition des frais d'eau et de chauffage.
+
+Lorsque l'imputation des dépenses ne peut être effectuée dans sa totalité sur les cotisations des immeubles en cause, le solde des dépenses déductibles est imputé sur les cotisations afférentes à des immeubles imposés dans la même commune ou dans d'autres communes relevant du même service des impôts au nom du même bailleur et au titre de la même année.
+
+Ce dégrèvement ne s'applique pas aux logements locatifs sociaux bénéficiant de l'exonération prévue à l'article 1384 C bis.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### II : Taxe foncière sur les propriétés non bâties
 
@@ -2391,6 +2557,41 @@ Les délibérations sont prises dans les conditions prévues à l'article 1639 A
 
 > LOI n° 2009-1673 du 30 décembre 2009 - art. 2 (VD) · LOI n° 2010-1657 du 29 décembre 2010 - art. 108 (VD) · LOI n°2015-1785 du 29 décembre 2015 - art. 91 (V)
 
+##### Article 1460
+
+Sont exonérés de la cotisation foncière des entreprises :
+
+1° Les établissements d'enseignement du second degré qui ont passé avec l'Etat un contrat en application de l'article L442-1 du code de l'éducation et les établissements d'enseignement supérieur qui ont passé une convention en application de l'article L. 718-16 du même code ou qui ont fait l'objet d'une reconnaissance d'utilité publique ;
+
+1° bis Les établissements d'enseignement supérieur consulaire mentionnés à l'article L. 711-17 du code de commerce pour leurs activités de formation professionnelle initiale et continue ainsi que de recherche ainsi que les organismes mentionnés au premier alinéa du 1 bis de l'article 206 du présent code, au titre de leur participation dans ces établissements ou au titre du financement de leurs activités ;
+
+2° Les peintres, sculpteurs, graveurs et dessinateurs considérés comme artistes auteurs d’œuvres graphiques et plastiques mentionnés à l’article L. 382-1 du code de la sécurité sociale et ne vendant que le produit de leur art ;
+
+2° bis Les photographes auteurs, pour leur activité relative à la réalisation de prises de vues et à la cession de leurs objets d'art au sens de l'article L. 252-4 du code des impositions sur les biens et services ou de droits mentionnés à l'article L. 213-227 ou à l'article L. 213-228 du même code et portant sur leurs oeuvres photographiques ;
+
+3° Les auteurs d’œuvres littéraires et dramatiques, musicales et chorégraphiques, mentionnés à l’article L. 382-1 du code de la sécurité sociale, à l’exception des auteurs de logiciels, ainsi que les coauteurs d’une œuvre audiovisuelle réalisée en collaboration mentionnés aux 1° à 4° de l’article L. 113-7 du code de la propriété intellectuelle et les auteurs d’une œuvre radiophonique mentionnés à l’article L. 113-8 du même code, les professeurs de lettres, sciences et arts d'agrément, les instituteurs primaires ;
+
+4° Les artistes lyriques et dramatiques ;
+
+5° Les sages-femmes et les garde-malades ;
+
+6° Abrogé ;
+
+7° Les sportifs pour la seule pratique d'un sport ;
+
+8° Les avocats ayant suivi la formation prévue au chapitre II du titre Ier de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques, pour une période de deux ans à compter de l'année qui suit le début de l'exercice de la profession d'avocat ;
+
+9° Les membres du corps de réserve sanitaire constitué dans les conditions prévues au titre III du livre Ier de la troisième partie du code de la santé publique pour leurs activités exercées à ce titre.
+
+Le bénéfice des exonérations prévues aux 2o et 3o du présent article est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ##### Article 1461
 
 Sont exonérés de la cotisation foncière des entreprises :
@@ -2497,6 +2698,47 @@ En dehors des zones d'aide à finalité régionale, le bénéfice de l'exonérat
 Les communes ou les établissements publics de coopération intercommunale dotés d'une fiscalité propre peuvent décider d'exonérer de la cotisation foncière des entreprises, en totalité ou en partie, les caisses de crédit municipal.
 
 > LOI n° 2009-1673 du 30 décembre 2009 - art. 2 (VD) · LOI n° 2010-1657 du 29 décembre 2010 - art. 108 (VD)
+
+##### Article 1464 A
+
+Les communes et leurs établissements publics de coopération intercommunale dotés d'une fiscalité propre peuvent, par une délibération de portée générale prise dans les conditions définies à l'article 1639 A bis, exonérer de cotisation foncière des entreprises :
+
+1° Dans la limite de 100 %, les entreprises de spectacles vivants relevant des catégories ci-après :
+
+a) les théâtres nationaux ;
+
+b) les autres théâtres fixes ;
+
+b bis) Les lieux de diffusion de spectacles vivants, lorsque l'entreprise exerce l'activité d'exploitant de lieux de spectacles aménagés pour les représentations publiques au sens de l'article L. 7122-1 du code du travail. Pour bénéficier de l'exonération, l'établissement doit avoir une capacité moyenne d'accueil du public inférieure à 1 500 places ;
+
+c) les tournées théâtrales et les théâtres démontables exclusivement consacrés à des spectacles d'art dramatique, lyrique ou chorégraphique ;
+
+d) les concerts symphoniques et autres, les orchestres divers et les chorales ;
+
+e) les théâtres de marionnettes, les cabarets artistiques, les café-concerts, les music-halls et cirques à l'exclusion des établissements où il est d'usage de consommer pendant les séances ;
+
+f) Les spectacles musicaux et de variétés.
+
+L'exonération ne bénéficie pas aux entreprises donnant des représentations relevant de l'article L. 213-242 du code des impositions sur les biens et services.
+
+La délibération peut porter sur une ou plusieurs catégories. Les délibérations prises par les communes et leurs établissements publics de coopération intercommunale dotés d'une fiscalité propre avant l'entrée en vigueur de la loi n° 99-198 du 18 mars 1999 portant modification de l'ordonnance n° 45-2339 du 13 octobre 1945 relative aux spectacles demeurent valables tant qu'elles ne sont pas rapportées ou modifiées ;
+
+2° (Abrogé) ;
+
+3° Dans la limite de 100 %, les établissements de spectacles cinématographiques qui ont réalisé un nombre d'entrées inférieur à 450 000 au cours de l'année précédant celle de l'imposition ;
+
+3° bis Dans la limite de 100 %, les établissements de spectacles cinématographiques qui ont réalisé un nombre d'entrées inférieur à 450 000 au cours de l'année précédant celle de l'imposition et qui bénéficient d'un classement " art et essai " au titre de l'année de référence ;
+
+4° Dans la limite de 33 %, les autres établissements de spectacles cinématographiques.
+
+Les exonérations prévues aux 3° et 4° ne s'appliquent pas aux établissements spécialisés dans la projection de films relevant de l'article L. 213-242 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 ##### Article 1464 B
 
@@ -3074,6 +3316,43 @@ II. – (Dispositions périmées).
 
 > Ordonnance n°2021-1189 du 15 septembre 2021 - art. 27
 
+##### Article 1468 bis
+
+I. - Pour l'application des dispositions relatives à la cotisation foncière des entreprises, à l'exception de celles prévues aux articles 1465 et 1465 B, l'extension d'établissement s'entend de l'augmentation nette de la base d'imposition par rapport à celle de l'année précédente multipliée, selon les cas, par le coefficient de majoration forfaitaire annuel défini à l'article 1518 bis ou par le coefficient de mise à jour annuelle des valeurs locatives résultant de l'application des dispositions des I et IV de l'article 1518 ter.
+
+Les coefficients mentionnés au premier alinéa du présent I sont ceux applicables pour l'année de référence définie à l'article 1467 A.
+
+La base d'imposition mentionnée au premier alinéa du présent I s'entend, le cas échéant, de celle résultant de l'application de l'article 1647 D.
+
+II. - Pour le calcul de l'augmentation nette de la base d'imposition de l'établissement définie au I, il n'est pas tenu compte de l'évolution de la base d'imposition résultant :
+
+1° Des changements de méthode de détermination de la valeur locative en application des articles 1499-00 A ou 1500 ;
+
+2° Des changements d'utilisation des propriétés bâties mentionnées au I de l'article 1498 ;
+
+3° De la perte du bénéfice des dispositions de l'article 1518 A quinquies A ;
+
+4° De l'application des articles 1518 A, 1518 A bis, 1518 A quater ;
+
+5° De l'application des II et III de l'article 1518 ter ;
+
+6° De l'application du V de l'article 1478 ;
+
+7° Pour les établissements au sein desquels sont exercées conjointement une activité imposable et une activité exonérée, de l'évolution de la fraction de la valeur locative imposable ;
+
+8° De l'application de l'article 1647 D.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> Décret n°91-883 du 9 septembre 1991 · Décret n° 2000-477 du 2 juin 2000 · LOI n°2026-103 du 19 février 2026 - art. 106 (V)
+
 ##### 4° : Réduction des bases en Corse
 
 
@@ -3265,6 +3544,21 @@ Toutefois, si ce loyer est notablement inférieur aux prix de location général
 Le conseil municipal d'une commune dont le territoire était, avant l'entrée en vigueur de la loi n° 83-636 du 13 juillet 1983 modifiée portant modification du statut des agglomérations nouvelles, partiellement inclus dans la zone de compétence d'un syndicat communautaire d'aménagement créé en application de la loi n° 70-610 du 10 juillet 1970, peut décider, par une délibération prise avant le 1er juillet 1986, que l'ensemble des locaux d'habitation et des locaux à usage professionnel de la commune sera évalué, à compter du 1er janvier 1987, par application des tarifs en vigueur dans la partie du territoire communal située hors de la zone de compétence du syndicat.
 
 > Loi n°91-1256 du 17 décembre 1991 - art. 1 () JORF 19 décembre 1991 · Décret 92-836 1992-08-27 · Edition du 4 juillet 1992
+
+###### Article 1496 ter
+
+Les propriétaires des biens mentionnés à l'article 1496 faisant l'objet d'une location sont tenus de déclarer à l'administration, avant le 1er juillet de chaque année, les informations relatives à ces biens et au montant hors charges locatives du loyer ou, le cas échéant, du loyer de base et du complément de loyer au 1er janvier de l'année de déclaration, selon des modalités fixées par arrêté du ministre chargé du budget.
+
+Cette déclaration est souscrite par voie électronique par ces propriétaires, à l'exception des propriétaires personnes physiques dont la résidence principale n'est pas équipée d'un accès internet ou qui indiquent à l'administration ne pas être en mesure de souscrire cette déclaration par voie électronique.
+
+**Notes :**
+
+> Conformément au A du X de l'article 146 de la loi n° 2019-1479 du 28 décembre 2019 dans sa rédaction résultant du III de l'article 2 de la loi n° 2026-1072 du 21 novembre 2026, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+> Conformément au V de l'article 2 de la loi n° 2026-1072 du 21 novembre 2026, ces dispositions, dans leur rédaction issue du I de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n° 2019-1479 du 28 décembre 2019 - art. 146 (M) · LOI n°2026-1072 du 21 novembre 2026 - art. 2 (V)
 
 ###### Article 1497
 
@@ -3622,6 +3916,35 @@ Pour les locaux évalués selon les règles prévues à l'article 1498, la premi
 ##### A : Dispositions générales
 
 
+###### Article 1509
+
+I. – La valeur locative des propriétés non bâties établie en raison du revenu de ces propriétés résulte des tarifs fixés par nature de culture et de propriété, conformément aux règles tracées par l'instruction ministérielle du 31 décembre 1908.
+
+II. – Pour le calcul de la valeur locative, les pépinières exploitées sur terrains non aménagés doivent être comprises dans la catégorie des " terres " à la classe correspondant aux caractéristiques du terrain.
+
+III. – La valeur locative prise en compte pour le calcul de la taxe foncière afférente aux bois, aux landes et aux étangs ainsi qu'aux terres utilisées principalement pour la chasse et n'appartenant pas à une commune ou un groupement de communes, inclut celle du droit de chasse effectivement perçu sur ces propriétés à moins :
+
+- que ce droit n'ait été apporté à une association communale ou intercommunale de chasse agréée ;
+
+- ou que la propriété n'ait été classée en réserve naturelle ou en réserve de chasse agréée.
+
+IV. – Les terres incultes ou manifestement sous-exploitées figurant à l'état prévu à l'article L. 125-5 du code rural et de la pêche maritime sont inscrites dans la catégorie des meilleures terres labourables jusqu'à leur mise en exploitation. Cette disposition prend effet à la date à laquelle le préfet informe le propriétaire, en application du septième alinéa du même article L. 125-5 de ce code, des demandes d'attribution formulées conformément à cet article. Toutefois, la mise en recouvrement des sommes complémentaires résultant de cette inscription n'intervient que si, dans le délai de trois ans à compter de cette information, et à défaut d'accord amiable entre les intéressés, le préfet a attribué à l'un des demandeurs l'autorisation d'exploiter.
+
+En outre, il est procédé au remboursement des sommes ainsi perçues si l'arrêté du préfet est annulé par le tribunal administratif, ou si l'attributaire n'a pas procédé à la mise en exploitation dans le délai d'un an à compter de l'attribution.
+
+Ces dispositions ne sont pas applicables aux fonds en nature de bois à la date de la mise en demeure prévue par les articles L. 133-9 et L. 133-10 du code forestier.
+
+V. – Les terrains autres que ceux classés dans la catégorie fiscale des terrains à bâtir et dont la cession est soumise à la taxe sur la valeur ajoutée en application des dispositions du livre II du code des impositions sur les biens et services sont imposés à la taxe foncière sur les propriétés non bâties en tant que terrains à bâtir, au titre de l'année de la cession et des deux années précédentes, à l'exception des années antérieures à 1980. Leur valeur locative est déterminée en appliquant à la moitié du prix de cession le taux d'intérêt retenu pour l'évaluation des terrains à bâtir. Les taux applicables au profit de chaque collectivité bénéficiaire sont ceux constatés dans la commune au titre de l'année ayant précédé la cession.
+
+La taxe foncière sur les propriétés non bâties acquittée au titre des années mentionnées au premier alinéa s'impute sur cette imposition. L'imposition définie au premier alinéa est due par le cédant.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
 ##### B : Procédure d'évaluation
 
 
@@ -3652,6 +3975,35 @@ II.-Les tarifs fixés en application de l'article 1510 ne peuvent pas être cont
 
 ###### 2 : Règles particulières à la révision quinquennale 1970-1974
 
+
+###### Article 1515
+
+I. – Pour la deuxième révision quinquennale des propriétés non bâties les valeurs locatives sont obtenues par application de coefficients d'adaptation à la valeur locative des propriétés, telle qu'elle résulte de la révision précédente.
+
+II. – 1. Les coefficients sont fixés, après avis d'une commission consultative départementale des évaluations foncières des propriétés non bâties (1), par la commission des impôts directs et des taxes sur les biens et services compétente pour fixer les tarifs d'évaluation des propriétés non bâties, par région agricole ou forestière et par groupe ou sous groupe de natures de culture ou de propriété.
+
+2. Les décisions prises par la commission sont notifiées à l'administration des impôts et aux maires des communes du département. Le maire fait afficher lesdites décisions selon la procédure prévue à l'article 1510.
+
+III. – Les modalités d'application des I et II sont fixées par décret en Conseil d'Etat, ainsi que la date de référence à retenir pour la détermination des coefficients (2).
+
+IV. – La date d'incorporation dans les rôles des nouvelles évaluations est fixée au 1er janvier 1974.
+
+V. – 1. Dans les communes classées en zone de montagne et visées à l'article 1110 du code rural et de la pêche maritime, les coefficients d'adaptation à retenir pour actualiser les valeurs locatives cadastrales des prés, pâturages et herbages, lors de la révision en cause sont égaux aux coefficients arrêtés par les commissions compétentes pour les régions agricoles auxquelles ces communes sont rattachées sous déduction d'une quotité indiciaire égale à 0,30.
+
+2. Les dispositions du 1 ne doivent avoir, en aucun cas, pour effet de ramener la valeur des coefficients concernés au-dessous de 1.
+
+3. Les dispositions des 1 et 2 sont applicables de droit dans les départements dont un quart des communes est classé en zone de montagne et, sur option du conseil général exercée avant le 31 janvier 1974, dans les autres départements.
+
+(1) La commission consultative départementale avait été instituée en vue de l'élaboration des tarifs d'évaluation de la révision quinquennale 1970-1974.
+
+(2) Annexe II, art. 310 ter à 310 vicies.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Décret n°81-866 du 15 septembre 1981 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 #### III : Dispositions communes aux biens passibles des impôts directs locaux
 
@@ -3973,6 +4325,93 @@ B. – Pour bénéficier de l'abattement, le redevable de la taxe foncière sur 
 >
 
 > LOI n° 2019-1479 du 28 décembre 2019 - art. 16 (M)
+
+###### Article 1518 A quinquies
+
+I. – 1. En vue de l'établissement de la taxe foncière sur les propriétés bâties, de la cotisation foncière des entreprises, de la taxe d'habitation sur les résidences secondaires et de la taxe d'enlèvement des ordures ménagères, la valeur locative des propriétés bâties mentionnées au I de l'article 1498 est corrigée par un coefficient de neutralisation.
+
+ Ce coefficient est égal, pour chaque taxe et chaque collectivité territoriale, au rapport calculé au 1er janvier 2027 entre :
+
+ a) D'une part, la somme des valeurs locatives non actualisées, qui s'entendent des valeurs locatives résultant de l'application des I et III du présent article et de l'article 1518 A sexies, dans leur rédaction en vigueur au 31 décembre 2026, des propriétés bâties mentionnées au I de l'article 1498 imposables au titre de l'année 2027 dans son ressort territorial, à l'exception de celles mentionnées au 2 du présent I ;
+
+ b) Et d'autre part, la somme des valeurs locatives actualisées résultant de l'application du A du III de l'article 1518 ter de ces mêmes propriétés à la date de référence du 1er janvier 2021.
+
+Le coefficient de neutralisation déterminé pour chacune de ces taxes s'applique également pour l'établissement de leurs taxes annexes.
+
+Les coefficients déterminés pour une commune s'appliquent aux bases imposées au profit des établissements publics de coopération intercommunale dont elle est membre.
+
+ Pour les communes ne comprenant pas de propriétés bâties relevant du I de l'article 1498, le coefficient de neutralisation est égal à la moyenne pondérée des coefficients de neutralisation des communes du même département par l'importance relative de leurs valeurs locatives actualisées.
+
+2. Par dérogation au 1 du présent I, le coefficient de neutralisation appliqué, pour chaque taxe, à la valeur locative des propriétés bâties mentionnées au I de l'article 1498 et prises en compte dans les bases d'imposition de La Poste, dans les conditions prévues à l'article 1635 sexies, est égal au rapport entre, d'une part, la somme des valeurs locatives non actualisées au 1er janvier 2027 de ces propriétés imposables au titre de cette année, et, d'autre part, la somme des valeurs locatives actualisées de ces mêmes propriétés à la date de référence du 1er janvier 2021.
+
+3. (Abrogé).
+
+II. – Le I du présent article cesse de s'appliquer l'année de la prise en compte, pour l'établissement des bases, de la révision des valeurs locatives des locaux d'habitation et des locaux servant à l'exercice d'une activité salariée à domicile prévue au B du II de l'article 74 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du 1° et 3° du E du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
+
+###### Article 1518 A quinquies A
+
+I. - En vue de l'établissement de la taxe foncière sur les propriétés bâties, de la cotisation foncière des entreprises, de la taxe d'habitation sur les résidences secondaires et de la taxe d'enlèvement des ordures ménagères dues au titre des années 2027 à 2031 :
+
+1° La valeur locative des propriétés bâties mentionnées au I de l'article 1498 est réduite des cinq sixièmes de la différence, lorsqu'elle est positive, entre, d'une part, la valeur locative actualisée résultant de l'application du A du III de l'article 1518 ter et du I de l'article 1518 A quinquies au 1er janvier 2027 et, d'autre part, la valeur locative non actualisée à cette même date résultant de l'application des I et III de l'article 1518 A quinquies et de l'article 1518 A sexies, dans leur rédaction en vigueur au 31 décembre 2026, puis augmentée chaque année d'un sixième de cette différence ;
+
+2° La valeur locative des propriétés bâties mentionnées au I de l'article 1498 est augmentée des cinq sixièmes de la différence, lorsqu'elle est négative, entre, d'une part, la valeur locative actualisée résultant de l'application du A du III de l'article 1518 ter et du I de l'article 1518 A quinquies au 1er janvier 2027 et, d'autre part, la valeur locative non actualisée à cette même date résultant de l'application des I et III de l'article 1518 A quinquies et de l'article 1518 A sexies, dans leur rédaction en vigueur au 31 décembre 2026, puis réduite chaque année d'un sixième de cette différence.
+
+II. - Lorsque le bâtiment ou le terrain est concerné par l'un des changements mentionnés au I de l'article 1406, la réduction ou la majoration de la valeur locative définie au I du présent article cesse de s'appliquer pour la taxe foncière sur les propriétés bâties établie au titre de l'année qui suit la survenance de ce changement.
+
+Lorsque le bâtiment ou le terrain est concerné par l'un des changements mentionnés au I de l'article 1406 ou lorsque l'exploitant ou l'occupant change, la réduction ou la majoration définie au I du présent article cesse de s'appliquer pour la cotisation foncière des entreprises et la taxe d'habitation sur les résidences secondaires établies au titre de l'année qui suit la survenance de ce changement.
+
+Toutefois, lorsque le bâtiment ou le terrain est concerné par l'application du I de l'article 1406, la réduction ou la majoration définie au I du présent article continue de s'appliquer si le changement de consistance concerne moins de 10 % de sa surface.
+
+III. - Le présent article ne s'applique pas à la cotisation foncière des entreprises en l'absence d'imposition due au titre de l'année 2027.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
+
+###### Article 1518 A sexies
+
+I. - En cas de changement de méthode de détermination de la valeur locative d'un bâtiment ou terrain industriel en application des articles 1499-00 A ou 1500, la variation de la valeur locative qui en résulte fait l'objet d'une réduction dans les conditions prévues au II du présent article.
+
+Cette réduction s'applique également à la variation de la valeur locative résultant d'un changement d'affectation au sens de l'article 1406 pour les locaux mentionnés au premier alinéa du présent I nouvellement affectés à un usage professionnel ou réciproquement.
+
+II. - A. - La réduction prévue au I s'applique lorsque la variation de valeur locative excède 30 % de la valeur locative calculée avant la prise en compte du changement prévu au même I et, le cas échéant, après l'application de l'avant-dernier alinéa de l'article 1467 et de l'article 1518 A quinquies.
+
+La réduction est égale à 85 % du montant de la variation de valeur locative la première année où le changement est pris en compte, à 70 % la deuxième année, à 55 % la troisième année, à 40 % la quatrième année, à 25 % la cinquième année et à 10 % la sixième année.
+
+Lorsque l'exploitant change pendant l'application de la réduction prévue au premier alinéa du présent A, ou lorsque le bâtiment ou terrain est concerné par l'application du I de l'article 1406, la réduction de valeur locative cesse de s'appliquer pour les impositions établies au titre de l'année qui suit la réalisation de l'un de ces changements.
+
+B. - Lorsqu'un rôle particulier est établi en application de l'article 1508, la réduction de la variation de valeur locative prévue au A du présent II s'applique à compter de la première année au titre de laquelle les bases rectifiées sont prises en compte dans les rôles généraux.
+
+III. - Le cas échéant, pour les locaux qui bénéficient au 31 décembre 2026 du présent article, la réduction cesse de s'appliquer lorsque la valeur locative est actualisée en application du A du III de l'article 1518 ter.
+
+**Notes :**
+
+> Conformément au A du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, le I de l'article 1518 ter du code général des impôts ne s'applique pas à l'établissement des bases d'imposition de l'année 2027.
+>
+> Conformément au B du V de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, l'application du III de l'article 1518 ter du même code est suspendue à compter du renouvellement général des conseils municipaux de 2026 jusqu'au renouvellement général des conseils municipaux de 2032.
+>
+> Conformément au A du VI de l'article 106 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter des impositions établies au titre de l'année 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 106 (V)
 
 ##### C : Valeur locative minimum
 
@@ -4516,8 +4955,56 @@ VII. - Les rôles de la redevance communale des mines sont établis et recouvré
 ##### B : Imposition forfaitaire sur les pylônes
 
 
+###### Article 1519 A
+
+Il est institué une imposition forfaitaire annuelle sur les pylônes supportant des lignes électriques dont la tension est au moins égale à 200 kilovolts. En 2026, le montant de cette imposition forfaitaire est fixé à 3 322 € pour les pylônes supportant des lignes électriques dont la tension est comprise entre 200 et 350 kilovolts et à 6 635€ pour les pylônes supportant des lignes électriques dont la tension est supérieure à 350 kilovolts. Ces montants sont revisés chaque année proportionnellement à la variation du produit de la taxe foncière sur les propriétés bâties constatée au niveau national.
+
+Sous réserve des dispositions du premier alinéa du V de l'article 1379-0 bis, l'imposition prévue au premier alinéa est perçue au profit des communes.
+
+L'imposition est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+La déclaration comporte notamment la liste par département des communes d'implantation des pylônes avec en regard de chacune d'elles :
+
+a) L'indication du nombre de pylônes taxés, en distinguant selon qu'ils supportent des lignes d'une tension comprise entre 200 et 350 kilovolts ou d'une tension supérieure à 350 kilovolts ;
+
+b) Le produit total revenant à chaque commune et à chaque département ainsi que le produit net total de l'imposition.
+
+L'imposition est acquittée lors du dépôt de la déclaration. L'article L. 180-1 du code des impositions sur les biens et services est applicable à l'imposition.
+
+Le reversement du produit de l'imposition aux bénéficiaires mentionnés au deuxième alinéa intervient avant le 31 décembre de l'année en cours. Les erreurs ou omissions qui feraient l'objet d'une régularisation après le reversement aux bénéficiaires sont soustraites ou ajoutées aux montants reversés au titre de la période suivante.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
 ##### C : Taxe sur les éoliennes maritimes
 
+
+###### Article 1519 B
+
+Il est institué une taxe annuelle sur les installations de production d'électricité utilisant l'énergie mécanique du vent situées dans les eaux intérieures, la mer territoriale ou la zone économique exclusive.
+
+La taxe est acquittée par l'exploitant de l'unité de production d'électricité utilisant l'énergie mécanique du vent.
+
+La taxe est assise sur le nombre de mégawatts installés dans chaque unité de production d'électricité utilisant l'énergie mécanique du vent au 1er janvier de l'année d'imposition. Elle n'est pas due l'année de la mise en service de l'unité.
+
+Le tarif annuel de la taxe est fixé à 20 511 € par mégawatt installé. Ce montant est revalorisé chaque année comme le taux prévisionnel, associé au projet de loi de finances de l'année, d'évolution des prix à la consommation des ménages, hors tabac, pour la même année.
+
+La valeur résultant de cette revalorisation est arrondie, s'il y a lieu, à l'euro le plus proche ; la fraction d'euro égale à 0,50 est comptée pour 1.
+
+La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+La taxe est acquittée lors du dépôt de la déclaration. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 ###### Article 1519 C
 
@@ -5079,6 +5566,59 @@ VIII. – (Abrogé)
 >
 
 > LOI n°2020-1721 du 29 décembre 2020 - art. 29 (V) · LOI n°2025-127 du 14 février 2025 - art. 110 (M)
+
+## Chapitre II : Taxes sur les boissons
+
+
+### Section I : Taxes obligatoires
+
+
+### Section II : Taxes facultatives
+
+
+#### II : Contribution sur les eaux minérales
+
+
+##### Article 1582
+
+I. - Les communes sur le territoire desquelles sont situées des sources d'eaux minérales peuvent instituer, à leur profit, une contribution sur ces eaux.
+
+La délibération instituant la contribution ou modifiant son tarif intervient au plus tard le 30 septembre de l'année pour être applicable à compter de l'année suivante. Elle s'applique tant qu'elle n'est pas rapportée.
+
+La contribution ne s'applique pas aux eaux minérales non conditionnées et livrées aux curistes, sur le territoire de la commune où la source de ces eaux est située, par l'exploitant d'une station thermale.
+
+II. - La contribution est due par l'exploitant de la source à raison des livraisons des eaux mentionnées au I qu'il réalise, à titre gratuit ou onéreux.
+
+Elle est exigible lors de cette livraison.
+
+III. - La contribution est assise sur le volume des eaux mentionnées au I.
+
+La commune fixe le tarif ou les tarifs marginaux, dans la limite de 0,58 € par hectolitre.
+
+Cette limite est portée à 0,70 € par hectolitre pour les communes qui ont perçu, au titre des volumes mis à la consommation en 2002, une recette inférieure à celle qu'elles auraient perçue, pour ces mêmes volumes, en application du mode de calcul de la surtaxe sur les eaux minérales en vigueur avant le 1er janvier 2002.
+
+Le produit de la contribution est reversé aux communes dans les conditions prévues à l'article L. 2332-2 du code général des collectivités territoriales.
+
+Lorsque le produit de la contribution excède le montant des recettes réelles de fonctionnement de la commune pour l'exercice précédent, le surplus est attribué au département.
+
+IV. - Sont exonérées les livraisons de produits expédiés ou transportés par le redevable, ou pour son compte, en dehors du territoire national ou à destination des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton.
+
+V. - A. - La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+B. - La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+C. - Les redevables conservent, à l'appui de leur comptabilité, l'information des volumes mensuels afférents à chacun des tarifs de la contribution, à l'exemption mentionnée au dernier alinéa du I, à l'exonération mentionnée au IV et aux produits non livrés dont ils ne disposent plus.
+
+Ces informations sont tenues à la disposition de l'administration et lui sont communiquées à première demande.
+
+D. - (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
 
 ## Chapitre III : Enregistrement
 

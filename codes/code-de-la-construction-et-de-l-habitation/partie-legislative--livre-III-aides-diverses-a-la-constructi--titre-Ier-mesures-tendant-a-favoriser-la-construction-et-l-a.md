@@ -2,8 +2,8 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-III-aides-diverses-a-la-constructi — titre-Ier-mesures-tendant-a-favoriser-la-construction-et-l-a"
-version_du: 2026-10-09
-articles: 90
+version_du: 2027-01-01
+articles: 93
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -347,11 +347,37 @@ Concernant les ressources de la participation des entreprises à l'effort de con
 
 > LOI n°2020-1721 du 29 décembre 2020 - art. 82 (V) · Code de l'urbanisme 272-2 · Code de la construction et de l'habitation. - art. L313-30 (M) · Code de la construction et de l'habitation. - art. L313-30 (V)
 
+#### Article L313-4
+
+Les employeurs qui, dans le délai d'un an à compter de la fin de l'année civile écoulée, n'ont pas procédé, dans les conditions fixées par décret en Conseil d'Etat, aux investissements prévus à l'article L. 313-1 sont assujettis à une cotisation de 2 p. 100 calculée sur les bases fixées à l'article L. 313-1.
+
+Le versement de cette cotisation est effectué auprès du comptable public compétent accompagné d'un bordereau établi selon un modèle fixé par l'administration comportant les informations relatives à la participation des employeurs à l'effort de construction et déposé au plus tard le 30 avril de la deuxième année qui suit celle du versement des rémunérations mentionnées à l'article L. 313-1.
+
+Cette cotisation dans les conditions prévues par les dispositions du livre II du code général des impôts et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services. Toutefois la commission prévue à l'article 1651 ou à l'article 1651 H du code général des impôts n'est pas appelée à intervenir dans la procédure de rectification.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Décret n° 78-621 du 31 mai 1978 · Décret n°2002-1120 du 2 septembre 2002 · Décret n°2002-1120 du 2 septembre 2002 - art. 1 () · Décret n°2002-1120 du 2 septembre 2002 - art. 2 () · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 27 · Code de l'urbanisme 274
+
 #### Article L313-5
 
 Les investissements à effectuer par les employeurs dans la construction de logements en application de l'article L. 313-1, ainsi que la cotisation prévue à l'article L. 313-4, sont calculés sur le montant des rémunérations versées au cours de l'année civile écoulée. Le délai d'un an, prévu par ces mêmes articles pour la réalisation des investissements, expire au 31 décembre de l'année suivant celle du versement des rémunérations.
 
 > Loi n°70-576 du 3 juillet 1970 - art. 10, v. init · Décret 78-621 1978-05-31 JORF 8 juin 1978 · Loi 98-546 1998-07-02 art. 1 V · Loi n°98-546 du 2 juillet 1998 - art. 1 () JORF 3 juillet 1998
+
+#### Article L313-6
+
+Les agents des administrations compétentes peuvent exiger des employeurs et, le cas échéant, des organismes bénéficiaires des investissements, justification qu'il a été satisfait aux obligations imposées par le présent chapitre. Ces agents sont astreints au secret professionnel dans les conditions et sous les réserves prévues par les dispositions du titre II de la première partie du livre des procédures fiscales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Décret n° 78-621 du 31 mai 1978 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 27 · Code de l'urbanisme 275 al. 2, al. 3
 
 ### Section 2
 
@@ -1001,6 +1027,31 @@ Les établissements de crédit et les sociétés de financement peuvent consenti
 
 ### Section 1 : Conditions du prêt
 
+
+#### Article L31-10-2
+
+Les prêts mentionnés au présent chapitre sont octroyés aux personnes physiques, sous condition de ressources, lorsqu'elles acquièrent ou font construire leur résidence principale en accession à la première propriété ou lorsqu'elles acquièrent en première propriété les droits réels immobiliers de leur résidence principale dans le cadre d'un bail réel solidaire.
+
+Lorsque le logement est neuf, les prêts sont octroyés sous condition de localisation de ce logement dans un bâtiment d'habitation collectif, au sens du 6° de l'article L. 111-1, et dans une commune classée dans une zone géographique se caractérisant par un déséquilibre important entre l'offre et la demande de logements entraînant des difficultés d'accès au logement dans le parc résidentiel existant. Par dérogation, les conditions prévues au présent alinéa ne s'appliquent ni pour l'aménagement, avec ou sans acquisition, de locaux non destinés à l'habitation en locaux à usage de logement, ni pour l'acquisition d'un logement neuf faisant l'objet d'un contrat régi par la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière, d'un contrat de bail réel solidaire régi par le chapitre V du titre V du livre II du présent code ou d'un contrat d'accession à la propriété respectant les conditions prévues à l'article L. 231-85 du code des impositions sur les biens et services.
+
+Lorsque le logement est ancien, les prêts sont octroyés sous condition de vente du parc social à ses occupants ou sous condition de travaux et de localisation de ce logement dans les communes classées dans une zone géographique ne se caractérisant pas par un déséquilibre important entre l'offre et la demande de logements entraînant des difficultés d'accès au logement dans le parc résidentiel existant.
+
+Un arrêté des ministres chargés du budget et du logement établit le classement des communes par zone géographique, en fonction principalement des besoins en logements ainsi que du montant des prix de vente et des loyers de l'immobilier résidentiel.
+
+Un arrêté des ministres chargés du budget et du logement précise lesquelles des zones géographiques définies conformément au quatrième alinéa satisfont aux conditions de localisation fixées aux deuxième et troisième alinéas.
+
+Aucun frais de dossier, frais d'expertise, intérêt ou intérêt intercalaire ne peut être perçu sur ces prêts.
+
+Dans des conditions fixées par décret, les dispositions du présent chapitre applicables à l'acquisition d'un logement faisant l'objet d'un contrat régi par la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière peuvent être celles en vigueur à la date de signature de ce contrat, sur option de l'emprunteur lors de l'offre de prêt.
+
+Il ne peut être accordé qu'un seul prêt ne portant pas intérêt prévu par le présent chapitre pour une même opération. Une opération financée par un tel prêt ne peut bénéficier de l'avance mentionnée à l'article 244 quater J du code général des impôts.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### Article L31-10-3
 

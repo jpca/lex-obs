@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-premier-impots-directs-et-taxes-assimilees"
 version_du: 2026-10-31
-articles: 967
+articles: 992
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -356,6 +356,281 @@ Dans les recettes brutes de la propriété sont comprises notamment celles qui p
 Sous réserve des dispositions de l'article 15-II, le revenu brut des immeubles ou parties d'immeubles dont le propriétaire se réserve la jouissance est constitué par le montant du loyer qu'ils pourraient produire s'ils étaient donnés en location. Il est évalué par comparaison avec les immeubles ou parties d'immeubles similaires faisant l'objet d'une location normale, ou, à défaut, par voie d'appréciation directe. Il est majoré, s'il y a lieu, des recettes visées au deuxième alinéa de l'article 29. Cette disposition ne concerne pas le droit de chasse.
 
 > Edition du 1er janvier 2005 · Loi n°2005-157 du 23 février 2005 - art. 157 () JORF 24 février 2005
+
+###### Article 31
+
+I. – Les charges de la propriété déductibles pour la détermination du revenu net comprennent :
+
+1° Pour les propriétés urbaines :
+
+a) Les dépenses de réparation et d'entretien effectivement supportées par le propriétaire ;
+
+a bis) Les primes d'assurance ;
+
+a ter) Le montant des dépenses supportées pour le compte du locataire par le propriétaire dont celui-ci n'a pu obtenir le remboursement, au 31 décembre de l'année du départ du locataire ;
+
+a quater) Les provisions pour dépenses, comprises ou non dans le budget prévisionnel de la copropriété, prévues à l'article 14-1 de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis, supportées par le propriétaire, diminuées du montant des provisions déduites l'année précédente qui correspond à des charges non déductibles ;
+
+b) Les dépenses d'amélioration afférentes aux locaux d'habitation, à l'exclusion des frais correspondant à des travaux de construction, de reconstruction ou d'agrandissement, ainsi que des dépenses au titre desquelles le propriétaire bénéficie du crédit d'impôt sur le revenu prévu à l'article 200 quater ou de celui prévu à l'article 200 quater A ;
+
+b bis) Les dépenses d'amélioration afférentes aux locaux professionnels et commerciaux destinées à protéger ces locaux des effets de l'amiante ou à faciliter l'accueil des handicapés, à l'exclusion des frais correspondant à des travaux de construction, de reconstruction ou d'agrandissement ;
+
+b ter) (abrogé)
+
+b quater) (abrogé)
+
+c) Les impositions, autres que celles incombant normalement à l'occupant, perçues, à raison desdites propriétés, au profit des collectivités territoriales, de certains établissements publics ou d'organismes divers, à l'exception des taxes annuelles sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement prévues aux articles 231 ter et 231 quater ;
+
+d) Les intérêts de dettes contractées pour la conservation, l'acquisition, la construction, la réparation ou l'amélioration des propriétés, y compris celles dont le contribuable est nu-propriétaire et dont l'usufruit appartient à un organisme d'habitations à loyer modéré mentionné à l'article L. 411-2 du code de la construction et de l'habitation, à une société d'économie mixte ou à un organisme disposant de l'agrément prévu à l'article L. 365-1 du même code ;
+
+e) Les frais de gestion, fixés à 20 € par local, majorés, lorsque ces dépenses sont effectivement supportées par le propriétaire, des frais de rémunération des gardes et concierges, des frais de procédure et des frais de rémunération, honoraire et commission versés à un tiers pour la gestion des immeubles ;
+
+e bis) Les dépenses supportées par un fonds de placement immobilier mentionné à l'article 239 nonies au titre des frais de fonctionnement et de gestion à proportion des actifs mentionnés au a du 1° du II de l'article L. 214-81 du code monétaire et financier détenus directement ou indirectement par le fonds, à l'exclusion des frais de gestion variables perçus par la société de gestion mentionnée à l'article L. 214-61 du même code en fonction des performances réalisées.
+
+Les frais de gestion, de souscription et de transaction supportés directement par les porteurs de parts d'un fonds de placement immobilier mentionné à l'article 239 nonies ne sont pas compris dans les charges de la propriété admises en déduction ;
+
+f) Pour les logements situés en France, acquis neufs ou en l'état futur d'achèvement entre le 1er janvier 1996 et le 31 décembre 1998 et à la demande du contribuable, une déduction au titre de l'amortissement égale à 10 % du prix d'acquisition du logement pour les quatre premières années et à 2 % de ce prix pour les vingt années suivantes. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de l'immeuble ou de son acquisition si elle est postérieure.
+
+L'avantage prévu au premier alinéa est applicable, dans les mêmes conditions, aux logements affectés à la location après réhabilitation dès lors que leur acquisition est soumise à la taxe sur la valeur ajoutée en application des dispositions du livre II du code des impositions sur les biens et services et aux logements que le contribuable fait construire et qui ont fait l'objet, avant le 31 décembre 1998, de la déclaration d'ouverture de chantier prévue à l'article R. * 421-40 du code de l'urbanisme. Il en est de même des logements loués après transformation lorsque ces locaux étaient, avant leur acquisition, affectés à un usage autre que l'habitation. Dans ce cas, la déduction au titre de l'amortissement est calculée sur le prix d'acquisition des locaux augmenté du montant des travaux de transformation. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de ces travaux.
+
+L'option, qui doit être exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement de l'immeuble ou de son acquisition si elle est postérieure, est irrévocable pour le logement considéré et comporte l'engagement du propriétaire de louer le logement nu pendant une durée de neuf ans. Cette location doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. En cas de transmission à titre gratuit, le ou les héritiers, légataires ou donataires, peuvent demander la reprise à leur profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu aux premier et deuxième alinéas pour la période d'amortissement restant à courir à la date de la transmission.
+
+Lorsque l'option est exercée, les dispositions du b ne sont pas applicables mais les droits suivants sont ouverts :
+
+1. les dépenses de reconstruction et d'agrandissement ouvrent droit à une déduction, au titre de l'amortissement, égale à 10 % du montant des dépenses pour les quatre premières années et à 2 % de ce montant pour les vingt années suivantes. Le propriétaire doit s'engager à louer le logement nu pendant une nouvelle durée de neuf ans ;
+
+2. les dépenses d'amélioration ouvrent droit à une déduction, au titre de l'amortissement, égale à 10 % du montant de la dépense pendant dix ans.
+
+La période d'amortissement a pour point de départ le premier jour du mois d'achèvement des travaux.
+
+Les dispositions des premier à septième alinéas s'appliquent dans les mêmes conditions lorsque les immeubles sont la propriété d'une société non soumise à l'impôt sur les sociétés à la condition que les porteurs de parts s'engagent à conserver les titres jusqu'à l'expiration de la durée de neuf ans mentionnée au troisième alinéa et au 1.
+
+Le revenu net foncier de l'année au cours de laquelle l'un des engagements définis aux troisième à huitième alinéas n'est pas respecté est majoré du montant des amortissements déduits. Pour son imposition, la fraction du revenu net foncier correspondant à cette majoration est divisée par le nombre d'années civiles pendant lesquelles l'amortissement a été déduit ; le résultat est ajouté au revenu global net de l'année de la rupture de l'engagement et l'impôt correspondant est égal au produit de la cotisation supplémentaire ainsi obtenue par le nombre d'années utilisé pour déterminer le quotient. En cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des époux soumis à imposition commune, cette majoration ne s'applique pas.
+
+Pour un même logement, les dispositions du présent f sont exclusives de l'application des dispositions des articles 199 nonies à 199 undecies A.
+
+Les dix premiers alinéas du présent f sont applicables lorsque l'achèvement du logement ou des travaux intervient au plus tard le 1er juillet 2025.
+
+Les dispositions du présent f s'appliquent, sous les mêmes conditions, aux logements acquis neufs ou en l'état futur d'achèvement entre le 1er janvier 1999 et le 31 août 1999 lorsque les conditions suivantes sont réunies :
+
+1. Le permis de construire prévu à l'article L. 421-1 du code de l'urbanisme doit avoir été délivré avant le 1er janvier 1999 ;
+
+2. La construction du logement ou les travaux doivent avoir été achevés, respectivement, avant le 1er juillet 2001 ou le 1er juillet 2025.
+
+Pour l'application des dispositions des douzième à quatorzième alinéas, les contribuables doivent joindre à la déclaration des revenus mentionnée au troisième alinéa une copie de la notification de l'arrêté délivrant le permis de construire et de la déclaration d'achèvement des travaux accompagnée des pièces attestant de sa réception en mairie.
+
+Un décret en Conseil d'Etat détermine les modalités d'application du présent f, notamment les obligations déclaratives incombant aux contribuables et aux sociétés qui y sont mentionnés, ainsi que les modalités de décompte des déductions pratiquées au titre des amortissements considérés ;
+
+g) Pour les logements situés en France, acquis neufs ou en l'état futur d'achèvement entre le 1er janvier 1999 et le 2 avril 2003, et à la demande du contribuable, une déduction au titre de l'amortissement égale à 8 % du prix d'acquisition du logement pour les cinq premières années et à 2,5 % de ce prix pour les quatre années suivantes. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de l'immeuble ou de son acquisition si elle est postérieure.
+
+La déduction au titre de l'amortissement est applicable, dans les mêmes conditions, aux logements que le contribuable fait construire et qui ont fait l'objet, entre le 1er janvier 1999 et le 2 avril 2003, de la déclaration d'ouverture de chantier prévue à l'article R. * 421-40 du code de l'urbanisme. Il en est de même des locaux affectés à un usage autre que l'habitation acquis entre le 1er janvier 1999 et le 2 avril 2003 et que le contribuable transforme en logements. Dans ce cas, la déduction au titre de l'amortissement est calculée sur le prix d'acquisition des locaux augmenté du montant des travaux de transformation. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de ces travaux.
+
+Le bénéfice de la déduction est subordonné à une option qui doit être exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cette option est irrévocable pour le logement considéré et comporte l'engagement du propriétaire de louer le logement nu pendant au moins neuf ans à usage d'habitation principale à une personne autre qu'un membre de son foyer fiscal. Cette location doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cet engagement prévoit, en outre, que le loyer et les ressources du locataire appréciées à la date de conclusion du bail ne doivent pas excéder des plafonds fixés par décret. La location du logement consentie dans les conditions fixées au deuxième alinéa du j à un organisme public ou privé pour le logement à usage d'habitation principale de son personnel, à l'exclusion du propriétaire du logement, de son conjoint, ou des membres de son foyer fiscal, ne fait pas obstacle au bénéfice de la déduction.
+
+A l'issue de la période couverte par l'engagement de location, tant que la condition de loyer prévue au troisième alinéa reste remplie, le propriétaire peut, par période de trois ans et pendant une durée maximale de six ans, bénéficier d'une déduction au titre de l'amortissement égale à 2,5 % du prix d'acquisition ou de revient du logement en cas de poursuite, de reconduction ou de renouvellement du bail ou, si la condition de ressources prévue au troisième alinéa est remplie, en cas de changement de titulaire du bail. En cas de non-respect des conditions de location ou de cession du logement, les déductions pratiquées pendant l'ensemble de la période triennale sont remises en cause dans les conditions de droit commun.
+
+La déduction au titre de l'amortissement n'est pas applicable aux revenus des immeubles dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété du bien ou le démembrement de ce droit résulte du décès de l'un des époux soumis à imposition commune, le conjoint survivant attributaire du bien ou titulaire de son usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent g pour la période restant à courir à la date du décès.
+
+Lorsque l'option est exercée, les dispositions du b ne sont pas applicables, mais les droits suivants sont ouverts :
+
+1. Les dépenses de reconstruction et d'agrandissement ouvrent droit à une déduction, au titre de l'amortissement, égale à 8 % du montant des dépenses pour les cinq premières années et à 2,5 % de ce montant pour les quatre années suivantes. Le propriétaire doit s'engager à louer le logement dans les conditions prévues au troisième alinéa pendant une nouvelle durée de neuf ans. A l'issue de la période couverte par l'engagement de location, tant que la condition de loyer prévue au troisième alinéa reste remplie, le propriétaire peut, par période de trois ans et pendant une durée maximale de six ans, bénéficier d'une déduction au titre de l'amortissement égale à 2,5 % du montant des dépenses en cas de poursuite, de reconduction ou de renouvellement du bail ou, si la condition de ressources prévue au troisième alinéa est remplie, en cas de changement de titulaire du bail. En cas de non-respect des conditions de location ou de cession du logement, les déductions pratiquées pendant l'ensemble de la période triennale sont remises en cause dans les conditions de droit commun.
+
+2. Les dépenses d'amélioration ouvrent droit à une déduction, au titre de l'amortissement, égale à 10 % du montant de la dépense pendant dix ans.
+
+La période d'amortissement a pour point de départ le premier jour du mois d'achèvement des travaux.
+
+Les dispositions du présent g s'appliquent dans les mêmes conditions lorsque l'immeuble est la propriété d'une société non soumise à l'impôt sur les sociétés, à la condition que le porteur de parts s'engage à conserver la totalité de ses titres jusqu'à l'expiration de la durée de neuf ans mentionnée au troisième alinéa et au 1.. Si un logement dont la société est propriétaire est loué à l'un des associés ou à un membre du foyer fiscal d'un associé, ce dernier ne peut pas bénéficier de la déduction au titre de l'amortissement. En outre, la déduction au titre de l'amortissement n'est pas applicable aux revenus des titres dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété des titres ou le démembrement de ce droit résulte du décès de l'un des époux soumis à imposition commune, le conjoint survivant attributaire des titres ou titulaire de leur usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent g pour la période restant à courir à la date du décès.
+
+Le revenu net foncier de l'année au cours de laquelle l'un des engagements définis au présent g n'est pas respecté est majoré du montant des amortissements déduits. Pour son imposition, la fraction du revenu net foncier correspondant à cette majoration est divisée par le nombre d'années civiles pendant lesquelles l'amortissement a été déduit ; le résultat est ajouté au revenu global net de l'année de la rupture de l'engagement et l'impôt correspondant est égal au produit de la cotisation supplémentaire ainsi obtenue par le nombre d'années utilisé pour déterminer le quotient. En cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des époux soumis à imposition commune, cette majoration ne s'applique pas.
+
+Pour un même logement, les dispositions du présent g sont exclusives de l'application des dispositions des articles 199 undecies ou 199 undecies A.
+
+Le présent g est applicable lorsque l'achèvement des logements ou des travaux intervient au plus tard le 1er juillet 2025 ;
+
+h) Pour les logements situés en France, acquis neufs ou en l'état futur d'achèvement entre le 3 avril 2003 et le 31 décembre 2009, et à la demande du contribuable, une déduction au titre de l'amortissement égale à 6 % du prix d'acquisition du logement pour les sept premières années et à 4 % de ce prix pour les deux années suivantes. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de l'immeuble ou de son acquisition si elle est postérieure.
+
+La déduction au titre de l'amortissement est applicable, dans les mêmes conditions, aux logements que le contribuable fait construire et qui ont fait l'objet, entre le 3 avril 2003 et le 31 décembre 2009, de la déclaration d'ouverture de chantier prévue à l'article R. * 421-40 du code de l'urbanisme. Il en est de même des locaux affectés à un usage autre que l'habitation acquis à compter du 3 avril 2003 et que le contribuable transforme en logements, ainsi que des logements acquis à compter du 3 avril 2003 qui ne satisfont pas aux caractéristiques de décence prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 et qui font l'objet de travaux de réhabilitation définis par décret permettant aux logements d'acquérir des performances techniques voisines de celles des logements neufs lorsque les travaux de transformation du local ou de réhabilitation du logement ont fait l'objet de la déclaration d'ouverture de chantier avant le 31 décembre 2009. Dans ces cas, la déduction au titre de l'amortissement est calculée sur le prix d'acquisition des locaux augmenté du montant des travaux de transformation ou de réhabilitation. La période d'amortissement a pour point de départ le premier jour du mois de l'achèvement de ces travaux.
+
+Le bénéfice de la déduction est subordonné à une option qui doit être exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cette option est irrévocable pour le logement considéré et comporte l'engagement du propriétaire de louer le logement nu pendant au moins neuf ans à usage d'habitation principale à une personne autre qu'un membre de son foyer fiscal. Cette location doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cet engagement prévoit, en outre, que le loyer ne doit pas excéder un plafond fixé par décret. La location du logement consentie à un organisme public ou privé qui le donne en sous-location nue à usage d'habitation principale à une personne autre que le propriétaire du logement, son conjoint ou les membres de son foyer fiscal, ne fait pas obstacle au bénéfice de la déduction, à la condition que cet organisme ne fournisse aucune prestation hôtelière ou parahôtelière.
+
+La déduction au titre de l'amortissement n'est pas applicable aux revenus des immeubles dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété du bien ou le démembrement de ce droit résulte du décès de l'un des époux soumis à imposition commune, le conjoint survivant attributaire du bien ou titulaire de son usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent h pour la période restant à courir à la date du décès.
+
+Lorsque l'option est exercée, les dispositions du b ne sont pas applicables, mais les droits suivants sont ouverts :
+
+1. Les dépenses de reconstruction et d'agrandissement ouvrent droit à une déduction, au titre de l'amortissement, égale à 6 % du montant des dépenses pour les sept premières années et à 4 % de ce montant pour les deux années suivantes. Le propriétaire doit s'engager à louer le logement dans les conditions prévues au troisième alinéa pendant une nouvelle durée de neuf ans.
+
+2. Les dépenses d'amélioration ouvrent droit à une déduction, au titre de l'amortissement, égale à 10 % du montant de la dépense pendant dix ans.
+
+La période d'amortissement a pour point de départ le premier jour du mois d'achèvement des travaux.
+
+Les dispositions du présent h s'appliquent dans les mêmes conditions lorsque l'immeuble est la propriété d'une société non soumise à l'impôt sur les sociétés autre qu'une société civile de placement immobilier, à la condition que le porteur de parts s'engage à conserver la totalité de ses titres jusqu'à l'expiration de la durée de neuf ans mentionnée au troisième alinéa et au 1.
+
+Si un logement dont la société est propriétaire est loué à l'un des associés ou à un membre du foyer fiscal d'un associé, ce dernier ne peut pas bénéficier de la déduction au titre de l'amortissement. En outre, la déduction au titre de l'amortissement n'est pas applicable aux revenus des titres dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété des titres ou le démembrement de ce droit résulte du décès de l'un des époux soumis à imposition commune, le conjoint survivant attributaire des titres ou titulaire de leur usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent h pour la période restant à courir à la date du décès.
+
+Le revenu net foncier de l'année au cours de laquelle l'un des engagements définis au présent h n'est pas respecté est majoré du montant des amortissements déduits. Pour son imposition, la fraction du revenu net foncier correspondant à cette majoration est divisée par le nombre d'années civiles pendant lesquelles l'amortissement a été déduit ; le résultat est ajouté au revenu global net de l'année de la rupture de l'engagement et l'impôt correspondant est égal au produit de la cotisation supplémentaire ainsi obtenue par le nombre d'années utilisé pour déterminer le quotient. En cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des époux soumis à imposition commune, cette majoration ne s'applique pas.
+
+Pour un même logement, les dispositions du présent h sont exclusives de l'application des dispositions des articles 199 undecies ou 199 undecies A. Elles ne s'appliquent pas aux monuments classés monuments historiques, inscrits au titre des monuments historiques ou ayant reçu le label délivré par la Fondation du patrimoine, mentionnés au premier alinéa du 3° du I de l'article 156.
+
+La déduction au titre de l'amortissement des logements acquis neufs, en l'état futur d'achèvement ou que le contribuable fait construire n'est applicable qu'aux logements dont les caractéristiques thermiques et la performance énergétique atteignent les résultats minimaux définis en application des articles L. 171-1 et L. 172-1 du code de la construction et de l'habitation . Le respect de cette condition est justifié par le contribuable selon des modalités définies par décret.
+
+Le présent h s'applique aux logements situés dans des communes classées dans des zones géographiques se caractérisant par un déséquilibre entre l'offre et la demande de logements. Un arrêté des ministres chargés du budget et du logement, révisé au moins tous les trois ans, établit le classement des communes par zone.
+
+Le présent h est applicable lorsque l'achèvement des logements ou des travaux intervient au plus tard le 1er juillet 2025 ;
+
+i) Pour les logements, situés en France dans un bâtiment d'habitation collectif au sens du 6° de l'article L. 111-1 du code de la construction et de l'habitation, acquis neufs ou en état futur d'achèvement et donnés en location à titre de résidence principale, à la demande du contribuable, une déduction au titre de l'amortissement du prix d'acquisition du logement net de frais.
+
+La déduction au titre de l'amortissement est applicable, dans les mêmes conditions, aux logements que le contribuable fait construire.
+
+Cette déduction s'applique en contrepartie d'un engagement du propriétaire de les louer pendant une durée minimale de neuf ans, sous réserve de respecter les plafonds de loyer et de ressources, appréciées pour ces dernières à la date de conclusion du bail, fixés respectivement, pour les logements affectés à la location intermédiaire, en application du III de l'article 199 novovicies et, pour les logements affectés à la location sociale ou très sociale, en application du 3° du A du I de l'article 199 tricies selon la localisation du logement et son affectation. Cette location doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble, ou de son acquisition si elle est postérieure.
+
+L'amortissement ne peut être pratiqué sur la valeur du foncier, lequel est estimé forfaitairement à 20 % du prix d'acquisition net de frais.
+
+Le taux de l'amortissement est fixé à 3,5 % pour les logements affectés à la location intermédiaire au sens du III de l'article 199 novovicies. Ce taux est majoré d'un point ou de deux points au titre d'un logement affecté respectivement à la location sociale ou à la location très sociale au sens du IV de l'article 199 tricies.
+
+La période d'amortissement a pour point de départ le premier jour du mois d'achèvement de l'immeuble, ou de son acquisition si elle est postérieure.
+
+Le cumul des amortissements pratiqués sur un bien ne peut excéder la valeur hors foncier du prix d'acquisition mentionné au quatrième alinéa du présent i.
+
+La somme des déductions au titre des amortissements prévus au présent i et au j ne peut excéder 8 000 € par an et par foyer fiscal. Ce montant est majoré de 2 000 € ou 4 000 € lorsque 50 % au moins des revenus bruts issus des logements bénéficiaires desdits amortissements sont affectés respectivement à la location sociale ou à la location très sociale mentionnées au IV de l'article 199 tricies.
+
+Le bénéfice de la déduction est subordonné à une option qui doit être exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement du logement, ou de son acquisition si elle est postérieure. Cette option est irrévocable pour le logement considéré et comporte l'engagement du propriétaire de louer le logement nu à usage d'habitation principale, de manière effective et continue, à une personne autre qu'un membre de son foyer fiscal et qu'un parent ou allié jusqu'au deuxième degré inclus.
+
+Le présent i s'applique dans les mêmes conditions lorsque l'immeuble est la propriété d'une société non soumise à l'impôt sur les sociétés, à la condition que le porteur de parts s'engage à conserver la totalité de ses titres jusqu'à l'expiration de la période de location mentionnée au troisième alinéa du présent i. Si un logement dont la société est propriétaire est loué à l'un des associés ou à un membre du foyer fiscal, un parent ou un allié jusqu'au deuxième degré inclus d'un associé, ce dernier ne peut pas bénéficier de la déduction au titre de l'amortissement.
+
+La déduction au titre de l'amortissement n'est pas applicable aux revenus des logements ou des titres dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété ou le démembrement résulte du décès de l'un des époux soumis à une imposition commune, le conjoint survivant attributaire du logement ou des titres ou titulaire de leur usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent i pour la période restant à courir à la date du décès.
+
+Le revenu net foncier de l'année au cours de laquelle l'un des engagements définis au présent i n'est pas respecté est majoré du montant des amortissements déduits. Pour son imposition, la fraction du revenu net foncier correspondant à cette majoration est divisée par le nombre d'années civiles pendant lesquelles l'amortissement a été déduit. Le résultat est ajouté au revenu global net de l'année de la rupture de l'engagement et l'impôt correspondant est égal au produit de la cotisation supplémentaire ainsi obtenue par le nombre d'années utilisé pour déterminer le quotient. En cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories mentionnées à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des époux soumis à imposition commune, cette majoration ne s'applique pas.
+
+Le bénéfice du présent i est exclusif, pour un même logement, de celui de l'article 199 undecies C.
+
+Le présent i s'applique aux acquisitions de logements ou, s'agissant des logements que le contribuable fait construire, aux dépôts de demande de permis de construire réalisés entre le lendemain de la publication de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 et le 31 décembre 2028 ;
+
+j) Pour les logements situés en France dans un bâtiment d'habitation collectif, au sens du 6° de l'article L. 111-1 du code de la construction et de l'habitation, que le contribuable acquiert, qui font ou ont fait l'objet de travaux concourant à la production ou à la livraison d'un immeuble neuf, au sens du 2° du 2 du I de l'article 257 du présent code, ou pour lesquels les travaux d'amélioration représentent au moins 30 % du prix d'acquisition, qui satisfont les critères d'une réhabilitation lourde, au sens du deuxième alinéa du b du 7° du II de l'article 150 U, et qui sont donnés en location à titre de résidence principale, à la demande du contribuable, une déduction au titre de l'amortissement du prix d'acquisition du logement net de frais, majoré le cas échéant du montant des travaux. Pour les logements qui ont fait l'objet de travaux avant leur acquisition, la déduction s'applique à condition que le logement n'ait pas été utilisé ou occupé à quelque titre que ce soit depuis l'achèvement des travaux.
+
+Cette déduction s'applique en contrepartie d'un engagement du propriétaire de le louer pendant une durée minimale de neuf ans, sous réserve de respecter les plafonds de loyer et de ressources, appréciées pour ces dernières à la date de conclusion du bail, fixés respectivement, pour les logements affectés à la location intermédiaire, en application du III de l'article 199 novovicies et, pour les logements affectés à la location sociale ou à la location très sociale, en application du 3° du A du I de l'article 199 tricies selon la localisation du logement et son affectation. Cette location doit prendre effet dans les douze mois qui suivent l'achèvement des travaux, ou la date d'acquisition si elle est postérieure.
+
+L'amortissement ne peut être pratiqué sur la valeur du foncier, lequel est estimé forfaitairement à 20 % du prix d'acquisition net de frais, majoré le cas échéant du montant des travaux.
+
+Le taux de l'amortissement est fixé à 3 % pour les logements affectés à la location intermédiaire au sens du III de l'article 199 novovicies. Ce taux est majoré de 0,5 point ou d'un point au titre d'un logement affecté respectivement à la location sociale ou à la location très sociale au sens du IV de l'article 199 tricies.
+
+La période d'amortissement a pour point de départ le premier jour du mois d'achèvement des travaux, ou de la date d'acquisition si elle est postérieure.
+
+Le cumul des amortissements pratiqués sur un bien ne peut excéder la valeur hors foncier du prix d'acquisition, majoré le cas échéant du montant des travaux mentionné au troisième alinéa du présent j.
+
+La somme des déductions au titre des amortissements prévus au i et au présent j ne peut excéder 8 000 € par an et par foyer fiscal. Ce montant est majoré de 2 000 € ou de 4 000 € lorsque 50 % au moins des revenus bruts issus des logements bénéficiaires desdits amortissements sont affectés respectivement à la location sociale ou à la location très sociale mentionnées au IV de l'article 199 tricies.
+
+Le bénéfice de la déduction est subordonné à une option qui doit être exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement des travaux, ou de l'acquisition du logement si elle est postérieure. Cette option est irrévocable pour le logement considéré et comporte l'engagement du propriétaire de louer le logement nu à usage d'habitation principale, de manière effective et continue, à une personne autre qu'un membre de son foyer fiscal et qu'un parent ou allié jusqu'au deuxième degré inclus.
+
+Le présent j s'applique dans les mêmes conditions lorsque l'immeuble est la propriété d'une société non soumise à l'impôt sur les sociétés, à la condition que le porteur de parts s'engage à conserver la totalité de ses titres jusqu'à l'expiration de la période de location mentionnée au deuxième alinéa du présent j. Si un logement dont la société est propriétaire est loué à l'un des associés ou à un membre du foyer fiscal, un parent ou un allié jusqu'au deuxième degré inclus d'un associé, ce dernier ne peut pas bénéficier de la déduction au titre de l'amortissement.
+
+La déduction au titre de l'amortissement n'est pas applicable aux revenus des logements ou des titres dont le droit de propriété est démembré. Toutefois, lorsque le transfert de la propriété ou le démembrement résulte du décès de l'un des époux soumis à une imposition commune, le conjoint survivant attributaire du logement ou des titres ou titulaire de leur usufruit peut demander la reprise à son profit, dans les mêmes conditions et selon les mêmes modalités, du dispositif prévu au présent j pour la période restant à courir à la date du décès.
+
+Le revenu net foncier de l'année au cours de laquelle l'un des engagements définis au présent j n'est pas respecté est majoré du montant des amortissements déduits. Pour son imposition, la fraction du revenu net foncier correspondant à cette majoration est divisée par le nombre d'années civiles pendant lesquelles l'amortissement a été déduit. Le résultat est ajouté au revenu global net de l'année de la rupture de l'engagement et l'impôt correspondant est égal au produit de la cotisation supplémentaire ainsi obtenue par le nombre d'années utilisé pour déterminer le quotient. En cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des époux soumis à imposition commune, cette majoration ne s'applique pas.
+
+Le bénéfice du présent j est exclusif, pour un même logement, de celui des articles 199 undecies A, 199 undecies C, 199 tervicies et 199 novovicies. Le présent j n'est pas non plus applicable aux immeubles classés ou inscrits au titre des monuments historiques ou ayant reçu le label délivré par la Fondation du patrimoine, mentionnés au premier alinéa du 3° du I de l'article 156. Les a et b du présent 1° ne sont pas applicables au montant des travaux déductibles au titre de l'amortissement prévu au présent j.
+
+Le présent j s'applique aux logements que le contribuable acquiert entre le lendemain de la publication de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 et le 31 décembre 2028 ;
+
+k) Une déduction fixée à 26 % des revenus bruts, pour les logements situés en zone de revitalisation rurale, lorsque l'option prévue au h est exercée, ou, pour les logements au titre desquels la réduction d'impôt prévue à l'article 199 septvicies a été acquise, lorsque les engagements prévus à cet article sont respectés et pendant la durée de ceux-ci.
+
+l) Une déduction fixée à 30 % des revenus bruts lorsque le contribuable a exercé l'option prévue au h pendant la durée de l'engagement de location du logement ou provenant des logements au titre desquels la réduction d'impôt prévue à l'article 199 septvicies a été acquise lorsque le contribuable respecte les engagements prévus aux I ou V de cet article et pendant la durée de ceux-ci.
+
+Pour l'application du premier alinéa, les personnes concernées, les investissements éligibles et les conditions d'application de cette déduction sont identiques à ceux prévus au h ou à l'article 199 septvicies. L'engagement de location doit toutefois prévoir que le locataire est une personne autre qu'un ascendant ou descendant du contribuable et que le loyer et les ressources du locataire appréciées à la date de conclusion du bail ne doivent pas excéder des plafonds fixés par décret à des niveaux inférieurs, pour les loyers, aux quatre cinquièmes de ceux mentionnés au troisième alinéa du h ou au III de l'article 199 septvicies. L'engagement de location peut être suspendu, à l'issue d'une période de location d'au moins trois ans, pour mettre le logement à la disposition d'un ascendant ou descendant du contribuable. Ce dernier ne bénéficie pas, pendant la période de mise à disposition du logement, de la déduction au titre de l'amortissement. Cette période de mise à disposition du logement, qui ne peut excéder neuf ans, n'est pas prise en compte pour la durée de location minimale de neuf ans.
+
+Lorsque l'immeuble est la propriété d'une société non soumise à l'impôt sur les sociétés, le locataire doit être une personne autre qu'un des associés ou un membre du foyer fiscal, un ascendant ou un descendant d'un associé.
+
+A l'issue de la période couverte par l'engagement de location des logements pour lesquels le contribuable a exercé l'option prévue au h, tant que les conditions de loyer et de ressources du locataire prévues au deuxième alinéa restent remplies, le propriétaire peut, par périodes de trois ans et pendant une durée maximale de six ans, bénéficier d'un complément de la déduction au titre de l'amortissement prévue au h égal à 2,5 % du prix d'acquisition ou de revient du logement en cas de poursuite, de renouvellement du bail ou de changement de titulaire du bail. En cas de non-respect des conditions de location ou de cession du logement, les compléments de déductions pratiqués pendant l'ensemble de la période triennale sont remis en cause dans les conditions de droit commun.
+
+Les trois premiers alinéas sont applicables, dans les mêmes conditions et limites, aux sociétés civiles de placement immobilier régies par les articles L. 214-114 et suivants du code monétaire et financier au prorata des revenus bruts correspondant aux droits des associés qui ont opté pour la déduction au titre de l'amortissement prévue à l'article 31 bis du présent code.
+
+Pour un même logement, les dispositions du présent l sont exclusives de l'application de celles prévues aux j et k.
+
+m) Pour les baux conclus à compter du 1er octobre 2006, une déduction fixée à 30 % des revenus bruts des logements donnés en location si ces logements font l'objet d'une convention mentionnée à l'article L. 321-4 du code de la construction et de l'habitation et conclue au plus tard le 31 décembre 2016. Cette déduction est consentie à compter de la date de prise d'effet de la convention et pendant toute sa durée d'application.
+
+Cette déduction est portée à 60 % des revenus bruts des logements lorsque ces logements font l'objet d'une convention mentionnée à l'article L. 321-8 du code de la construction et de l'habitation et conclue au plus tard le 31 décembre 2016. Cette déduction est consentie à compter de la date de prise d'effet de la convention et pendant toute sa durée d'application.
+
+Un décret précise les modalités de prise d'effet de ces conventions.
+
+Lorsque, à l'échéance de l'une des conventions mentionnées à l'article L. 321-4 ou L. 321-8 du code de la construction et de l'habitation et conclues au plus tard le 31 décembre 2016, y compris après une période triennale de prorogation, le contrat de location du logement concerné est en cours de validité conformément à l'article 10 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, le bénéfice de l'une des déductions des revenus bruts prévue au présent m est maintenu jusqu'à la date fixée pour le renouvellement ou la reconduction de ce contrat de location, tant que le même locataire reste en place et que toutes les conditions, notamment celles de loyer, sont remplies.
+
+Le contribuable ou la société propriétaire doit louer le logement nu pendant toute la durée de la convention à des personnes qui en font leur habitation principale. Pour l'application du premier alinéa, le loyer et les ressources du locataire appréciées à la date de conclusion du bail ne doivent pas excéder des plafonds fixés à des niveaux inférieurs à ceux prévus au premier alinéa du j. La location ne peut être conclue avec un membre du foyer fiscal, un ascendant ou un descendant du contribuable, une personne occupant déjà le logement, sauf à l'occasion du renouvellement du bail, ou si le logement est la propriété d'une société non soumise à l'impôt sur les sociétés, l'un de ses associés ou un membre du foyer fiscal, un ascendant ou un descendant d'un associé. Les associés d'une société non soumise à l'impôt sur les sociétés doivent conserver leurs parts pendant toute la durée de la convention.
+
+Lorsqu'elle fait l'objet d'une convention mentionnée aux articles L. 321-4 ou L. 321-8 du code de la construction et de l'habitation et conclue au plus tard le 31 décembre 2016, la location du logement consentie dans les mêmes conditions à un organisme public ou privé pour le logement ou l'hébergement de personnes physiques à usage d'habitation principale, à l'exclusion du propriétaire du logement, des membres de son foyer fiscal ou de ses descendants ou ascendants, ne fait pas obstacle au bénéfice de la déduction, à la condition que cet organisme ne fournisse aucune prestation hôtelière ou parahôtelière. Un décret précise les modalités d'appréciation des loyers et des ressources de l'occupant, ainsi que les conditions de cette location.
+
+Pour les baux conclus à compter de l'entrée en vigueur de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion, cette déduction est portée à 70 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée aux articles L. 321-4 ou L. 321-8 du code de la construction et de l'habitation et conclue au plus tard le 31 décembre 2016, lorsque le logement est loué à un organisme public ou privé, soit en vue de sa sous-location, meublée ou non, à des personnes mentionnées au II de l'article L. 301-1 du même code ou aux personnes physiques dont la situation nécessite une solution locative de transition, soit en vue de l'hébergement de ces mêmes personnes. Cette déduction s'applique pendant la durée de location à l'organisme. Elle s'applique pour les logements situés dans les communes classées dans les zones géographiques se caractérisant par un déséquilibre entre l'offre et la demande de logements définies par arrêté.
+
+Ces dispositions sont exclusives de celles prévues aux f à l, à l'article 199 decies I et à l'article 199 undecies A. Elles cessent de s'appliquer aux prorogations des conventions mentionnées aux articles L. 321-4 ou L. 321-8 du code de la construction et de l'habitation lorsque la prorogation intervient après le 1er janvier 2024 ;
+
+n) Périmé
+
+o) 1. Une déduction fixée :
+
+A. – Pour les logements situés dans les communes classées par arrêté des ministres chargés du budget et du logement dans les zones géographiques se caractérisant par un déséquilibre important entre l'offre et la demande de logements entraînant des difficultés d'accès au logement sur le parc locatif existant :
+
+-à 30 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée à l'article L. 321-4 du code de la construction et de l'habitation conclue à compter du 1er janvier 2017 et dont la date d'enregistrement par l'Agence nationale de l'habitat de la demande de conventionnement intervient jusqu'au 28 février 2022 ;
+
+-à 70 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée à l'article L. 321-8 du même code conclue à compter du 1er janvier 2017 et dont la date d'enregistrement par l'Agence nationale de l'habitat de la demande de conventionnement intervient jusqu'au 28 février 2022.
+
+B. – Dans les zones géographiques se caractérisant par un déséquilibre entre l'offre et la demande de logements, autres que celles mentionnées au A du présent 1 :
+
+-à 15 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée à l'article L. 321-4 du code de la construction et de l'habitation conclue à compter du 1er janvier 2017 et dont la date d'enregistrement par l'Agence nationale de l'habitat de la demande de conventionnement intervient jusqu'au 28 février 2022 ;
+
+-à 50 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée à l'article L. 321-8 du même code conclue à compter du 1er janvier 2017 et dont la date d'enregistrement par l'Agence nationale de l'habitat de la demande de conventionnement intervient jusqu'au 28 février 2022.
+
+C. – Dans les zones géographiques autres que celles mentionnées aux A et B du présent 1, à 50 % des revenus bruts des logements donnés en location dans le cadre d'une convention mentionnée à l'article L. 321-8 du code de la construction et de l'habitation, conclue à compter du 1er janvier 2018 et dont la date d'enregistrement par l'Agence nationale de l'habitat de la demande de conventionnement intervient jusqu'au 28 février 2022, lorsque cette convention prévoit la réalisation de travaux mentionnés au a de l'article L. 321-4 du même code.
+
+D. – Les taux mentionnés aux A, B et C du présent 1 sont portés, y compris lorsque la convention prévue au C ne prévoit pas la réalisation de travaux, à 85 % des revenus bruts lorsque les logements mentionnés au présent 1 sont donnés en mandat de gestion ou en location à un organisme public ou privé, agréé en application de l'article L. 365-4 du code de la construction et de l'habitation, soit en vue de leur location ou sous-location, meublée ou non, à des personnes mentionnées au II de l'article L. 301-1 du même code ou aux personnes physiques dont la situation nécessite une solution locative de transition, soit en vue de l'hébergement de ces mêmes personnes.
+
+2. La déduction mentionnée au 1 du présent o s'applique à compter de la date de prise d'effet de la convention et pendant toute sa durée.
+
+3. La déduction prévue au 1 du présent o s'applique aux logements pour lesquels le contribuable justifie du respect d'un niveau de performance énergétique globale fixé par arrêté conjoint des ministres chargés du logement, de l'énergie et du budget.
+
+4. Le bénéfice de la déduction prévue au 1 du présent o est subordonné à l'engagement du contribuable ou de la société propriétaire de louer le logement nu pendant toute la durée d'application de la convention à usage d'habitation principale.
+
+Cet engagement prévoit que :
+
+A. – Le loyer et les ressources du locataire appréciées à la date de conclusion du bail ne doivent pas excéder des plafonds fixés par décret en fonction de la localisation du logement ;
+
+B. – La location ne peut être conclue avec un membre du foyer fiscal, un ascendant ou un descendant du contribuable, une personne occupant déjà le logement, sauf à l'occasion du renouvellement du bail, ou, si le logement est la propriété d'une société non soumise à l'impôt sur les sociétés, l'un de ses associés ou un membre du foyer fiscal, un ascendant ou un descendant d'un associé. Les associés d'une société non soumise à l'impôt sur les sociétés doivent conserver leurs parts pendant toute la durée de la convention.
+
+5. Pour le bénéfice des déductions prévues au présent o, lorsqu'elle fait l'objet de l'une des conventions mentionnées au 1 du présent o, la location du logement consentie dans les mêmes conditions à un organisme public ou privé pour le logement ou l'hébergement de personnes physiques à usage d'habitation principale, à l'exclusion du propriétaire du logement, des membres de son foyer fiscal ou de ses descendants ou ascendants, ne fait pas obstacle au bénéfice de la déduction, à la condition que cet organisme ne fournisse aucune prestation hôtelière ou para-hôtelière. Un décret précise les modalités d'appréciation des loyers et des ressources de l'occupant, ainsi que les conditions de cette location.
+
+6. Lorsque, à l'échéance de l'une des conventions mentionnées au 1 du présent o, y compris après une période triennale de prorogation, le contrat de location du logement concerné est en cours de validité conformément à l'article 10 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, le bénéfice de l'une des déductions des revenus bruts prévues au présent o est maintenu jusqu'à la date fixée pour le renouvellement ou la reconduction de ce contrat de location tant que le même locataire reste en place et que toutes les conditions, notamment celle relative au montant du loyer, sont remplies.
+
+7. En cas de non-respect de l'un des engagements mentionnés au présent o ou de cession du logement ou des parts sociales, la déduction fait l'objet d'une reprise au titre de l'année de la rupture de l'engagement ou de la cession. Toutefois, aucune reprise n'est effectuée si la rupture de l'engagement ou la cession survient à la suite de l'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, du licenciement ou du décès du contribuable ou de l'un des membres du couple soumis à imposition commune.
+
+8. Les dispositions du présent o sont exclusives de celles prévues aux f à m du présent 1° et aux articles 31 bis, 199 decies I, 199 undecies A, 199 septvicies et 199 novovicies du présent code. Elles ne sont pas non plus applicables aux immeubles classés ou inscrits au titre des monuments historiques ou ayant reçu le label délivré par la " Fondation du patrimoine ", mentionnés au premier alinéa du 3° du I de l'article 156.
+
+9. Le présent o cesse de s'appliquer aux prorogations des conventions mentionnées aux articles L. 321-4 ou L. 321-8 du code de la construction et de l'habitation lorsque la prorogation intervient après le 1er janvier 2024.
+
+2° Pour les propriétés rurales :
+
+a) Les dépenses énumérées aux a à e du 1° ;
+
+b) (abrogé)
+
+c) Les dépenses d'amélioration non rentables afférentes aux propriétés bâties autres que les locaux d'habitation, effectivement supportées par le propriétaire. Sont considérées comme des dépenses d'amélioration non rentables les dépenses qui ne sont pas susceptibles d'entraîner une augmentation du fermage ;
+
+c bis) Dans les conditions fixées par décret, les dépenses d'amélioration et de construction, qui s'incorporent aux bâtiments d'exploitation rurale, destinées à satisfaire aux obligations prévues au titre Ier du livre V du code de l'environnement, relatif aux installations classées pour la protection de l'environnement ;
+
+c ter) Les dépenses engagées pour la construction d'un nouveau bâtiment d'exploitation rurale, destiné à remplacer un bâtiment de même nature, vétuste ou inadapté aux techniques modernes de l'agriculture, à condition que la construction nouvelle n'entraîne pas une augmentation du fermage ;
+
+c quater) Les dépenses d'amélioration afférentes aux propriétés non bâties et effectivement supportées par le propriétaire ;
+
+c quinquies) Les travaux de restauration et de gros entretien effectués sur des espaces naturels mentionnés aux articles L. 331-2, L. 332-2 à L. 332-2-2, L. 341-2 et L. 414-1 du code de l'environnement et dans leurs textes d'application, ainsi que des espaces mentionnés aux articles L. 121-23 et L. 121-50 du code de l'urbanisme, en vue de leur maintien en bon état écologique et paysager qui ont reçu l'accord préalable de l'autorité administrative compétente.
+
+d) (Abrogé)
+
+e) (Abrogé)
+
+II. – (Transféré sous l'article 156 II 1° ter).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ###### Article 31-0 bis
 
@@ -1023,6 +1298,285 @@ En cas de cession partielle des éléments mentionnés aux 1° ou 2°, la plus-v
 
 > LOI n° 2017-1775 du 28 décembre 2017 - art. 15 (V)
 
+###### Article 39
+
+1. Le bénéfice net est établi sous déduction de toutes charges, celles-ci comprenant, sous réserve des dispositions du 5, notamment :
+
+1° Les frais généraux de toute nature, les dépenses de personnel et de main-d'oeuvre, le loyer des immeubles dont l'entreprise est locataire.
+
+Toutefois les rémunérations ne sont admises en déduction des résultats que dans la mesure où elles correspondent à un travail effectif et ne sont pas excessives eu égard à l'importance du service rendu. Cette disposition s'applique à toutes les rémunérations directes ou indirectes, y compris les indemnités, allocations, avantages en nature et remboursements de frais.
+
+Une entreprise mettant à disposition de manière temporaire un salarié dans les conditions prévues à l'article L. 8241-3 du code du travail peut déduire les salaires, charges sociales afférentes et frais professionnels remboursés au salarié mis à disposition, même lorsqu'elle ne refacture que partiellement ces coûts à l'entreprise bénéficiaire de la mise à disposition. Le bénéfice de la déduction, pour la part excédant la refacturation, est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
+
+1° bis Pour les exercices clos à compter du 31 décembre 1987 et sous réserve des dispositions du 9, l'indemnité de congé payé calculée dans les conditions prévues aux articles L. 3141-24 à L. 3141-27 du code du travail, y compris les charges sociales et fiscales afférentes à cette indemnité.
+
+Par exception aux dispositions du premier alinéa et sur option irrévocable de l'entreprise, cette indemnité ainsi que les charges sociales et fiscales y afférentes revêtent du point de vue fiscal le caractère d'un salaire de substitution qui constitue une charge normale de l'exercice au cours duquel le salarié prend le congé correspondant. Cette option ne peut pas être exercée par les entreprises créées après le 31 décembre 1986. Elle est exercée avant l'expiration du délai de dépôt de la déclaration des résultats du premier exercice clos à compter du 31 décembre 1987.
+
+Pour les exercices clos avant le 31 décembre 1987, l'indemnité de congé payé calculée dans les conditions prévues aux articles L. 3141-24 à L. 3141-27 du code du travail revêt du point de vue fiscal le caractère d'un salaire de substitution qui constitue une charge normale de l'exercice au cours duquel le salarié prend le congé correspondant. Pour la détermination des résultats imposables des exercices clos du 1er janvier 1986 au 30 décembre 1987, il en est de même des charges sociales et fiscales afférentes à cette indemnité.
+
+Un décret fixe les modalités d'application de ces dispositions.
+
+1° ter Pour les emprunts contractés à compter du 1er janvier 1993, la fraction, courue au cours de l'exercice, de la rémunération égale à la différence entre les sommes ou valeurs à verser, autres que les intérêts, et celles reçues à l'émission, lorsque cette rémunération excède 10 % des sommes initialement mises à la disposition de l'emprunteur.
+
+Cette fraction courue est déterminée de manière actuarielle, selon la méthode des intérêts composés.
+
+Pour les emprunts dont le montant à rembourser est indexé, ces dispositions s'appliquent à la fraction de la rémunération qui est certaine dans son principe et son montant dès l'origine, si cette fraction excède 10 % des sommes initialement mises à la disposition de l'emprunteur. Elles ne sont pas applicables aux emprunts convertibles et à ceux dont le remboursement est à la seule initiative de l'emprunteur.
+
+1° quater Sur option irrévocable et globale de l'émetteur pour une période de deux ans, les frais d'émission des emprunts répartis par fractions égales ou au prorata de la rémunération courue, sur la durée des emprunts émis pendant cette période.
+
+En cas de remboursement anticipé d'un emprunt, de conversion ou d'échange, les frais d'émission non encore déduits sont admis en charge au prorata du capital remboursé, converti ou échangé.
+
+Ces dispositions ne sont pas applicables aux emprunts dont le remboursement est à la seule initiative de l'emprunteur.
+
+Un décret fixe les conditions d'application de ces dispositions, notamment en ce qui concerne les modalités d'option et les obligations déclaratives.
+
+2° Sauf s'ils sont pratiqués par une copropriété de navires, une copropriété de cheval de course ou d'étalon, les amortissements réellement effectués par l'entreprise, dans la limite de ceux qui sont généralement admis d'après les usages de chaque nature d'industrie, de commerce ou d'exploitation et compte tenu des dispositions de l'article 39 A, sous réserve des dispositions de l'article 39 B.
+
+Toutefois, ne sont pas admis en déduction les amortissements des fonds commerciaux.
+
+Par dérogation au deuxième alinéa du présent 2°, sont admis en déduction les amortissements constatés dans la comptabilité des entreprises au titre des fonds commerciaux lorsqu'ils sont acquis à compter du 1er janvier 2022 et jusqu'au 31 décembre 2029. Le présent alinéa ne s'applique pas aux fonds acquis auprès d'une entreprise liée au sens du 12 du présent article ou auprès d'une entreprise, y compris une entreprise individuelle, placée, dans les conditions définies au a du même 12, sous le contrôle de la même personne physique que l'entreprise qui acquiert le fonds.
+
+Les conséquences des déductions de la taxe sur la valeur ajoutée sur la comptabilisation et l'amortissement des biens sont déterminées par décret en Conseil d'Etat.
+
+3° Les intérêts servis aux associés à raison des sommes qu'ils laissent ou mettent à la disposition de la société, en sus de leur part du capital, quelle que soit la forme de la société, dans la limite de ceux calculés à un taux égal à la moyenne annuelle des taux effectifs moyens pratiqués par les établissements de crédit et les sociétés de financement pour des prêts à taux variable aux entreprises, d'une durée initiale supérieure à deux ans.
+
+Cette déduction est subordonnée à la condition que le capital ait été entièrement libéré.
+
+A compter du 1er janvier 1983, les produits des clauses d'indexation afférentes aux sommes mises ou laissées à la disposition d'une société par ses associés ou ses actionnaires sont assimilés à des intérêts.
+
+La rémunération mentionnée au 1° ter est retenue pour l'appréciation de la limitation prévue au premier alinéa.
+
+La limite prévue au premier alinéa n'est pas applicable aux intérêts afférents aux avances consenties par une société à une autre société lorsque la première possède, au regard de la seconde, la qualité de société-mère au sens de l'article 145 et que ces avances proviennent de sommes empruntées par offre au public sur le marché obligataire, à l'exception des offres mentionnées au 1° ou au 2° de l'article L. 411-2 du code monétaire et financier ou à l'article L. 411-2-1 du même code, ou par émission de titres de créances mentionnés au premier alinéa de l'article 124 B ; dans ce cas, les intérêts sont déductibles dans la limite des intérêts des ressources ainsi collectées par la société-mère pour le compte de sa ou de ses filiales. Ces dispositions sont applicables aux intérêts afférents aux ressources empruntées à compter du 1er janvier 1986. Elles cessent de s'appliquer pour la détermination des résultats imposables des exercices ouverts à compter du 1er janvier 1988.
+
+Les conditions d'application de l'alinéa précédent, notamment les obligations déclaratives des sociétés mentionnées, sont fixées par décret ;
+
+3° bis (Abrogé) ;
+
+4° Sous réserve des dispositions de l'article 153, les impôts à la charge de l'entreprise, mis en recouvrement au cours de l'exercice, à l'exception des impôts prélevés par un Etat ou territoire conformément aux stipulations d'une convention fiscale d'élimination des doubles impositions en matière d'impôt sur les revenus conclue par cet Etat ou territoire avec la France, de l'impôt complémentaire mentionné au deuxième alinéa de l'article 223 VJ, des taxes prévues aux articles 231 ter, 231 quater, 235 ter C, 235 ter X, 235 ter XB , 235 ter ZE bis et 990 G du présent code ainsi qu'au 1° de l'article L. 421-94 et à l'article L. 425-1 du code des impositions sur les biens et services et, pour les rappels de taxe sur la valeur ajoutée afférents à des opérations au titre desquelles la taxe due peut être totalement ou partiellement déduite par le redevable lui-même, du montant de la taxe déductible.
+
+Par exception aux dispositions du premier alinéa, lorsque, en application du huitième alinéa de l'article 1679 quinquies, un redevable réduit le montant du solde de cotisation foncière des entreprises du montant du dégrèvement attendu du plafonnement de la contribution économique territoriale due au titre de la même année, le montant de la cotisation foncière des entreprises déductible du bénéfice net est réduit dans les mêmes proportions. Corrélativement, le montant du dégrèvement ainsi déduit ne constitue pas un produit imposable, lorsqu'il est accordé ultérieurement.
+
+4° bis-Le prélèvement opéré au titre de l'article 4 modifié de la loi n° 51-675 du 24 mai 1951, relative à la construction navale, et faisant l'objet d'un ordre de versement émis au cours de l'exercice ;
+
+4° ter (Abrogé) ;
+
+4° quater (Abrogé) ;
+
+5° Les provisions constituées en vue de faire face à des pertes ou charges nettement précisées et que des événements en cours rendent probables, à condition qu'elles aient été effectivement constatées dans les écritures de l'exercice. Toutefois, ne sont pas déductibles les provisions que constitue une entreprise en vue de faire face au versement d'allocations en raison du départ à la retraite ou préretraite des membres ou anciens membres de son personnel, ou de ses mandataires sociaux. Les provisions pour pertes afférentes à des opérations en cours à la clôture d'un exercice ne sont déductibles des résultats de cet exercice qu'à concurrence de la perte qui est égale à l'excédent du coût de revient des travaux exécutés à la clôture du même exercice sur le prix de vente de ces travaux compte tenu des révisions contractuelles certaines à cette date. S'agissant des produits en stock à la clôture d'un exercice, les dépenses non engagées à cette date en vue de leur commercialisation ultérieure ne peuvent, à la date de cette clôture, être retenues pour l'évaluation de ces produits en application des dispositions du 3 de l'article 38, ni faire l'objet d'une provision pour perte.
+
+La dépréciation des oeuvres d'art inscrites à l'actif d'une entreprise peut donner lieu à la constitution d'une provision. Cette dépréciation doit être constatée par un expert agréé près les tribunaux lorsque le coût d'acquisition de l'oeuvre est supérieur à 7 600 €.
+
+Un décret fixe les règles d'après lesquelles des provisions pour fluctuation des cours peuvent être retranchées des bénéfices des entreprises dont l'activité consiste essentiellement à transformer directement des matières premières acquises sur les marchés internationaux ou des matières premières acquises sur le territoire national et dont les prix sont étroitement liés aux variations des cours internationaux.
+
+Pour les entreprises dont l'objet principal est de faire subir en France la première transformation au pétrole brut, le montant de la provision pour fluctuation des cours ne peut excéder 69 % de la limite maximale de la provision calculée conformément aux dispositions législatives et réglementaires en vigueur. L'excédent éventuel de la provision antérieurement constituée, par rapport à la nouvelle limite maximale calculée à la clôture du premier exercice auquel elle s'applique, est rapporté au bénéfice imposable de cet exercice. Ces dispositions s'appliquent pour la détermination des résultats des exercices clos à compter du 24 septembre 1975.
+
+Les dispositions des troisième et quatrième alinéas cessent de s'appliquer pour la détermination des résultats des exercices clos à compter du 31 décembre 1997. Les provisions pour fluctuation des cours inscrites au bilan à l'ouverture du premier exercice clos à compter de cette même date sont rapportées, par fractions égales, aux résultats imposables de ce même exercice et des deux exercices suivants.
+
+Toutefois, les dispositions de la dernière phrase de l'alinéa qui précède ne sont pas applicables au montant des provisions visées à la même phrase qui sont portées, à la clôture du premier exercice clos à compter du 31 décembre 1997, à un compte de réserve spéciale. Les sommes inscrites à cette réserve ne peuvent excéder 9 146 941 €.
+
+Les sommes prélevées sur la réserve mentionnée à l'alinéa précédent sont rapportées aux résultats de l'exercice en cours lors de ce prélèvement. Cette disposition n'est toutefois pas applicable :
+
+a) Si l'entreprise est dissoute ;
+
+b) Si la réserve est incorporée au capital ; en cas de réduction de capital avant la fin de la cinquième année suivant celle au cours de laquelle est intervenue l'incorporation au capital de la réserve, les sommes qui ont été incorporées au capital sont rapportées aux résultats de l'exercice au cours duquel intervient cette réduction. Le montant de la reprise est, s'il y a lieu, limité au montant de cette réduction ;
+
+c) En cas d'imputation de pertes sur la réserve spéciale, les pertes ainsi annulées cessent d'être reportables.
+
+Sous réserve des dispositions prévues au quatorzième alinéa, les entreprises peuvent, d'autre part, en ce qui concerne les variations de prix postérieures au 30 juin 1959, pratiquer en franchise d'impôt une provision pour hausse des prix lorsque, pour une matière ou un produit donné, il est constaté, au cours d'une période ne pouvant excéder deux exercices successifs clos postérieurement à cette date, une hausse de prix supérieure à 10 %. Le montant de la dotation à cette provision ne peut excéder 15 millions d'euros par période de douze mois, au titre de chaque exercice, majoré le cas échéant d'une fraction égale à 10 % de la dotation à cette provision déterminée dans les conditions prévues à la phrase précédente. Toutefois, pour les entreprises dont la durée moyenne de rotation des stocks, pondérée par matières et produits, est supérieure à un an, le plafond fixé à la phrase précédente est multiplié par cette durée moyenne, exprimée en mois, divisée par douze.
+
+La provision pratiquée à la clôture d'un exercice en application de l'alinéa précédent est rapportée de plein droit aux bénéfices imposables de l'exercice en cours à l'expiration de la sixième année suivant la date de cette clôture. Toutefois, la réintégration dans les bénéfices pourra être effectuée après la sixième année dans les secteurs professionnels où la durée normale de rotation des stocks est supérieure à trois ans. Dans ce dernier cas, les entreprises effectueront la réintégration dans un délai double de celui de la rotation normale des stocks.
+
+Un décret fixe les modalités d'application des deux alinéas qui précèdent.
+
+Les matières, produits ou approvisionnements existant en stock à la clôture de chaque exercice et qui peuvent donner lieu à la constitution de la provision pour fluctuation des cours prévue au troisième alinéa n'ouvrent pas droit à la provision pour hausse des prix.
+
+Les provisions qui, en tout ou en partie, reçoivent un emploi non conforme à leur destination ou deviennent sans objet au cours d'un exercice ultérieur sont rapportées aux résultats dudit exercice. Lorsque le rapport n'a pas été effectué par l'entreprise elle-même, l'administration peut procéder aux rectifications nécessaires dès qu'elle constate que les provisions sont devenues sans objet. Par dérogation, la provision constituée à raison d'un fonds commercial dont l'amortissement est admis en déduction en application du troisième alinéa du 2° du 1 du présent article est rapportée aux résultats imposables de chacun des exercices suivant celui au titre duquel elle a été déduite, pour un montant égal à la différence entre l'amortissement qui aurait été pratiqué si la provision n'avait pas été comptabilisée et l'amortissement effectivement comptabilisé à la clôture de l'exercice.
+
+Par dérogation aux dispositions des premier et quinzième alinéas, la provision pour dépréciation qui résulte éventuellement de l'estimation du portefeuille est soumise au régime fiscal des moins-values à long terme défini au 2 du I de l'article 39 quindecies ; si elle devient ultérieurement sans objet, elle est comprise dans les plus-values à long terme de l'exercice, visées au 1 du I de l'article 39 quindecies. La provision pour dépréciation constituée antérieurement, le cas échéant, sur des titres financiers prêtés n'est pas réintégrée ; elle doit figurer sur une ligne distincte au bilan et demeurer inchangée jusqu'à la restitution de ces titres.
+
+Toutefois, pour les exercices ouverts à partir du 1er janvier 1974, les titres de participation ne peuvent faire l'objet d'une provision que s'il est justifié d'une dépréciation réelle par rapport au prix de revient. Pour l'application de la phrase précédente, constituent des titres de participation les parts ou actions de sociétés revêtant ce caractère sur le plan comptable. Il en va de même des actions acquises en exécution d'une offre publique d'achat ou d'échange par l'entreprise qui en est l'initiatrice ainsi que des titres ouvrant droit au régime des sociétés mères à condition de détenir au moins 5 % des droits de vote de la société émettrice, si ces actions ou titres sont inscrits en comptabilité au compte de titres de participation ou à une subdivision spéciale d'un autre compte du bilan correspondant à leur qualification comptable.
+
+Les provisions pour dépréciation, en ce qui concerne les titres et actions susvisés, précédemment comptabilisées seront rapportées aux résultats des exercices ultérieurs à concurrence du montant des provisions de même nature constituées à la clôture de chacun de ces exercices ou, le cas échéant, aux résultats de l'exercice de cession.
+
+Toutefois, les dotations aux provisions pour dépréciation comptabilisées au titre de l'exercice sur l'ensemble des titres de participation définis au dix-septième alinéa ne sont pas déductibles à hauteur du montant des plus-values latentes existant à la clôture du même exercice sur les titres appartenant à cet ensemble. Pour l'application des dispositions de la phrase précédente, les plus-values latentes, qui s'entendent de la différence existant entre la valeur réelle de ces titres à la clôture de l'exercice et leur prix de revient corrigé des plus ou moins-values en sursis d'imposition sur ces mêmes titres, sont minorées du montant des provisions non admises en déduction au titre des exercices précédents en application de la même phrase et non encore rapportées au résultat à la clôture de l'exercice. Le montant des dotations ainsi non admis en déduction est affecté à chaque titre de participation provisionné à proportion des dotations de l'exercice comptabilisées sur ce titre. Le présent alinéa s'applique aux seuls titres de sociétés à prépondérance immobilière définies au a sexies-0 bis du I de l'article 219 pour la détermination des résultats des exercices ouverts à compter du 1er janvier 2007.
+
+Les dotations aux provisions non admises en déduction au titre d'un exercice et affectées à un titre de participation en application de l'alinéa précédent viennent minorer le montant des provisions pour dépréciation sur ce titre rapporté au résultat des exercices ultérieurs.
+
+La dépréciation de titres prêtés dans les conditions prévues à l'article L. 211-22 du code monétaire et financier ne peut donner lieu, de la part du prêteur ou de l'emprunteur, à la constitution d'une provision. De même le prêteur ne peut constituer de provision pour dépréciation de la créance représentative de ces titres ;
+
+La dépréciation des titres financiers qui sont l'objet d'une pension dans les conditions prévues par les articles L. 211-27 à L. 211-34 du code monétaire et financier, ne peut donner lieu, de la part du cessionnaire, à la constitution d'une provision déductible sur le plan fiscal.
+
+La dépréciation des titres qui font l'objet d'une remise en garantie dans les conditions prévues à l'article 38 bis-0 A bis ne peut donner lieu à la constitution d'une provision déductible sur le plan fiscal. De même, le constituant ne peut déduire de provision pour dépréciation de la créance représentative de ces titres.
+
+Par exception aux dispositions du seizième alinéa, la provision éventuellement constituée par une entreprise en vue de faire face à la dépréciation d'une participation dans une filiale implantée à l'étranger n'est admise sur le plan fiscal que pour la fraction de son montant qui excède les sommes déduites en application des dispositions de l'article 39 octies A et non rapportées au résultat de l'entreprise. Cette disposition s'applique pour la détermination des résultats des exercices ouverts à compter du 1er janvier 1988.
+
+Les dispositions de l'alinéa précédent sont également applicables à la fraction du montant de la provision pour dépréciation mentionnée à cet alinéa, qui excède les sommes déduites en application de l'article 39 octies D ; cette disposition s'applique pour la détermination des résultats des exercices ouverts à compter du 1er janvier 1992.
+
+La provision éventuellement constituée en vue de faire face à la dépréciation d'éléments d'actif non amortissables reçus lors d'une opération placée sous l'un des régimes prévus aux articles mentionnés au II de l'article 54 septies ou réévalués dans les conditions prévues à l'article 238 bis JB, est déterminée par référence à la valeur fiscale des actifs auxquels les éléments reçus se sont substitués ou à celle des actifs réévalués.
+
+La provision constituée par l'entreprise en vue de faire face à l'obligation de renouveler un bien amortissable dont elle assure l'exploitation est déductible, à la clôture de l'exercice, dans la limite de la différence entre le coût estimé de remplacement de ce bien à la clôture du même exercice et son prix de revient initial affectée d'un coefficient progressif. Ce coefficient est égal au quotient du nombre d'années d'utilisation du bien depuis sa mise en service sur sa durée totale d'utilisation.
+
+Les dotations à la provision visée au vingt-septième alinéa ne sont pas déductibles si elles sont passées après l'expiration du plan de renouvellement en vigueur au 15 septembre 1997 ou, pour les biens mis en service après cette date, après l'expiration du plan initial de renouvellement.
+
+La fraction de la provision pour renouvellement régulièrement constituée, figurant au bilan du dernier exercice clos avant le 31 décembre 1997 et qui, à la clôture des exercices suivants, est supérieure au montant déterminé en application des vingt-septième et vingt-huitième alinéas et n'a pas été utilisée, n'est pas rapportée au résultat de ces exercices, sous réserve des dispositions du quinzième alinéa.
+
+Lorsque le bien à renouveler ne fait pas l'objet de dotations aux amortissements déductibles pour la détermination du résultat imposable de l'entreprise, le prix de revient initial du bien est retenu pour une valeur nulle.
+
+Dans l'hypothèse où cette obligation de renouvellement est mise à la charge d'un tiers, les dispositions des vingt-septième à trentième alinéas sont applicables à celui-ci.
+
+Les provisions pour indemnités de licenciement constituées en vue de faire face aux charges liées aux licenciements pour motif économique ne sont pas déductibles des résultats des exercices clos à compter du 15 octobre 1997. Les provisions pour indemnités de licenciement constituées à cet effet et inscrites au bilan à l'ouverture du premier exercice clos à compter du 15 octobre 1997 sont rapportées aux résultats imposables de cet exercice.
+
+Les provisions constituées en vue de faire face au risque de change afférent aux prêts soumis, sur option, aux dispositions prévues au quatrième alinéa du 4 de l'article 38 ne sont pas déductibles du résultat imposable.
+
+Les dotations aux provisions pour dépréciation comptabilisées au titre de l'exercice sur l'ensemble des immeubles de placement ne sont pas déductibles à hauteur du montant des plus-values latentes sur ces mêmes immeubles existant à la clôture du même exercice. Pour l'application de cette disposition, constituent des immeubles de placement les biens immobiliers inscrits à l'actif immobilisé et non affectés par l'entreprise à sa propre exploitation industrielle, commerciale ou agricole ou à l'exercice d'une profession non commerciale, à l'exclusion des biens mis à la disposition ou donnés en location à titre principal à des entreprises liées au sens du 12 de l'article 39 affectant ce bien à leur propre exploitation. Pour l'application des dispositions de la première phrase, les plus-values latentes, qui s'entendent de la différence existant entre la valeur réelle de ces immeubles à la clôture de l'exercice et leur prix de revient corrigé des plus ou moins-values en sursis d'imposition sur les immeubles appartenant à cet ensemble, sont minorées du montant des provisions non admises en déduction au titre des exercices précédents en application de la même phrase et non encore rapportées au résultat à la clôture de l'exercice.
+
+Le montant total des dotations aux provisions non admises en déduction au titre de l'exercice en application de l'alinéa précédent vient minorer le montant total des provisions pour dépréciation des immeubles de placement rapporté au résultat des exercices ultérieurs.
+
+6° La contribution sociale de solidarité mentionnée à l'article L. 137-30 du code de la sécurité sociale et la taxe d'aide au commerce et à l'artisanat issue de l'article 3 modifié de la loi n° 72-657 du 13 juillet 1972 instituant des mesures en faveur de certaines catégories de commerçants et artisans âgés ;
+
+6° bis La taxe sur les vidéogrammes mentionnée à l'article L. 452-28 du code des impositions sur les biens et services, la taxe sur les services d'accès à des contenus audiovisuels à la demande mentionnée à l'article L. 453-25 du même code et la taxe sur la publicité diffusée au moyen de services de contenus audiovisuels à la demande mentionnée à l'article L. 454-16 du même code ;
+
+7° Les dépenses engagées dans le cadre de manifestations de caractère philanthropique, éducatif, scientifique, social, humanitaire, sportif, familial, culturel ou concourant à la mise en valeur du patrimoine artistique, à la défense de l'environnement naturel ou à la diffusion de la culture, de la langue et des connaissances scientifiques françaises, lorsqu'elles sont exposées dans l'intérêt direct de l'exploitation ;
+
+8° Les abandons de créances à caractère commercial consentis ou supportés dans le cadre d'un plan de sauvegarde ou de redressement ainsi que ceux consentis en application d'un accord constaté ou homologué dans les conditions prévues à l'article L. 611-8 du code de commerce ;
+
+9° (Abrogé).
+
+2. Les sanctions pécuniaires et pénalités de toute nature mises à la charge des contrevenants à des obligations légales ne sont pas admises en déduction des bénéfices soumis à l'impôt.
+
+Il en est de même du versement libératoire prévu à l'article L. 221-4 du code de l'énergie.
+
+2 bis. A compter de l'entrée en vigueur sur le territoire de la République de la convention sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales, les sommes versées ou les avantages octroyés, directement ou par des intermédiaires, au profit d'un agent public au sens du 4 de l'article 1er de ladite convention ou d'un tiers pour que cet agent agisse ou s'abstienne d'agir dans l'exécution de fonctions officielles, en vue d'obtenir ou conserver un marché ou un autre avantage indu dans des transactions commerciales internationales, ne sont pas admis en déduction des bénéfices soumis à l'impôt.
+
+3. Les allocations forfaitaires qu'une société attribue à ses dirigeants ou aux cadres de son entreprise pour frais de représentation et de déplacement sont exclues de ses charges déductibles pour l'assiette de l'impôt lorsque parmi ces charges figurent déjà les frais habituels de cette nature remboursés aux intéressés.
+
+Pour l'application de cette disposition, les dirigeants s'entendent, dans les sociétés de personnes et les sociétés en participation qui n'ont pas opté pour le régime fiscal des sociétés de capitaux, des associés en nom et des membres de ces sociétés.
+
+4. Qu'elles soient supportées directement par l'entreprise ou sous forme d'allocations forfaitaires ou de remboursements de frais, sont exclues des charges déductibles pour l'établissement de l'impôt, d'une part, les dépenses et charges de toute nature ayant trait à l'exercice de la chasse ainsi qu'à l'exercice non professionnel de la pêche et, d'autre part, les charges, à l'exception de celles ayant un caractère social, résultant de l'achat, de la location ou de toute autre opération faite en vue d'obtenir la disposition de résidences de plaisance ou d'agrément, ainsi que de l'entretien de ces résidences ; les dépenses et charges ainsi définies comprennent notamment les amortissements.
+
+Sauf justifications, les dispositions du premier alinéa sont applicables :
+
+1° A l'amortissement des véhicules de tourisme au sens de l'article L. 421-2 du code des impositions sur les biens et services pour la fraction de leur prix d'acquisition qui dépasse 18 300 € :
+
+a) Pour les véhicules immatriculés en recourant à la méthode de détermination des émissions de dioxyde de carbone dite WLTP au sens de l'article L. 421-6 du code des impositions sur les biens et services, la somme mentionnée au premier alinéa du présent 1° est de :
+
+-30 000 € si leurs émissions de dioxyde de carbone sont inférieures à 20 grammes par kilomètre ;
+
+-20 300 € si leurs émissions de dioxyde de carbone sont supérieures ou égales à 20 grammes et inférieures à 50 grammes par kilomètre ;
+
+-9 900 € si leurs émissions de dioxyde de carbone sont supérieures à 165 grammes pour ceux acquis avant le 1er janvier 2021 et à 160 grammes pour ceux acquis à compter de cette date.
+
+b) Pour les autres véhicules, la somme mentionnée au premier alinéa du présent 1° est de 30 000 € si les émissions sont inférieures à 20 grammes par kilomètre et de 20 300 € si les émissions de dioxyde de carbone sont supérieures ou égales à 20 grammes et inférieures à 60 grammes par kilomètre.
+
+Elle est ramenée à 9 900 € lorsque les émissions de dioxyde de carbone sont supérieures à :
+
+-155 grammes par kilomètre, pour ceux acquis entre le 1er janvier 2017 et le 31 décembre 2017 ;
+
+-150 grammes par kilomètre, pour ceux acquis entre le 1er janvier 2018 et le 31 décembre 2018 ;
+
+-140 grammes par kilomètre, pour ceux acquis entre le 1er janvier 2019 et le 31 décembre 2019 ;
+
+-135 grammes par kilomètre, pour ceux acquis entre le 1er janvier 2020 et le 31 décembre 2020 ;
+
+-130 grammes par kilomètre, pour ceux acquis à compter du 1er janvier 2021.
+
+2° En cas d'opérations de crédit bail ou de location, à l'exception des locations de courte durée n'excédant pas trois mois non renouvelables, portant sur des véhicules de tourisme au sens de l'article L. 421-2 du code des impositions sur les biens et services, à la part du loyer supportée par le locataire et correspondant à l'amortissement pratiqué par le bailleur pour la fraction du prix d'acquisition du véhicule qui excède les limites déterminées conformément au a.
+
+3° Aux dépenses de toute nature résultant de l'achat, de la location ou de toute autre opération faite en vue d'obtenir la disposition de yachts ou de bateaux de plaisance à voile ou à moteur ainsi que de leur entretien ; les amortissements sont regardés comme faisant partie de ces dépenses.
+
+La fraction de l'amortissement des véhicules de tourisme au sens de l'article L. 421-2 du code des impositions sur les biens et services exclue des charges déductibles par les limitations ci-dessus est néanmoins retenue pour la détermination des plus-values ou moins-values résultant de la vente ultérieure des véhicules ainsi amortis.
+
+Les dispositions du premier alinéa ne sont pas applicables aux charges exposées pour les besoins de l'exploitation et résultant de l'achat, de la location ou de l'entretien des demeures historiques classées ou inscrites au titre des monuments historiques, des résidences servant d'adresse ou de siège de l'entreprise en application des articles L. 123-10 et L. 123-11-1 du code de commerce, ou des résidences faisant partie intégrante d'un établissement de production et servant à l'accueil de la clientèle.
+
+5. Sont également déductibles les dépenses suivantes :
+
+a. Les rémunérations directes et indirectes, y compris les remboursements de frais versés aux personnes les mieux rémunérées ;
+
+b. Les frais de voyage et de déplacements exposés par ces personnes ;
+
+c. Les dépenses et charges afférentes aux véhicules et autres biens dont elles peuvent disposer en dehors des locaux professionnels ;
+
+d. Les dépenses et charges de toute nature afférentes aux immeubles qui ne sont pas affectés à l'exploitation ;
+
+e. Les cadeaux de toute nature, à l'exception des objets de faible valeur conçus spécialement pour la publicité ;
+
+f. Les frais de réception, y compris les frais de restaurant et de spectacles.
+
+Pour l'application de ces dispositions, les personnes les mieux rémunérées s'entendent, suivant que l'effectif du personnel excède ou non 200 salariés, des dix ou des cinq personnes dont les rémunérations directes ou indirectes ont été les plus importantes au cours de l'exercice.
+
+Les dépenses ci-dessus énumérées peuvent également être réintégrées dans les bénéfices imposables dans la mesure où elles sont excessives et où la preuve n'a pas été apportée qu'elles ont été engagées dans l'intérêt direct de l'entreprise.
+
+Lorsqu'elles augmentent dans une proportion supérieure à celle des bénéfices imposables ou que leur montant excède celui de ces bénéfices, l'administration peut demander à l'entreprise de justifier qu'elles sont nécessitées par sa gestion.
+
+5 bis. Les rémunérations différées visées au 4° du I de l'article L. 22-10-9 du code de commerce sont admises en déduction du bénéfice net dans la limite de trois fois le plafond annuel de la sécurité sociale par bénéficiaire.
+
+6. (périmé).
+
+7. (Abrogé).
+
+8. Si un fonds de commerce, un fonds artisanal ou l'un de leurs éléments incorporels non amortissables ou des parts sociales ou des actions de sociétés commerciales non négociables sur un marché réglementé sont loués dans les conditions prévues au 3 ou au 4 de l'article L. 313-7 du code monétaire et financier, la quote-part de loyers prise en compte pour la fixation du prix de vente convenu pour l'acceptation de la promesse unilatérale de vente n'est pas déductible pour l'assiette de l'impôt sur les bénéfices dû par le locataire. Elle doit être indiquée distinctement dans le contrat de crédit-bail.
+
+Un décret fixe les modalités d'application de ces dispositions, notamment les obligations déclaratives.
+
+9. L'indemnité de congé payé correspondant aux droits acquis durant la période neutralisée définie ci-après, calculée dans les conditions prévues aux articles L. 3141-24 à L. 3141-27 du code du travail, n'est pas déductible. Cette période neutralisée est celle qui est retenue pour le calcul de l'indemnité afférente aux droits acquis et non utilisés à l'ouverture du premier exercice clos à compter du 31 décembre 1987 ; sa durée ne peut être inférieure à celle de la période d'acquisition des droits à congé payé non utilisés à la clôture de cet exercice. L'indemnité correspondant à ces derniers droits est considérée comme déduite du point de vue fiscal.
+
+Ces dispositions s'appliquent aux charges sociales et fiscales attachées à ces indemnités.
+
+Un décret fixe les modalités d'application du présent 9.
+
+10. Si un immeuble est loué dans les conditions prévues au 2 de l'article L. 313-7 du code monétaire et financier, la quote-part de loyers prise en compte pour la détermination du prix de cession de l'immeuble à l'issue du contrat et se rapportant à des éléments non amortissables n'est pas déductible du résultat imposable du crédit-preneur.
+
+Toutefois, pour les opérations concernant les immeubles achevés après le 31 décembre 1995 et affectés à titre principal à usage de bureaux entrant dans le champ d'application de la taxe prévue à l'article 231 ter, autres que ceux situés dans les zones d'aide à finalité régionale et dans les zones de redynamisation urbaine, définis au A du 3 de l'article 42 de la loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire, la quote-part de loyer prise en compte pour la détermination du prix de cession de l'immeuble à l'issue du contrat n'est déductible du résultat imposable du crédit-preneur que dans la limite des frais d'acquisition de l'immeuble et de l'amortissement que le crédit-preneur aurait pu pratiquer s'il avait été propriétaire du bien objet du contrat.
+
+Pour l'application du premier alinéa, le loyer est réputé affecté au financement des différents éléments dans l'ordre suivant :
+
+a. D'abord aux frais supportés par le crédit-bailleur lors de l'acquisition de l'immeuble ;
+
+b. Ensuite aux éléments amortissables ;
+
+c. Enfin aux éléments non amortissables.
+
+Pour l'application des premier et deuxième alinéas, le prix convenu pour la cession de l'immeuble à l'issue du contrat est réputé affecté en priorité au prix de vente des éléments non amortissables.
+
+Lorsque le bien n'est pas acquis à l'issue du contrat ou lorsque le contrat de crédit-bail est résilié, les quotes-parts de loyers non déductibles prévues aux premier et deuxième alinéas sont admises en déduction du résultat imposable.
+
+Lorsque le contrat de crédit-bail est cédé, les quotes-parts de loyers non déductibles sont considérées comme un élément du prix de revient du contrat pour le calcul de la plus-value dans les conditions de l'article 39 duodecies A.
+
+11. (Périmé)
+
+12. Des liens de dépendance sont réputés exister entre deux entreprises :
+
+a-lorsque l'une détient directement ou par personne interposée la majorité du capital social de l'autre ou y exerce en fait le pouvoir de décision ;
+
+b-lorsqu'elles sont placées l'une et l'autre, dans les conditions définies au a, sous le contrôle d'une même tierce entreprise.
+
+(Alinéa disjoint).
+
+12 bis. (Abrogé)
+
+12 ter. Les redevances de concession de licences d'exploitation de droits de la propriété intellectuelle versées à une entreprise liée au sens du 12 qui n'est pas, au titre de l'exercice en cours, soumise à raison de ces mêmes redevances à un impôt sur le revenu ou sur les bénéfices dont le taux effectif est au moins égal à 25 % sont exclues des charges déductibles pour l'établissement de l'impôt à hauteur d'une fraction de leur montant. Cette fraction est égale au produit du montant des redevances par le rapport entre, au numérateur, la différence entre 25 % et le taux effectif d'imposition auquel ont été soumises les redevances et, au dénominateur, 25 %.
+
+Lorsque les redevances mentionnées au premier alinéa du présent 12 ter sont versées à une entreprise qui a pris en concession, directement ou par l'intermédiaire d'entreprises liées au sens du 12, les droits mentionnés au premier alinéa du présent 12 ter auprès d'une entreprise à laquelle elle est liée au sens du 12, les conditions de déductibilité de ces redevances sont appréciées au regard de leur taux effectif d'imposition constaté au niveau de cette dernière entreprise.
+
+Les deux premiers alinéas du présent 12 ter s'appliquent lorsque l'entreprise au niveau de laquelle est apprécié le taux d'imposition effectif des redevances :
+
+1° Est établie dans un Etat qui n'est ni membre de l'Union européenne, ni partie à l'accord sur l'Espace économique européen ;
+
+2° Et bénéficie, au titre des redevances mentionnées au premier alinéa, d'un régime fiscal considéré comme dommageable par l'Organisation de coopération et de développement économiques.
+
+13. Sont exclues des charges déductibles pour l'établissement de l'impôt les aides de toute nature consenties à une autre entreprise, à l'exception des aides à caractère commercial.
+
+Le premier alinéa ne s'applique pas aux aides consenties en application d'un accord constaté ou homologué dans les conditions prévues à l'article L. 611-8 du code de commerce ni aux aides consenties aux entreprises pour lesquelles une procédure de sauvegarde, de redressement judiciaire ou de liquidation judiciaire est ouverte.
+
+Les aides mentionnées au deuxième alinéa qui ne revêtent pas un caractère commercial sont déductibles à hauteur de la situation nette négative de l'entreprise qui en bénéficie et, pour le montant excédant cette situation nette négative, à proportion des participations détenues par d'autres personnes que l'entreprise qui consent les aides.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
+
 ###### Article 39 A
 
 1. L'amortissement des biens d'équipement, autres que les immeubles d'habitation, les chantiers et les locaux servant à l'exercice de la profession, acquis ou fabriqués à compter du 1er janvier 1960 par les entreprises industrielles, peut être calculé suivant un système d'amortissement dégressif, compte tenu de la durée d'amortissement en usage dans chaque nature d'industrie. Un décret en Conseil d'Etat fixe les modalités de l'amortissement dégressif.
@@ -1437,6 +1991,39 @@ I. - Les constructions qui s'incorporent à des installations de production agri
 II. - Les dispositions du présent article s'appliquent aux investissements réalisés avant le 1er janvier 2011.
 
 > LOI n°2008-1425 du 27 décembre 2008 - art. 9 (V)
+
+###### Article 39 quinquies G
+
+I. - Les entreprises d'assurances et de réassurances peuvent constituer en franchise d'impôt des provisions destinées à faire face aux charges exceptionnelles afférentes aux opérations qui garantissent les risques dus à des éléments naturels, le risque atomique, les risques de responsabilité civile dus à la pollution, les risques spatiaux, les risques liés aux attentats ou au terrorisme, les risques liés aux émeutes, les risques liés au transport aérien ainsi que les risques dus aux atteintes aux systèmes d'information et de communication.
+
+Les limites dans lesquelles les dotations annuelles à ces provisions peuvent être retranchées des bénéfices et celles du montant global de chaque provision sont fixées par décret (1), respectivement en fonction de l'importance des bénéfices techniques et du montant des primes ou cotisations, nettes de réassurances, de la catégorie de risques concernée.
+
+Chaque provision est affectée, dans l'ordre d'ancienneté des dotations annuelles, à la compensation des résultats techniques déficitaires de l'exercice, par catégorie de risques correspondante. Les dotations annuelles qui, dans un délai de dix ans, n'ont pu être utilisées conformément à cet objet sont rapportées au bénéfice imposable de la onzième année suivant celle de leur comptabilisation. Les dotations annuelles à la provision couvrant le risque atomique, les risques de responsabilité civile dus à la pollution, les risques liés aux attentats ou au terrorisme, les risques liés aux émeutes et les risques liés au transport aérien qui, dans un délai de quinze ans, n'ont pu être utilisées conformément à cet objet sont rapportées au bénéfice imposable de la seizième année suivant celle de leur comptabilisation.
+
+Les conditions de comptabilisation et de déclaration de ces provisions sont fixées par décret (2).
+
+II. - Les entreprises captives de réassurance mentionnées au 3° de l'article L. 350-2 du code des assurances détenues par une entreprise autre qu'une entreprise financière au sens du 12° de l'article L. 310-3 du même code et qui ont pour objet la fourniture d'une couverture de réassurance portant exclusivement sur les risques d'entreprises autres que des entreprises financières mentionnées au même article L. 310-3 peuvent constituer, en franchise d'impôt, une provision destinée à faire face aux charges afférentes aux opérations de réassurance acceptée dont les risques d'assurance relèvent des catégories des dommages aux biens professionnels et agricoles, des catastrophes naturelles, de la responsabilité civile générale, des pertes pécuniaires ainsi que des dommages et des pertes pécuniaires consécutifs aux atteintes aux systèmes d'information et de communication et des transports mentionnées à l'article A. 344-2 dudit code, dans sa rédaction en vigueur au 31 décembre 2022.
+
+La limite dans laquelle les dotations annuelles à cette provision peuvent être retranchées des bénéfices et celle du montant global de la provision sont fixées par décret, respectivement en fonction de l'importance des bénéfices techniques et de la moyenne sur les trois dernières années du minimum de capital requis au sens de l'article L. 352-5 du même code.
+
+Cette provision est affectée, dans l'ordre d'ancienneté des dotations annuelles, à la compensation globale du solde négatif du compte de résultat technique de l'exercice pour l'ensemble des risques correspondants. Les dotations annuelles qui, dans un délai de quinze ans, n'ont pu être utilisées conformément à cet objet sont rapportées au bénéfice imposable de la seizième année suivant celle de leur comptabilisation.
+
+Les risques ayant donné lieu à la constitution d'une provision dans les conditions prévues au premier alinéa du présent II ne peuvent pas donner lieu à la constatation d'une provision en application du I du présent article.
+
+Les conditions de comptabilisation et de déclaration de ces provisions sont fixées par décret.
+
+(1) Annexe II, art. 16 A et 16 B.
+
+(2) Annexe II, art. 16 C et 16 D.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)
 
 ###### Article 39 quinquies GA
 
@@ -3913,6 +4500,23 @@ Il en est de même des prestations de retraite servies sous forme de capital.
 
 > LOI n°2010-1658 du 29 décembre 2010 - art. 59
 
+###### Article 80
+
+Pour l'établissement de l'impôt, les gains réalisés dans l'exercice de leur profession par les travailleurs à domicile n'ayant pas d'autres concours que ceux prévus au 2° de l'article L. 7412-1 du code du travail et répondant pour le surplus à la définition donnée par les articles L. 7412-1, L. 7412-2 et L. 7413-2 du même code sont considérés comme des salaires.
+
+De même, sont considérés comme des salaires, pour l'établissement de l'impôt, les gains réalisés dans l'exercice de leur profession par les gérants non salariés répondant à la définition donnée par l'article L. 7322-2 du code du travail.
+
+Sont également imposées comme des traitements et salaires les rémunérations perçues par les dirigeants d'organismes mentionnés au deuxième alinéa de l'article L. 213-82 du code des impositions sur les biens et services lorsque le versement de ces rémunérations s'effectue dans le respect des conditions prévues par en application du même deuxième alinéa.
+
+Sont également imposées comme des traitements et salaires les indemnités, au-delà d'un million d'euros, perçues au titre du préjudice moral fixées par décision de justice.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
+
 ###### Article 80 bis
 
 I. L'avantage correspondant à la différence entre la valeur réelle de l'action à la date de levée d'une option accordée dans les conditions prévues aux articles L. 225-177 à L. 225-186 du code de commerce, et le prix de souscription ou d'achat de cette action est imposé dans la catégorie des traitements et salaires.
@@ -4497,6 +5101,87 @@ Ne sont pas soumises à l'impôt sur le revenu :
 ###### B : Détermination des bénéfices imposables
 
 
+###### Article 93
+
+1. Le bénéfice à retenir dans les bases de l'impôt sur le revenu est constitué par l'excédent des recettes totales sur les dépenses nécessitées par l'exercice de la profession. Sous réserve des dispositions de l'article 151 sexies, il tient compte des gains ou des pertes provenant soit de la réalisation des éléments d'actif affectés à l'exercice de la profession, soit des cessions de charges ou d'offices, ainsi que de toutes indemnités reçues en contrepartie de la cessation de l'exercice de la profession ou du transfert d'une clientèle.
+
+Les dépenses déductibles comprennent notamment :
+
+1° Le loyer des locaux professionnels. Lorsque le contribuable est propriétaire de locaux affectés à l'exercice de sa profession, aucune déduction n'est apportée, de ce chef, au bénéfice imposable ;
+
+2° Les amortissements effectués suivant les règles applicables en matière de bénéfices industriels et commerciaux ;
+
+3° Les loyers versés en exécution d'un contrat de crédit-bail ou de location portant sur des véhicules de tourisme au sens de l'article L. 421-2 du code des impositions sur les biens et services, à l'exclusion de la part de loyer visée au 4 de l'article 39 ;
+
+4° (Abrogé) ;
+
+5° (Abrogé) ;
+
+6° Les loyers versés en exécution d'un contrat de crédit-bail portant sur un immeuble, dans les conditions et limites fixées au 10 de l'article 39 ;
+
+7° Les droits de mutation à titre gratuit acquittés par les héritiers, donataires ou légataires d'une exploitation, pour la part des droits afférente à cette exploitation, et les intérêts payés en application des dispositions de l'article 1717, pour la même part ;
+
+8° (Abrogé)
+
+Les taxes prévues aux articles 231 ter et 231 quater ne sont pas déductibles du bénéfice imposable.
+
+1 bis. Les fonctionnaires qui sont autorisés à apporter leur concours scientifique à une entreprise qui assure la valorisation de leurs travaux au titre de l'article L. 531-8 du code de la recherche peuvent demander que le revenu provenant de cette activité soit soumis à l'impôt sur le revenu selon les règles prévues en matière de traitements et salaires. Cette option est subordonnée à la condition que les rémunérations perçues soient intégralement déclarées par l'entreprise qui les verse.
+
+La demande doit être adressée au service des impôts du lieu du domicile avant le 1er mars de l'année qui suit celle au titre de laquelle l'imposition est établie. L'option demeure valable tant qu'elle n'a pas été expressément dénoncée dans les mêmes conditions.
+
+1 ter. Les agents généraux d'assurances et leurs sous-agents peuvent demander que le revenu imposable provenant des commissions versées par les compagnies d'assurances qu'ils représentent, ès qualités, soit déterminé selon les règles prévues en matière de traitements et salaires.
+
+Ce régime est subordonné aux conditions suivantes :
+
+Les commissions reçues doivent être intégralement déclarées par les tiers ;
+
+Les intéressés ne doivent pas bénéficier d'autres revenus professionnels, à l'exception de courtages et autres rémunérations accessoires se rattachant directement à l'exercice de leur profession ;
+
+Le montant brut de ces courtages et rémunérations accessoires ne doit pas excéder 10 % du montant brut des commissions.
+
+La demande doit être adressée au service des impôts du lieu d'exercice de la profession avant le 1er mars de l'année au titre de laquelle l'imposition est établie. L'option demeure valable tant qu'elle n'a pas été expressément dénoncée dans les mêmes conditions.
+
+Les contribuables ayant demandé l'application de ce régime doivent joindre à leur déclaration annuelle un état donnant la ventilation des sommes reçues suivant les parties versantes.
+
+1 quater. Lorsqu'ils sont intégralement déclarés par les tiers, les produits de droits d'auteur perçus par les auteurs des œuvres de l'esprit mentionnées à l'article L. 112-2 du code de la propriété intellectuelle sont, sans préjudice de l'article 100 bis, soumis à l'impôt sur le revenu selon les règles prévues en matière de traitements et salaires.
+
+La déduction forfaitaire de 10 % pour frais professionnels, prévue au 3° de l'article 83, s'applique au montant brut des droits perçus diminué des cotisations payées au titre des régimes obligatoire et complémentaire obligatoire de sécurité sociale.
+
+2. Dans le cas de concession de licence d'exploitation d'un brevet, ou de cession ou de concession d'un procédé ou formule de fabrication par l'inventeur lui-même, il est appliqué sur les produits d'exploitation ou sur le prix de vente un abattement de 30 % pour tenir compte des frais exposés en vue de la réalisation de l'invention, lorsque les frais réels n'ont pas déjà été admis en déduction pour la détermination du bénéfice imposable, sauf application des dispositions du deuxième alinéa du I de l'article 93 quater.
+
+3. (Abrogé).
+
+4. (Transféré sous l'article 93 quater II).
+
+4 bis. (Abrogé).
+
+5. Pour l'application du 1, les parts de sociétés civiles de moyens constituent des éléments affectés à l'exercice de la profession.
+
+6. Les biens acquis à l'échéance des contrats mentionnés au III de l'article 93 quater constituent des éléments d'actif affectés à l'exercice de l'activité non commerciale pour l'application du présent article.
+
+7. (Abrogé).
+
+8. Sur demande expresse des contribuables soumis au régime de la déclaration contrôlée qui exercent une activité professionnelle au sens du 1 de l'article 92, les subventions visées à l'article 42 septies ne sont pas comprises dans les résultats de l'année en cours à la date de leur versement. Dans ce cas, elles sont imposables dans les conditions définies par ce dernier article.
+
+9. Les auteurs d'objets d'art au sens de l'article L. 252-4 du code des impositions sur les biens et services bénéficient d'un abattement de 50 % sur le montant de leur bénéfice imposable au titre de la première année d'activité ainsi que des quatre années suivantes.
+
+Ces dispositions s'appliquent aux revenus résultant de la cession des oeuvres mentionnées à l'alinéa précédent, ainsi que de la cession et de l'exploitation des droits patrimoniaux reconnus par la loi sur ces mêmes oeuvres, et perçus par les auteurs personnes physiques imposées selon le régime de la déclaration contrôlée.
+
+Les revenus provenant des opérations mentionnées aux articles L. 213-241 à L. 213-243 du code des impositions sur les biens et services ne bénéficient pas de l'abattement prévu au premier alinéa.
+
+L'abattement mentionné au premier alinéa ne peut excéder 50 000 € par an.
+
+Il ne s'applique pas en cas d'option pour le régime prévu à l'article 100 bis.
+
+10. Lorsque le montant total des sommes et indemnités perçues par les arbitres ou juges mentionnées au 6° du 2 de l'article 92 est inférieur, pour une année civile, à la limite définie au premier alinéa de l'article L. 241-16 du code de la sécurité sociale, plafonné à 14,5 % du montant annuel du plafond mentionné à l'article L. 241-3 du même code, ces sommes et indemnités sont exonérées.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ###### Article 93 A
 
 I. - A compter du 1er janvier 1996 et par dérogation aux dispositions de la première phrase du 1 de l'article 93, le bénéfice à retenir dans les bases de l'impôt peut, sur demande des contribuables soumis au régime de la déclaration contrôlée, être constitué de l'excédent des créances acquises sur les dépenses mentionnées au 1 de l'article 93 et engagées au cours de l'année d'imposition. L'option doit être exercée avant le 1er février de l'année au titre de laquelle l'impôt sur le revenu est établi ; elle s'applique tant qu'elle n'a pas été dénoncée dans les mêmes conditions.
@@ -4646,6 +5331,25 @@ Elle peut exiger la communication du livre-journal et du document prévus à l'a
 Si les renseignements et justifications fournis sont jugés insuffisants, l'administration détermine le bénéfice imposable et engage la procédure de rectification contradictoire prévue à l'article L 55 du livre des procédures fiscales.
 
 > Livre des procédures fiscales L75 (4è al. du CGI 98) · Ordonnance 2004-281 2004-12-25 art. 27 JORF 27 mars 2004 en vigueur le 1er juin 2004
+
+###### Article 99
+
+Les contribuables soumis obligatoirement au régime de la déclaration contrôlée ou qui désirent être imposés d'après ce régime sont tenus d'avoir un livre-journal servi au jour le jour et présentant le détail de leurs recettes et de leurs dépenses professionnelles.
+
+Le livre-journal tenu par les contribuables comporte, quelle que soit la profession exercée, l'identité déclarée par le client ainsi que le montant, la date et la forme du versement des honoraires.
+
+Ils doivent en outre tenir un document appuyé des pièces justificatives correspondantes, comportant la date d'acquisition ou de création et le prix de revient des éléments d'actif affectés à l'exercice de leur profession, le montant des amortissements effectués sur ces éléments, ainsi qu'éventuellement le prix et la date de cession de ces mêmes éléments.
+
+Ils doivent conserver ces registres ainsi que toutes les pièces justificatives selon les modalités prévues aux trois premiers alinéas du I et au I bis de l'article L. 102 B du livre des procédures fiscales.
+
+Par exception au premier alinéa, les exploitants individuels dont le montant annuel de recettes n'excède pas le seuil mentionné au troisième alinéa du c du III de l'article 302 septies A bis du présent code, au cours de l'année civile ou de l'année civile précédente, peuvent procéder, au cours de l'année, à l'enregistrement de leurs recettes et dépenses professionnelles sur le livre-journal en retenant la date de l'opération figurant sur le relevé qui leur est adressé par un établissement de crédit, sous réserve d'enregistrer toutes leurs recettes et dépenses de l'année au plus tard le dernier jour de celle-ci.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+>
+
+> Décret n° 2000-477 du 2 juin 2000 · LOI n°2025-127 du 14 février 2025 - art. 38 (V)
 
 ###### Article 100
 
@@ -5122,6 +5826,41 @@ Lorsque la personne mentionnée au premier alinéa du présent 3 n'est pas en me
 
 > Décret n°2026-562 du 29 juin 2026 - art. 2
 
+###### Article 119 ter
+
+1. La retenue à la source prévue au 2 de l'article 119 bis n'est pas applicable aux dividendes distribués à une personne morale qui remplit les conditions énumérées au 2 du présent article par une société ou un organisme soumis à l'impôt sur les sociétés au taux normal.
+
+2. Pour bénéficier de l'exonération prévue au 1, la personne morale doit justifier auprès du débiteur ou de la personne qui assure le paiement de ces revenus qu'elle est le bénéficiaire effectif des dividendes et qu'elle remplit les conditions suivantes :
+
+a) Avoir son siège de direction effective dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales et n'être pas considérée, aux termes d'une convention en matière de double imposition conclue avec un Etat tiers, comme ayant sa résidence fiscale hors de l'Union européenne ou de l'Espace économique européen ;
+
+b) Revêtir l'une des formes énumérées à la partie A de l'annexe I à la directive 2011/96/UE du Conseil du 30 novembre 2011 concernant le régime fiscal commun applicable aux sociétés mères et filiales d'Etats membres différents ou une forme équivalente lorsque la société a son siège de direction effective dans un Etat partie à l'accord sur l'Espace économique européen ;
+
+c) Détenir directement, de façon ininterrompue depuis deux ans ou plus et en pleine propriété ou en nue-propriété, 10 % au moins du capital de la personne morale qui distribue les dividendes, ou prendre l'engagement de conserver cette participation de façon ininterrompue pendant un délai de deux ans au moins et désigner, dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier du code des impositions sur les biens et service, un représentant qui est responsable du paiement de la retenue à la source visée au 1 en cas de non-respect de cet engagement ;
+
+Le taux de participation mentionné au premier alinéa du présent c est ramené à 5 % lorsque la personne morale qui est le bénéficiaire effectif des dividendes détient des participations satisfaisant aux conditions prévues à l'article 145 et se trouve privée de toute possibilité d'imputer la retenue à la source prévue au 2 de l'article 119 bis ;
+
+d) Etre passible, dans l'Etat membre de l'Union européenne ou dans l'Etat partie à l'accord sur l'Espace économique européen où elle a son siège de direction effective, de l'impôt sur les sociétés de cet Etat, sans possibilité d'option et sans en être exonérée ;
+
+e) (abrogé).
+
+2 bis. Les dispositions du 1 s'appliquent aux dividendes distribués aux établissements stables des personnes morales remplissant les conditions fixées au 2, lorsque ces établissements stables sont situés en France, dans un autre Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales.
+
+3. Le 1 ne s'applique pas aux dividendes distribués dans le cadre d'un montage ou d'une série de montages qui, ayant été mis en place pour obtenir, à titre d'objectif principal ou au titre d'un des objectifs principaux, un avantage fiscal allant à l'encontre de l'objet ou de la finalité de ce même 1, n'est pas authentique compte tenu de l'ensemble des faits et circonstances pertinents.
+
+Un montage peut comprendre plusieurs étapes ou parties.
+
+Pour l'application du présent 3, un montage ou une série de montages est considéré comme non authentique dans la mesure où ce montage ou cette série de montages n'est pas mis en place pour des motifs commerciaux valables qui reflètent la réalité économique.
+
+4. Un décret précise en tant que de besoin les modalités d'application des présentes dispositions.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
+
 ###### Article 119 quater
 
 1. La retenue à la source prévue au 1 de l'article 119 bis ainsi que le prélèvement prévu au III de l'article 125 A ne sont pas applicables aux intérêts entendus, pour l'application du présent article, comme les revenus des créances de toute nature, à l'exclusion des pénalités pour paiement tardif, payés par une société anonyme, une société par actions simplifiée, une société en commandite par actions, une société à responsabilité limitée, un établissement public à caractère industriel ou commercial ou une entreprise publique qui est passible de l'impôt sur les sociétés sans en être exonéré ou un établissement stable satisfaisant aux mêmes conditions d'imposition et dépendant d'une personne morale qui remplit les conditions énumérées aux a à c du 2, à une personne morale qui est son associée ou à un établissement stable dépendant d'une personne morale qui est son associée.
@@ -5355,6 +6094,19 @@ L'impôt est dû par le seul fait, soit du paiement des intérêts, de quelque m
 En cas de capitalisation des intérêts d'un prix de vente de fonds de commerce, le fait générateur de l'impôt est reporté à la date du paiement effectif des intérêts.
 
 > Loi - art. 57 (M) JORF 31 décembre 1991 · Décret 92-836 1992-08-27 · Réponse ministérielle 1997-05-26 5I-6-97
+
+###### Article 125-00 A
+
+La perte en capital subie, par une personne physique dans le cadre de la gestion de son patrimoine privé, en cas de non-remboursement d'un prêt consenti dans les conditions prévues au 7 de l'article L. 511-6 du code monétaire et financier ou d'un prêt à titre gratuit mentionné à l'article L. 548-1 du même code est imputable, à compter de l'année au cours de laquelle la créance du prêteur devient définitivement irrécouvrable au sens du second alinéa de l'article L. 213-70 du code des impositions sur les biens et services, sur les intérêts générés par des prêts consentis dans les mêmes conditions et perçus au cours de la même année ou des cinq années suivantes.
+
+Pour l'application du premier alinéa, le montant total des pertes imputables ne peut excéder 8 000 € au titre d'une même année.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ###### 4 bis : Prélèvement sur les produits de bons ou contrats de capitalisation
 
@@ -7181,6 +7933,37 @@ Le vendeur ou l'exportateur peut opter pour le régime défini à l'article 150 
 >
 
 > CGI 150 V quinquies · LOI n°2013-1278 du 29 décembre 2013 - art. 19 (V)
+
+###### Article 150 VM
+
+I. – Une déclaration, conforme à un modèle établi par l'administration, retrace, selon le cas, les éléments servant à la liquidation de la taxe ou l'option prévue à l'article 150 VL. Elle est déposée :
+
+1° Pour les cessions réalisées avec la participation d'un intermédiaire domicilié fiscalement en France ou, en l'absence d'intermédiaire, lorsque l'acquéreur est un assujetti à la taxe sur la valeur ajoutée établi en France, par cet intermédiaire ou cet acquéreur, au service des impôts chargé du recouvrement dont il dépend ou, lorsqu'il s'agit d'un officier ministériel, au service des impôts chargé du recouvrement compétent pour l'enregistrement de l'acte lorsqu'il doit être présenté à cette formalité, dans le délai prévu par l'article 635.
+
+Toutefois, lorsqu'il est assujetti à la taxe sur la valeur ajoutée, l'intermédiaire, l'acquéreur ou l'officier ministériel constate la taxe dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+2° Pour les exportations ou pour les cessions dans un pays tiers de biens exportés temporairement, par l'exportateur à la recette des douanes compétente pour cette exportation, lors de l'accomplissement des formalités douanières ;
+
+3° Pour les autres cessions, par le vendeur au service des impôts chargé du recouvrement dont il relève dans un délai d'un mois à compter de la cession.
+
+II. – La taxe est acquittée lors du dépôt de la déclaration.
+
+III. – Le recouvrement de la taxe s'opère :
+
+1° Pour les cessions réalisées avec la participation d'un intermédiaire ou, en l'absence d'intermédiaire, lorsque l'acquéreur est un assujetti à la taxe sur la valeur ajoutée établi en France, dans les conditions prévues par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services ;
+
+2° Pour les exportations et les cessions dans un pays tiers de biens exportés temporairement, selon les dispositions prévues par la législation douanière en vigueur ;
+
+3° Pour les autres cessions, selon les règles, garanties et sanctions prévues au titre IV du livre des procédures fiscales pour les impôts recouvrés par les comptables publics compétents.
+
+IV. – Les réclamations sont présentées, instruites et jugées dans les conditions prévues par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services si la taxe est recouvrée par les comptables de la direction générale des finances publiques et dans les conditions prévues par les dispositions du code des douanes qui sont applicables aux droits de douanes si la taxe est recouvrée par les receveurs des douanes.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 150 V sexies · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ##### VIII : Dispositions communes aux différentes catégories de revenus
 
@@ -11708,6 +12491,274 @@ V. – Le présent article est applicable lorsque l'achèvement du logement ou d
 
 > Décret n°2024-496 du 30 mai 2024 - art. 1
 
+###### Article 199 septvicies
+
+I. – 1. Les contribuables domiciliés en France au sens de l'article 4 B qui acquièrent, entre le 1er janvier 2009 et le 31 décembre 2012, un logement neuf ou en l'état futur d'achèvement bénéficient d'une réduction d'impôt sur le revenu à condition qu'ils s'engagent à le louer nu à usage d'habitation principale pendant une durée minimale de neuf ans.
+
+2. La réduction d'impôt s'applique dans les mêmes conditions :
+
+a) Au logement que le contribuable fait construire et qui fait l'objet d'un dépôt de demande de permis de construire entre le 1er janvier 2009 et le 31 décembre 2012 ;
+
+b) Au logement que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait ou qui a fait l'objet, entre ces mêmes dates, de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services ;
+
+c) Au logement qui ne satisfait pas aux caractéristiques de décence, prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait l'objet, entre ces mêmes dates, de travaux de réhabilitation définis par décret permettant au logement d'acquérir des performances techniques voisines de celles d'un logement neuf ou que le contribuable acquiert en 2012 et qui a fait l'objet, entre ces mêmes dates, de tels travaux ;
+
+d) Au local affecté à un usage autre que l'habitation que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait l'objet, entre ces mêmes dates, de travaux de transformation en logement ou que le contribuable acquiert en 2012 et qui a fait l'objet, entre ces mêmes dates, de tels travaux.
+
+3. L'achèvement du logement doit intervenir dans les trente mois qui suivent la date de la déclaration d'ouverture de chantier dans le cas d'un logement acquis en l'état futur d'achèvement ou la date de l'obtention du permis de construire dans le cas d'un logement que le contribuable fait construire. L'achèvement des travaux mentionnés aux b, c et d du 2 doit intervenir au plus tard le 31 décembre de la deuxième année qui suit celle de l'acquisition du local ou du logement concerné.
+
+4. L'application de la présente réduction d'impôt est, au titre de l'acquisition ou de la construction d'un logement, exclusive, pour le même logement, de la déduction au titre de l'amortissement prévue au h du 1° du I de l'article 31.
+
+La location ne peut pas être conclue avec un membre du foyer fiscal ou, si le logement est la propriété d'une société non soumise à l'impôt sur les sociétés, avec l'un de ses associés ou avec un membre du foyer fiscal de l'un de ses associés.
+
+La location du logement consentie à un organisme public ou privé qui le donne en sous-location nue à usage d'habitation principale à une personne autre que l'une de celles mentionnées au deuxième alinéa du présent 4 ne fait pas obstacle au bénéfice de la réduction d'impôt à la condition que cet organisme ne fournisse aucune prestation hôtelière ou parahôtelière.
+
+La réduction d'impôt n'est pas applicable aux logements dont le droit de propriété est démembré ou aux logements appartenant à une société non soumise à l'impôt sur les sociétés dont le droit de propriété des parts est démembré. Elle n'est pas non plus applicable aux immeubles classés ou inscrits au titre des monuments historiques ou ayant reçu le label délivré par la Fondation du patrimoine, mentionnés au premier alinéa du 3° du I de l'article 156, et aux logements financés au moyen d'un prêt mentionné à l'article D. 331-1 du code de la construction et de l'habitation ayant fait l'objet d'un dépôt de permis de construire à compter du 1er janvier 2010.
+
+II. – La réduction d'impôt n'est applicable qu'aux logements dont les caractéristiques thermiques et la performance énergétique atteignent les résultats minimaux définis en application des articles L. 171-1 et L. 172-1 du code de la construction et de l'habitation. Le respect de cette condition est justifié par le contribuable selon des modalités définies par décret.
+
+Le premier alinéa s'applique à compter du 1er janvier 2010.
+
+Toutefois, pour les logements acquis neufs ou en l'état futur d'achèvement par le contribuable ou que celui-ci fait construire, qui font l'objet d'un dépôt de demande de permis de construire du 1er janvier au 31 décembre 2012, et pour les autres logements, qui font l'objet, au titre des travaux mentionnés aux b, c et d du 2 du I, d'un dépôt de demande de permis de construire entre ces mêmes dates, la réduction d'impôt s'applique à la condition que le contribuable justifie du respect d'un niveau de performance énergétique globale fixé par décret en fonction du type de logement concerné et supérieur à celui qu'impose la législation en vigueur.
+
+III. – L'engagement de location mentionné au I doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cet engagement prévoit que le loyer ne doit pas excéder un plafond fixé par le décret prévu au troisième alinéa du h du 1° du I de l'article 31.
+
+IV. – La réduction d'impôt est calculée sur le prix de revient du logement retenu dans la limite de plafonds par mètre carré de surface habitable fixés par décret en fonction de la localisation du logement et sans pouvoir dépasser 300 000 €.
+
+Le taux de la réduction d'impôt est de :
+
+– 25 % pour les logements acquis ou construits en 2009 et en 2010 ;
+
+– 13 % pour les logements acquis ou construits en 2011 ;
+
+Toutefois, lorsque le contribuable acquiert ou fait construire un logement neuf à raison duquel il justifie du niveau de performance énergétique globale mentionné au dernier alinéa du II, ce taux est porté à 22 % ;
+
+– 13 % pour les logements acquis en 2012 qui font l'objet d'un dépôt de demande de permis de construire au plus tard le 31 décembre 2011 et pour lesquels le contribuable justifie du niveau de performance énergétique globale mentionné au dernier alinéa du II.
+
+Toutefois, pour les logements qui font l'objet d'un dépôt de permis de construire au plus tard le 31 décembre 2011 pour lesquels le contribuable ne justifie pas d'un tel niveau de performance énergétique globale, la réduction d'impôt s'applique au taux de 6 % ;
+
+– 13 % pour les logements acquis ou construits en 2012 qui font l'objet d'un dépôt de demande de permis de construire à compter du 1er janvier 2012.
+
+Lorsque le logement est détenu en indivision, chaque indivisaire bénéficie de la réduction d'impôt dans la limite de la quote-part du prix de revient correspondant à ses droits dans l'indivision.
+
+Lorsque le logement est la propriété d'une société non soumise à l'impôt sur les sociétés autre qu'une société civile de placement immobilier, le contribuable bénéficie de la réduction d'impôt dans la limite de la quote-part du prix de revient correspondant à ses droits sur le logement concerné. Il s'engage à conserver ses parts jusqu'au terme de l'engagement de location mentionné au I.
+
+Au titre d'une même année d'imposition, le contribuable ne peut bénéficier de la réduction d'impôt qu'à raison de l'acquisition, de la construction ou de la transformation d'un seul logement.
+
+La réduction d'impôt est répartie sur neuf années. Elle est accordée au titre de l'année d'achèvement du logement ou de son acquisition si elle est postérieure et imputée sur l'impôt dû au titre de cette même année puis sur l'impôt dû au titre de chacune des huit années suivantes à raison d'un neuvième de son montant total au titre de chacune de ces années.
+
+Lorsque la fraction de la réduction d'impôt imputable au titre d'une année d'imposition excède l'impôt dû par le contribuable au titre de cette même année, le solde peut être imputé sur l'impôt sur le revenu dû au titre des années suivantes jusqu'à la sixième année inclusivement pour autant que l'immeuble soit maintenu à la location pendant lesdites années.
+
+Lorsque la réduction d'impôt est acquise au titre d'un local affecté à un usage autre que l'habitation et que le contribuable transforme en logement, d'un logement ne satisfaisant pas aux caractéristiques de décence prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 et faisant l'objet de travaux de réhabilitation définis par décret permettant aux logements d'acquérir des performances techniques voisines de celles des logements neufs ou d'un logement qui fait l'objet de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services, elle est calculée sur le prix d'acquisition du local ou du logement augmenté du montant des travaux et elle est accordée au titre de l'année d'achèvement de ces travaux.
+
+V. – Lorsque le logement reste loué, à l'issue de la période couverte par l'engagement de location mentionnée au I, dans les conditions mentionnées au deuxième alinéa du l du 1° du I de l'article 31, par période de trois ans, le contribuable continue à bénéficier de la réduction d'impôt prévue au présent article pendant au plus six années supplémentaires. Dans ce cas, la réduction d'impôt annuelle est égale à 4 % du prix de revient du logement par période triennale, imputée à raison d'un tiers de son montant sur l'impôt dû au titre de chacune des années comprises dans ladite période.
+
+VI. – Un contribuable ne peut, pour un même logement ou une même souscription de parts, bénéficier à la fois de l'une des réductions d'impôt prévues aux articles 199 decies E à 199 decies G, 199 decies I, 199 undecies A ou 199 tervicies et des dispositions du présent article.
+
+Les dépenses de travaux retenues pour le calcul de la réduction d'impôt prévue au présent article ne peuvent faire l'objet d'une déduction pour la détermination des revenus fonciers.
+
+VII. – La réduction d'impôt obtenue fait l'objet d'une reprise au titre de l'année au cours de laquelle intervient :
+
+1° La rupture de l'engagement de location ou de l'engagement de conservation des parts mentionné aux I, IV ou VIII ;
+
+2° Le démembrement du droit de propriété de l'immeuble concerné ou des parts. Toutefois, aucune remise en cause n'est effectuée lorsque le démembrement de ce droit ou le transfert de la propriété du bien résulte du décès de l'un des membres du couple soumis à imposition commune et que le conjoint survivant attributaire du bien ou titulaire de son usufruit s'engage à respecter les engagements prévus au I et, le cas échéant, au VIII, dans les mêmes conditions et selon les mêmes modalités, pour la période restant à courir à la date du décès.
+
+VIII. – La réduction d'impôt est applicable, dans les mêmes conditions, à l'associé d'une société civile de placement immobilier régie par les articles L. 214-114 et suivants du code monétaire et financier dont la quote-part de revenu est, en application de l'article 8, soumise en son nom à l'impôt sur le revenu dans la catégorie des revenus fonciers.
+
+Le taux de la réduction d'impôt est de :
+
+– 25 % pour les souscriptions réalisées en 2009 et en 2010 ;
+
+– 13 % pour les souscriptions réalisées en 2011 ;
+
+Toutefois, lorsque 95 % de la souscription sert exclusivement à financer les logements mentionnés au cinquième alinéa du IVce taux est porté à 22 % ;
+
+– 13 % pour les souscriptions réalisées en 2012, à la condition que 95 % de la souscription serve exclusivement à financer des logements qui font l'objet d'un dépôt de demande de permis de construire au plus tard le 31 décembre 2011 et qui respectent le niveau de performance énergétique globale mentionné au dernier alinéa du II.
+
+Toutefois, pour les souscriptions réalisées en 2012 autres que celles mentionnées au sixième alinéa qui servent à financer des logements qui ont fait l'objet d'un dépôt de demande de permis de construire au plus tard le 31 décembre 2011, la réduction d'impôt s'applique au taux de 6 % ;
+
+– 13 % pour les souscriptions réalisées en 2012 qui servent à financer des logements faisant l'objet d'un dépôt de demande de permis de construire à compter du 1er janvier 2012.
+
+La réduction d'impôt, qui n'est pas applicable aux titres dont le droit de propriété est démembré, est subordonnée à la condition que 95 % de la souscription serve exclusivement à financer un investissement pour lequel les conditions d'application du présent article sont réunies. En outre, la société doit prendre l'engagement de louer le logement dans les conditions prévues au présent article. L'associé doit s'engager à conserver la totalité de ses titres jusqu'au terme de l'engagement de location souscrit par la société. Le produit de la souscription annuelle doit être intégralement investi dans les dix-huit mois qui suivent la clôture de celle-ci.
+
+Au titre d'une année d'imposition, le montant de la souscription ouvrant droit à la réduction d'impôt ne peut pas excéder, pour un même contribuable, la somme de 300 000 €.
+
+La réduction d'impôt est répartie sur neuf années. Elle est accordée au titre de l'année de la souscription et imputée sur l'impôt dû au titre de cette même année puis sur l'impôt dû au titre de chacune des huit années suivantes à raison d'un neuvième de son montant total au titre de chacune de ces années.
+
+Lorsque la fraction de la réduction d'impôt imputable au titre d'une année d'imposition excède l'impôt dû par le contribuable au titre de cette même année, le solde peut être imputé sur l'impôt sur le revenu dû au titre des années suivantes jusqu'à la sixième année inclusivement pour autant que l'immeuble soit maintenu à la location pendant lesdites années.
+
+L'application de la présente réduction d'impôt est, au titre d'une même souscription de parts, exclusive de la déduction au titre de l'amortissement prévue à l'article 31 bis.
+
+IX. – Le montant total des dépenses retenu pour l'application du présent article au titre, d'une part, de l'acquisition, de la construction ou de la transformation d'un logement et, d'autre part, de souscriptions de titres, ne peut excéder globalement 300 000 € par contribuable et pour une même année d'imposition.
+
+X. – A compter de la publication d'un arrêté des ministres chargés du budget et du logement classant les communes par zones géographiques en fonction de l'offre et de la demande de logements, la réduction d'impôt prévue au présent article n'est plus accordée au titre des logements situés dans des communes classées dans des zones géographiques ne se caractérisant pas par un déséquilibre entre l'offre et la demande de logements et acquis à compter du lendemain de la date de publication de cet arrêté.
+
+Toutefois, cette réduction d'impôt est également acquise au titre des logements situés dans les communes mentionnées au premier alinéa lorsqu'elles ont fait l'objet d'un agrément délivré par le ministre chargé du logement, dans des conditions définies par décret, après avis du maire de la commune d'implantation ou du président de l'établissement public de coopération intercommunale territorialement compétent en matière d'urbanisme. La décision du ministre de délivrer ou non l'agrément doit tenir compte des besoins en logements adaptés à la population.
+
+XI.-Les investissements mentionnés aux I et VIII et afférents à des logements situés dans les départements d'outre-mer, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna ou à des souscriptions employées dans les conditions définies au neuvième alinéa du VIII pour le financement de tels logements ouvrent droit à la réduction d'impôt prévue au présent article dans les mêmes conditions, sous réserve des adaptations prévues au présent XI.
+
+a) Pour ces investissements, le taux de la réduction est égal :
+
+1° A 36 % pour les logements acquis ou construits et pour les souscriptions réalisées entre la date de promulgation de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer et le 31 décembre 2011 ;
+
+2° A 24 % pour les logements acquis ou construits et pour les souscriptions réalisées en 2012 ;
+
+3° (Abrogé).
+
+b) Pour les investissements réalisés à compter du 1er janvier 2011 afférents à des logements situés en Nouvelle-Calédonie, en Polynésie française ou dans les îles Wallis et Futuna :
+
+1° La durée minimale de l'engagement de location prévu au premier alinéa du I est fixée à cinq ans ;
+
+2° Le nombre d'années, mentionné, selon le cas, au douzième alinéa du IV ou au onzième alinéa du VIII, sur lequel est répartie la réduction d'impôt, est fixé à cinq ;
+
+3° La réduction d'impôt accordée, selon le cas, au titre de l'année d'achèvement du logement ou de son acquisition si elle est postérieure, comme mentionné au douzième alinéa du IV, ou au titre de la souscription, comme mentionné au onzième alinéa du VIII, est imputée sur l'impôt dû au titre de cette même année puis sur l'impôt dû au titre de chacune des quatre années suivantes à raison d'un cinquième de son montant total au titre de chacune de ces années.
+
+Le dernier alinéa du II n'est pas applicable au présent XI.
+
+Pour l'application du présent XI, le plafond de loyer mentionné au III ainsi que les conditions mentionnées au deuxième alinéa du l du 1° du I de l'article 31 peuvent être adaptés par décret.
+
+XII.-Le présent article est applicable lorsque l'achèvement du logement ou des travaux de réhabilitation ou de transformation intervient au plus tard le 1er juillet 2025.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+###### Article 199 novovicies
+
+I. – A. – Les contribuables qui acquièrent, entre le 1er janvier 2013 et le 31 décembre 2024, alors qu'ils sont domiciliés en France au sens de l'article 4 B, un logement neuf ou en l'état futur d'achèvement dans un bâtiment d'habitation collectif bénéficient d'une réduction d'impôt sur le revenu à condition qu'ils s'engagent à le louer nu à usage d'habitation principale pendant une durée minimale fixée, sur option du contribuable, à six ans ou à neuf ans. Cette option, qui est exercée lors du dépôt de la déclaration des revenus de l'année d'achèvement de l'immeuble ou de son acquisition si elle est postérieure, est irrévocable pour le logement considéré.
+
+La réduction d'impôt s'applique, dans les mêmes conditions, à l'associé d'une société non soumise à l'impôt sur les sociétés, autre qu'une société civile de placement immobilier, lorsque l'acquisition du logement est réalisée, alors que l'associé est domicilié en France au sens du même article 4 B, par l'intermédiaire d'une telle société et à la condition que le porteur de parts s'engage à conserver la totalité de ses titres jusqu'à l'expiration de l'engagement de location mentionné au premier alinéa.
+
+B. – La réduction d'impôt s'applique également dans les mêmes conditions :
+
+1° Au logement situé dans un bâtiment d'habitation collectif que le contribuable fait construire et qui fait l'objet d'un dépôt de demande de permis de construire entre le 1er janvier 2013 et le 31 décembre 2024 ;
+
+2° Au logement que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services ;
+
+3° Au logement qui ne satisfait pas aux caractéristiques de décence, prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux de réhabilitation, définis par décret, permettant au logement d'acquérir des performances techniques voisines de celles d'un logement neuf ;
+
+4° Au local affecté à un usage autre que l'habitation que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux de transformation en logement.
+
+5° Au logement que le contribuable acquiert entre le 1er janvier 2019 et le 31 décembre 2027 et qui fait ou qui a fait l'objet de travaux d'amélioration définis par décret, ainsi qu'au local affecté à un usage autre que l'habitation que le contribuable acquiert entre le 1er janvier 2019 et le 31 décembre 2027 et qui fait ou qui a fait l'objet de travaux de transformation en logement. Le montant des travaux, facturés par une entreprise, doit représenter au moins 25 % du coût total de l'opération.
+
+C. – L'achèvement du logement doit intervenir dans les trente mois qui suivent la date de la signature de l'acte authentique d'acquisition, dans le cas d'un logement acquis en l'état futur d'achèvement, ou la date de l'obtention du permis de construire, dans le cas d'un logement que le contribuable fait construire.
+
+Pour les logements qui font l'objet des travaux mentionnés aux 2° à 5° du B après l'acquisition par le contribuable, l'achèvement de ces travaux doit intervenir au plus tard le 31 décembre de la deuxième année qui suit celle de l'acquisition du local ou du logement concerné.
+
+Pour les logements qui ont fait l'objet des travaux mentionnés aux mêmes 2° à 5° avant l'acquisition par le contribuable, la réduction d'impôt s'applique aux logements qui n'ont pas été utilisés ou occupés à quelque titre que ce soit depuis l'achèvement des travaux.
+
+D. – La location ne peut pas être conclue avec un membre du foyer fiscal du contribuable ou, lorsque le logement est la propriété d'une société non soumise à l'impôt sur les sociétés, autre qu'une société civile de placement immobilier, avec l'un des associés ou un membre du foyer fiscal de l'un des associés.
+
+La location du logement consentie à un organisme public ou privé qui le donne en sous-location nue à usage d'habitation principale à une personne autre que l'une de celles mentionnées au premier alinéa ne fait pas obstacle au bénéfice de la réduction d'impôt à la condition que cet organisme ne fournisse aucune prestation hôtelière ou para-hôtelière.
+
+La réduction d'impôt n'est pas applicable aux logements dont le droit de propriété est démembré ou aux logements appartenant à une société non soumise à l'impôt sur les sociétés, autre qu'une société civile de placement immobilier, dont le droit de propriété des parts est démembré.
+
+Elle n'est pas non plus applicable aux immeubles classés ou inscrits au titre des monuments historiques ou ayant reçu le label délivré par la " Fondation du patrimoine ", mentionnés au premier alinéa du 3° du I de l'article 156, et aux logements financés au moyen d'un prêt mentionné à l'article D. 331-1 du code de la construction et de l'habitation.
+
+E. – Un contribuable ne peut, pour un même logement, bénéficier à la fois du m du 1° du I de l'article 31, de l'une des réductions d'impôt prévues aux articles 199 undecies A, 199 undecies C et 199 tervicies et de la réduction d'impôt prévue au présent article.
+
+F. – Les dépenses de travaux retenues pour le calcul de la réduction d'impôt prévue au présent article ne peuvent faire l'objet d'une déduction pour la détermination des revenus fonciers.
+
+II. – La réduction d'impôt s'applique aux logements pour lesquels le contribuable justifie du respect d'un niveau de performance énergétique globale fixé par décret en fonction du type de logement concerné.
+
+III. – L'engagement de location mentionné au I doit prendre effet dans les douze mois qui suivent la date d'achèvement de l'immeuble ou de son acquisition si elle est postérieure. Cet engagement prévoit que le loyer et les ressources du locataire appréciées à la date de conclusion du bail ne doivent pas excéder des plafonds fixés par décret en fonction de la localisation du logement et de son type.
+
+Les plafonds de loyer mentionnés au premier alinéa peuvent être réduits, dans des conditions définies par décret, par le représentant de l'Etat dans la région après avis du comité régional de l'habitat et de l'hébergement mentionné à l'article L. 364-1 du code de la construction et de l'habitation, afin d'être adaptés aux particularités des marchés locatifs locaux.
+
+IV. – Sous réserve des dispositions du IV bis, la réduction d'impôt s'applique exclusivement aux logements situés dans des communes classées, par arrêté des ministres chargés du budget et du logement, dans des zones géographiques se caractérisant par un déséquilibre important entre l'offre et la demande de logements entraînant des difficultés d'accès au logement sur le parc locatif existant et aux logements situés dans des communes dont le territoire est couvert par un contrat de redynamisation de site de défense ou l'a été dans un délai de huit ans précédant l'investissement.
+
+IV bis.-La réduction d'impôt mentionnée au 5° du B du I s'applique aux logements situés dans les communes dont le besoin de réhabilitation de l'habitat en centre-ville est particulièrement marqué ou qui ont conclu une convention d'opération de revitalisation de territoire prévue à l'article L. 303-2 du code de la construction et de l'habitation. Les modalités d'application du présent IV bis, notamment la liste des communes répondant à la condition liée au besoin de réhabilitation de l'habitat en centre-ville, sont fixées par arrêté des ministres chargés du logement et du budget. Ladite réduction d'impôt s'applique également aux logements situés dans des copropriétés en difficulté faisant l'objet des procédures prévues à l'article 29-1 de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis ou dans des copropriétés incluses dans le périmètre d'une opération de requalification des copropriétés dégradées régie par les articles L. 741-1 et L. 741-2 du code de la construction et de l'habitation.
+
+V. – A. – La réduction d'impôt est calculée sur le prix de revient d'au plus deux logements, retenu dans la limite d'un plafond par mètre carré de surface habitable fixé par décret et sans pouvoir dépasser la limite de 300 000 € par contribuable et pour une même année d'imposition.
+
+Lorsque la réduction d'impôt est acquise au titre des 2° à 5° du B du I, le prix de revient mentionné au premier alinéa du présent A s'entend du prix d'acquisition du local ou du logement augmenté du prix des travaux.
+
+B. – Lorsque le logement est détenu en indivision, chaque indivisaire bénéficie de la réduction d'impôt dans la limite de la quote-part du prix de revient correspondant à ses droits dans l'indivision.
+
+Lorsque les logements sont la propriété d'une société non soumise à l'impôt sur les sociétés, autre qu'une société civile de placement immobilier, le contribuable bénéficie de la réduction d'impôt dans la limite de la quote-part du prix de revient correspondant à ses droits sur les logements concernés.
+
+VI. – Le taux de la réduction d'impôt est fixé à :
+
+1° 12 % lorsque l'engagement de location mentionné au I est pris pour une durée de six ans. Par dérogation, ce taux est fixé à 10,5 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ; il est fixé à 9 % pour les acquisitions, autres que celles mentionnées au 5° dudit B, réalisées en 2024 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ;
+
+2° 18 % lorsque l'engagement de location mentionné au I est pris pour une durée de neuf ans. Par dérogation, ce taux est fixé à 15 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ; il est fixé à 12 % pour les acquisitions, autres que celles mentionnées au 5° dudit B, réalisées en 2024 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année.
+
+VII. – La réduction d'impôt est répartie, selon la durée de l'engagement de location, sur six ou neuf années. Elle est accordée au titre de l'année d'achèvement du logement, ou de son acquisition si elle est postérieure, et imputée sur l'impôt dû au titre de cette même année, puis sur l'impôt dû au titre de chacune des cinq ou huit années suivantes à raison d'un sixième ou d'un neuvième de son montant total au titre de chacune de ces années.
+
+En cas de transfert du domicile fiscal du contribuable hors de France durant cette période, la réduction d'impôt s'impute, dans les conditions prévues au premier alinéa du présent VII, sur l'impôt établi dans les conditions prévues à l'article 197 A, avant imputation des prélèvements ou retenues non libératoires. Elle ne peut pas donner lieu à remboursement.
+
+VII bis. – A. – A l'issue de la période couverte par l'engagement de location mentionnée au I, lorsque le logement reste loué par période triennale dans les conditions prévues au III, le contribuable peut continuer à bénéficier de la réduction d'impôt prévue au présent article, à la condition de proroger son engagement initial pour au plus :
+
+1° Trois années supplémentaires, renouvelables une fois, si l'engagement de location mentionné au I était d'une durée de six ans. Dans ce cas, la réduction d'impôt est égale à 6 % du prix de revient du logement, mentionné au A du V, pour la première période triennale et à 3 % pour la seconde période triennale. Par dérogation, la réduction d'impôt est égale à 4,5 % pour la première période et 2,5 % pour la seconde pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ; elle est égale à 3 % pour la première période et 2 % pour la seconde, pour les acquisitions, autres que celles mentionnées au 5° dudit B, réalisées en 2024 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ;
+
+2° Trois années supplémentaires, si l'engagement de location mentionné au I était d'une durée de neuf ans. Dans ce cas, la réduction d'impôt est égale à 3 % du prix de revient du logement, mentionné au A du V, pour cette période triennale. Par dérogation, la réduction d'impôt est égale à 2,5 %, pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année ; elle est égale à 2 % pour les acquisitions, autres que celles mentionnées au 5° dudit B, réalisées en 2024 et pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année.
+
+B. – Pour l'application du A du présent VII bis, la réduction d'impôt est imputée, par période triennale, à raison d'un tiers de son montant sur l'impôt dû au titre de l'année au cours de laquelle l'engagement de location a été prorogé et des deux années suivantes.
+
+En cas de transfert du domicile fiscal du contribuable hors de France durant cette période, la réduction d'impôt s'impute, dans les conditions prévues au premier alinéa du présent B, sur l'impôt établi dans les conditions prévues à l'article 197 A, avant imputation des prélèvements ou retenues non libératoires. Elle ne peut pas donner lieu à remboursement.
+
+VIII. – A. – La réduction d'impôt est applicable, dans les mêmes conditions, au titre de la souscription par les contribuables, alors qu'ils sont domiciliés en France au sens de l'article 4 B, de parts de sociétés civiles de placement immobilier régies par le paragraphe 4 de la sous-section 2 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier dont la quote-part de revenu est, en application de l'article 8 du présent code, soumise en leur nom à l'impôt sur le revenu dans la catégorie des revenus fonciers.
+
+B. – La réduction d'impôt, qui n'est pas applicable aux titres dont le droit de propriété est démembré, est subordonnée à la condition que 95 % de la souscription servent exclusivement à financer un investissement pour lequel les conditions d'application du présent article sont réunies. Le produit de la souscription annuelle doit être intégralement investi dans les dix-huit mois qui suivent la clôture de celle-ci.
+
+C. – La société doit prendre l'engagement de louer le logement dans les conditions prévues au présent article. L'associé doit s'engager à conserver la totalité de ses titres jusqu'au terme de l'engagement de location souscrit par la société.
+
+D. – La réduction d'impôt est calculée sur 100 % du montant de la souscription retenu dans la limite de 300 000 € par contribuable et pour une même année d'imposition.
+
+E. – Le taux de la réduction d'impôt est fixé à :
+
+1° 12 % pour les souscriptions qui servent à financer des logements faisant l'objet d'un engagement de location pris pour une durée de six ans. Par dérogation, le taux de la réduction est fixé à 10,5 % pour les souscriptions réalisées en 2023 et à 9 % pour celles réalisées en 2024 qui ne servent pas au financement des logements mentionnés au 5° du B du I ;
+
+2° 18 % pour les souscriptions qui servent à financer des logements faisant l'objet d'un engagement de location pris pour une durée de neuf ans. Par dérogation, le taux de la réduction est fixé à 15 % pour les souscriptions réalisées en 2023 et à 12 % pour celles réalisées en 2024 qui ne servent pas au financement des logements mentionnés au 5° du B du I.
+
+F. – La réduction d'impôt est répartie, selon la durée de l'engagement de location, sur six ou neuf années. Elle est accordée au titre de l'année de la souscription et imputée sur l'impôt dû au titre de cette même année, puis sur l'impôt dû au titre de chacune des cinq ou huit années suivantes à raison d'un sixième ou d'un neuvième de son montant total au titre de chacune de ces années.
+
+En cas de transfert du domicile fiscal du contribuable hors de France durant cette période, la réduction d'impôt s'impute, dans les conditions prévues au premier alinéa du présent F, sur l'impôt établi dans les conditions prévues à l'article 197 A, avant imputation des prélèvements ou retenues non libératoires. Elle ne peut pas donner lieu à remboursement.
+
+IX. – (Abrogé).
+
+X. – Le montant total des dépenses retenu pour l'application du présent article au titre, d'une part, de l'acquisition ou de la construction de logements et, d'autre part, de souscriptions de titres ne peut excéder globalement 300 000 € par contribuable et pour une même année d'imposition.
+
+X bis.-Le montant des frais et commissions directs et indirects imputés au titre d'une même acquisition de logement ouvrant droit à la réduction d'impôt prévue au présent article par les personnes physiques ou morales exerçant, au titre de l'acquisition, une activité de conseil ou de gestion au sens de l'article L. 321-1 du code monétaire et financier, un acte de démarchage au sens de l'article L. 341-1 du même code ou une activité d'intermédiation en biens divers au sens de l'article L. 551-1 dudit code ou qui se livrent ou prêtent leur concours à l'opération au sens de l'article 1er de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce ne peut excéder un plafond exprimé en pourcentage du prix de revient et fixé par décret.
+
+Pour l'application du présent X bis, les frais et commissions directs et indirects s'entendent des frais et commissions versés par le promoteur ou le vendeur aux intermédiaires mentionnés au premier alinéa.
+
+Ces dispositions s'appliquent à toutes les acquisitions de logements mentionnées au A du I, pour lesquelles l'acquéreur demande le bénéfice de la réduction d'impôt prévue au présent article.
+
+Une estimation du montant des frais et commissions directs et indirects effectivement imputés ainsi que leur part dans le prix de revient sont communiquées à l'acquéreur lors de la signature du contrat prévu à l'article L. 261-15 du code de la construction et de l'habitation. Le montant définitif de ces frais et commissions figure dans l'acte authentique d'acquisition du logement.
+
+Tout dépassement du plafond prévu au premier alinéa du présent X bis est passible d'une amende administrative due par le vendeur cosignataire de l'acte authentique. Son montant ne peut excéder dix fois les frais excédant le plafond.
+
+XI. – A. – La réduction d'impôt obtenue fait l'objet d'une reprise au titre de l'année au cours de laquelle intervient :
+
+1° La rupture de l'un des engagements mentionnés au I, au VII bis ou au VIII ;
+
+2° Le démembrement du droit de propriété de l'immeuble concerné ou des parts. Toutefois, aucune remise en cause n'est effectuée lorsque le démembrement de ce droit ou le transfert de la propriété du bien résulte du décès de l'un des membres du couple soumis à imposition commune et que le conjoint survivant attributaire du bien ou titulaire de son usufruit s'engage à respecter les engagements prévus au I, au VII bis et, le cas échéant, au VIII, dans les mêmes conditions et selon les mêmes modalités, pour la période restant à courir à la date du décès.
+
+B. – Aucune reprise n'est effectuée en cas d'invalidité correspondant au classement dans la deuxième ou la troisième des catégories prévues à l'article L. 341-4 du code de la sécurité sociale, de licenciement ou de décès du contribuable ou de l'un des membres du couple soumis à imposition commune.
+
+XII. – Les investissements mentionnés aux I et VIII et afférents à des logements situés en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna ou à des souscriptions employées dans les conditions définies aux B et C du VIII pour le financement de tels logements ouvrent droit à la réduction d'impôt prévue au présent article dans les mêmes conditions, sous réserve des adaptations suivantes :
+
+1° Le II n'est pas applicable à Mayotte. Il est applicable à Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna dans des conditions fixées par décret et à compter de l'entrée en vigueur de ce décret ;
+
+2° Les plafonds de loyer et de ressources du locataire mentionnés au III peuvent être adaptés par décret ;
+
+3° Par dérogation au VI et au E du VIII, le taux de la réduction d'impôt est fixé à :
+
+a) 23 % lorsque l'engagement de location mentionné au I est pris pour une durée de six ans et pour les souscriptions qui servent à financer des logements faisant l'objet d'un engagement de location pris pour une durée de six ans. Par dérogation, ce taux est fixé à 21,5 % pour les acquisitions, autres que celles mentionnées au 5° du B du même I, réalisées en 2023, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année ; il est fixé à 20 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2024, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année ;
+
+b) 29 % lorsque l'engagement de location mentionné au même I est pris pour une durée de neuf ans et pour les souscriptions qui servent à financer des logements faisant l'objet d'un engagement de location pris pour une durée de neuf ans. Par dérogation, ce taux est fixé à 26 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année ; il est fixé à 23 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2024, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ###### Article 199 tricies
 
 I.-A.-Le contribuable domicilié en France, au sens de l'article 4 B, bénéficie d'une réduction d'impôt sur le revenu à raison du logement qu'il donne en location, sous réserve des conditions suivantes :
@@ -11784,6 +12835,656 @@ Un décret fixe les obligations déclaratives et les modalités d'imputation des
 
 ##### 23° : Crédit d'impôt pour la transition énergétique
 
+
+###### Article 200 quater
+
+1. Les contribuables domiciliés en France au sens de l'article 4 B peuvent bénéficier d'un crédit d'impôt sur le revenu au titre des dépenses effectivement supportées pour la contribution à la transition énergétique du logement dont ils sont propriétaires et qu'ils affectent à leur habitation principale.
+
+A la condition que le logement soit achevé depuis plus de deux ans à la date de début d'exécution des travaux, ce crédit d'impôt s'applique :
+
+a) (Abrogé)
+
+b) Aux dépenses mentionnées au présent b, payées entre le 1er janvier 2005 et le 31 décembre 2020, au titre de :
+
+1° (Abrogé)
+
+2° l'acquisition et la pose de matériaux d'isolation thermique des parois vitrées, à la condition que ces mêmes matériaux viennent en remplacement de parois en simple vitrage ;
+
+3° L'acquisition et la pose de matériaux d'isolation thermique des parois opaques ;
+
+4° (Abrogé)
+
+c) Aux dépenses, payées entre le 1er janvier 2005 et le 31 décembre 2020, au titre de l'acquisition et de la pose :
+
+1° D'équipements de chauffage ou de fourniture d'eau chaude sanitaire fonctionnant au bois ou autres biomasses, ou à l'énergie solaire thermique.
+
+Pour les dépenses d'acquisition et de pose d'équipements fonctionnant à l'énergie solaire thermique, l'équipement n'est éligible au crédit d'impôt qu'à la condition d'intégrer une surface minimale de capteurs solaires, fixée par arrêté conjoint des ministres chargés de l'énergie, du logement et du budget ;
+
+2° (Abrogé)
+
+3° De pompes à chaleur, autres que air/ air, dont la finalité essentielle est la production de chaleur ou d'eau chaude sanitaire, ainsi qu'au coût de la pose de l'échangeur de chaleur souterrain des pompes à chaleur géothermiques ;
+
+d) Aux dépenses, payées entre le 1er janvier 2006 et le 31 décembre 2020, au titre de l'acquisition et de la pose d'équipements de raccordement ou, au titre des droits et frais de raccordement pour leur seule part représentative du coût de l'acquisition et de la pose de ces mêmes équipements, à un réseau de chaleur, alimenté majoritairement par des énergies renouvelables ou de récupération ou par une installation de cogénération, ainsi qu'aux dépenses, payées entre le 1er septembre 2014 et le 31 décembre 2020, au titre de l'acquisition et de la pose d'équipements de raccordement ou, au titre des droits et frais de raccordement pour leur seule part représentative du coût de l'acquisition et de la pose de ces mêmes équipements, à un réseau de froid, alimenté majoritairement par du froid d'origine renouvelable ou de récupération ;
+
+e) (Abrogé)
+
+f) à h) (Abrogés)
+
+i) Aux dépenses payées entre le 1er septembre 2014 et le 31 décembre 2020, au titre de l'acquisition et de la pose d'un système de charge pour véhicule électrique ;
+
+j) Aux dépenses afférentes à un immeuble situé à La Réunion, en Guyane, en Martinique, en Guadeloupe ou à Mayotte, payées entre le 1er septembre 2014 et le 31 décembre 2020, au titre de l'acquisition et de la pose d'équipements ou de matériaux de protection des parois vitrées ou opaques contre les rayonnements solaires ;
+
+k) (Abrogé)
+
+l) Aux dépenses payées entre le 1er janvier 2018 et le 31 décembre 2020, au titre de la réalisation, en dehors des cas où la réglementation le rend obligatoire, d'un audit énergétique comprenant des propositions de travaux dont au moins une permet d'atteindre un très haut niveau de performance énergétique défini par arrêté conjoint des ministres chargés de l'énergie, du logement et du budget. Pour un même logement, un seul audit énergétique ouvre droit au crédit d'impôt ;
+
+m) Aux dépenses payées, entre le 1er janvier 2019 et le 31 décembre 2020, au titre de la dépose d'une cuve à fioul.
+
+n) Aux dépenses, payées entre le 1er janvier 2020 et le 31 décembre 2020, au titre de l'acquisition et de la pose d'un équipement de ventilation mécanique contrôlée à double flux ;
+
+o) Aux dépenses, payées entre le 1er janvier 2020 et le 31 décembre 2020, pour une maison individuelle, au titre d'un bouquet de travaux permettant de limiter la consommation conventionnelle annuelle en énergie primaire du logement, rapportée à la surface habitable du logement, pour le chauffage, l'eau chaude sanitaire et le refroidissement, à 150 kilowattheures par mètre carré.
+
+Dans ce cas, le crédit d'impôt ne s'applique qu'aux logements dont la consommation conventionnelle annuelle en énergie primaire avant travaux, rapportée à la surface habitable du logement, pour le chauffage, l'eau chaude sanitaire et le refroidissement, est supérieure à 331 kilowattheures par mètre carré.
+
+Le bénéfice du crédit d'impôt au titre de cette catégorie de dépenses pour les travaux permettant de satisfaire aux conditions de consommation d'énergie primaire avant et après travaux est exclusif du bénéfice du crédit d'impôt au titre de toute autre catégorie de dépenses pour ces mêmes travaux.
+
+1 bis. (Sans objet).
+
+1 ter. Les dépenses d'acquisition d'équipements, de matériaux ou d'appareils mentionnés au 1 n'ouvrent droit au crédit d'impôt que si elles sont facturées par l'entreprise :
+
+a) Qui procède à la fourniture et à l'installation des équipements, des matériaux ou des appareils ;
+
+b) Ou qui, pour l'installation des équipements, des matériaux ou des appareils qu'elle fournit ou pour la fourniture et l'installation de ces mêmes équipements, matériaux ou appareils, recourt à une autre entreprise, dans le cadre d'un contrat de sous-traitance régi par la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance.
+
+2. Un arrêté conjoint des ministres chargés de l'énergie, du logement et du budget fixe la liste des équipements, matériaux et appareils qui ouvrent droit au crédit d'impôt. Il précise les caractéristiques techniques et les critères de performances minimales, ainsi que les modalités de réalisation et le contenu de l'audit énergétique, requis pour l'application du crédit d'impôt.
+
+Afin de garantir la qualité de l'installation ou de la pose des équipements, matériaux et appareils, un décret précise les travaux pour lesquels est exigé, pour l'application du crédit d'impôt, le respect de critères de qualification de l'entreprise mentionnée au a du 1 ter ou de l'entreprise sous-traitante lorsque les travaux sont réalisés dans les conditions du b du même 1 ter.
+
+Lorsque les travaux sont soumis à des critères de qualification, l'application du crédit d'impôt est conditionnée à une visite du logement préalable à l'établissement du devis afférent à ces mêmes travaux, au cours de laquelle l'entreprise qui installe ou pose ces équipements, matériaux ou appareils valide leur adéquation au logement.
+
+Afin de garantir la qualité de l'audit énergétique mentionné au l du 1, un décret précise les conditions de qualification des auditeurs.
+
+3. Le crédit d'impôt s'applique pour le calcul de l'impôt dû au titre de l'année du paiement de la dépense par le contribuable.
+
+4. Pour un même logement dont un contribuable est propriétaire et qu'il affecte à son habitation principale, le montant de crédit d'impôt dont peut bénéficier ce contribuable, toutes dépenses éligibles confondues, ne peut excéder, au titre d'une période de cinq années consécutives comprises entre le 1er janvier 2016 et le 31 décembre 2020, la somme de 2 400 € pour une personne célibataire, veuve ou divorcée et de 4 800 € pour un couple soumis à imposition commune. Cette somme est majorée de 120 € par personne à charge au sens des articles 196 à 196 B. La somme de 120 € est divisée par deux lorsqu'il s'agit d'un enfant réputé à charge égale de l'un et l'autre de ses parents.
+
+4 bis. a) Les dépenses mentionnées au 1, payées à compter du 1er janvier 2020, ouvrent droit au crédit d'impôt lorsque les revenus du ménage, appréciés dans les conditions prévues au IV des articles 1391 B ter et 1417, sont, au titre de l'avant-dernière année précédant celle du paiement de la dépense :
+
+1° Au moins égaux aux seuils suivants :
+
+(En euros)
+
+ |
+
+Nombre de personnes
+
+composant le ménage
+
+ |
+
+Île-de-France
+ |
+
+Autres régions
+
+ |
+
+1
+ |
+
+25 068
+ |
+
+19 074
+
+ |
+
+2
+ |
+
+36 792
+ |
+
+27 896
+
+ |
+
+3
+ |
+
+44 188
+ |
+
+33 547
+
+ |
+
+4
+ |
+
+51 597
+ |
+
+39 192
+
+ |
+
+5
+ |
+
+59 026
+ |
+
+44 860
+
+ |
+
+Par personne supplémentaire
+ |
+
++ 7 422
+ |
+
++ 5 651
+
+Par dérogation, lorsque les revenus du ménage au titre de l'avant-dernière année précédant celle du paiement de la dépense, appréciés dans les conditions prévues au IV des articles 1391 B ter et 1417, sont inférieurs à ces seuils, il y a lieu de retenir ceux de l'année précédant celle du paiement de la dépense ;
+
+2° Inférieurs à un montant de 27 706 € pour la première part de quotient familial, majoré de 8 209 € pour chacune des deux demi-parts suivantes et de 6 157 € pour chaque demi-part supplémentaire à compter de la troisième. Les majorations sont divisées par deux pour les quarts de part.
+
+Par dérogation, lorsque les revenus du ménage au titre de l'avant-dernière année précédant celle du paiement de la dépense, appréciés dans les conditions prévues au IV des articles 1391 B ter et 1417, sont supérieurs ou égaux à ces seuils, il y a lieu de retenir ceux de l'année précédant celle du paiement de la dépense.
+
+b) Les conditions de ressources prévues au a du présent 4 bis ne sont pas applicables pour les dépenses mentionnées au i du 1.
+
+c) Les conditions de ressources prévues au 2° du a du présent 4 bis ne sont pas applicables pour les dépenses mentionnées au 3° du b du 1.
+
+5. Sous réserve des dispositions du 5 ter, pour les dépenses autres que celles mentionnées au 5 bis, le crédit d'impôt est égal, selon la nature de chaque dépense, aux montants suivants :
+
+ |
+
+Nature de la dépense
+ |
+
+Montant
+
+ |
+
+Ménages remplissant les conditions de revenus mentionnées aux a ou b du 4 bis
+ |
+
+Ménages ne remplissant pas la condition de revenus mentionnée au 2° des a ou b du 4 bis
+
+ |
+
+Matériaux d'isolation thermique des parois vitrées à la condition que ces mêmes matériaux viennent en remplacement de parois en simple vitrage mentionnés au 2° du b du 1
+ |
+
+40 €/ équipement
+ |
+
+(Sans objet)
+
+ |
+
+Matériaux d'isolation thermique des parois opaques mentionnés au 3° du b du 1
+ |
+
+15 € par mètre carré pour l'isolation des murs en façade ou pignon par l'intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables
+ |
+
+10 € par mètre carré pour l'isolation des murs en façade ou pignon par l'intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables
+
+ |
+
+50 € par mètre carré pour l'isolation des murs en façade ou pignon par l'extérieur, des toitures-terrasses
+ |
+
+25 € par mètre carré pour l'isolation des murs en façade ou pignon par l'extérieur, des toitures-terrasses
+
+ |
+
+Équipements de chauffage ou de fourniture d'eau chaude sanitaire fonctionnant au bois ou autres biomasses ou à l'énergie solaire thermique mentionnés au 1° du c du 1
+ |
+
+4 000 € pour les chaudières à alimentation automatique fonctionnant au bois ou autres biomasses
+ |
+
+(Sans objet)
+
+ |
+
+3 000 € pour les systèmes solaires combinés
+
+ |
+
+3 000 € pour les chaudières à alimentation manuelle fonctionnant au bois ou autres biomasses
+
+ |
+
+2 000 € pour les chauffe-eaux solaires individuels
+
+ |
+
+1 500 € pour les poêles à granulés et cuisinières à granulés
+
+ |
+
+1 000 € pour les poêles à bûches et cuisinières à bûches
+
+ | 600 € pour les foyers fermés et inserts à bûches ou granulés
+
+ |
+
+1 000 € pour les équipements de chauffage ou de production d'eau chaude fonctionnant avec des capteurs solaires hybrides thermiques et électriques à circulation de liquide
+
+ |
+
+Pompes à chaleur, autres que air/ air, mentionnées au 3° du c du 1
+ |
+
+4 000 € pour les pompes à chaleur géothermiques
+ |
+
+(Sans objet)
+
+ |
+
+2 000 € pour les pompes à chaleur air/ eau
+
+ |
+
+400 € pour les pompes à chaleur dédiées à la production d'eau chaude sanitaire
+
+ |
+
+Équipements de raccordement à un réseau de chaleur et/ ou de froid, et droits et frais de raccordement mentionnés au d du 1
+ |
+
+400 €
+ |
+
+(Sans objet)
+
+ |
+
+Système de charge pour véhicule électrique mentionné au i du 1
+ |
+
+300 €
+ |
+
+300 €
+
+ |
+
+Équipements ou matériaux de protection des parois vitrées ou opaques contre les rayonnements solaires mentionnés au j du 1
+ |
+
+15 € par mètre carré
+ |
+
+(Sans objet)
+
+ |
+
+Audit énergétique mentionné au l du 1
+ |
+
+300 €
+ |
+
+(Sans objet)
+
+ |
+
+Dépose de cuve à fioul mentionnée au m du 1
+ |
+
+400 €
+ |
+
+(Sans objet)
+
+ |
+
+Équipements de ventilation mécanique contrôlée à double flux mentionnés au n du 1
+ |
+
+2 000 €
+ |
+
+(Sans objet)
+
+ |
+
+Bouquet de travaux pour une maison individuelle mentionné au o du 1
+ |
+
+150 € par mètre carré de surface habitable
+ |
+
+(Sans objet)
+
+5 bis. Par exception au 5 et sous réserve du 5 ter, le crédit d'impôt est égal, selon la nature de chaque dépense, lorsque celle-ci porte sur les parties communes d'un immeuble collectif, aux montants suivants pour lesquels “ q ” représente la quote-part correspondant au logement considéré :
+
+ |
+
+Nature de la dépense
+ |
+
+Montant
+
+ |
+
+Ménages remplissant les conditions de revenus mentionnées au 4 bis
+ |
+
+Ménages ne remplissant pas la condition de revenus mentionnée au 2° des a ou b du 4 bis
+
+ |
+
+Matériaux d'isolation thermique des parois opaques mentionnés au 3° du b du 1
+ |
+
+15*q € par mètre carré pour l'isolation des murs en façade ou pignon par l'intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables
+ |
+
+10*q € par mètre carré pour l'isolation des murs en façade ou pignon par l'intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables
+
+ |
+
+50*q € par mètre carré pour l'isolation des murs en façade ou pignon par l'extérieur, des toitures-terrasses
+ |
+
+25*q € par mètre carré pour l'isolation des murs en façade ou pignon par l'extérieur, des toitures-terrasses
+
+ |
+
+Équipements de chauffage ou de fourniture d'eau chaude sanitaire fonctionnant au bois ou autres biomasses ou à l'énergie solaire thermique mentionnés au 1° du c du 1
+ |
+
+1 000 € par logement pour les chaudières fonctionnant au bois ou autres biomasses
+ |
+
+(Sans objet)
+
+ |
+
+350 € par logement pour les équipements de fourniture d'eau chaude sanitaire seule fonctionnant à l'énergie solaire thermique
+
+ |
+
+Pompes à chaleur, autres que air/ air, mentionnées au 3° du c du 1
+ |
+
+1 000 € par logement pour les pompes à chaleur géothermiques et les pompes à chaleur air/ eau
+ |
+
+(Sans objet)
+
+ |
+
+150 € par logement pour les pompes à chaleur dédiées à la production d'eau chaude sanitaire
+
+ |
+
+Équipements de raccordement à un réseau de chaleur et/ ou de froid, et droits et frais de raccordement mentionnés au d du 1
+ |
+
+150 € par logement
+ |
+
+(Sans objet)
+
+ |
+
+Système de charge pour véhicule électrique mentionné au i du 1
+ |
+
+300 €
+ |
+
+300 €
+
+ |
+
+Équipements ou matériaux de protection des parois vitrées ou opaques contre les rayonnements solaires mentionnés au j du 1
+ |
+
+15*q € par mètre carré
+ |
+
+(Sans objet)
+
+ |
+
+Audit énergétique mentionné au l du 1
+ |
+
+150 € par logement
+ |
+
+(Sans objet)
+
+ |
+
+Dépose de cuve à fioul mentionnée au m du 1
+ |
+
+150 € par logement
+ |
+
+(Sans objet)
+
+ |
+
+Équipements de ventilation mécanique contrôlée à double flux mentionnés au n du 1
+ |
+
+1 000 € par logement
+ |
+
+(Sans objet)
+
+5 ter. Pour chaque dépense, le montant du crédit d'impôt accordé en application des 5 ou 5 bis ne peut dépasser 75 % de la dépense éligible effectivement supportée par le contribuable.
+
+6. a) Les équipements, matériaux, appareils et travaux de pose mentionnés au 1 s'entendent de ceux figurant sur la facture de l'entreprise mentionnée au 1 ter. Les dépenses d'audit énergétique mentionnées au l du 1 s'entendent de celles figurant sur la facture délivrée par un auditeur mentionné au dernier alinéa du 2. Cette facture comporte la mention que l'audit énergétique a été réalisé en dehors des cas où la réglementation le rend obligatoire.
+
+b) Les dépenses mentionnées au 1 ouvrent droit au bénéfice du crédit d'impôt, sous réserve que le contribuable soit en mesure de présenter, à la demande de l'administration fiscale, la facture, autre que des factures d'acompte, de l'entreprise mentionnée au 1 ter ou de l'auditeur qui a réalisé l'audit énergétique.
+
+Cette facture comporte, outre les mentions prévues à l'article L. 216-33 du code des impositions sur les biens et services :
+
+1° Le lieu de réalisation des travaux ou de l'audit énergétique ;
+
+2° La nature de ces travaux ainsi que la désignation, le montant et, le cas échéant, les caractéristiques et les critères de performances, mentionnés à la deuxième phrase du premier alinéa du 2, des équipements, matériaux et appareils ;
+
+3° Dans le cas de l'acquisition et de la pose de matériaux d'isolation thermique des parois opaques, la surface en mètres carrés des parois opaques isolées, en distinguant ce qui relève de l'isolation par l'extérieur de ce qui relève de l'isolation par l'intérieur ;
+
+4° Dans le cas de l'acquisition et de la pose d'équipements de chauffage ou de fourniture d'eau chaude sanitaire mentionnée au 1° du c du 1, la surface en mètres carrés des équipements de chauffage ou de fourniture d'eau chaude sanitaire utilisant l'énergie solaire thermique ;
+
+5° Lorsque les travaux d'installation des équipements, matériaux et appareils y sont soumis, les critères de qualification de l'entreprise mentionnée au a du 1 ter ou de l'entreprise sous-traitante lorsque les travaux sont réalisés dans les conditions mentionnées au b du 1 ter ;
+
+6° Abrogé.
+
+7° Lorsque les travaux sont soumis à des critères de qualification, la date de la visite préalable prévue à l'avant-dernier alinéa du 2, au cours de laquelle l'entreprise qui a installé ou posé les équipements, matériaux ou appareils a validé leur adéquation au logement ;
+
+8° Dans le cas de l'acquisition et de la pose de matériaux d'isolation thermique des parois vitrées, dans les conditions prévues au 2° du b du 1, la mention par l'entreprise que ces mêmes matériaux ont été posés en remplacement de parois en simple vitrage ;
+
+9° Dans le cas de dépenses payées au titre des droits et frais de raccordement à un réseau de chaleur ou de froid, la mention du coût des équipements de raccordement et de la pose compris dans ces mêmes droits et frais ;
+
+10° Dans le cas de la réalisation d'un audit énergétique, la mention du respect des conditions de qualification de l'auditeur mentionnées au dernier alinéa du 2 et de la formulation de la proposition de travaux permettant d'atteindre un très haut niveau de performance énergétique mentionnée au l du 1 ;
+
+11° Dans le cas de l'acquisition et de la pose d'équipements ou de matériaux de protection des parois vitrées ou opaques contre les rayonnements solaires mentionnées au j du 1, la surface en mètres carrés des parois protégées ;
+
+12° Dans le cas de dépenses liées à un bouquet de travaux, pour une maison individuelle, permettant de limiter la consommation conventionnelle annuelle en énergie primaire du logement pour le chauffage, l'eau chaude sanitaire et le refroidissement, mentionnées au o du 1, la surface habitable du logement, ainsi que la consommation conventionnelle annuelle en énergie primaire du logement pour le chauffage, l'eau chaude sanitaire et le refroidissement avant travaux et après travaux, telle que déterminée par une méthode fixée par arrêté conjoint des ministres en charge de l'économie, du logement et de l'énergie.
+
+c) Lorsque le bénéficiaire du crédit d'impôt n'est pas en mesure de produire une facture comportant les mentions prévues au b selon la nature des travaux, équipements, matériaux appareils, diagnostics et audits concernés, il fait l'objet, au titre de l'année d'imputation et dans la limite du crédit d'impôt obtenu, d'une reprise égale au montant de l'avantage fiscal accordé à raison de la dépense non justifiée.
+
+6 bis. Abrogé.
+
+6 ter. Un contribuable ne peut, pour une même dépense, bénéficier à la fois des dispositions du présent article et :
+
+a) Du crédit d'impôt prévu à l'article 199 sexdecies ;
+
+b) Ou d'une déduction de charges pour la détermination de ses revenus catégoriels ;
+
+c) Ou de la prime prévue au II de l'article 15 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
+
+7. Le crédit d'impôt est imputé sur l'impôt sur le revenu après imputation des réductions d'impôt mentionnées aux articles 199 quater F à 200 bis, des crédits d'impôt et des prélèvements ou retenues non libératoires. S'il excède l'impôt dû, l'excédent est restitué.
+
+Lorsque le bénéficiaire du crédit d'impôt est remboursé dans un délai de cinq ans de tout ou partie du montant des dépenses qui ont ouvert droit à cet avantage, il fait le cas échéant l'objet, au titre de l'année de remboursement et dans la limite du crédit d'impôt obtenu, d'une reprise égale à la différence entre le montant de l'avantage fiscal initialement accordé et le montant de l'avantage fiscal déterminé en application des dispositions du 5 ter sur la base de la dépense finalement supportée par le contribuable. Toutefois, aucune reprise n'est pratiquée lorsque le remboursement fait suite à un sinistre survenu après que les dépenses ont été payées.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+###### Article 200 quater A
+
+1. a. Les contribuables propriétaires, locataires ou occupants à titre gratuit d'un logement situé en France, affecté à leur habitation principale, peuvent bénéficier d'un crédit d'impôt sur le revenu au titre des dépenses d'installation ou de remplacement d'équipements permettant l'adaptation des logements à la perte d'autonomie ou au handicap :
+
+1° (Abrogé) ;
+
+2° (Abrogé).
+
+b. Pour ouvrir droit au crédit d'impôt, les équipements mentionnés au a doivent être :
+
+1° Payés entre le 1er janvier 2005 et le 31 décembre 2025 dans le cadre de travaux réalisés dans un logement achevé ;
+
+2° Intégrés à un logement acquis neuf entre le 1er janvier 2005 et le 31 décembre 2025 ;
+
+3° Intégrés à un logement acquis en l'état futur d'achèvement ou que le contribuable fait construire, achevé entre le 1er janvier 2005 et le 31 décembre 2025.
+
+c. Le crédit d'impôt s'applique à condition que le contribuable ou un membre de son foyer fiscal :
+
+1° Soit âgé de 60 ans ou plus et souffre d'une perte d'autonomie entraînant son classement dans l'un des groupes 1 à 4 de la grille nationale mentionnée à l'article L. 232-2 du code de l'action sociale et des familles ;
+
+2° Ou présente un taux d'incapacité supérieur ou égal à 50 %, déterminé par décision de la commission des droits et de l'autonomie des personnes handicapées mentionnée à l'article L. 241-5 du même code, dans les conditions prévues au a du 3° du I de l'article L. 241-6 dudit code.
+
+d. Les dépenses mentionnées au a du présent 1 ouvrent droit au crédit d'impôt lorsque les revenus du ménage, appréciés dans les conditions prévues au IV des articles 1391 B ter et 1417, sont, au titre de l'avant-dernière année précédant celle du paiement de la dépense :
+
+1° Supérieurs aux seuils annuels suivants :
+
+(En euros)
+
+ |
+
+NOMBRE DE PERSONNES
+
+COMPOSANT LE MÉNAGE
+
+ |
+
+ILE-DE-FRANCE
+ |
+
+AUTRES RÉGIONS
+
+ |
+
+1
+ |
+
+28 933
+ |
+
+22 015
+
+ |
+
+2
+ |
+
+42 463
+ |
+
+32 197
+
+ |
+
+3
+ |
+
+51 000
+ |
+
+38 719
+
+ |
+
+4
+ |
+
+59 549
+ |
+
+45 234
+
+ |
+
+5
+ |
+
+68 123
+ |
+
+51 775
+
+ |
+
+Par personne supplémentaire
+ |
+
+8 568
+ |
+
+6 525
+
+Par dérogation, lorsque les revenus du ménage au titre de l'avant-dernière année précédant celle du paiement de la dépense, appréciés dans les conditions prévues au même IV, sont inférieurs ou égaux à ces seuils, il y a lieu de retenir ceux de l'année précédant celle du paiement de la dépense ;
+
+2° Inférieurs à un montant de 31 394 € pour la première part de quotient familial, majoré de 9 301 € pour chacune des deux demi-parts suivantes et de 6 976 € pour chaque demi-part supplémentaire à compter de la troisième. Les majorations sont divisées par deux pour les quarts de part.
+
+Par dérogation, lorsque les revenus du ménage au titre de l'avant-dernière année précédant celle du paiement de la dépense, appréciés dans les conditions prévues audit IV, sont supérieurs ou égaux à ces seuils, il y a lieu de retenir ceux de l'année précédant celle du paiement de la dépense.
+
+Les seuils et les montants mentionnés aux 1° et 2° du présent d sont révisés au 1er janvier 2025, en fonction de l'évolution de l'indice des prix à la consommation hors tabac. Cette évolution est appréciée entre le 1er septembre 2023 et le 1er septembre 2024. Le nouveau plafond est arrondi au nombre entier supérieur.
+
+1 bis. Les contribuables propriétaires de logements situés en France, achevés avant l'approbation du plan de prévention des risques technologiques, qu'ils affectent à leur habitation principale ou qu'ils louent ou s'engagent à louer pendant une durée de cinq ans, à titre d'habitation principale, à des personnes autres que leur conjoint ou un membre de leur foyer fiscal peuvent bénéficier d'un crédit d'impôt sur le revenu au titre des dépenses payées entre le 1er janvier 2015 et le 31 décembre 2026 pour la réalisation, dans les délais impartis, de diagnostics préalables aux travaux et de travaux prescrits aux propriétaires d'habitation au titre de l'article L. 515-16-2 du code de l'environnement, sans qu'en soit déduit le montant des participations versées, le cas échéant, en application de l'article L. 515-19 du même code.
+
+2. Un arrêté conjoint des ministres en charge du budget, des personnes handicapées et des personnes âgées fixe la liste des équipements mentionnés au a du 1, pour lesquels les dépenses d'installation ou de remplacement ouvrent droit à cet avantage fiscal.
+
+3. Le crédit d'impôt s'applique pour le calcul de l'impôt dû au titre de l'année du paiement de la dépense par le contribuable ou, dans les cas prévus aux 2° et 3° du b du 1, au titre de l'année d'achèvement du logement ou de son acquisition si elle est postérieure.
+
+4. Pour un même logement, le montant des dépenses mentionnées au 1 ouvrant droit au crédit d'impôt ne peut excéder, au titre d'une période de cinq années consécutives comprises entre le 1er janvier 2005 et le 31 décembre 2025, la somme de 5 000 € pour une personne célibataire, veuve ou divorcée et de 10 000 € pour un couple marié soumis à imposition commune. Cette somme est majorée de 400 € par personne à charge au sens des articles 196 à 196 B. La somme de 400 € est divisée par deux lorsqu'il s'agit d'un enfant réputé à charge égale de l'un et l'autre de ses parents.
+
+4 bis. Pour un même logement, le montant des dépenses mentionnées au 1 bis ouvrant droit au crédit d'impôt payées dans les délais prévus au I des articles L. 515-16-2 et L. 515-19 du code de l'environnement ne peut excéder la somme de 20 000 €. Lorsque plusieurs contribuables détiennent la propriété du même logement, cette somme est répartie par contribuable au prorata de leurs droits détenus sur ce logement.
+
+5. Le crédit d'impôt est égal à :
+
+a. 25 % du montant des dépenses mentionnées au 1 ;
+
+a bis. 40 % du montant des dépenses mentionnées au 1 bis.
+
+b. Abrogé
+
+6. Les travaux et les dépenses d'acquisition, d'installation ou de remplacement mentionnés aux 1 et 1 bis s'entendent de ceux figurant sur la facture d'une entreprise ou, le cas échéant, dans les cas prévus aux 2° et 3° du b du 1, des dépenses figurant sur une attestation fournie par le vendeur ou le constructeur du logement.
+
+Les dépenses mentionnées aux 1 et 1 bis ouvrent droit au bénéfice du crédit d'impôt, sous réserve que le contribuable soit en mesure de présenter, à la demande de l'administration fiscale, l'attestation mentionnée au premier alinéa du présent 6 ou les factures, autres que des factures d'acompte, des entreprises ayant réalisé les travaux et comportant, outre les mentions prévues à l'article L. 216-33 du code des impositions sur les biens et services, l'adresse de réalisation des travaux, leur nature ainsi que la désignation et le montant des équipements et travaux mentionnés aux 1 et 1 bis.
+
+7. Le crédit d'impôt est imputé sur l'impôt sur le revenu après imputation des réductions d'impôt mentionnées aux articles 199 quater F à 200 bis, des crédits d'impôt et des prélèvements ou retenues non libératoires. S'il excède l'impôt dû, l'excédent est restitué.
+
+8. Lorsque le bénéficiaire du crédit d'impôt est remboursé dans un délai de cinq ans de tout ou partie du montant des dépenses qui ont ouvert droit à cet avantage, il fait l'objet, au titre de l'année de remboursement et dans la limite du crédit d'impôt obtenu, d'une reprise égale au montant de l'avantage fiscal accordé à raison de la somme qui a été remboursée. Toutefois, aucune reprise n'est pratiquée lorsque le remboursement fait suite à un sinistre survenu après que les dépenses ont été payées ou lorsque les sommes remboursées ont été versées en application de l'article L. 515-19 du code de l'environnement.
+
+9. La durée de l'engagement de location mentionné au 1 bis s'apprécie à compter de la date de réalisation des dépenses ou, lorsque le logement n'est pas loué à cette date, à compter de la mise en location qui doit prendre effet, pour chaque logement concerné, dans les douze mois qui suivent la réalisation des dépenses. En cas de non-respect de cet engagement, le ou les crédits d'impôt obtenus pour chaque logement concerné font l'objet d'une reprise au titre de l'année au cours de laquelle l'engagement n'est pas respecté.
+
+10. Pour une même dépense, les dispositions du présent article sont exclusives de celles de l'article 200 quater, d'une déduction de charges pour la détermination des revenus catégoriels ou de la subvention octroyée au titre de l'article L. 321-1 du code de la construction et de l'habitation pour la réalisation de travaux d'accessibilité ou d'adaptation des logements au vieillissement ou au handicap mentionnée à l'article L. 98 E du livre des procédures fiscales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ##### 23° bis : Crédit d'impôt pour frais de garde des jeunes enfants
 
@@ -13077,6 +14778,131 @@ Un décret fixe les conditions d'application du présent 9.
 
 #### II : Exonérations et régimes particuliers
 
+
+##### Article 207
+
+1. Sont exonérés de l'impôt sur les sociétés :
+
+1° (dispositions devenues sans objet) ;
+
+1° bis. Les syndicats professionnels, quelle que soit leur forme juridique, et leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent et à condition qu'ils fonctionnent conformément aux dispositions qui les régissent ;
+
+2° Sauf pour les opérations effectuées avec des non-sociétaires et à condition qu'elles fonctionnent conformément aux dispositions qui les régissent :
+
+a. les sociétés coopératives agricoles d'approvisionnement et d'achat ;
+
+b. les unions de sociétés coopératives agricoles d'approvisionnement et d'achat ;
+
+2° bis. (Abrogé) ;
+
+3° A condition qu'elles fonctionnent conformément aux dispositions qui les régissent, les sociétés coopératives de production, de transformation, conservation et vente de produits agricoles ainsi que les unions de sociétés coopératives de production, transformation, conservation et vente de produits agricoles, sauf pour les opérations ci-après désignées :
+
+a. Ventes effectuées dans un magasin de détail distinct de leur établissement principal ;
+
+b. Opérations de transformation portant sur les produits ou sous-produits autres que ceux destinés à l'alimentation de l'homme et des animaux ou pouvant être utilisés à titre de matières premières dans l'agriculture ou l'industrie ;
+
+c. Opérations effectuées par les sociétés coopératives ou unions susvisées avec des non-sociétaires.
+
+Cette exonération est applicable aux opérations effectuées par les coopératives de céréales et leurs unions avec l'Etablissement national des produits de l'agriculture et de la mer (FranceAgriMer) relativement à l'achat, la vente, la transformation ou le transport de céréales ; il en est de même pour les opérations effectuées par des coopératives de céréales avec d'autres coopératives de céréales dans le cadre de programmes élaborés par l'établissement ou avec son autorisation.
+
+Les sociétés coopératives agricoles et leurs unions sont tenues de produire, à toute réquisition de l'administration, leur comptabilité et les justifications nécessaires tendant à prouver qu'elles fonctionnent conformément aux dispositions législatives et réglementaires relatives au statut juridique de la coopération agricole ;
+
+3° bis. Lorsqu'elles fonctionnent conformément aux dispositions de la loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale, les coopératives artisanales et leurs unions, les coopératives d'entreprises de transports, les coopératives artisanales de transport fluvial ainsi que les coopératives maritimes et leurs unions, visées aux articles L. 931-5 à L. 931-27 du code rural et de la pêche maritime, sauf pour les affaires effectuées avec des non-sociétaires ;
+
+4° Les organismes d'habitations à loyer modéré mentionnés à l'article L. 411-2 du code de la construction et de l'habitation, les sociétés d'économie mixte visées à l'article L. 481-1 du même code et les sociétés anonymes de coordination entre les organismes d'habitations à loyer modéré mentionnées à l'article L. 423-1-1 du même code pour :
+
+a. – les opérations réalisées au titre du service d'intérêt général défini aux neuvième à treizième alinéas de l'article L. 411-2 du même code ainsi que les produits issus de la cession de certificats d'économies d'énergie mentionnés à l'article L. 221-7 du code de l'énergie ;
+
+b. – les produits engendrés par les locaux annexes et accessoires des ensembles d'habitations mentionnés à l'article L. 411-1 du code de la construction et de l'habitation, à la condition que ces locaux soient nécessaires à la vie économique et sociale de ces ensembles ;
+
+c. – les produits financiers issus du placement de la trésorerie de ces organismes.
+
+La fraction du bénéfice provenant d'activités autres que celles visées aux alinéas précédents est soumise à l'impôt sur les sociétés.
+
+Pour l'application des dispositions du premier alinéa de l'article 221 bis, la deuxième condition mentionnée à cet alinéa n'est pas exigée des sociétés qui cessent totalement ou partiellement d'être soumises au taux prévu au deuxième alinéa du I de l'article 219 du fait des dispositions du présent 4°. Les dispositions de l'article 111 bis ne s'appliquent pas à ces mêmes sociétés.
+
+Les dispositions du présent 4° s'appliquent aux exercices clos à compter du 1er janvier 2006.
+
+Toutefois, les organismes et les sociétés mentionnés au premier alinéa peuvent opter pour l'application anticipée de ces dispositions aux exercices clos à compter du 1er janvier 2005. Cette option est irrévocable ;
+
+4° bis. (abrogé) ;
+
+4° ter. (dispositions devenues sans objet) ;
+
+4° quater Les unions d'économie sociale dont les dirigeants de droit ou de fait ne sont pas rémunérés, pour :
+
+a. Les activités mentionnées à l'article L. 365-1 du code de la construction et de l'habitation pour lesquelles les unions d'économie sociale font l'objet des agréments prévus aux articles L. 365-2 à L. 365-4 du même code lorsqu'elles relèvent du service d'intérêt général défini aux neuvième et onzième alinéas de l'article L. 411-2 du même code ainsi que les services accessoires à ces activités ;
+
+b. les produits engendrés par les locaux annexes et accessoires des ensembles d'habitations mentionnés à l'article L. 411-1 du même code, à la condition que ces locaux soient nécessaires à la vie économique et sociale de ces ensembles ;
+
+c. les produits financiers issus du placement de la trésorerie de ces organismes ;
+
+5° Les bénéfices réalisés par des associations sans but lucratif régies par la loi du 1er juillet 1901 organisant, avec le concours des communes ou des départements, des foires, expositions, réunions sportives et autres manifestations publiques, correspondant à l'objet défini par leurs statuts et présentant, du point de vue économique, un intérêt certain pour la commune ou la région ;
+
+5° bis. Les organismes sans but lucratif mentionnés à l'article L. 213-104 du code des impositions sur les biens et services, pour les opérations à raison desquelles ils sont exonérés de la taxe sur la valeur ajoutée ;
+
+6° Les régions et les ententes interrégionales, les départements et les ententes interdépartementales, les communes, les établissements publics de coopération intercommunale à fiscalité propre, syndicats de communes et syndicats mixtes constitués exclusivement de collectivités territoriales ou de groupements de ces collectivités ainsi que leurs régies de services publics ;
+
+6° bis. (Abrogé) ;
+
+7° Les sociétés coopératives de construction qui procèdent, sans but lucratif, au lotissement et à la vente de terrains leur appartenant. Cette exonération est également applicable sous les mêmes conditions aux sociétés d'économie mixte dont les statuts sont conformes aux clauses types annexées au décret n° 69-295 du 24 mars 1969, ainsi qu'aux groupements dits de " Castors " dont les membres effectuent des apports de travail ;
+
+8° Les sociétés coopératives de construction désignées à l'article 1378 sexies ;
+
+9° Les établissements publics de recherche et les établissements publics d'enseignement supérieur ;
+
+10° Les personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur ou d'un réseau thématique de recherche avancée et les communautés d'universités et établissements ;
+
+11° Les fondations reconnues d'utilité publique du secteur de la recherche, parmi lesquelles les fondations de coopération scientifique ;
+
+12° Les bénéfices, plus-values latentes et profits qui résulteraient de la transformation de la société de gestion du patrimoine immobilier des houillères du bassin du Nord et du Pas-de-Calais en société anonyme d'habitations à loyer modéré, pour les logements qui seront conventionnés à l'aide personnalisée au logement dans le cadre de la transformation ;
+
+13° Les établissements d'enseignement supérieur consulaire mentionnés à l'article L. 711-17 du code de commerce pour leurs activités de formation professionnelle initiale et continue ainsi que de recherche ainsi que les organismes mentionnés au premier alinéa du 1 bis de l'article 206 du présent code, au titre de leur participation dans ces établissements ou au titre du financement de leurs activités.
+
+Les exonérations dont bénéficient les personnes morales visées aux 9°, 10° et 11° s'appliquent aux revenus tirés des activités conduites dans le cadre des missions du service public de l'enseignement supérieur et de la recherche définies aux articles L. 123-3 du code de l'éducation et L. 112-1 du code de la recherche.
+
+14° A condition qu'elle fonctionne conformément aux dispositions qui la régissent, la société mentionnée à l'article L. 313-19 du code de la construction et de l'habitation pour :
+
+a) Les opérations, y compris les opérations de crédit mentionnées aux deuxième et quatrième alinéas du a du 2° du I de l'article L. 313-19-1 du code de la construction et de l'habitation, réalisées au titre du service d'intérêt général défini aux neuvième à treizième alinéas de l'article L. 411-2 du même code ;
+
+b) Les opérations relevant des catégories d'emploi mentionnées aux d à g de l'article L. 313-3 du code de la construction et de l'habitation ;
+
+c) Les opérations mentionnées aux c et d du 2° du I de l'article L. 313-19-1 du code de la construction et de l'habitation ;
+
+d) Les opérations de financement du fonds mentionné à l'article L. 811-1 du code de la construction et de l'habitation ;
+
+15° A condition qu'elle fonctionne conformément aux dispositions qui la régissent, la société mentionnée à l'article L. 313-20 du code de la construction et de l'habitation pour :
+
+a) Les subventions mentionnées au c du 2° du I de l'article L. 313-19-1 du même code destinées à l'acquisition ou la souscription par celle-ci de participations dans des sociétés mentionnées aux 1° et 2° de l'article L. 313-20-1 de ce code ;
+
+b) La quote-part de bénéfices provenant des activités réalisées au titre du service d'intérêt général défini aux neuvième à treizième alinéas de l'article L. 411-2 du code de la construction et de l'habitation par des sociétés imposées dans les conditions de l'article 8.
+
+16° La société mentionnée au I de l'article L. 2111-3 du code des transports pour le produit de la majoration prévue à l'article L. 422-26-1 du code des impositions sur les biens et services qui lui est affecté selon les modalités prévues à l'article L. 2111-3-2 du code des transports.
+
+17° Les communautés professionnelles territoriales de santé dont le projet de santé est validé dans les conditions prévues à l'article L. 1434-12 du code de la santé publique, pour leurs ressources perçues au titre de leurs missions de service public en application de la convention prévue à l'article L. 1434-12-2 du même code.
+
+1 bis. Lorsque les sociétés coopératives ou leurs unions émettent des certificats coopératifs d'investissement, l'exonération visée au 1 n'est pas applicable à la fraction des résultats correspondant à la part du montant nominal des certificats coopératifs dans le capital social.
+
+Les résultats sont déterminés selon les règles fixées par l'article 209, avant déduction des ristournes.
+
+1 ter. Pour les sociétés coopératives et leurs unions autres que celles qui sont mentionnées aux 2° et 3° du 1 ou autres que celles qui relèvent du 4° du même 1, l'exonération prévue au 1 est limitée à la fraction des résultats calculée proportionnellement aux droits des coopérateurs dans le capital lorsque les associés non coopérateurs détiennent 20 p. 100 au moins du capital et que leurs parts sociales peuvent donner lieu à rémunération.
+
+Les résultats sont déterminés selon les règles visées à l'article 209 avant déduction des ristournes.
+
+1 quater. Pour les sociétés coopératives et leurs unions autres que celles qui sont mentionnées au 4° du 1, l'exonération prévue au 1 n'est pas applicable lorsque les associés non coopérateurs et les titulaires de certificats coopératifs d'investissement détiennent plus de 50 % du capital et que leurs parts sociales peuvent donner lieu à rémunération.
+
+1 quinquies. Pour l'application des dispositions du 1 ter et du 1 quater, sont regardées comme associés non coopérateurs les personnes physiques ou morales qui n'ont pas vocation à recourir aux services de la coopérative ou dont celle-ci n'utilise pas le travail, mais qui entendent contribuer par l'apport de capitaux à la réalisation des objectifs de celle-ci.
+
+2. (Abrogé).
+
+3. (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ##### Article 208
 
@@ -15103,6 +16929,71 @@ La réduction d'impôt définie à l'article 244 quater Y est imputée sur l'imp
 >
 
 > LOI n°2020-1721 du 29 décembre 2020 - art. 108 (V)
+
+#### Article 220 Z septies
+
+I.-Le montant de la taxe foncière sur les propriétés bâties prévue à l'article 1380 et mise en recouvrement au cours de l'exercice pour les logements mentionnés au III du présent article fait naître une créance d'impôt sur les sociétés non imposable d'égal montant au profit des personnes morales suivantes :
+
+1° Organismes d'habitations à loyer modéré mentionnés à l'article L. 411-2 du code de la construction et de l'habitation, sociétés d'économie mixte mentionnées à l'article L. 481-1 du même code ou sociétés anonymes de coordination entre les organismes d'habitations à loyer modéré mentionnées à l'article L. 423-1-1 dudit code ;
+
+2° Organismes soumis au contrôle, au sens du III de l'article L. 430-1 du code de commerce, de la société mentionnée à l'article L. 313-20 du code de la construction et de l'habitation ;
+
+3° Personnes morales, y compris les personnes morales exonérées d'impôt sur les sociétés en application d'une disposition légale, les sociétés civiles de placement immobilier mentionnées à l'article 239 septies du présent code, les sociétés d'investissement à capital variable mentionnées à l'article L. 214-7 du code monétaire et financier, les sociétés de placement à prépondérance immobilière à capital variable mentionnées à l'article L. 214-62 du même code et les sociétés de libre partenariat mentionnées à l'article L. 214-162-1 dudit code ;
+
+4° Etablissements publics administratifs ;
+
+5° Caisses de retraite et de prévoyance.
+
+Lorsqu'elle fait naître une créance non imposable d'égal montant, la taxe foncière mise en recouvrement pour les logements mentionnés au III du présent article n'est pas admise dans les charges déductibles pour la détermination du bénéfice imposable des personnes morales mentionnées aux 1° à 5° du présent I.
+
+II.-Le montant de la taxe foncière sur les propriétés bâties s'entend de la taxe mentionnée à l'article 1380 et, le cas échéant :
+
+1° De la taxe pour la gestion des milieux aquatiques et la prévention des inondations prévue à l'article 1530 bis ;
+
+2° De la taxe additionnelle spéciale annuelle au profit de la région d'Île-de-France prévue à l'article 1599 quater D ;
+
+3° Des taxes spéciales d'équipement additionnelles à la taxe foncière sur les propriétés bâties prévues aux articles 1607 bis, 1607 ter et 1609 B à 1609 H ;
+
+4° Des impositions additionnelles à la taxe foncière sur les propriétés bâties levées conformément à l'article 1609 quater ;
+
+5° Des prélèvements opérés par l'Etat sur ces taxes et impositions en application de l'article 1641.
+
+III.-Le bénéfice du I du présent article est accordé aux personnes morales mentionnées au même I qui sont propriétaires ou titulaire de l'usufruit de logements locatifs intermédiaires au sens de l'article L. 231-66 du code des impositions sur les biens et services.
+
+IV.-Le I du présent article s'applique pendant une durée de vingt ans à compter de la première mise en recouvrement de la taxe foncière sur les propriétés bâties pour les logements mentionnés au III.
+
+La durée de vingt ans est réduite à due concurrence du nombre d'années d'exonération totale de la taxe foncière sur les propriétés bâties dont peuvent bénéficier les logements.
+
+Le I cesse de s'appliquer à compter de l'exercice suivant celui au cours duquel le bénéfice de l'article 279-0 bis A est remis en cause dans les conditions prévues au II bis de l'article 284.
+
+V.-La personne morale mentionnée au I du présent article, redevable légal de la taxe foncière sur les propriétés bâties, impute la créance sur l'impôt sur les sociétés dû au titre de l'exercice au cours duquel a eu lieu la mise en recouvrement de cette taxe et, en cas d'excédent, au titre des trois exercices suivants. S'il y a lieu, la créance est remboursée à l'issue de cette période, à hauteur de la fraction non imputée.
+
+Par dérogation, pour les personnes morales qui sont exonérées d'impôt sur les sociétés ou qui ne sont pas redevables de l'impôt sur les sociétés, la créance est immédiatement remboursable.
+
+Le deuxième alinéa du présent V s'applique également aux petites ou moyennes entreprises, au sens de l'article 51 de la loi n° 2008-776 du 4 août 2008 de modernisation de l'économie, répondant aux conditions suivantes :
+
+1° Employer moins de deux cent cinquante salariés ;
+
+2° Avoir un chiffre d'affaires annuel n'excédant pas 50 millions d'euros ou un total de bilan n'excédant pas 43 millions d'euros.
+
+Pour l'appréciation des seuils mentionnés aux 1° et 2° du présent V, il est tenu compte de la somme des effectifs et de la somme des chiffres d'affaires ou de total de bilan de l'entreprise titulaire de la créance et de l'ensemble des personnes morales avec lesquelles elle entretient des liens de dépendance, au sens du 12 de l'article 39.
+
+La société mère mentionnée à l'article 223 A est substituée aux sociétés du groupe pour l'imputation de la créance sur le montant de l'impôt sur les sociétés dont elle est redevable au titre de chaque exercice.
+
+La créance est inaliénable et incessible, sauf dans les conditions prévues aux articles L. 313-23 à L. 313-35 du code monétaire et financier.
+
+En cas de fusion ou d'opération assimilée intervenant au cours de la période mentionnée au premier alinéa du présent V, la fraction de la créance qui n'a pas encore été imputée par la société apporteuse est transférée à la société bénéficiaire de l'apport.
+
+VI.-La créance est déclarée dans les mêmes délais que ceux prévus pour le dépôt de la déclaration de résultats de l'exercice de mise en recouvrement de la taxe foncière sur les propriétés bâties ayant donné lieu à sa naissance et selon le modèle établi par l'administration.
+
+La société mère d'un groupe, au sens de l'article 223 A, déclare les créances pour le compte des sociétés du groupe, y compris celles qui la concernent, lors du dépôt de la déclaration relative au résultat d'ensemble du groupe.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### Article 220 Z octies
 
@@ -20628,6 +22519,64 @@ VI. - La contribution est déclarée, contrôlée et recouvrée selon les mêmes
 ### Section II : Taxe sur les salaires
 
 
+#### Article 231
+
+1. Les sommes payées à titre de rémunérations aux salariés sont soumises à une taxe au taux de 4,25 %. Les sommes prises en compte sont celles retenues pour la détermination de l'assiette de la contribution prévue à l'article L. 136-1 du code de la sécurité sociale, à l'exception des avantages mentionnés aux I des articles 80 bis et 80 quaterdecies du présent code. La réduction mentionnée au I de l'article L. 136-2 du code de la sécurité sociale n'est pas applicable. Cette taxe est à la charge des entreprises et organismes qui emploient ces salariés, à l'exception des collectivités locales, de leurs régies personnalisées mentionnées à l'article L. 1412-2 du code général des collectivités territoriales et de leurs groupements, des établissements publics de coopération culturelle ou des établissements publics de coopération environnementale mentionnés à l'article L. 1431-1 du même code, des services départementaux de lutte contre l'incendie, des centres d'action sociale dotés d'une personnalité propre lorsqu'ils sont subventionnés par les collectivités locales, du centre de formation des personnels communaux, de l'établissement mentionné à l'article L. 1222-1 du code de la santé publique, des caisses des écoles et des établissements d'enseignement supérieur visés au livre VII du code de l'éducation qui organisent des formations conduisant à la délivrance au nom de l'Etat d'un diplôme sanctionnant cinq années d'études après le baccalauréat, qui paient ces rémunérations lorsqu'ils ne sont pas assujettis à la taxe sur la valeur ajoutée ou ne l'ont pas été sur 90 % au moins de leur chiffre d'affaires au titre de l'année civile précédant celle du paiement desdites rémunérations. L'assiette de la taxe due par ces personnes ou organismes est constituée par une partie des rémunérations versées, déterminée en appliquant à l'ensemble de ces rémunérations le rapport existant, au titre de cette même année, entre le chiffre d'affaires qui n'a pas été passible de la taxe sur la valeur ajoutée et le chiffre d'affaires total. Le chiffre d'affaires qui n'a pas été assujetti à la taxe sur la valeur ajoutée en totalité ou sur 90 p. 100 au moins de son montant, ainsi que le chiffre d'affaires total mentionné au dénominateur du rapport s'entendent du total des recettes et autres produits, y compris ceux correspondant à des opérations qui n'entrent pas dans le champ d'application de la taxe sur la valeur ajoutée. Le chiffre d'affaires qui n'a pas été passible de la taxe sur la valeur ajoutée mentionné au numérateur du rapport s'entend du total des recettes et autres produits qui n'ont pas ouvert droit à déduction de la taxe sur la valeur ajoutée.
+
+Les rémunérations versées par les employeurs dont le chiffre d'affaires réalisé au cours de l'année civile précédant le versement de ces rémunérations n'excède pas les plafonds nationaux de franchise de taxe sur la valeur ajoutée mentionnés à l'article L. 233-9 ou à l'article L. 233-10 du code des impositions sur les biens et services sont exonérées de la taxe sur les salaires.
+
+Les entreprises entrant dans le champ d'application de la taxe sur la valeur ajoutée qui n'ont pas été soumises en fait à cette taxe en vertu d'une interprétation formellement admise par l'administration sont redevables de la taxe sur les salaires.
+
+Les rémunérations payées par l'Etat sur le budget général sont exonérées de taxe sur les salaires lorsque cette exonération n'entraîne pas de distorsion dans les conditions de la concurrence.
+
+1 bis. (Abrogé).
+
+1 ter. (Abrogé pour les rémunérations perçues à compter du 1er janvier 2002).
+
+2. (Abrogé).
+
+2 bis. Le taux de la taxe sur les salaires prévue au 1 est porté de 4,25 % à 8,50 % pour la fraction comprise entre 9 229 € et 18 423 € et à 13,60 % pour la fraction excédant 18 423 € de rémunérations individuelles annuelles. Ces limites sont relevées chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l'impôt sur le revenu de l'année précédente. Les montants obtenus sont arrondis, s'il y a lieu, à l'euro supérieur.
+
+Les taux majorés ne sont pas applicables aux rémunérations versées par les personnes physiques ou morales, associations et organismes domiciliés ou établis dans les départements d'outre-mer.
+
+3 a. Les conditions et modalités d'application du 1 sont fixées par décret. Il peut être prévu par ce décret des règles spéciales pour le calcul de la taxe sur les salaires en ce qui concerne certaines professions, notamment celles qui relèvent du régime agricole au regard des lois sur la sécurité sociale.
+
+Un décret en Conseil d'Etat fixera, en tant que de besoin, les modalités selon lesquelles sera déterminé le rapport défini au 1.
+
+b. Un décret en Conseil d'Etat fixe les conditions d'application du premier alinéa du 2 bis.
+
+4. (Abrogé)
+
+5. Le taux de 4,25 % prévu au 1 est réduit à 2,95 %, dans les départements de la Guadeloupe, de la Martinique et de la Réunion, et à 2,55 % dans les départements de la Guyane et de Mayotte.
+
+6. Les dispositions de l'article 1er de la loi n° 68-1043 du 29 novembre 1968, qui, sous réserve du 1, ont supprimé la taxe sur les salaires pour les rémunérations versées à compter du 1er décembre 1968, n'apportent aucune modification aux textes législatifs et réglementaires en vigueur, autres que ceux repris sous le présent article, et qui se réfèrent à la taxe sur les salaires.
+
+7. Le bénéfice de la non-application des taux majorés mentionnée au second alinéa du 2 bis et de l'application des taux réduits définis au 5 du présent article est subordonné au respect de l'article 15 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+#### Article 231 A
+
+Les rémunérations versées par l'employeur membre d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services sont exonérées de la taxe sur les salaires mentionnée à l'article 231 lorsque l'ensemble des conditions suivantes sont remplies :
+
+1° Cet employeur ne serait pas assujetti à la taxe sur les salaires s'il n'était pas membre de cet assujetti unique ;
+
+2° Au titre de l'année civile précédant celle du paiement des rémunérations, le chiffre d'affaires des opérations effectuées par cet assujetti qui ouvrent droit à déduction de la taxe d'amont au sens de l'article L. 221-3 du code des impositions sur les biens et services est au moins égal à 90 % du montant total de son chiffre d'affaires imposable à la taxe sur la valeur ajoutée.
+
+Pour l'application de l'exonération au titre des rémunérations versées au cours de l'année civile de constitution de l'assujetti unique, la condition mentionnée au 2° du présent article s'apprécie par référence au chiffre d'affaires de cette année civile.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### Article 231 bis D
 
 Conformément aux dispositions des articles L. 5122-2, L. 5123-2 et L. 5123-5, de l'article L. 5422-10, des premier et deuxième alinéas de l'article L. 5428-1 et de l'article L. 3232-6 du code du travail, les allocations, indemnités et contributions mentionnées à ces mêmes articles sont exonérées de la taxe sur les salaires prévue à l'article 231.
@@ -20643,6 +22592,17 @@ Conformément aux dispositions des articles L. 5122-2, L. 5123-2 et L. 5123-5, d
 3. Pour les entreprises autres que celles mentionnées au 1, ainsi qu'il est dit au premier alinéa de l'article L. 118-5 du code du travail, la partie du salaire versé aux apprentis égale à 11 % du salaire minimum de croissance n'est pas soumise à la taxe sur les salaires.
 
 > Loi n°96-376 du 6 mai 1996 - art. 3 (V) JORF 7 mai 1996 · Décret 97-661 1997-05-28 · Code du travail - art. L118-5 (M) · Edition du 11 avril 1997 · Instruction 2002-09-12 5L-5-02
+
+#### Article 231 bis L
+
+Les salaires versés par les organismes mentionnés aux articles L. 213-104 à L. 213-106, L. 213-115 et L. 213-116 du code des impositions sur les biens services ainsi que par les organismes permanents à caractère social des collectivités locales et des entreprises, aux personnes recrutées à l'occasion et pour la durée des manifestations de bienfaisance ou de soutien exonérées de taxe sur la valeur ajoutée en application de l'article L. 213-127 du même code, sont exonérés de taxe sur les salaires.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 83-899 1983-10-06 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 #### Article 231 bis N
 
@@ -20945,6 +22905,87 @@ IX. – La taxe n'est pas déductible de l'assiette de l'impôt sur le revenu ou
 
 ### Section II ter : Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement perçue dans les départements des Bouches-du-Rhône, du Var et des Alpes-Maritimes
 
+
+#### Article 231 quater
+
+I. - Une taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement est perçue dans les limites territoriales des départements des Bouches-du-Rhône, du Var et des Alpes-Maritimes.
+
+II. - Sont soumises à la taxe les personnes privées ou publiques qui sont propriétaires de locaux imposables ou titulaires d'un droit réel portant sur de tels locaux.
+
+La taxe est acquittée par le propriétaire, l'usufruitier, le preneur à bail à construction, l'emphytéote ou le titulaire d'une autorisation d'occupation temporaire du domaine public constitutive d'un droit réel qui dispose, au 1er janvier de l'année d'imposition, d'un local taxable.
+
+III. - La taxe est due :
+
+1° Pour les locaux à usage de bureaux, qui s'entendent, d'une part, des bureaux proprement dits et de leurs dépendances immédiates et indispensables destinés à l'exercice d'une activité, de quelque nature que ce soit, par des personnes physiques ou morales privées ou utilisés par l'Etat, les collectivités territoriales, les établissements ou organismes publics et les organismes professionnels et, d'autre part, des locaux professionnels destinés à l'exercice d'activités libérales ou utilisés par des associations ou des organismes privés poursuivant ou non un but lucratif ;
+
+2° Pour les locaux commerciaux, qui s'entendent des locaux destinés à l'exercice d'une activité de commerce de détail ou de gros et de prestations de service à caractère commercial ou artisanal ainsi que de leurs réserves attenantes, couvertes ou non couvertes, et des emplacements attenants affectés en permanence à ces activités de vente ou de prestations de service ;
+
+3° Pour les locaux de stockage, qui s'entendent des locaux ou aires couvertes destinés à l'entreposage de produits, de marchandises ou de biens et qui ne sont pas intégrés topographiquement à un établissement de production ;
+
+4° Pour les surfaces de stationnement, qui s'entendent des locaux ou aires, couvertes ou non couvertes, destinés au stationnement des véhicules et qui font l'objet d'une exploitation commerciale ou sont annexés aux locaux mentionnés aux 1° à 3° du présent III sans être intégrés topographiquement à un établissement de production.
+
+IV. - Pour l'appréciation du caractère immédiat, attenant et annexé des locaux mentionnés au III et pour le calcul des surfaces mentionnées au 5° du V et au VI, il est tenu compte de tous les locaux de même nature, hors parties communes, qu'une personne privée ou publique possède à une même adresse ou, en cas de pluralité d'adresses, dans un même groupement topographique.
+
+Pour l'appréciation du caractère annexé des surfaces de stationnement mentionnées au 4° du III, il est également tenu compte des surfaces qui, bien que non intégrées à un groupement topographique comprenant des locaux taxables, sont mises à la disposition, gratuitement ou non, des utilisateurs de locaux taxables situés à proximité immédiate.
+
+V. - Sont exonérés de la taxe :
+
+1° Les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement situés dans une zone de revitalisation des centres-villes définie au II de l'article 1464 F ou dans un quartier prioritaire de la politique de la ville défini à l'article 5 de la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine ;
+
+2° Les locaux et les surfaces de stationnement appartenant aux fondations et aux associations, reconnues d'utilité publique, dans lesquels elles exercent leur activité ;
+
+3° Les locaux spécialement aménagés pour l'archivage administratif et pour l'exercice d'activités de recherche ou à caractère sanitaire, social, éducatif ou culturel ;
+
+4° Les locaux administratifs et les surfaces de stationnement des établissements publics d'enseignement du premier et du second degrés et des établissements privés sous contrat avec l'Etat au titre des articles L. 442-5 et L. 442-12 du code de l'éducation ;
+
+5° Les locaux à usage de bureaux d'une superficie inférieure à 100 mètres carrés, les locaux commerciaux d'une superficie inférieure à 2 500 mètres carrés, les locaux de stockage d'une superficie inférieure à 5 000 mètres carrés et les surfaces de stationnement de moins de 500 mètres carrés ;
+
+6° Les locaux de stockage appartenant aux sociétés coopératives agricoles ou à leurs unions ;
+
+7° Les locaux et aires des parcs relais, qui s'entendent des parcs de stationnement assurant la liaison vers différents réseaux de transport en commun et dont la vocation exclusive est de faciliter l'accès des voyageurs à ces réseaux ainsi que les seules places de stationnement qui sont utilisées en tant que parc relais au sein des locaux mentionnés au 4° du III du présent article ;
+
+8° Les emplacements attenant à un local commercial mentionné au 2° du même III aménagés pour l'exercice d'activités sportives.
+
+V bis. - A.-Sont également exonérés de la taxe, lorsqu'ils sont vacants au 1er janvier de l'année d'imposition, les locaux mentionnés au III faisant l'objet d'un engagement de transformation en logements dans les conditions prévues au B du présent V bis et pour lesquels une déclaration préalable ou une demande de permis de construire a été déposée au cours de l'année civile précédant la déclaration de la taxe.
+
+B.-L'application de l'exonération prévue au A est subordonnée à la condition que le redevable s'engage à transformer les locaux concernés en locaux à usage d'habitation dans un délai de quatre ans à compter de la délivrance de l'autorisation d'urbanisme. L'engagement de transformation est réputé respecté lorsque l'achèvement des travaux de transformation ou de construction intervient avant l'expiration du délai de quatre ans.
+
+La date d'achèvement correspond à celle mentionnée sur la déclaration prévue à l'article L. 462-1 du code de l'urbanisme.
+
+C.-Le non-respect de l'engagement de transformation par le redevable entraîne, sauf circonstances exceptionnelles indépendantes de la volonté de celui-ci, l'exigibilité de la taxe qui aurait été due en l'absence d'exonération ainsi que l'application de la majoration prévue au V de l'article 1764 du présent code.
+
+VI. - Les tarifs sont applicables dans les conditions suivantes :
+
+1° Des tarifs au mètre carré sont appliqués sur le périmètre de l'ensemble des communes situées dans les limites territoriales définies au I ;
+
+2° Les tarifs au mètre carré sont fixés conformément aux dispositions suivantes :
+
+a) Pour les locaux à usage de bureaux : 1,01 € ;
+
+b) Pour les locaux commerciaux : 0,42 € ;
+
+c) Pour les locaux de stockage : 0,23 € ;
+
+d) Pour les surfaces de stationnement : 0,16 €.
+
+Ces tarifs sont actualisés au 1er janvier de chaque année en fonction de la prévision de l'indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l'année. La valeur résultant de cette revalorisation est arrondie, s'il y a lieu, au centime d'euro supérieur.
+
+VII. - Pour l'application des V et VI, les parcs d'exposition et locaux à usage principal de congrès sont assimilés à des locaux de stockage.
+
+VIII. - Les redevables sont tenus de déposer une déclaration accompagnée du paiement de la taxe, avant le 1er mars de chaque année, auprès du comptable public compétent du lieu de situation des locaux imposables.
+
+Les modalités de dépôt de la déclaration de la taxe sont fixées par arrêté du ministre chargé du budget.
+
+IX. - La taxe est acquittée lors du dépôt de la déclaration. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+X. - Le produit annuel de la taxe est affecté à l'établissement public local “ Société de la Ligne Nouvelle Provence Côte d'Azur ” créé à l'article 1er de l'ordonnance n° 2022-306 du 2 mars 2022 relative à la Société de la Ligne Nouvelle Provence Côte d'Azur et pour le financement de la mission définie au premier alinéa du II du même article 1er.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°96-556 du 21 juin 1995 · Décret n°97-661 du 28 mai 1997 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ### Section V : Taxe sur les loyers élevés des logements de petite surface
 
@@ -21271,6 +23312,29 @@ I. - A. - Il est institué une taxe sur les actifs non professionnels détenus p
 ### Section XIV : Taxe sur les excédents de provisions des entreprises d'assurances de dommages
 
 
+#### Article 235 ter X
+
+Les entreprises d'assurance de dommages de toute nature doivent, lorsqu'elles rapportent au résultat imposable d'un exercice l'excédent des provisions constituées pour faire face au règlement des sinistres advenus au cours d'un exercice antérieur, acquitter une taxe représentative de l'intérêt correspondant à l'avantage de trésorerie ainsi obtenu.
+
+La taxe est assise sur le montant de l'impôt sur les sociétés qui aurait dû être acquitté l'année de la constitution des provisions en l'absence d'excédent. Pour le calcul de cet impôt, les excédents des provisions réintégrés sont diminués, d'une part, d'une franchise égale, pour chaque excédent, à 3 % du montant de celui-ci et des règlements de sinistres effectués au cours de l'exercice par prélèvement sur la provision correspondante, d'autre part, des dotations complémentaires constituées à la clôture du même exercice en vue de faire face à l'aggravation du coût estimé des sinistres advenus au cours d'autres exercices antérieurs. Chaque excédent de provision, après application de la franchise, et chaque dotation complémentaire sont rattachés à l'exercice au titre duquel la provision initiale a été constituée. La taxe est calculée au taux de 0,40 % par mois écoulé depuis la constitution de la provision en faisant abstraction du nombre d'années correspondant au nombre d'exercices au titre desquels il n'était pas dû d'impôt sur les sociétés.
+
+Toutefois, dans le cas où le montant des provisions constituées pour faire face aux sinistres d'un exercice déterminé a été augmenté à la clôture d'un exercice ultérieur, les sommes réintégrées sont réputées provenir par priorité de la dotation la plus récemment pratiquée.
+
+La taxe est constatée annuellement dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+La taxe est acquittée lors du dépôt de la déclaration. Elle est recouvrée dans les conditions prévues par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
+
+Les dispositions du présent article ne s'appliquent pas aux provisions constituées à raison des opérations de réassurance par les entreprises pratiquant la réassurance de dommages.
+
+La taxe n'est pas déductible de l'assiette de l'impôt sur les sociétés.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
+
 ### Section XIV bis : Prélèvement spécial relatif aux écarts de conversion sur les prêts en monnaie étrangère
 
 
@@ -21286,6 +23350,67 @@ Ce prélèvement est acquitté dans les quatre mois suivant la clôture de l'exe
 
 ### Section XIV ter : Taxe sur les réductions de capital résultant de certaines opérations de rachat de leurs propres titres par certaines sociétés
 
+
+#### Article 235 ter XB
+
+I. - A. - Il est institué une taxe sur les réductions de capital par annulation de titres résultant d'un rachat par les sociétés de leurs propres titres.
+
+B. - Sont redevables de la taxe mentionnée au A les sociétés ayant leur siège en France et ayant réalisé au cours du dernier exercice clos un chiffre d'affaires hors taxes, ramené s'il y a lieu à douze mois, supérieur à 1 milliard d'euros.
+
+C. - Pour les sociétés comprises dans un périmètre de consolidation ou de combinaison des comptes en application de l'article L. 233-16 du code de commerce, de l'article L. 345-2 du code des assurances, de l'article L. 212-7 du code de la mutualité, de l'article L. 931-34 du code de la sécurité sociale, de l'article L. 511-36 du code monétaire et financier ou des articles L. 524-6-1 ou L. 524-6-2 du code rural et de la pêche maritime, le chiffre d'affaires s'entend de celui figurant dans les états financiers consolidés ou combinés établis en application de ces articles.
+
+Les réductions de capital des sociétés mentionnées au premier alinéa du présent C ne sont soumises à la taxe mentionnée au A que lorsque leurs comptes sont consolidés ou combinés par intégration globale ou proportionnelle.
+
+D. - Ne sont pas redevables de la taxe mentionnée au A lorsqu'ils sont constitués avec un capital variable :
+
+1° Les organismes de placement collectif mentionnés au II de l'article L. 214-1 du code monétaire et financier prenant la forme de sociétés ;
+
+2° Les sociétés de capital-risque qui remplissent les conditions prévues à l'article 1er-1 de la loi n° 85-695 du 11 juillet 1985 portant diverses dispositions d'ordre économique et financier.
+
+II. - La taxe n'est pas applicable :
+
+1° Lorsque des titres ont été attribués, après leur émission ou leur rachat, dans les conditions mentionnées aux articles L. 225-177 à L. 225-184, L. 225-197-1 à L. 225-197-5, L. 22-10-56 ou L. 22-10-59 du code de commerce ou aux articles L. 3332-18 à L. 3332-24 ou L. 3344-1 du code du travail ou dans les conditions prévues par une réglementation étrangère équivalente :
+
+a) Aux réductions de capital par annulation de titres réalisées aux fins de compenser une augmentation de capital résultant des émissions de titres attribués dans les conditions mentionnées au premier alinéa du présent 1° ;
+
+b) Aux réductions de capital par annulation de titres qui ne sont pas admis aux négociations sur un marché réglementé ou sur un système multilatéral de négociation et qui sont rachetés :
+
+- aux termes d'un contrat conclu avec les salariés ou, le cas échéant, les dirigeants ou les mandataires sociaux dans le cadre d'un dispositif d'émission ou d'attribution de titres mentionné au même premier alinéa ;
+
+- ou auprès d'un fonds commun de placement d'entreprise mentionné à l'article L. 214-164 du code monétaire et financier ou d'un organisme de placement collectif présentant des caractéristiques similaires constitué sur le fondement d'un droit étranger, en application d'un mécanisme garantissant la liquidité des titres prévu au 1° de l'article L. 3332-17 du code du travail ou d'un mécanisme similaire prévu par une réglementation étrangère équivalente ;
+
+- ou auprès d'une entité qui assure le mécanisme garantissant la liquidité des titres mentionné au troisième alinéa du présent b ;
+
+2° Aux réductions de capital réalisées aux fins de faciliter une fusion ou une scission par rachat et annulation de titres représentant au plus 0,25 % du montant du capital social ou par rachat et annulation de titres réalisés dans des conditions prévues par une réglementation étrangère équivalente.
+
+III. - A. - La taxe est assise sur la somme constituée par le montant de la réduction de capital et une fraction des sommes qui revêtent sur le plan comptable le caractère de primes liées au capital.
+
+Cette fraction est calculée en retenant les sommes qui revêtent sur le plan comptable le caractère de primes liées au capital dans la proportion existant entre le montant de la réduction de capital et le montant du capital avant cette réduction. Le montant de ces primes s'entend avant la réalisation de la réduction de capital.
+
+B. - Pour l'application du A :
+
+1° Lors des réductions de capital successives soumises à la présente taxe, le montant des primes liées au capital est réduit de la fraction des primes déjà retenue dans la base de la taxe ou déjà retenue dans l'assiette de la taxe prévue au II de l'article 95 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. Il n'est pas tenu compte des réductions des primes liées au capital résultant de la comptabilisation de l'opération soumise à la taxe ;
+
+2° Les sommes incorporées aux réserves à l'occasion d'une réduction du capital non motivée par des pertes ou à l'occasion d'une affectation de primes liées au capital sont considérées comme n'ayant pas été soustraites, respectivement, au capital ou aux primes liées au capital ;
+
+3° Les réserves ayant fait l'objet d'une incorporation au capital ou aux primes liées au capital restent considérées comme des réserves.
+
+IV. - La taxe est calculée au taux de 8 %.
+
+V. - La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+VI. - La taxe est acquittée lors du dépôt de la déclaration mentionnée au V.
+
+VII. - Les règles relatives au contrôle, au recouvrement, aux sanctions, aux garanties et au contentieux sont déterminées par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
+
+VIII. - La taxe n'est pas déductible de l'assiette de l'impôt sur les bénéfices.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ### Section XVII bis :
 
@@ -21321,8 +23446,118 @@ VI. – Les modalités d'application du présent article sont fixées par décre
 ### Section XX : Taxe sur les transactions financières
 
 
+#### Article 235 ter ZD
+
+I.-Une taxe s'applique à toute acquisition à titre onéreux d'un titre de capital, au sens de l'article L. 212-1 A du code monétaire et financier, ou d'un titre de capital assimilé, au sens de l'article L. 211-41 du même code, dès lors que ce titre est admis aux négociations sur un marché réglementé français, européen ou étranger, au sens des articles L. 421-4, L. 422-1 ou L. 423-1 dudit code, que son acquisition donne lieu à un transfert de propriété, au sens de l'article L. 211-17 du même code, et que ce titre est émis par une société dont le siège social est situé en France et dont la capitalisation boursière dépasse un milliard d'euros au 1er décembre de l'année précédant celle d'imposition.
+
+L'acquisition, au sens du premier alinéa, s'entend de l'achat, y compris dans le cadre de l'exercice d'une option ou dans le cadre d'un achat à terme ayant fait préalablement l'objet d'un contrat, de l'échange ou de l'attribution, en contrepartie d'apports, de titres de capital mentionnés au même premier alinéa.
+
+Les titres représentant ceux mentionnés audit premier alinéa émis par une société, quel que soit le lieu d'établissement de son siège social, sont soumis à la taxe.
+
+II.-La taxe n'est pas applicable :
+
+1° Aux opérations d'achat réalisées dans le cadre d'une émission de titres de capital, y compris lorsque cette émission donne lieu à un service de prise ferme et de placement garanti, au sens de l'article L. 321-1 du code monétaire et financier ;
+
+2° Aux opérations réalisées par une chambre de compensation, au sens de l'article L. 440-1 du même code, dans le cadre des activités définies à ce même article L. 440-1, ou par un dépositaire central, au sens du 3° du II de l'article L. 621-9 dudit code, dans le cadre des activités définies à ce même article L. 621-9 ;
+
+3° Aux acquisitions réalisées dans le cadre d'activités de tenue de marché. Ces activités sont définies comme les activités d'une entreprise d'investissement ou d'un établissement de crédit ou d'une entité d'un pays étranger ou d'une entreprise locale membre d'une plate-forme de négociation ou d'un marché d'un pays étranger lorsque l'entreprise, l'établissement ou l'entité concerné procède en tant qu'intermédiaire se portant partie à des opérations sur un instrument financier, au sens de l'article L. 211-1 du même code :
+
+a) Soit à la communication simultanée de cours acheteurs et vendeurs fermes et compétitifs de taille comparable, avec pour résultat d'apporter de la liquidité au marché sur une base régulière et continue ;
+
+b) Soit, dans le cadre de son activité habituelle, à l'exécution des ordres donnés par des clients ou en réponse à des demandes d'achat ou de vente de leur part ;
+
+c) Soit à la couverture des positions associées à la réalisation des opérations mentionnées aux a et b ;
+
+4° Aux opérations réalisées pour le compte d'émetteurs en vue de favoriser la liquidité de leurs actions dans le cadre de pratiques de marché admises acceptées par l'Autorité des marchés financiers en application du règlement (UE) n° 596/2014 du Parlement européen et du Conseil du 16 avril 2014 sur les abus de marché (règlement relatif aux abus de marché) et abrogeant la directive 2003/6/ CE du Parlement européen et du Conseil et les directives 2003/124/ CE, 2003/125/ CE et 2004/72/ CE de la Commission ;
+
+5° Aux acquisitions de titres entre sociétés membres du même groupe, au sens de l'article L. 233-3 du code de commerce, au moment de l'acquisition de titres concernée, aux acquisitions de titres entre sociétés du même groupe, au sens de l'article 223 A ou de l'article 223 A bis du présent code, et aux acquisitions intervenant dans les conditions prévues aux articles 210 A et 210 B ;
+
+6° Aux cessions temporaires de titres mentionnées au 10° de l'article 2 du règlement (CE) n° 1287/2006 de la Commission européenne, du 10 août 2006, portant mesures d'exécution de la directive 2004/39/ CE du Parlement européen et du Conseil en ce qui concerne les obligations des entreprises d'investissement en matière d'enregistrement, le compte rendu des transactions, la transparence du marché, l'admission des instruments financiers à la négociation et la définition de termes aux fins de ladite directive ;
+
+7° Aux acquisitions, dans le cadre du livre III de la troisième partie du code du travail, de titres de capital par les fonds communs de placement d'entreprise régis par les articles L. 214-164 et L. 214-165 du code monétaire et financier et par les sociétés d'investissement à capital variable d'actionnariat salarié régies par l'article L. 214-166 du même code ainsi qu'aux acquisitions de titres de capital de l'entreprise ou d'une entreprise du même groupe, au sens des articles L. 3344-1 et L. 3344-2 du code du travail, directement faites par les salariés en application du septième alinéa de l'article L. 3332-15 du même code ;
+
+8° Aux rachats de leurs titres de capital par les sociétés lorsque ces titres sont destinés à être cédés aux adhérents d'un plan d'épargne d'entreprise dans le cadre du titre III du livre III de la troisième partie du code du travail ;
+
+9° Aux acquisitions d'obligations échangeables ou convertibles en actions.
+
+III.-La taxe est assise sur la valeur d'acquisition du titre. En cas d'échange, à défaut de valeur d'acquisition exprimée dans un contrat, la valeur d'acquisition correspond à la cotation des titres sur le marché le plus pertinent en termes de liquidité, au sens de l'article 9 du règlement (CE) 1287/2006 de la Commission, du 10 août 2006, précité, à la clôture de la journée de bourse qui précède celle où l'échange se produit. En cas d'échange entre des titres d'inégale valeur, chaque partie à l'échange est taxée sur la valeur des titres dont elle fait l'acquisition.
+
+IV.-La taxe est exigible le premier jour du mois suivant celui au cours duquel s'est produite l'acquisition du titre.
+
+V.-Le taux de la taxe est fixé à 0,4 %.
+
+VI.-La taxe est liquidée et due par l'opérateur fournissant des services d'investissement, au sens de l'article L. 321-1 du code monétaire et financier, ayant exécuté l'ordre d'achat du titre ou ayant négocié pour son compte propre, quel que soit son lieu d'établissement.
+
+Lorsque plusieurs opérateurs mentionnés au premier alinéa du présent VI interviennent pour l'exécution de l'ordre d'achat d'un titre, la taxe est liquidée et due par celui qui reçoit directement de l'acquéreur final l'ordre d'achat.
+
+Lorsque l'acquisition a lieu sans intervention d'un opérateur fournissant des services d'investissement, la taxe est liquidée et due par l'établissement assurant la fonction de tenue de compte-conservation, au sens du 1 de l'article L. 321-2 du même code, quel que soit son lieu d'établissement. L'acquéreur lui transmet les informations mentionnées au VIII du présent article.
+
+VII.-Si le dépositaire central teneur du compte d'émission du titre de capital est soumis au 3° du II de l'article L. 621-9 du code monétaire et financier et effectue la livraison du titre, le redevable mentionné au VI du présent article fournit au dépositaire central les informations mentionnées au VIII avant le 5 du mois suivant les acquisitions mentionnées au I et désigne l'adhérent sur le compte duquel la taxe peut être prélevée.
+
+Si le dépositaire central teneur du compte d'émission du titre de capital est soumis au 3° du II de l'article L. 621-9 du code monétaire et financier et n'effectue pas la livraison du titre, laquelle est effectuée dans les livres d'un de ses adhérents, cet adhérent fournit au dépositaire central les informations mentionnées au VIII du présent article avant le 5 du mois suivant les acquisitions mentionnées au I.
+
+Si le dépositaire central teneur du compte d'émission du titre de capital est soumis au 3° du II de l'article L. 621-9 du code monétaire et financier et que ni ce dépositaire, ni aucun de ses adhérents n'effectue la livraison du titre, laquelle est réalisée dans les livres d'un client d'un adhérent du dépositaire central, ce client fournit les informations mentionnées au VIII du présent article à l'adhérent, lequel les transmet au dépositaire central avant le 5 du mois suivant les acquisitions mentionnées au I.
+
+Si le dépositaire central teneur du compte d'émission du titre de capital est soumis au 3° du II de l'article L. 621-9 du code monétaire et financier et que la livraison s'effectue dans des conditions différentes de celles mentionnées aux trois premiers alinéas du présent VII, le redevable mentionné au VI déclare à l'administration fiscale, selon le modèle qu'elle a fixé, et paie au Trésor la taxe avant le 25 du mois suivant les acquisitions mentionnées au I. Le redevable peut également acquitter la taxe par l'intermédiaire d'un adhérent du dépositaire central, auquel il transmet, directement ou indirectement, les informations mentionnées au VIII. L'adhérent transmet ces informations au dépositaire central avant le 5 du mois suivant les acquisitions mentionnées au I. Si le redevable opte pour le paiement de la taxe par l'intermédiaire d'un adhérent du dépositaire central, il en informe le Trésor par une déclaration avant le 1er novembre. Cette déclaration est valable un an et se renouvelle par tacite reconduction.
+
+Si le dépositaire central teneur du compte d'émission du titre de capital n'est pas soumis au 3° du II de l'article L. 621-9 du code monétaire et financier, le redevable mentionné au VI du présent article déclare à l'administration fiscale, selon le modèle qu'elle a fixé, et paie au Trésor la taxe avant le 25 du mois suivant les acquisitions mentionnées au I. Il tient à disposition de l'administration les informations mentionnées au VIII.
+
+VIII.-Si le dépositaire central teneur du compte d'émission du titre de capital est soumis au 3° du II de l'article L. 621-9 du code monétaire et financier, il recueille de la part de ses adhérents ou des redevables, dans les conditions prévues au VII du présent article, des informations relatives aux opérations entrant dans le champ d'application de la taxe. Un décret précise la nature de ces informations, qui incluent le montant de la taxe due au titre de la période d'imposition, les numéros d'ordre des opérations concernées, la date de leur réalisation, la désignation, le nombre et la valeur des titres dont l'acquisition est taxable et les opérations exonérées, réparties selon les catégories d'exonération mentionnées au II.
+
+IX.-Le dépositaire central teneur du compte d'émission du titre soumis au 3° du II de l'article L. 621-9 du code monétaire et financier déclare à l'administration fiscale, selon le modèle qu'elle a fixé, centralise et reverse au Trésor la taxe avant le 25 du mois suivant les acquisitions mentionnées au I du présent article. La déclaration précise notamment le montant de la taxe due et acquittée par chaque redevable.
+
+Dans les cas mentionnés aux trois premiers alinéas du VII ou en cas d'option du redevable mentionnée à l'avant-dernier alinéa du même VII, l'adhérent ayant transmis les informations mentionnées au VIII ou ayant été désigné par le redevable en application du premier alinéa du VII l'autorise à prélever sur son compte le montant de la taxe avant le 5 du mois suivant les acquisitions mentionnées au I.
+
+X.-Le dépositaire central soumis au 3° du II de l'article L. 621-9 du code monétaire et financier tient une comptabilité séparée pour l'enregistrement des opérations liées à la collecte de la taxe. Il assure un contrôle de cohérence entre les déclarations qu'il reçoit et les informations en sa possession en tant que dépositaire central. Les informations recueillies par le dépositaire central en application du VII du présent article sont tenues à la disposition de l'administration sur simple requête. Un rapport annuel est remis à l'administration sur la nature et l'ampleur des contrôles mis en œuvre. Un décret définit les modalités d'application du présent X.
+
+XI.-En cas de manquement, de son fait, aux obligations de paiement prévues au IX, le dépositaire central acquitte l'intérêt de retard prévu par l'article 1727.
+
+En cas de manquement aux obligations de paiement prévues au VII, le redevable de la taxe acquitte l'intérêt de retard prévu au même article 1727.
+
+En cas de manquement du redevable ou de l'adhérent aux obligations déclaratives prévues au même VII, celui-ci acquitte l'amende prévue à l'article 1788 C.
+
+XII.-L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+XIII.-(Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 986 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
+
 ### Section XX bis : Taxe sur les opérations à haute fréquence
 
+
+#### Article 235 ter ZD bis
+
+I. – Les entreprises exploitées en France, au sens du I de l'article 209, sont assujetties à une taxe sur les opérations à haute fréquence portant sur des titres de capital, au sens de l'article L. 212-1 A du code monétaire et financier, réalisées pour compte propre par l'intermédiaire de dispositifs de traitement automatisé.
+
+II. – Constitue une opération à haute fréquence sur titre de capital, au sens du I du présent article, le fait d'adresser à titre habituel des ordres en ayant recours à un dispositif de traitement automatisé de ces ordres caractérisé par l'envoi, la modification ou l'annulation d'ordres successifs sur un titre donné séparés d'un délai inférieur à un seuil fixé par décret. Ce seuil ne peut pas être supérieur à une seconde. Constitue un dispositif de traitement automatisé, au sens du présent article, tout système permettant des opérations sur instruments financiers dans lequel un algorithme informatique détermine automatiquement les différents paramètres des ordres, comme la décision de passer l'ordre, la date et l'heure de passage de l'ordre ainsi que le prix et la quantité des instruments financiers concernés.
+
+Ne constituent pas des dispositifs de traitement automatisé, au sens du présent article, les systèmes utilisés aux fins d'optimiser les conditions d'exécution d'ordres ou d'acheminer des ordres vers une ou plusieurs plates-formes de négociation ou pour confirmer des ordres.
+
+Un décret définit les modalités d'application du présent II.
+
+III. – Les entreprises mentionnées au I ne sont pas redevables de la taxe au titre des activités de tenue de marché mentionnées au 3° du II de l'article 235 ter ZD.
+
+IV. – Dès lors que le taux d'annulation ou de modification des ordres relatifs à des opérations à haute fréquence, à l'exception des opérations mentionnées au III du présent article, excède un seuil, défini par décret, sur une journée de bourse, la taxe due est égale à 0,01 % du montant des ordres annulés ou modifiés excédant ce seuil. Ce seuil ne peut être inférieur à deux tiers des ordres transmis.
+
+V. – La taxe est exigible le premier jour du mois suivant celui au cours duquel les ordres annulés ou modifiés ont été transmis.
+
+VI. – La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services compte tenu de la date de la transmission des ordres mentionnée au II du présent article.
+
+La taxe est acquittée lors du dépôt de la déclaration.
+
+VII. – L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ### Section XX ter : Taxe sur les contrats d'échange sur défaut d'un Etat
 
@@ -21345,6 +23580,49 @@ I.-Il est institué un prélèvement annuel sur le produit des primes ou cotisat
 
 ### Section XXI bis : Taxe pour le financement du fonds de soutien aux collectivités territoriales
 
+
+#### Article 235 ter ZE bis
+
+I. – 1. – Les personnes mentionnées aux 1° à 4° du A du I de l'article L. 612-2 du code monétaire et financier, soumises au contrôle de l'Autorité de contrôle prudentiel et de résolution pour le respect des ratios de couverture et de division des risques ou du niveau de fonds propres adéquat prévus au I de l'article L. 511-41 et aux articles L. 522-14 et L. 533-2 du même code, sont assujetties à une taxe pour le financement du fonds de soutien créé par l'article 92 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, au titre de leur activité exercée au 1er janvier de chaque année.
+
+2. – Toutefois, ne sont pas assujetties à cette taxe :
+
+1° Les personnes ayant leur siège social dans un autre Etat partie à l'accord sur l'Espace économique européen et exerçant leur activité en France exclusivement par une succursale ou par voie de libre prestation de services ;
+
+2° Les personnes auxquelles s'appliquent des exigences minimales en fonds propres permettant d'assurer le respect des ratios de couverture ou du niveau de fonds propres adéquat prévus au I de l'article L. 511-41 et aux articles L. 522-14 et L. 533-2 du code monétaire et financier, définies au cours de l'exercice clos l'année civile précédente, inférieures à 500 millions d'euros. Le seuil de 500 millions d'euros est apprécié sur la base sociale ou consolidée d'un groupe, au sens du III de l'article L. 511-20 du même code, retenue pour le calcul de l'assiette définie au II du présent article ;
+
+3° L'Agence française de développement.
+
+II. – L'assiette de la taxe est constituée par les exigences minimales en fonds propres permettant d'assurer le respect des ratios de couverture ou du niveau de fonds propres adéquat prévus au I de l'article L. 511-41 et aux articles L. 522-14 et L. 533-2 du code monétaire et financier, définies au cours de l'exercice clos l'année civile précédente. Les exigences minimales en fonds propres sont appréciées sur base consolidée pour les personnes relevant des articles L. 511-41-2, L. 517-5, L. 517-9 et L. 533-4-1 du même code appartenant à un groupe, au sens du III de l'article L. 511-20 dudit code. Une contribution additionnelle est calculée sur base sociale ou sous-consolidée pour les personnes n'appartenant pas à un groupe, au sens du même III, ou quand l'entreprise mère n'exerce pas un contrôle exclusif sur l'entreprise surveillée sur base sociale ou sous-consolidée. Dans ce dernier cas, l'assiette sur base consolidée de l'entreprise mère est diminuée des montants pris en compte au titre de l'imposition d'une personne sur base sociale ou sous-consolidée. Aucune contribution additionnelle sur base sociale n'est versée par les personnes mentionnées au I du présent article qui appartiennent à un groupe, au sens dudit III, lorsqu'il s'agit de l'organe central ou des entreprises affiliées à un réseau ou d'entreprises sur lesquelles l'entreprise mère exerce, directement ou indirectement, un contrôle exclusif.
+
+III. – Le taux de la taxe est fixé à 0,0642 % pour les années 2016 à 2025 et à 0,05 05 % pour les années 2026 à 2028.
+
+IV. – La taxe est exigible le 30 avril.
+
+V. – 1. – La taxe est liquidée par la personne assujettie au vu des exigences minimales en fonds propres mentionnées dans l'appel à contribution mentionné au 1° du V de l'article L. 612-20 du code monétaire et financier. L'Autorité de contrôle prudentiel et de résolution communique cet appel au comptable public compétent avant le 30 avril.
+
+2. La taxe est constatée au cours de l'année d'exigibilité dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+La taxe est acquittée lors du dépôt de la déclaration.
+
+3. – La taxe n'est pas déductible de l'assiette de l'impôt sur les sociétés.
+
+VI. – Les contestations du montant des exigences minimales en fonds propres sur lequel la taxe est assise suivent le régime applicable aux contestations prévues au 3° du V de l'article L. 612-20 du code monétaire et financier.
+
+VII. – 1. – Lorsque, en application du VII du même article L. 612-20, l'Autorité de contrôle prudentiel et de résolution révise le montant des exigences en fonds propres de la personne assujettie à la taxe prévue au présent article, elle communique au comptable public compétent l'appel à contribution rectificatif, accompagné de l'avis de réception, par la personne assujettie.
+
+2. – Lorsque le montant des exigences minimales en fonds propres est révisé à la hausse, le complément de taxe qui en résulte est exigible à la date de réception de l'appel à contribution rectificatif. Le complément de taxe est acquitté auprès du comptable public compétent, dans les deux mois de son exigibilité.
+
+3. – Lorsque le montant des exigences minimales en fonds propres est révisé à la baisse, la personne assujettie peut adresser au comptable public compétent, dans un délai d'un mois après réception de l'appel à contribution rectificatif, une demande écrite de restitution du montant correspondant. Il est procédé à cette restitution dans un délai d'un mois après réception de ce courrier.
+
+VIII. – A défaut de paiement ou en cas de paiement partiel de la taxe dans le délai de trente jours suivant la date limite de paiement, le comptable public compétent émet un titre exécutoire. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe. Toutefois, en cas de révision du montant des exigences minimales en fonds propres dans les conditions prévues au VII du présent article, le droit de reprise de l'administration s'exerce, pour l'ensemble de la taxe due au titre de l'année concernée, jusqu'à la fin de la troisième année suivant celle au cours de laquelle la personne assujettie a reçu l'avis à contribution rectificatif.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 8
 
 ### Section XXII : Taxe sur le résultat des entreprises ferroviaires
 
@@ -21749,6 +24027,111 @@ Les premier et troisième alinéas s'appliquent également à tout versement eff
 >
 
 > LOI n°2018-898 du 23 octobre 2018 - art. 32 (V)
+
+##### Article 238 bis
+
+1. Ouvrent droit à une réduction d'impôt les versements effectués par les entreprises assujetties à l'impôt sur le revenu ou à l'impôt sur les sociétés au profit :
+
+a) D'œuvres ou d'organismes d'intérêt général ayant un caractère philanthropique, éducatif, scientifique, social, humanitaire, sportif, familial, culturel ou concourant à l'égalité entre les femmes et les hommes, à la mise en valeur du patrimoine artistique, à la défense de l'environnement naturel ou à la diffusion de la culture, de la langue et des connaissances scientifiques françaises, notamment quand ces versements sont faits au bénéfice d'une fondation universitaire, d'une fondation partenariale mentionnées respectivement aux articles L. 719-12 et L. 719-13 du code de l'éducation ou d'une fondation d'entreprise, même si cette dernière porte le nom de l'entreprise fondatrice. Ces dispositions s'appliquent même si le nom de l'entreprise versante est associé aux opérations réalisées par ces organismes ;
+
+b) De fondations ou associations reconnues d'utilité publique ou des musées de France et répondant aux conditions fixées au a, ainsi que d'associations cultuelles ou de bienfaisance et des établissements publics des cultes reconnus d'Alsace-Moselle. La condition relative à la reconnaissance d'utilité publique est réputée remplie par les associations régies par la loi locale maintenue en vigueur dans les départements de la Moselle, du Bas-Rhin et du Haut-Rhin lorsque la mission de ces associations est reconnue d'utilité publique. Un décret en Conseil d'Etat fixe les conditions de cette reconnaissance et les modalités de procédure permettant de l'accorder ;
+
+c) Des établissements d'enseignement supérieur ou d'enseignement artistique publics ou privés, d'intérêt général, à but non lucratif ;
+
+c bis) Des établissements d'enseignement supérieur consulaire mentionnés à l'article L. 711-17 du code de commerce pour leurs activités de formation professionnelle initiale et continue ainsi que de recherche ;
+
+d) Des sociétés ou organismes publics ou privés, agréés à cet effet par le ministre chargé du budget en vertu de l'article 4 de l'ordonnance n° 58-882 du 25 septembre 1958 relative à la fiscalité en matière de recherche scientifique et technique ;
+
+e) D'organismes publics ou privés, y compris de sociétés de capitaux dont les actionnaires sont l'Etat ou un ou plusieurs établissements publics nationaux, seuls ou conjointement avec une ou plusieurs collectivités territoriales, dont la gestion est désintéressée et qui ont pour activité principale la présentation au public d'œuvres dramatiques, lyriques, musicales, chorégraphiques, cinématographiques, audiovisuelles et de cirque ou l'organisation d'expositions d'art contemporain, à la condition que les versements soient affectés à cette activité. Cette disposition ne s'applique pas aux organismes qui présentent des œuvres à caractère pornographique ou incitant à la violence ;
+
+e bis) De projets de thèse proposés au mécénat de doctorat par les écoles doctorales dans des conditions fixées par décret ;
+
+e ter) De sociétés, dont l'Etat est l'actionnaire unique, qui ont pour activité la représentation de la France aux expositions universelles ;
+
+e quater) Des sociétés nationales de programme mentionnées à l'article 44 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication et affectés au financement de programmes audiovisuels culturels ;
+
+e quinquies) De la société nationale de programme mentionnée au III de l'article 44 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication et affectés au financement des activités des formations musicales dont elle assure la gestion et le développement ;
+
+e sexies) De communes, de syndicats intercommunaux de gestion forestière, de syndicats mixtes de gestion forestière et de groupements syndicaux forestiers pour la réalisation, dans le cadre d'une activité d'intérêt général concourant à la défense de l'environnement naturel, d'opérations d'entretien, de renouvellement ou de reconstitution de bois et forêts présentant des garanties de gestion durable, au sens de l'article L. 124-1 du code forestier, ou pour l'acquisition de bois et forêts destinés à être intégrés dans le périmètre du document d'aménagement mentionné à l'article L. 212-1 du même code ;
+
+f) De la " Fondation du patrimoine " ou d'une fondation ou une association qui affecte irrévocablement ces versements à la " Fondation du patrimoine ", en vue de subventionner la réalisation des travaux prévus par les conventions conclues en application de l'article L. 143-2-1 du code du patrimoine entre la " Fondation du patrimoine " et les propriétaires des immeubles, personnes physiques ou sociétés civiles composées uniquement de personnes physiques et qui ont pour objet exclusif la gestion et la location nue des immeubles dont elles sont propriétaires.
+
+Les immeubles mentionnés au premier alinéa ne doivent pas faire l'objet d'une exploitation commerciale. Toutefois, ces dispositions ne sont pas applicables lorsque la gestion de l'immeuble est désintéressée et que les conditions suivantes sont cumulativement remplies :
+
+1° Les revenus fonciers nets, les bénéfices agricoles, les bénéfices industriels et commerciaux et les bénéfices des sociétés commerciales, augmentés des charges déduites en application du 5° du 1 de l'article 39, générés par l'immeuble au cours des trois années précédentes sont affectés au financement des travaux prévus par la convention ;
+
+2° Le montant des dons collectés n'excède pas le montant restant à financer au titre de ces travaux, après affectation des subventions publiques et des sommes visées au 1°.
+
+Les dirigeants ou les membres du conseil d'administration ou du directoire de la société ne doivent pas avoir conclu une convention avec la " Fondation du patrimoine " en application de l'article L. 143-2-1 précité, être propriétaires de l'immeuble sur lequel sont effectués les travaux ou être un conjoint, un ascendant, un descendant ou un collatéral du propriétaire de cet immeuble. Lorsque l'immeuble est détenu par une société mentionnée au premier alinéa, les associés ne peuvent pas être dirigeants ou membres du conseil d'administration ou du directoire de la société donatrice ou d'une société qui entretiendrait avec la société donatrice des liens de dépendance au sens du 12 de l'article 39. Les dirigeants ou les membres du conseil d'administration ou du directoire de la société donatrice ne peuvent être un conjoint, un ascendant, un descendant ou un collatéral des associés de la société civile propriétaire de l'immeuble.
+
+Les dons versés à d'autres fondations ou associations reconnues d'utilité publique agréées par le ministre chargé du budget dont l'objet est culturel, en vue de subventionner la réalisation de travaux de conservation, de restauration ou d'accessibilité de monuments historiques classés ou inscrits ouvrent droit à la réduction d'impôt dans les mêmes conditions.
+
+g) De fonds de dotation :
+
+1° Répondant aux caractéristiques mentionnées au a ;
+
+2° Ou dont la gestion est désintéressée et qui reversent les revenus tirés des dons et versements mentionnés au premier alinéa du présent 1 à des organismes mentionnés aux a à e bis et e sexies ou à la Fondation du patrimoine dans les conditions mentionnées aux quatre premiers alinéas du f, ou à une fondation ou association reconnue d'utilité publique agréée par le ministre chargé du budget dans les conditions mentionnées au sixième alinéa du même f. Ces organismes délivrent aux fonds de dotation une attestation justifiant le montant et l'affectation des versements effectués à leur profit.
+
+Les organismes mentionnés au b peuvent, lorsque leurs statuts ont été approuvés à ce titre par décret en Conseil d'Etat, recevoir des versements pour le compte d'œuvres ou d'organismes mentionnés au a.
+
+Lorsque les versements mentionnés au premier alinéa du présent 1 sont effectués sous forme de dons en nature, leur valorisation est effectuée au coût de revient du bien donné ou de la prestation de service donnée.
+
+Lorsque le don en nature prend la forme d'une mise à disposition gratuite de salariés de l'entreprise, le coût de revient à retenir dans la base de calcul de la réduction d'impôt correspond, pour chaque salarié mis à disposition, à la somme de sa rémunération et des charges sociales y afférentes dans la limite de trois fois le montant du plafond mentionné à l'article L. 241-3 du code de la sécurité sociale.
+
+2. Pour l'ensemble des versements effectués au titre du présent article, la fraction inférieure ou égale à 2 millions d'euros ouvre droit à une réduction d'impôt au taux de 60 % et la fraction supérieure à ce montant ouvre droit à une réduction d'impôt au taux de 40 %. Par dérogation à la première phrase du présent alinéa, ouvrent droit à une réduction d'impôt au taux de 60 % de leur montant les versements effectués par les entreprises au profit d'organismes sans but lucratif qui procèdent à la fourniture gratuite de repas à des personnes en difficulté, qui contribuent à favoriser leur logement ou qui procèdent, à titre principal, à la fourniture gratuite à des personnes en difficulté de soins mentionnés au 1° du 4 de l'article 261, de meubles, de matériels et ustensiles de cuisine, de matériels et équipements conçus spécialement pour les personnes handicapées ou à mobilité réduite, de fournitures scolaires, de vêtements, couvertures et duvets, de produits sanitaires, d'hygiène bucco-dentaire et corporelle, de produits de protection hygiénique féminine, de couches pour nourrissons, de produits et matériels utilisés pour l'incontinence et de produits contraceptifs. La liste des prestations et produits mentionnés à la deuxième phrase du présent alinéa est fixée par décret.
+
+ Toutefois, les versements, par les producteurs, au sens de l'article L. 541-10 du code de l'environnement, de produits mentionnés au 11° de l'article L. 541-10-1 du même code résultant de la mode ultra-express définie à l'article L. 541-9-1-1 dudit code n'ouvrent pas droit à la réduction d'impôt prévue au présent 2.
+
+Pour l'application du seuil de 2 millions d'euros, il n'est pas tenu compte des versements effectués au profit des organismes mentionnés à la deuxième phrase du premier alinéa du présent 2. ;
+
+3. Pour le calcul du montant de la réduction d'impôt, l'ensemble des versements y ouvrant droit en application du présent article sont retenus dans la limite de 20 000 € ou de 5 pour mille du chiffre d'affaires lorsque ce dernier montant est plus élevé.
+
+Lorsque cette limite est dépassée au cours d'un exercice, l'excédent de versement donne lieu à réduction d'impôt au titre des cinq exercices suivants, après prise en compte des versements effectués au titre de chacun de ces exercices, sans qu'il puisse en résulter un dépassement de cette même limite. Le taux de réduction d'impôt applicable à cet excédent de versement est le taux auquel il a ouvert droit en application du premier alinéa du 2.
+
+4. Ouvrent également droit à la réduction d'impôt les dons versés aux organismes agréés dans les conditions prévues à l'article 1649 nonies et dont l'objet exclusif est de verser des aides financières permettant la réalisation d'investissements tels que définis au 3 de l'article 17 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité ou de fournir des prestations d'accompagnement à des petites et moyennes entreprises telles qu'elles sont définies à l'annexe I à ce règlement.
+
+L'agrément est délivré à l'organisme s'il s'engage à respecter continûment l'ensemble des conditions suivantes :
+
+1° La gestion de l'organisme est désintéressée ;
+
+2° Ses aides et prestations ne sont pas rémunérées par les entreprises bénéficiaires et sont utilisées dans l'intérêt direct de ces dernières ;
+
+3° Les aides accordées entrent dans le champ d'application de l'article 17 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 précité ;
+
+4° Le montant versé chaque année à une entreprise ne devra pas excéder 20 % des ressources annuelles de l'organisme ;
+
+5° Les aides ne peuvent bénéficier aux entreprises exerçant à titre principal une activité visée à l'article 35.
+
+Un organisme ayant pour objet exclusif de participer, par le versement d'aides financières ne relevant pas du 3 de l'article 17 du règlement mentionné au premier alinéa du présent 4, à la création, à la reprise ou au développement de petites et moyennes entreprises telles qu'elles sont définies à l'annexe I au même règlement ou de leur fournir des prestations d'accompagnement peut également se voir délivrer l'agrément, sous réserve du respect des conditions mentionnées aux 1°, 2°, 4° et 5° et du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis ou du règlement (UE) n° 1408/2013 de la Commission, du 18 décembre 2013, relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis dans le secteur de l'agriculture ou du règlement (UE) n° 717/2014 de la Commission du 27 juin 2014 concernant l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis dans le secteur de la pêche et de l'aquaculture.
+
+Les fédérations ou unions d'organismes ayant pour objet exclusif de fédérer, d'organiser, de représenter et de promouvoir les organismes agréés en application du présent 4 peuvent également se voir délivrer l'agrément sous réserve qu'elles présentent une gestion désintéressée et réalisent exclusivement des prestations non rémunérées au bénéfice de leurs membres.
+
+L'agrément accordé aux organismes qui le sollicitent pour la première fois porte sur une période comprise entre la date de sa notification et le 31 décembre de la deuxième année qui suit cette date. En cas de demande de renouvellement d'agrément, ce dernier, s'il est accordé, l'est pour une période de cinq ans.
+
+Un décret fixe les modalités d'application du présent article, notamment les dispositions relatives aux statuts des organismes bénéficiaires des dons, les conditions de retrait de l'agrément et les informations relatives aux entreprises aidées que les organismes communiquent au ministre ayant délivré l'agrément.
+
+4 bis. Ouvrent également droit à la réduction d'impôt les dons et versements effectués au profit d'organismes agréés dans les conditions prévues à l'article 1649 nonies dont le siège est situé dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales. L'agrément est accordé lorsque l'organisme poursuit des objectifs et présente des caractéristiques similaires aux organismes dont le siège est situé en France répondant aux conditions fixées par le présent article.
+
+Lorsque les dons et versements ont été effectués au profit d'un organisme non agréé dont le siège est situé dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, la réduction d'impôt obtenue fait l'objet d'une reprise, sauf lorsque le contribuable a produit dans le délai de dépôt de déclaration les pièces justificatives attestant que cet organisme poursuit des objectifs et présente des caractéristiques similaires aux organismes dont le siège est situé en France répondant aux conditions fixées par le présent article.
+
+Un décret fixe les conditions d'application du présent 4 bis et notamment la durée de validité ainsi que les modalités de délivrance, de publicité et de retrait de l'agrément.
+
+5. Ouvrent également droit à la réduction d'impôt les dons et versements effectués au profit d'organismes qui ont pour objet la sauvegarde, contre les effets d'un conflit armé, des biens culturels mentionnés à l'article 1er de la Convention du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé, dont le siège est situé dans un Etat membre de l'Union européenne ou dans un autre Etat ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, sous réserve que l'Etat français soit représenté au sein des instances dirigeantes avec voix délibérative.
+
+5 bis. Le bénéfice de la réduction d'impôt est subordonné à la condition que le contribuable soit en mesure de présenter, à la demande de l'administration fiscale, les pièces justificatives, répondant à un modèle fixé par l'administration, attestant la réalité des dons et versements.
+
+6. (Abrogé).
+
+7. Lorsque les versements mentionnés au présent article sont effectués par les sociétés de personnes mentionnées aux articles 8,238 bis L, 239 ter et 239 quater A ou les groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C, 239 quater D et 239 quinquies qui ne sont pas soumis à l'impôt sur les sociétés, la réduction d'impôt peut être utilisée par leurs associés proportionnellement à leurs droits dans ces sociétés ou ces groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
+
+8. Les versements effectués au titre du présent article ne sont pas déductibles pour la détermination du bénéfice imposable.
+
+**Notes :**
+
+> Conformément au III de l'article 6 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-403 du 26 mai 2026 - art. 6 (V)
 
 ##### Article 238 bis-0 A
 

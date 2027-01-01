@@ -1,5 +1,5 @@
 {
- "articles": 1179,
+ "articles": 1180,
  "cid": "LEGITEXT000006074068",
  "etat": "MODIFIE",
  "fichiers": 83,
@@ -8,8 +8,6 @@
  "nature": "CODE",
  "titre": "Code des pensions militaires d'invalidité et des victimes de la guerre",
  "titrefull": "Code des pensions militaires d'invalidité et des victimes de la guerre",
- "version_du": "2026-10-31",
- "versions_a_venir": [
-  "2027-01-01"
- ]
+ "version_du": "2027-01-01",
+ "versions_a_venir": []
 }

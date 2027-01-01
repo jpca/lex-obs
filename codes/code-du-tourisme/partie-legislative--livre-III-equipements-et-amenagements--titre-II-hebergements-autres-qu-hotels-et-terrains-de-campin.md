@@ -2,7 +2,7 @@
 code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-legislative — livre-III-equipements-et-amenagements — titre-II-hebergements-autres-qu-hotels-et-terrains-de-campin"
-version_du: 2026-09-03
+version_du: 2027-01-01
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

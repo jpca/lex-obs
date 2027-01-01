@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-VII-dispositions-sociales — titre-Ier-reglementation-du-travail-salarie"
 version_du: 2026-12-24
-articles: 54
+articles: 56
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -311,11 +311,37 @@ Les modalités d'application du présent article sont fixées par décret en Con
 
 > Loi n° 2006-11 du 5 janvier 2006 · LOI n°2019-486 du 22 mai 2019 - art. 11 (V)
 
+### Article L716-3
+
+Les employeurs n'ayant pas procédé, au 31 décembre de l'année suivant celle du paiement des rémunérations, aux investissements prévus à l'article L. 716-2 sont assujettis à une cotisation de 2 % du montant visé au premier alinéa du même article.
+
+Le versement de cette cotisation est effectué auprès du comptable public compétent accompagné d'un bordereau établi selon un modèle fixé par l'administration comportant les informations relatives à la participation des employeurs agricoles à l'effort de construction et déposé au plus tard le 30 avril de la deuxième année qui suit le versement des rémunérations mentionnées au premier alinéa du même article L. 716-2.
+
+L'article L. 180-1 du code des impositions sur les biens et services est, s'agissant du contrôle et du code recouvrement, applicable à cette cotisation. Toutefois la commission prévue à l'article 1651 ou à l'article 1651 H du code général des impôts n'est pas appelée à intervenir dans la procédure de rectification.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2006-11 du 5 janvier 2006 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
+
 ### Article L716-4
 
 Le montant des rémunérations visé au premier alinéa de l'article L. 716-2 s'entend des rémunérations versées au cours de l'année civile écoulée.
 
 > Loi 2006-11 2006-01-05 · Loi n°2006-872 du 13 juillet 2006 - art. 103 (V) JORF 16 juillet 2006 en vigueur le 1er janvier 2007
+
+### Article L716-5
+
+Les agents des administrations compétentes peuvent exiger des employeurs et des organismes bénéficiaires des investissements de justifier qu'ils ont satisfait aux obligations résultant des dispositions du présent chapitre. Ces agents sont astreints au secret professionnel dans les conditions prévues par les dispositions du titre II de la première partie du livre des procédures fiscales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi n° 2006-11 du 5 janvier 2006 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
 
 ## Chapitre VII : Santé et sécurité au travail
 

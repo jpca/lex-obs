@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-II-impositions-departementales"
 version_du: 2026-10-31
-articles: 24
+articles: 27
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -209,6 +209,37 @@ Un décret en Conseil d'Etat rendu après avis du conseil général de l'économ
 ### IV : Taxe sur l'exploration d'hydrocarbures
 
 
+#### Article 1590
+
+I. – Il est institué une taxe annuelle, proportionnelle à la surface de chaque permis exclusif de recherches d'hydrocarbures liquides ou gazeux.
+
+La taxe est acquittée par le titulaire du permis exclusif de recherches d'hydrocarbures liquides ou gazeux.
+
+Le barème de la taxe est fixé selon la période de validité du permis exclusif de recherches prévue à l'article L. 142-1 ou à l'article L. 142-2 du code minier et selon les tarifs au kilomètre carré suivants :
+
+1° 5 € par kilomètre carré et par an, pour la première période de validité ;
+
+2° 10 € par kilomètre carré et par an, à compter de sa première prolongation ;
+
+3° 30 € par kilomètre carré et par an, à compter de sa seconde prolongation.
+
+II. – Le produit de la taxe est perçu au profit des départements, de la collectivité territoriale de Guyane ou de la collectivité territoriale de Martinique, lorsque le périmètre du permis exclusif de recherches d'hydrocarbures est compris sur leur territoire. Si ce périmètre s'étend sur le territoire de plusieurs de ces collectivités, la part revenant à chacune est fixée au prorata de la surface du permis comprise sur le territoire de chacun des bénéficiaires.
+
+III. – La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+La déclaration comporte, le cas échéant, la ventilation de la surface du permis par département ou collectivité mentionnée au II.
+
+IV. – La taxe est acquittée lors du dépôt de la déclaration mentionnée au III. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
+
+V. – La taxe est due pour l'année entière à raison des permis existant au 1er janvier.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 10
+
 ### V : Taxe sur l'exploration de gîtes géothermiques à haute température
 
 
@@ -287,6 +318,61 @@ Les dispositions de l'article 1594 E sont applicables.
 
 > Décret n°2002-923 du 6 juin 2002 · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
+##### Article 1594 F quinquies
+
+Sont soumises à la taxe de publicité foncière ou au droit d'enregistrement au taux de 0,70 % :
+
+A. A l'exception de celles qui sont visées au I du A de l'article 1594-0 G, les mutations à titre onéreux de terrains à bâtir et d'immeubles neufs au sens des articles L. 231-7 et L. 231-8 du code des impositions sur les biens et services lorsqu'elles sont soumises à la taxe sur la valeur ajoutée, sauf lorsque la base d'imposition est réduite à la marge en application de l'article de l'article L. 231-20 du même code ;
+
+B. Les mutations de propriété faites entre les propriétaires participant aux opérations de rénovation urbaine et l'organisme de rénovation. Toutefois, en ce qui concerne la taxe ou le droit afférents aux biens remis aux anciens propriétaires en contre-partie de leur créance sur un organisme de rénovation, le bénéfice de la réduction de taux ne peut être invoqué qu'à concurrence du montant de la créance sur l'organisme de rénovation ;
+
+C. Les cessions gratuites aux collectivités publiques de terrains classés, visées à l'article L. 113-3 du code de l'urbanisme ;
+
+D. I. Les acquisitions d'immeubles ruraux à condition :
+
+1° Qu'au jour de l'acquisition les immeubles soient exploités depuis au moins deux ans :
+
+– soit en vertu d'un bail consenti à l'acquéreur personne physique, à son conjoint, à ses ascendants ou aux ascendants de son conjoint ou à la personne morale acquéreur ;
+
+– soit en vertu d'une mise à disposition par le preneur au profit de la personne morale acquéreur ;
+
+2° Que l'acquéreur prenne l'engagement, pour lui et ses ayants cause à titre gratuit, de mettre personnellement en valeur lesdits biens pendant un délai minimal de cinq ans à compter de la date du transfert de la propriété. A défaut d'exécution de cet engagement ou si les biens sont aliénés à titre onéreux en totalité ou en partie dans ce délai de cinq ans, l'acquéreur ou ses ayants cause à titre gratuit sont, sous réserve du cas de force majeure, déchus de plein droit du bénéfice du taux réduit pour les immeubles dont ils cessent l'exploitation ou qui sont aliénés à titre onéreux. Toutefois, l'aliénation du bien acquis consentie à titre onéreux par l'acquéreur à un descendant ou au conjoint de celui-ci n'entraîne pas la déchéance du bénéfice du taux réduit, si le sous-acquéreur s'engage à poursuivre personnellement l'exploitation jusqu'à l'expiration du délai de cinq ans à compter de la date du transfert de propriété initial.
+
+Lorsque l'aliénation du bien acquis avec le bénéfice du taux réduit procède d'un échange, l'engagement pris par l'acquéreur est reporté sur les biens ruraux acquis en contre-échange à la condition que ces biens aient une valeur au moins égale à celle des biens cédés.
+
+L'apport du bien acquis dans les conditions prévues au premier et au deuxième alinéa à un groupement foncier agricole, à un groupement d'exploitation en commun, à une exploitation agricole à responsabilité limitée ou à une société civile d'exploitation agricole ne peut avoir pour effet de remettre en cause la perception de la taxe de publicité foncière au taux réduit, sous réserve que l'apporteur prenne dans l'acte d'apport l'engagement pour lui, son conjoint et ses ayants cause à titre gratuit de conserver les parts jusqu'à l'expiration du délai de cinq ans à compter de la date du transfert de propriété initial.
+
+Lorsque la jouissance de biens acquis dans les conditions prévues aux deux premiers alinéas est concédée à titre onéreux à l'une des sociétés visées au troisième alinéa, le bénéfice du taux réduit est maintenu si l'acquéreur ou ses ayants cause à titre gratuit continuent de mettre personnellement en valeur lesdits biens dans le cadre de la société, jusqu'à l'expiration du délai de cinq ans à compter de leur date d'acquisition.
+
+II. Les acquisitions d'immeubles visées au I faites sous les mêmes conditions en vue de l'installation d'un descendant majeur de l'acquéreur. En pareil cas, l'engagement d'exploiter est pris par le descendant. L'aliénation ou la location du bien acquis consentie à titre onéreux par l'acquéreur au descendant installé n'entraîne pas la déchéance du bénéfice du taux réduit.
+
+E. I. Les acquisitions d'immeubles ruraux situés dans les zones France ruralités revitalisation mentionnées aux II et III de l'article 44 quindecies A, qui sont effectuées par les agriculteurs bénéficiaires des aides à l'installation des jeunes agriculteurs prévue aux articles D. 343-9 et D. 343-13 du code rural et de la pêche maritime, que les intéressés soient exploitants individuels ou associés d'une société civile à objet agricole, pour la fraction du prix ou de la valeur n'excédant pas 99 000 €, quel que soit le nombre des acquisitions, sous réserve qu'elles interviennent au cours des quatre années suivant l'octroi des aides, que l'acte précise la valeur des terres acquises depuis cette date par l'acquéreur ayant bénéficié du tarif réduit et soit appuyé d'un certificat délivré sans frais par le directeur départemental de l'agriculture et de la forêt précisant la date de l'octroi des aides.
+
+II. Les acquisitions d'immeubles ruraux situés dans les zones prévues au I, sous réserve que l'acquéreur prenne, dans l'acte d'acquisition, l'engagement, pour lui et ses ayants cause à titre gratuit, de justifier, au plus tard au terme d'un délai d'un an à compter de la date du transfert de propriété, que le bien acquis a été donné à bail à long terme ou à bail cessible à un jeune agriculteur bénéficiaire des aides à l'installation.
+
+Ce taux s'applique aux acquisitions effectuées par l'acquéreur à hauteur d'une valeur globale n'excédant pas 99 000 €.
+
+F. (Abrogé).
+
+G. (Abrogé).
+
+H. Les acquisitions, par une société de crédit-bail, d'immeubles dont elle concède immédiatement la jouissance au vendeur par un contrat de crédit-bail, à la condition que ce dernier fasse l'objet d'une publication si cette formalité est obligatoire en application des dispositions de l'article 28 du décret n° 55-22 du 4 janvier 1955 modifié.
+
+I. (Disposition abrogée)
+
+J. (Dispositions devenues sans objet)
+
+K. Dans les départements d'outre-mer, les acquisitions de terrains compris dans le périmètre de lotissements qui sont agréés dans des conditions fixées par décret.
+
+L. – Les acquisitions en vue de leur revente de lots de copropriétés faisant l'objet d'un plan de sauvegarde, en application de l'article L. 615-1 du code de la construction et de l'habitation, par des sociétés anonymes et des sociétés anonymes coopératives de production d'habitations à loyers modérés ainsi que par des sociétés d'économie mixte.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> CGI 1594 F = 1594 F quinquies, E · CGI 692, 693, 695, 705, 706, 707, 712, 715 = 1594 F quinquies, A, B, C, D, F, G, J, K · CGI 698 = 1594 F quinquies, H · CGI 698 bis = 1594 F quinquies, I · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ##### Article 1594-0 F sexies
 
 Les ventes résultant de l'application des articles L. 181-14 à L. 181-28 du code rural et de la pêche maritime relatifs à la mise en valeur agricole des terres incultes, des terres laissées à l'abandon et des terres insuffisamment exploitées de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion et de Mayotte sont soumises à la taxe de publicité foncière ou au droit d'enregistrement au taux de 0,70 %.
@@ -328,6 +414,65 @@ L'article 1594 E du présent code est applicable aux délibérations prises en a
 
 #### III : Exonération
 
+
+##### Article 1594-0 G
+
+Sous réserve de l'article 691 bis, sont exonérés de taxe de publicité foncière ou de droits d'enregistrement :
+
+A. I. – Les acquisitions d'immeubles réalisées par une personne assujettie au sens de l'article L. 211-23 du code des impositions sur les biens et services, lorsque l'acte d'acquisition contient l'engagement, pris par l'acquéreur, d'effectuer dans un délai de quatre ans les travaux conduisant à la production d'un immeuble neuf mentionnés au 1° ou 2° de l'article L. 231-12 du même code, ou nécessaires pour terminer un immeuble inachevé.
+
+II. – Cette exonération est subordonnée à la condition que l'acquéreur justifie à l'expiration du délai de quatre ans, sauf application du IV, de l'exécution des travaux prévus au I.
+
+En cas d'acquisitions successives par des personnes mentionnées au I, l'engagement pris par le cédant peut être repris par l'acquéreur auquel s'impose alors le délai imparti au cédant. La personne à laquelle s'impose l'engagement mentionné au I peut, dans la limite de cinq années à compter de la date à laquelle il a été souscrit par le premier acquéreur, y substituer l'engagement de revendre prévu à l'article 1115 qui est réputé avoir pris effet à compter de cette même date.
+
+L'acquéreur d'un bien qui a pris l'engagement de revendre prévu à l'article 1115 peut y substituer, avant son échéance, un engagement de construire tel que prévu au I. Cet engagement prend effet à compter de la date à laquelle il est souscrit auprès de l'administration et vaut accomplissement de l'engagement de revendre.
+
+III. – Cette exonération n'est applicable aux terrains destinés à la construction de maisons individuelles qu'à concurrence d'une superficie de 2 500 mètres carrés par maison, ou de la superficie minimale exigée par la réglementation sur le permis de construire si elle est supérieure.
+
+Elle profite sans limitation de superficie aux terrains destinés à la construction d'immeubles collectifs, à condition que les constructions à édifier couvrent, avec leurs cours et jardins, la totalité des terrains acquis.
+
+Pour les terrains destinés à la construction d'immeubles non affectés à l'habitation pour les trois-quarts au moins de leur superficie totale, elle est applicable dans la limite des surfaces occupées par les constructions à édifier et par les dépendances nécessaires à l'exploitation de ces constructions.
+
+IV. – Sur demande de l'acquéreur, une prolongation annuelle renouvelable du délai de quatre ans fixé au I peut être accordée par l'autorité compétente de l'Etat du lieu de la situation des immeubles dans des conditions fixées par décret. L'absence de notification d'un refus motivé de l'administration dans les deux mois de la réception de la demande vaut acceptation.
+
+IV bis. – Une prolongation annuelle renouvelable du délai mentionné au premier alinéa de l'article 1115 peut être accordée, dans des conditions fixées par décret, par l'autorité compétente de l'Etat du lieu de la situation des immeubles situés dans le périmètre d'une zone d'aménagement concerté définie à l'article L. 311-1 du code de l'urbanisme et acquis par la personne chargée de l'aménagement ou de l'équipement de cette zone.
+
+V. – En cas d'acquisition d'un terrain compris dans le périmètre d'une association syndicale de remembrement, le délai de quatre ans ne commence à courir qu'à compter de la décision de clôture des opérations de remembrement.
+
+VI. – Pour l'application des dispositions du présent A les immeubles ou fractions d'immeubles destinés à une exploitation à caractère commercial ou professionnel ne sont pas considérés comme affectés à l'habitation.
+
+VII. – Les modalités d'application des I à V sont fixées par décret.
+
+B. Les opérations suivantes :
+
+a. Les acquisitions d'immeubles effectuées en vue de l'aménagement de zones à urbaniser par priorité, par les collectivités et par les organismes concessionnaires de cet aménagement ;
+
+b. Les acquisitions d'immeubles situés dans les zones d'aménagement différé, effectuées dans les conditions prévues aux articles L. 212-2 et L. 212-3 du code de l'urbanisme dans leur rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 par les collectivités et les organismes bénéficiaires du droit de préemption ;
+
+c. Les rétrocessions et restitutions consenties en application des articles L. 212-7 et L. 213-1 du code de l'urbanisme dans leur rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 ;
+
+d. Les acquisitions d'immeubles ou de droits immobiliers portant sur des biens situés dans des zones d'intervention foncière, effectuées dans les conditions prévues aux articles L. 211-2, L. 211-3 et L. 211-7 du code de l'urbanisme, dans leur rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 ;
+
+e. Les rétrocessions consenties en application de l'article L. 211-11 du code de l'urbanisme, dans sa rédaction antérieure à la loi n° 85-729 du 18 juillet 1985 ;
+
+f. Les acquisitions de biens soumis au droit de préemption urbain ou au droit de préemption institué dans les zones d'aménagement différé, effectuées dans les conditions prévues aux articles L. 211-4, L. 211-5, L. 212-2, L. 212-3 et L. 213-1 à L. 213-3 du code de l'urbanisme ;
+
+g. Les rétrocessions consenties en application de l'article L. 213-11 du code de l'urbanisme ;
+
+h. les acquisitions de biens soumis au droit de préemption institué dans les zones de préemption créées en application de l'article L. 215-1 du code de l'urbanisme, effectuées dans les conditions prévues au chapitre V du titre Ier du livre II dudit code par les collectivités ou établissements publics bénéficiant du droit de préemption, directement, par substitution ou par délégation ;
+
+i. les rétrocessions consenties en application de l'article L. 215-22 du code de l'urbanisme ;
+
+j. Les cessions d'actifs opérées par l'association mentionnée à l'article L. 313-34 du code de la construction et de l'habitation ou par les sociétés civiles immobilières dont elle détient la majorité des parts, en faveur des régimes de retraites complémentaires obligatoires des salariés du secteur privé par répartition institués par voie d'accords collectifs interprofessionnels ;
+
+k. Les acquisitions d'immeubles effectuées par un établissement public foncier dans le cadre des opérations de requalification des copropriétés dégradées d'intérêt national mentionnées au titre IV du livre VII du code de la construction et de l'habitation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er septembre 2026.
+>
+
+> CGI 691, 696 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ##### Article 1594 G
 

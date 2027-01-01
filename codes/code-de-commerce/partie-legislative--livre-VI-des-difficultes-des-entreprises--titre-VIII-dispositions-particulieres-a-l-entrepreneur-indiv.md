@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-VI-des-difficultes-des-entreprises — titre-VIII-dispositions-particulieres-a-l-entrepreneur-indiv"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

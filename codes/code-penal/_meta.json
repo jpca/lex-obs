@@ -1,5 +1,5 @@
 {
- "articles": 1200,
+ "articles": 1202,
  "cid": "LEGITEXT000006070719",
  "etat": "VIGUEUR",
  "fichiers": 36,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code pénal",
  "titrefull": "Code pénal",
- "version_du": "2026-12-18",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2027-12-23",
   "2029-01-01"
  ]

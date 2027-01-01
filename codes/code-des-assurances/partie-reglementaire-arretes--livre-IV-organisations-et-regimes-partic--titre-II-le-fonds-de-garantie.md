@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire-arretes — livre-IV-organisations-et-regimes-partic — titre-II-le-fonds-de-garantie"
-version_du: 2026-12-13
-articles: 26
+version_du: 2027-01-01
+articles: 36
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -652,3 +652,138 @@ Le fonds de garantie adopte un cadre de gouvernance prévoyant une répartition 
 >
 
 > Arrêté du 25 octobre 2022 - art. 2
+
+## Chapitre VII : Fonds de mutualisation des risques résultant d'émeutes
+
+
+### Article A427-1
+
+La société CCR Fonds Publics, filiale intégralement détenue par la caisse centrale de réassurance, est désignée pour assurer les missions mentionnées à l'article L. 427-3 relatives au fonds institué à l'article L. 427-1.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-2
+
+Les contrats couvrant des biens à usage professionnel ou détenus par des associations sont des contrats singuliers au sens de l'article R. 428-1 si la surface du bâti assuré est supérieure à mille mètres carrés ou, lorsque cette surface n'est pas renseignée dans le contrat ou que le contrat ne porte pas sur un bien immobilier, si la somme des primes ou cotisations annuelles mentionnées au II de l'article A. 427-3, hors taxes, excède trois mille euros.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-3
+
+I. - Le taux annuel de la rétribution prévue au deuxième alinéa du I de l'article L. 427-1 est fixé comme suit :
+
+1° Pour les contrats mentionnés au I de l'article L. 12-11-1 couvrant les biens des collectivités territoriales et de leurs groupements ou couvrant les biens à usage professionnel : 15 % de l'assiette définie au II ;
+
+2° Pour les autres contrats mentionnés au I de l'article L. 12-11-1 : 3 % de l'assiette définie au II.
+
+II. - 1° Sous réserve du 2° du présent II, les taux annuels mentionnés au I s'appliquent, pour chaque contrat, à l'ensemble des primes ou cotisations, nettes de toutes taxes, afférentes au contrat, y compris les primes et cotisations afférentes aux garanties de la responsabilité civile contractuelle de l'assuré en qualité de propriétaire, locataire ou occupant des biens désignés au contrat et de la responsabilité civile qu'il encourt en cette qualité à l'égard des tiers du fait d'un incendie, d'une explosion ou d'un dégât des eaux ;
+
+2° Ne sont pas intégrées à l'assiette définie au 1° du présent II :
+
+a) Les primes ou cotisations relatives à la garantie contre les effets des catastrophes naturelles ;
+
+b) Les primes ou cotisations afférentes aux garanties de responsabilité civile générale, de protection juridique, d'assistance, de dommages corporels ou à toute garantie non liée à des dommages matériels.
+
+III. - Les taux mentionnés au I sont majorés de 10 % dans les communes où se sont produits des faits qualifiés d'émeute par la commission mentionnée au II de l'article L. 12-11-1, pendant les deux années civiles suivant la fin de ces faits.
+
+IV. - Le présent article est applicable dans les îles Wallis et Futuna. Pour son application dans les îles Wallis et Futuna, au III, les mots : “dans les communes où se sont produits” sont remplacés par les mots : “dans les îles Wallis et Futuna lorsque s'y sont produits”.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 1
+
+### Article A427-4
+
+Le taux de la contribution de solidarité prévue à l'article L. 427-2 est fixé à 0,8 % des primes ou cotisations mentionnées au même article.
+
+Ce taux est réexaminé tous les cinq ans au plus tard.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 1
+
+### Article A427-5
+
+Le plafond de la garantie de l'Etat accordée au fonds mentionné à l'article L. 427-1 est fixé à quatre milliards d'euros pour l'année 2027.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 1
+
+### Article A427-6
+
+La fraction mentionnée au a du 2° du I de l'article D. 428-5 est fixée à 10 %.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-7
+
+Le seuil mentionné au a du 2° du I de l'article R. 12-11-3 est fixé à sept cent mille euros, sauf à Mayotte où il est fixé à trois cent mille euros.
+
+Le seuil mentionné au b du même 2° est fixé à trois cent mille euros.
+
+Le seuil mentionné au c du même 2° est fixé à trente sinistres d'un montant au moins égal à dix mille euros, sauf à Mayotte où il est fixé à dix sinistres d'un montant au moins égal à dix mille euros.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-8
+
+En application du II de l'article R. 428-4, un contrat singulier au sens de l'article R. 428-1 ne peut être cédé en cours d'année au fonds mentionné à l'article L. 427-1 qu'au plus tard un mois après sa prise d'effet.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-9
+
+Un contrat relatif à des biens situés en Nouvelle-Calédonie ne peut être cédé au fonds mentionné à l'article L. 427-1 par une entreprise d'assurance qui le réassure que si le traité de réassurance souscrit par l'entreprise d'assurance couvrant directement le risque prévoit la prise en charge par le réassureur d'au moins 95 % des sommes dues par cette dernière.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2
+
+### Article A427-10
+
+Les articles A. 427-2 et A. 427-6 à A. 427-8 sont applicables dans les îles Wallis et Futuna, sous réserve de l'adaptation suivante : aux articles A. 427-2 et A. 427-7, les valeurs monétaires exprimées en euros sont remplacées par leur contre-valeur exprimée en francs CFP.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 3 de l'arrêté du 22 décembre 2026 (NOR : ECOT2633367A), ces dispositions, dans leur rédaction résultant de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 22 décembre 2026 - art. 2

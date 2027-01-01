@@ -2,7 +2,7 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-V-la-valorisation-des-resultats-de — titre-II-les-structures-de-cooperation-technologique"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

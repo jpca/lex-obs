@@ -2,7 +2,7 @@
 code: "Code pénal"
 cid_texte: LEGITEXT000006070719
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-Ier-dispositions-applicables-dans-les-collectivites-d"
-version_du: 2026-12-18
+version_du: 2027-01-01
 articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

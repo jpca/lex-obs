@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-Ier-organisation-de-la-commune — titre-II-organes-de-la-commune"
-version_du: 2026-10-01
-articles: 77
+version_du: 2027-01-01
+articles: 78
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -488,6 +488,17 @@ A l'issue de leur mandat, les personnes ayant exercé un des mandats électifs m
 Pour l'application des présentes dispositions, la condition de cessation de l'activité professionnelle s'apprécie à l'issue du mandat.
 
 > Décret 2000-318 2000-04-07 · Décret n°2003-943 du 2 octobre 2003 - art. 1 () JORF 4 octobre 2003
+
+##### Article R2123-11-2
+
+La demande, accompagnée des pièces justificatives permettant de déterminer le montant de l'allocation susceptible d'être attribuée, doit être adressée à l'opérateur France Travail au plus tard onze mois après l'issue du mandat.
+
+**Notes :**
+
+> Conformément à l'article 4 du décret n° 2026-380 du 15 mai 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-380 du 15 mai 2026 - art. 3
 
 ##### Article R2123-11-3
 

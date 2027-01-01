@@ -2,7 +2,7 @@
 code: "Code de la justice pénale des mineurs"
 cid_texte: LEGITEXT000039086952
 section: "partie-reglementaire — livre-II-de-la-specialisation-des-acteur — titre-V-de-la-protection-judiciaire-de-la-jeunesse"
-version_du: 2026-10-03
+version_du: 2027-01-01
 articles: 38
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000039086952/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

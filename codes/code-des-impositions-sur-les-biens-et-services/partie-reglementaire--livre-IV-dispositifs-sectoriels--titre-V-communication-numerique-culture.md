@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-V-communication-numerique-culture"
 version_du: 2026-10-10
-articles: 102
+articles: 105
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -632,6 +632,210 @@ Les règles de constatation et de paiement de la taxe sont celles applicables au
 
 #### Sous-section 1 : Montant de la taxe
 
+
+##### Article A454-10
+
+Les tarifs normaux de la taxe mentionnés à l'article L. 454-60, avant application de la minoration prévue au troisième alinéa du même article L. 454-60, sont, en 2027, les suivants :
+
+ |
+
+ TARIF EN 2027 POUR LES FACES DES DISPOSITIFS
+
+ ET DES PRÉENSEIGNES NON NUMÉRIQUES
+
+ (€/m2)
+ |
+
+ POPULATION DE L'AUTORITÉ COMPÉTENTE
+
+ (en milliers d'habitants)
+
+ |
+
+ Inférieure à 50
+ |
+
+ Supérieure ou égale à 50
+
+ et inférieure à 200
+ |
+
+ Supérieure ou égale à 200
+
+ |
+
+ Superficie inférieure ou égale à 50 m2
+
+ |
+
+ 19,10
+ |
+
+ 25
+ |
+
+ 38
+
+ |
+
+ Superficie supérieure à 50 m2
+
+ |
+
+ 38,10
+ |
+
+ 50,1
+ |
+
+ 76,1
+
+**Notes :**
+
+> Conformément à l'article 2 de l'arrêté du 9 mars 2026 (NOR : CPPE2603073A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Arrêté du 9 mars 2026 - art. 1
+
+##### Article A454-11
+
+Les tarifs normaux de la taxe mentionnés à l'article L. 454-61, avant application de la minoration prévue au troisième alinéa du même article L. 454-61, sont, en 2027, les suivants :
+
+ |
+
+ TARIF EN 2027 POUR LES FACES DES DISPOSITIFS
+
+ ET PRÉENSEIGNES NUMÉRIQUES
+
+ (€/m2)
+ |
+
+ POPULATION DE L'AUTORITÉ COMPÉTENTE
+
+ (en milliers d'habitants)
+
+ |
+
+ Inférieure à 50
+ |
+
+ Supérieure ou égale à 50
+
+ et inférieure à 200
+ |
+
+ Supérieure ou égale à 200
+
+ |
+
+ Superficie inférieure ou égale à 50 m2
+
+ |
+
+ 57,2
+ |
+
+ 75,4
+ |
+
+ 113,90
+
+ |
+
+ Superficie supérieure à 50 m2
+
+ |
+
+ 114,30
+ |
+
+ 148,80
+ |
+
+ 222,80
+
+**Notes :**
+
+> Conformément à l'article 2 de l'arrêté du 9 mars 2026 (NOR : CPPE2603073A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Arrêté du 9 mars 2026 - art. 1
+
+##### Article A454-12
+
+Les tarifs normaux de la taxe mentionnés à l'article L. 454-62, avant application de la minoration prévue au troisième alinéa du même article L. 454-62, sont, en 2027, les suivants :
+
+ |
+
+ TARIF EN 2027 POUR LES ENSEMBLES
+
+ DE FACES D'ENSEIGNES (€/m2)
+ |
+
+ POPULATION DE L'AUTORITÉ COMPÉTENTE
+
+ (en milliers d'habitants)
+
+ |
+
+ Inférieure à 50
+ |
+
+ Supérieure ou égale à 50
+
+ et inférieure à 200
+ |
+
+ Supérieure ou égale à 200
+
+ |
+
+ Superficie inférieure ou égale à 12 m2
+
+ |
+
+ 19,1
+ |
+
+ 25
+ |
+
+ 38
+
+ |
+
+ Superficie supérieure à 12 m2 et inférieure ou égale à 50 m2
+
+ |
+
+ 38,10
+ |
+
+ 50,10
+ |
+
+ 76,10
+
+ |
+
+ Superficie supérieure à 50 m2
+
+ |
+
+ 76,30
+ |
+
+ 100,40
+ |
+
+ 150,20
+
+**Notes :**
+
+> Conformément à l'article 2 de l'arrêté du 9 mars 2026 (NOR : CPPE2603073A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Arrêté du 9 mars 2026 - art. 1
 
 #### Sous-section 2 : Personnes soumises aux obligations fiscales
 

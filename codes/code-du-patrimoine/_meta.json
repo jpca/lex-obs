@@ -1,5 +1,5 @@
 {
- "articles": 1643,
+ "articles": 1644,
  "cid": "LEGITEXT000006074236",
  "etat": "VIGUEUR",
  "fichiers": 65,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code du patrimoine",
  "titrefull": "Code du patrimoine",
- "version_du": "2026-12-06",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2029-01-01"
  ]
 }

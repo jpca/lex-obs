@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-service-public-de-l-emploi-et — titre-Ier-le-service-public-de-l-emploi"
-version_du: 2026-12-26
-articles: 161
+version_du: 2027-01-01
+articles: 163
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1585,6 +1585,42 @@ Sont créés des traitements de données à caractère personnel dénommés "tra
 >
 
 > Décret n°2024-1268 du 31 décembre 2024 - art. 12 · Code du travail - art. R311-4-22 (Ab)
+
+#### Article R5312-33
+
+Peuvent être enregistrées dans les traitements mentionnés à l'article R. 5312-32, dans la mesure où elles sont nécessaires à la poursuite des finalités mentionnées au même article, les catégories d'informations ou de données suivantes :
+
+1° Pour les bénéficiaires du revenu de solidarité active, de la prime d'activité et de l'allocation aux adultes handicapés, ainsi que pour les conjoint, concubin ou partenaire auquel ils sont liés par un pacte civil de solidarité des bénéficiaires du revenu de solidarité et de la prime d'activité, les données d'identification, y compris le numéro d'inscription au répertoire national d'identification des personnes physiques ;
+
+2° Pour les personnes mentionnées au 1° et inscrites sur la liste des demandeurs d'emplois :
+
+a) Les données de contact ;
+
+b) Les données relatives à la nature de l'allocation perçue ;
+
+3° Pour les bénéficiaires du revenu de solidarité active et leur conjoint, concubin ou partenaire auquel ils sont liés par un pacte civil de solidarité, ainsi que, lorsqu'ils sont inscrits sur la liste des demandeurs d'emploi, pour les bénéficiaires de la prime d'activité et leur conjoint, concubin ou partenaire auquel ils sont liés par un pacte civil de solidarité, les données relatives à la gestion et au droit à l'allocation ;
+
+4° Pour les bénéficiaires du revenu de solidarité active, ainsi que leur conjoint, concubin ou partenaire auquel ils sont liés par un pacte civil de solidarité faisant l'objet d'une procédure de sanction initiée par l'opérateur France Travail en application de l'article L. 262-37 du code de l'action sociale et des familles, les données relatives à la composition du foyer ainsi qu'à la perception de la majoration mentionnée à l'article L. 262-9 du même code et de prestations liées à une situation de handicap ou de proche aidant.
+
+**Notes :**
+
+> Conformément au 1° du II de l'article 17 du décret n° 2024-1268 du 31 décembre 2024, ces dispositions entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2024-1268 du 31 décembre 2024 - art. 12 · Code du travail - art. R311-4-26 I (Ab)
+
+#### Article R5312-34
+
+L'opérateur France Travail conserve les données à caractère personnel collectées dans le cadre des traitements mis en place par l'article R. 5312-32 conformément aux dispositions de l'article R. 5312-44.
+
+Par dérogation, les données à caractère personnel mentionnées au 1° de l'article R. 5312-33 sont conservées le temps nécessaire à leur identification et pendant une durée qui ne peut être supérieure à un mois à compter de la réception des données par l'opérateur France Travail.
+
+**Notes :**
+
+> Conformément au 1° du II et au III de l'article 17 du décret n° 2024-1268 du 31 décembre 2024, ces dispositions entrent à une date fixée par décret et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2024-1268 du 31 décembre 2024 - art. 12 · Code du travail - art. R311-4-26 II (Ab)
 
 #### Article R5312-35
 

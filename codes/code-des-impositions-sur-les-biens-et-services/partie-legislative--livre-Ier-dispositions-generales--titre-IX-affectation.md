@@ -11,24 +11,22 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 # Titre IX : AFFECTATION
 
 
-## Livre III : ÉNERGIES, ALCOOLS ET TABACS
+## Livre II : TAXE SUR LA VALEUR AJOUTÉE
 
 
-### Article L300-1
+### Article L200-1
 
-La taxation des énergies, des alcools et des tabacs comprend :
+Les règles relatives à la taxe sur la valeur ajoutée comprennent :
 
-1° Le régime général d'accise prévu au titre Ier du présent livre ;
+1° Le régime général de la taxe due prévu au titre Ier du présent livre ;
 
-2° Les autres taxes sur des biens et services relevant des secteurs des énergies, des alcools ou des tabacs.
+2° Le droit à déduction de la taxe prévu au titre II du présent livre ;
+
+3° Les régimes particuliers prévus aux titres III à V du présent livre.
 
 **Notes :**
 
-> Conformément au IV de l’article 17 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
->
-> La Commission de régulation de l'énergie réalise la première évaluation des coûts complets de production de l'électricité au moyen des centrales électronucléaires historiques mentionnés à l'article L. 336-3 du même code au plus tard le 1er juillet 2025.
->
-> Elles sont applicables à l'ensemble des transactions, opérations, actes et contrats relatifs à une livraison d'électricité qui intervient physiquement à compter de cette date, y compris si leur date de conclusion ou de réalisation est antérieure à cette dernière.
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2025-127 du 14 février 2025 - art. 17 (V)
+> Ordonnance n°2026-671 du 27 juillet 2026 - art

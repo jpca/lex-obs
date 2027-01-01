@@ -2,8 +2,8 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-legislative — livre-Ier-organisation-communale — titre-VI-interets-communs-a-plusieurs-communes"
-version_du: 2026-08-19
-articles: 40
+version_du: 2027-01-01
+articles: 42
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -270,6 +270,32 @@ Les indemnités maximales pour l'exercice effectif des fonctions de président e
 >
 
 > Ordonnance n°2009-538 du 14 mai 2009 - art. 20
+
+#### Article L163-13-2
+
+Dans des conditions fixées par leur règlement intérieur, le montant des indemnités de fonction que le comité syndical alloue à ses membres peut être modulé en fonction de leur participation effective aux séances plénières et aux réunions des commissions dont ils sont membres. La réduction éventuelle de ce montant ne peut dépasser, pour chacun des membres, la moitié de l'indemnité pouvant lui être allouée.
+
+**Notes :**
+
+> Conformément à l'article 55 de l'ordonnance n° 2026-468 du 10 juin 2026, ces dispositions, dans leur rédaction issue de l'article 29 de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-468 du 10 juin 2026 - art. 29
+
+#### Article L163-13-3
+
+Lorsque les membres des comités syndicaux engagent des frais de déplacement à l'occasion des réunions de ces comités, du bureau, des commissions instituées par délibération dont ils sont membres, de la commission consultative prévue à l'article L. 126-1 et des organes délibérants ou des bureaux des organismes où ils représentent leur établissement, ces frais sont remboursés lorsque la réunion a lieu dans une commune autre que celle qu'ils représentent, dans les conditions fixées par décret.
+
+La dépense est à la charge de l'organisme qui organise la réunion.
+
+Lorsque lesdits membres sont en situation de handicap, ils bénéficient également du remboursement des frais spécifiques de déplacement, d'accompagnement et d'aide de toute nature qu'ils ont engagés et qui sont liés à l'exercice de leur mandat. Ils sont dispensés d'avance de frais.
+
+**Notes :**
+
+> Conformément à l'article 55 de l'ordonnance n° 2026-468 du 10 juin 2026, ces dispositions, dans leur rédaction issue de l'article 29 de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-468 du 10 juin 2026 - art. 29
 
 #### Article L163-14
 

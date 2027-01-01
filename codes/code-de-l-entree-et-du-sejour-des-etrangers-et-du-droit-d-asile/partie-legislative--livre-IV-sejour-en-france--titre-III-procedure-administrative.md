@@ -2,8 +2,8 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-legislative — livre-IV-sejour-en-france — titre-III-procedure-administrative"
-version_du: 2026-12-31
-articles: 60
+version_du: 2027-01-01
+articles: 61
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -806,3 +806,14 @@ Le redevable de la taxe prévue à l'article L. 436-10 tient un état récapitul
 >
 
 > LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M)
+
+#### Article L436-13
+
+L'article L. 180-1 du code des impositions sur les biens et services est applicables à la taxe prévue à l'article L. 436-10 du présent code.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 29

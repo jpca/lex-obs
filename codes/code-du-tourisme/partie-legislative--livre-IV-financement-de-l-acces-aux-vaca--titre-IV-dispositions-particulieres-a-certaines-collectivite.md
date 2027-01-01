@@ -2,8 +2,8 @@
 code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-legislative — livre-IV-financement-de-l-acces-aux-vaca — titre-IV-dispositions-particulieres-a-certaines-collectivite"
-version_du: 2026-09-03
-articles: 9
+version_du: 2027-01-01
+articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -62,6 +62,17 @@ Sont applicables à Mayotte, sous la réserve citée ci-dessous, les articles L.
 Pour l'application de l'article L. 422-3, l'article L. 2333-34 du code général des collectivités territoriales ne s'applique pas à Mayotte.
 
 > LOI n°2020-1525 du 7 décembre 2020 - art. 75
+
+### Article L443-2
+
+Les règles relatives aux taxes, redevances ou versements non prévus par le code général des impôts ou le code des impositions sur les biens et services sont fixées au I de l'article L. 2572-58 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n° 2004-1391 du 20 décembre 2004 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 36
 
 ### Article L443-3
 

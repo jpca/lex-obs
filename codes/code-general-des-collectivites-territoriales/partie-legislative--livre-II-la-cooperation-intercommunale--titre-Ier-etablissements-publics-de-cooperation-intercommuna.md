@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-II-la-cooperation-intercommunale — titre-Ier-etablissements-publics-de-cooperation-intercommuna"
-version_du: 2026-10-01
-articles: 231
+version_du: 2027-01-01
+articles: 233
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -263,7 +263,7 @@ En fonction de la mission réalisée, les agents des services communs sont plac�
 
 Le maire ou le président de l'établissement public peut donner, par arrêté, sous sa surveillance et sa responsabilité, délégation de signature au chef du service commun pour l'exécution des missions qui lui sont confiées.
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2022-217 du 21 février 2022 - art. 180
+> LOI n°2022-217 du 21 février 2022 - art. 180
 
 #### Article L5211-4-3
 
@@ -1332,6 +1332,21 @@ Les dispositions de l'article L. 2241-3 sont applicables aux établissements pub
 
 > Loi 96-142 1996-02-21 · Ordonnance n°2006-460 du 21 avril 2006 - art. 3 () JORF 22 avril 2006 en vigueur le 1er juillet 2006
 
+##### Article L5211-27-3
+
+Les établissements publics de coopération intercommunale peuvent percevoir les recettes suivantes :
+
+1° Le produit du tarif d'accompagnement de la taxe sur les installations nucléaires de base relevant du secteur énergétique et assimilées prévu au b du 2° de l'article L. 322-50 du code des impositions sur les biens et services, dans les conditions prévues à l'article L. 542-11-1 du code de l'environnement ;
+
+2° Le produit du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services, dans les conditions prévues à l'article L. 542-10-2 du code de l'environnement.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 6
+
 #### Sous-section 2 : Etablissements publics de coopération intercommunale dotés d'une fiscalité propre
 
 
@@ -1397,7 +1412,7 @@ b) Puis en additionnant les parts, calculées conformément au a du présent 4°
 
 En 2019, la dotation à prendre en compte au titre de l'année précédente est celle calculée en application du III.
 
-> Loi 85-30 1985-01-09 art. 87 al. 2 · Loi n°85-30 du 9 janvier 1985 - art. 87 (Ab) · LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V) · Code général des collectivités territoriales - art. L5211-22 (M)
+> Loi 85-30 1985-01-09 art. 87 al. 2 · Loi n°85-30 du 9 janvier 1985 - art. 87 (Ab) · LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V) · Code général des collectivités territoriales - art. L5211-22 (M) · Code général des collectivités territoriales - art. L5211-22 (V)
 
 ##### Article L5211-28-1
 
@@ -1493,6 +1508,73 @@ V.-La métropole du Grand Paris a la faculté d'instituer une dotation de solida
 
 > LOI n°2022-1726 du 30 décembre 2022 - art. 55 (VD) · LOI n°2025-127 du 14 février 2025 - art. 182
 
+##### Article L5211-29
+
+I. – Le potentiel fiscal des établissements publics de coopération intercommunale à fiscalité propre est déterminé en additionnant les montants suivants :
+
+1° Le produit déterminé par l'application aux bases intercommunales d'imposition de taxe d'habitation sur les résidences secondaires, de taxe foncière sur les propriétés bâties, de taxe foncière sur les propriétés non bâties et de cotisation foncière des entreprises du taux moyen national d'imposition à chacune de ces taxes ;
+
+2° La somme des produits intercommunaux perçus au titre de la taxe additionnelle à la taxe foncière sur les propriétés non bâties et des impositions forfaitaires sur les entreprises de réseaux prévus à l'article 1379-0 bis du code général des impôts ainsi que de la taxe sur les surfaces commerciales prévue au 6° de l'article L. 2331-3 du présent code ;
+
+3° La somme des montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, y compris les montants prévus au VIII du même 2.1, perçus ou supportés par le groupement l'année précédente. Pour les groupements faisant application pour la première année de l'article L. 5211-41-3, les montants correspondent à la somme des montants perçus ou supportés par les groupements préexistants l'année précédente ;
+
+4° Le montant perçu par le groupement l'année précédente au titre de la dotation de compensation prévue à l'article L. 5211-28-1, hors le montant correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) ;
+
+5° La fraction du produit net de la taxe sur la valeur ajoutée prévue au B du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 perçue par le groupement l'année précédente ;
+
+5° bis Le produit perçu l'année précédente par l'établissement public de coopération intercommunale à fiscalité propre au titre de la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 ;
+
+6° Le montant perçu par le groupement l'année précédente au titre du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021.
+
+Les bases retenues sont les bases brutes de la dernière année dont les résultats sont connus servant à l'assiette des impositions intercommunales. En cas d'absence de bases d'imposition intercommunales sur le territoire d'une commune, sont prises en compte les bases d'imposition communales. Les taux moyens nationaux sont calculés pour chaque catégorie de groupement telle que définie à l'article L. 5211-28 du présent code et correspondent au rapport entre les produits perçus par les groupements au titre de chacune de ces taxes et la somme des bases des groupements. Les ressources et produits retenus sont ceux bruts de la dernière année dont les résultats sont connus.
+
+Par dérogation, le potentiel fiscal des établissements publics de coopération intercommunale à fiscalité propre ne faisant pas application de l'article 1609 nonies C du code général des impôts est minoré du montant dû l'année précédente à leurs communes membres en application de l'article L. 5211-32 du présent code.
+
+II. – 1° Le coefficient d'intégration fiscale, qui est défini pour les communautés urbaines, les métropoles, y compris celle d'Aix-Marseille-Provence, la métropole de Lyon et les communautés d'agglomération, est égal, pour chacun de ces établissements publics, au rapport entre :
+
+a) Les recettes provenant de la taxe d'habitation sur les résidences secondaires, de la fraction du produit net de la taxe sur la valeur ajoutée prévue aux B et D du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, de la la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 précitée, de la cotisation foncière des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe sur les surfaces commerciales, de la taxe ou de la redevance d'enlèvement des ordures ménagères et de la redevance d'assainissement ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par l'établissement public minorés des dépenses de transfert ;
+
+b) Les recettes provenant de la taxe d'habitation sur les résidences secondaires, de la fraction du produit net de la taxe sur la valeur ajoutée prévue aux B et D du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, de la la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 précitée, de la cotisation foncière des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe sur les surfaces commerciales, de la taxe ou de la redevance d'enlèvement des ordures ménagères et de la redevance d'assainissement ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par les communes et les communes nouvelles regroupées et l'ensemble des établissements publics de coopération intercommunale sur le territoire de celles-ci ;
+
+Les recettes prévues au a et au b ci-dessus ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par les établissements publics de coopération intercommunale faisant application des dispositions de l'article 1609 nonies C du code général des impôts sont majorées du montant de la dernière année connue de la dotation de compensation prévue au premier alinéa de l'article L. 5211-28-1, hors les montants correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) et, le cas échéant, de celles prévues au B de l'article 4 de la loi n° 96-987 du 14 novembre 1996 relative à la mise en oeuvre du pacte de relance pour la ville ou au III de l'article 2 de la loi n° 94-1131 du 27 décembre 1994 portant statut fiscal de la Corse ou au VII de l'article 5 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer.
+
+1° bis Le coefficient d'intégration fiscale, qui est défini pour les communautés de communes, est égal, pour chacun de ces établissements publics, au rapport entre :
+
+a) Les recettes provenant de la taxe d'habitation sur les résidences secondaires, de la fraction du produit net de la taxe sur la valeur ajoutée prévue aux B et D du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, de la la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 précitée, de la cotisation foncière des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe sur les surfaces commerciales, de la taxe ou de la redevance d'enlèvement des ordures ménagères et de la redevance d'assainissement ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par l'établissement public, minorées des dépenses de transfert ;
+
+b) Les recettes provenant de la taxe d'habitation sur les résidences secondaires, de la fraction du produit net de la taxe sur la valeur ajoutée prévue aux B et D du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, du prélèvement sur les recettes de l'Etat prévu au III de l'article 29 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, de la taxe foncière sur les propriétés bâties, de la taxe foncière sur les propriétés non bâties, de la taxe additionnelle à la taxe foncière sur les propriétés non bâties, de la la fraction du produit net de la taxe sur la valeur ajoutée mentionnée au XXIV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 précitée, de la cotisation foncière des entreprises, des impositions forfaitaires sur les entreprises de réseaux, de la taxe sur les surfaces commerciales, de la taxe ou de la redevance d'enlèvement des ordures ménagères et de la redevance d'assainissement ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par les communes et les communes nouvelles regroupées et l'ensemble des établissements publics de coopération intercommunale sur le territoire de celles-ci ;
+
+Les recettes prévues au a et au b ci-dessus ainsi que les montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 de finances pour 2010 précitée perçus ou supportés par les communautés de communes faisant application des dispositions de l'article 1609 nonies C du code général des impôts sont majorées du montant de la dernière année connue de la dotation de compensation prévue au premier alinéa de l'article L. 5211-28-1, hors les montants correspondant à la compensation prévue au 2° bis du II de l'article 1648 B du code général des impôts dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) et, le cas échéant, de celles prévues au B de l'article 4 de la loi n° 96-987 du 14 novembre 1996 précitée ou au III de l'article 2 de la loi n° 94-1131 du 27 décembre 1994 précitée ou au VII de l'article 5 de la loi n° 2009-594 du 27 mai 2009 précitée.
+
+Par dérogation, pour le calcul du coefficient d'intégration fiscale des communautés de communes ne faisant pas application des dispositions de l'article 1609 nonies C du code général des impôts, les recettes définies aux a et b ne tiennent pas compte de la taxe sur les surfaces commerciales ;
+
+2° Pour déterminer le coefficient d'intégration fiscale moyen d'une catégorie d'établissement public de coopération intercommunale, sont prises en compte les sommes des recettes et le cas échéant des dépenses de transfert de l'ensemble des établissements publics percevant depuis plus de deux ans la dotation d'intercommunalité dans cette catégorie et la somme des recettes des communes et des communes nouvelles regroupées dans ces établissements publics. Pour déterminer le coefficient d'intégration fiscale moyen des métropoles et des communautés urbaines mentionnées au 1° du I de l'article L. 5211-28 du présent code, ne sont pas prises en compte les recettes et les dépenses de transfert de la métropole du Grand Paris.
+
+3° A compter de 2019, le coefficient d'intégration fiscale pris en compte dans le calcul de la dotation d'intercommunalité ne peut pas être supérieur à 0,6 ;
+
+4° Pour le calcul de la dotation d'intercommunalité, le coefficient d'intégration fiscale des métropoles est pondéré par un coefficient égal à 1,1.
+
+III. – Les dépenses de transfert retenues pour déterminer le coefficient d'intégration fiscale des communautés d'agglomération, des métropoles ainsi que des communautés urbaines et des communautés de communes faisant application des dispositions de l'article 1609 nonies C du code général des impôts sont l'attribution de compensation prévue au V du même article 1609 nonies, et la moitié de la dotation de solidarité communautaire, telles que constatées dans le compte de gestion afférent au pénultième exercice. Pour les communautés de communes ne faisant pas application des dispositions de l'article 1609 nonies C dudit code, seule la moitié de la dotation de solidarité communautaire est prise en compte. Le cas échéant, l'attribution de compensation est minorée du montant versé par les communes en application du deuxième alinéa du V du même article 1609 nonies C. Si ce montant est supérieur à l'attribution de compensation, le reliquat s'ajoute aux recettes mentionnées aux a des 1° et 1° bis du II du présent article.
+
+IV. – Sauf mention contraire, la population à prendre en compte pour l'application de la présente sous-section est celle résultant des conditions prévues à l'article L. 2334-2 du présent code.
+
+La redevance d'assainissement retenue pour déterminer le coefficient d'intégration fiscale des communautés d'agglomération, des communautés urbaines et des métropoles est celle constatée dans le compte de gestion afférent à l'avant-dernier exercice.
+
+V. – Au titre de la première année d'attribution de la dotation dans une catégorie, le coefficient d'intégration fiscale d'un établissement public de coopération intercommunale à fiscalité propre est égal au coefficient d'intégration fiscale moyen de la catégorie à laquelle il appartient.
+
+Par dérogation, lorsqu'un établissement public de coopération intercommunale à fiscalité propre est issu d'une fusion opérée dans le cadre de l'article L. 5211-41-3, le coefficient d'intégration fiscale retenu est le coefficient d'intégration fiscale de l'établissement public de coopération intercommunale à fiscalité propre qui lui préexistait. Si plusieurs établissements publics de coopération intercommunale à fiscalité propre préexistaient, le coefficient d'intégration fiscale à retenir la première année est le coefficient d'intégration fiscale le plus élevé parmi ces établissements, dans la limite de 105 % de la moyenne des coefficients d'intégration fiscale de ces établissements, pondérés par leur population.
+
+Au titre de la deuxième année d'attribution de la dotation dans la même catégorie, le coefficient d'intégration fiscale non corrigé des dépenses de transfert est pondéré par le rapport entre le coefficient d'intégration fiscale moyen de la catégorie à laquelle l'établissement public de coopération intercommunale à fiscalité propre appartient tel que défini au 2° du II du présent article et ce coefficient d'intégration fiscale moyen, non corrigé des dépenses de transfert.
+
+**Notes :**
+
+> Conformément aux dispositions du VII de l'article 250 de la loi n° 2018-1317 du 28 décembre 2018, les dispositions de l'article L. 5211-29 résultant des troisième et sixième alinéas du c du 11° dudit article entrent en vigueur au 1er janvier 2020. Le IX de l'article 250 de la loi n° 2019-1479 du 28 décembre 2019 a modifié cette date au 1er janvier 2026.
+>
+> Conformément au XI de l’article 192 de la loi de finances pour 2026, l’entrée en vigueur des modifications prévues au troisième et sixième alinéas du c du 11° du I de l’article 250 de la loi de finances pour 2019 est reportée au 1er janvier 2027.
+>
+
+> Loi 83-8 1983-01-07 art. 104 ecqc les EPCI · LOI n°2015-1785 du 29 décembre 2015 - art. 150 · LOI n° 2019-1479 du 28 décembre 2019 - art. 256 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V) · Code général des collectivités territoriales - art. L5211-23 (M) · Code général des collectivités territoriales - art. L5211-30 (T)
+
 ##### Article L5211-31
 
 Les attributions perçues par les établissements publics de coopération intercommunale à fiscalité propre au titre de la dotation d'aménagement font l'objet de versements mensuels.
@@ -1509,7 +1591,7 @@ Ces attributions sont constatées chaque année par arrêté du ministre chargé
 
 Un décret en Conseil d'Etat précise les modalités d'application du présent article.
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2026-103 du 19 février 2026 - art. 192 · CODE DES COMMUNES. - art. L234-10 (M) · CODE DES COMMUNES. - art. L234-10 (Ab)
+> LOI n°2026-103 du 19 février 2026 - art. 192 · CODE DES COMMUNES. - art. L234-10 (M) · CODE DES COMMUNES. - art. L234-10 (Ab)
 
 ##### Article L5211-35-1
 

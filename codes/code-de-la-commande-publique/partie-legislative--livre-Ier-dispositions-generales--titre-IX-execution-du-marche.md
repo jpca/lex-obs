@@ -2,8 +2,8 @@
 code: "Code de la commande publique"
 cid_texte: LEGITEXT000037701019
 section: "partie-legislative — livre-Ier-dispositions-generales — titre-IX-execution-du-marche"
-version_du: 2026-10-10
-articles: 58
+version_du: 2027-01-01
+articles: 59
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -140,6 +140,23 @@ Les modalités d'application de la présente sous-section, notamment les mention
 
 #### Sous-section 2 : Portail public de facturation
 
+
+##### Article L2192-5
+
+Une solution mutualisée, mise à disposition par l'Etat et dénommée “ portail public de facturation ”, permet le dépôt, la réception et la transmission des factures sous forme électronique ainsi que des données relatives aux mentions figurant sur les factures électroniques en application de l'article L. 216-36 du code des impositions sur les biens et services.
+
+Pour la mise en œuvre des obligations fixées à la sous-section 1 de la présente section, utilisent le portail public de facturation :
+
+1° L'Etat, les collectivités territoriales et les établissements publics ;
+
+2° Les titulaires de marchés conclus avec un acheteur mentionné au 1° ainsi que leurs sous-traitants admis au paiement direct.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ##### Article L2192-6
 

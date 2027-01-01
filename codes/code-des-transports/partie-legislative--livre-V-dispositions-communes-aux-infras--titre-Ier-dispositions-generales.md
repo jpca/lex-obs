@@ -3,7 +3,7 @@ code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-V-dispositions-communes-aux-infras — titre-Ier-dispositions-generales"
 version_du: 2026-11-04
-articles: 26
+articles: 27
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -166,6 +166,21 @@ Sont affectés à l'établissement public mentionné à l'article L. 1512-19, da
 4° La taxe sur l'exploitation des infrastructures de transport de longue distance mentionnée à l'article L. 425-1 du code des impositions sur les biens et services.
 
 > LOI n°2025-127 du 14 février 2025 - art. 125 (V)
+
+##### Article L1512-21
+
+Une fraction égale à 50 000 000 € du produit de la taxe sur l'exploitation des infrastructures de transport de longue distance mentionnée à l'article L. 425-1 du code des impositions sur les biens et services est affectée annuellement à l'établissement public mentionné à l'article L. 1512-19.
+
+Cette fraction est dédiée à la conduite d'un programme de cofinancement d'études et de travaux à réaliser sur les ponts et autres ouvrages d'art sous la responsabilité des communes exerçant la compétence définie au 5° de l'article L. 2122-21 du code général des collectivités territoriales ou, le cas échéant, des établissements publics de coopération intercommunale à fiscalité propre auxquels cette compétence a été transférée dans les conditions prévues au II de l'article L. 5214-16, au I de l'article L. 5215-20, au I de l'article L. 5215-20-1 ou au II de l'article L. 5216-5 du même code.
+
+Ce montant est exclusivement dévolu au programme mentionné au deuxième alinéa et ne peut être redéployé, par l'établissement public mentionné à l'article L. 1512-19 du même code, au profit du financement d'autres dépenses.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 8
 
 ## Chapitre III : Les systèmes de transport intelligents
 

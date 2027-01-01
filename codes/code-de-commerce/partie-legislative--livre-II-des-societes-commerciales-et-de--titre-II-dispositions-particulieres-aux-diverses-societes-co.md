@@ -2,8 +2,8 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-II-des-societes-commerciales-et-de — titre-II-dispositions-particulieres-aux-diverses-societes-co"
-version_du: 2026-12-31
-articles: 585
+version_du: 2027-01-01
+articles: 607
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1114,6 +1114,60 @@ En cas de fusion ou de scission, le contrat de travail peut avoir été conclu a
 
 > Loi 66-537 1966-07-24 art. 93 · Loi n°66-537 du 24 juillet 1966 - art. 93 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2025-229 du 12 mars 2025 - art. 17
 
+##### Article L225-23
+
+Dans les sociétés qui emploient à la clôture de deux exercices consécutifs au moins mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français, ou au moins cinq mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français et à l'étranger, lorsque le rapport présenté par le conseil d'administration lors de l'assemblée générale en application de l'article L. 225-102 établit que les actions détenues par le personnel de la société ainsi que par le personnel de sociétés qui lui sont liées au sens de l'article L. 225-180 représentent plus de 3 % du capital social de la société, un ou plusieurs administrateurs sont élus par l'assemblée générale des actionnaires sur proposition des actionnaires visés à l'article L. 225-102. Ceux-ci se prononcent par un vote dans des conditions fixées par les statuts. Ces administrateurs sont élus parmi les salariés actionnaires ou, le cas échéant, parmi les salariés membres du conseil de surveillance d'un fonds commun de placement d'entreprise détenant des actions de la société. Ces administrateurs ne sont pas pris en compte pour la détermination du nombre minimal et du nombre maximal d'administrateurs prévus à l'article L. 225-17. La durée de leur mandat est déterminée par application de l'article L. 225-18. Toutefois, leur mandat prend fin par l'arrivée du terme ou la rupture, pour quelque cause que ce soit, de leur contrat de travail.
+
+Si l'assemblée générale extraordinaire ne s'est pas réunie dans un délai de dix-huit mois à compter de la présentation du rapport, tout salarié actionnaire peut demander au président du tribunal statuant en référé d'enjoindre sous astreinte au conseil d'administration de convoquer une assemblée générale extraordinaire et de soumettre à celle-ci les projets de résolutions tendant à modifier les statuts dans le sens prévu aux premier et dernier alinéas du présent article.
+
+Lorsqu'il est fait droit à la demande, l'astreinte et les frais de procédure sont à la charge des administrateurs.
+
+Lorsque l'assemblée générale extraordinaire est convoquée en application du premier alinéa, elle se prononce également sur un projet de résolution prévoyant l'élection d'un ou plusieurs administrateurs par le personnel de la société et des filiales directes ou indirectes dont le siège social est fixé en France. Le cas échéant, ces représentants sont désignés dans les conditions prévues à l'article L. 225-27.
+
+Les administrateurs mentionnés au premier alinéa du présent article bénéficient à leur demande d'une formation adaptée à l'exercice de leur mandat, mise à la charge de la société, dans des conditions définies par décret en Conseil d'Etat. La durée de ce temps de formation ne peut être inférieure à quarante heures par an.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024, dans sa rédaction issue de l'article 1er de la loi n° 2025-391 du 30 avril 2025 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1er à 10, 12, 15, 17, 19 et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 11, 13, 14, 16, 18, 20 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+
+> Loi 66-537 1966-07-24 art. 93-1 · Loi n°66-537 du 24 juillet 1966 - art. 93-1 (Ab) · Ordonnance n°2024-934 du 15 octobre 2024 - art. 1 · LOI n°2025-391 du 30 avril 2025 - art. 1 (V)
+
+##### Article L225-24
+
+En cas de vacance par décès ou par démission d'un ou plusieurs sièges d'administrateur, le conseil d'administration peut, entre deux assemblées générales, procéder à des nominations à titre provisoire.
+
+Lorsque le nombre des administrateurs est devenu inférieur au minimum légal, les administrateurs restants doivent convoquer immédiatement l'assemblée générale ordinaire en vue de compléter l'effectif du conseil.
+
+Lorsque le nombre des administrateurs est devenu inférieur au minimum statutaire, sans toutefois être inférieur au minimum légal, le conseil d'administration doit procéder à des nominations à titre provisoire en vue de compléter son effectif dans le délai de trois mois à compter du jour où se produit la vacance.
+
+Lorsque sa composition n'est plus conforme au premier alinéa de l'article L. 225-18-1, le conseil d'administration doit, en tenant compte des dispositions statuaires relatives à la vacance des administrateurs représentant les salariés actionnaires désignés en application du premier alinéa de l'article L. 225-23, procéder à des nominations à titre provisoire afin d'y remédier dans le délai de six mois à compter du jour où se produit la vacance.
+
+Les nominations effectuées par le conseil en vertu des premier, troisième et quatrième alinéas ci-dessus sont soumises à ratification de la plus prochaine assemblée générale ordinaire. A défaut de ratification, les délibérations prises et les actes accomplis antérieurement par le conseil n'en demeurent pas moins valables.
+
+Lorsque le conseil néglige de procéder aux nominations requises ou de convoquer l'assemblée, tout intéressé peut demander en justice, la désignation d'un mandataire chargé de convoquer l'assemblée générale, à l'effet de procéder aux nominations ou de ratifier les nominations prévues au troisième alinéa.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi 66-537 1966-07-24 art. 94 · Loi n°66-537 du 24 juillet 1966 - art. 94 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2024-934 du 15 octobre 2024 - art. 2
+
 ##### Article L225-25
 
 Les statuts peuvent imposer que chaque administrateur soit propriétaire d'un nombre d'actions de la société, qu'ils déterminent.
@@ -1186,6 +1240,62 @@ Lorsque le nombre de ces administrateurs est inférieur au nombre prévu au II, 
 
 > Ordonnance n°2020-1142 du 16 septembre 2020 - art. 3
 
+##### Article L225-27-2
+
+La désignation des administrateurs salariés élus en application de l'article L. 225-27 et des administrateurs représentant les salariés élus ou désignés en application de l'article L. 225-27-1 respecte l'obligation de représentation équilibrée des femmes et des hommes mentionnée à l'article L. 225-18-1.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 3
+
+##### Article L225-28
+
+Les administrateurs élus par les salariés ou désignés en application de l'article L. 225-27-1 doivent être titulaires d'un contrat de travail avec la société ou l'une de ses filiales directes ou indirectes dont le siège social est fixé sur le territoire français antérieur de deux années au moins à leur nomination et correspondant à un emploi effectif. Par dérogation, le second administrateur désigné en application du 4° du III de l'article L. 225-27-1 doit être titulaire d'un contrat de travail avec la société ou l'une de ses filiales directes ou indirectes antérieur de deux années au moins à sa nomination et correspondant à un emploi effectif. Toutefois, la condition d'ancienneté n'est pas requise lorsque au jour de la nomination la société est constituée depuis moins de deux ans.
+
+Tous les salariés de la société et le cas échéant de ses filiales directes ou indirectes, dont le siège social est fixé sur le territoire français dont le contrat de travail est antérieur de trois mois à la date de l'élection sont électeurs. Le vote est secret.
+
+Lorsqu'un siège au moins est réservé aux ingénieurs, cadres et assimilés en application de l'article L. 225-27, les salariés sont divisés en deux collèges votant séparément. Le premier collège comprend les ingénieurs, cadres et assimilés, le second les autres salariés. Les statuts fixent la répartition des sièges par collège en fonction de la structure du personnel.
+
+Lorsqu'il est fait application du même article L. 225-27, les candidats ou listes de candidats peuvent être présentés soit par une ou plusieurs organisations syndicales représentatives au sens de l'article L. 423-2 du code du travail, soit par le vingtième des électeurs ou, si le nombre de ceux-ci est supérieur à deux mille, par cent d'entre eux. Lorsqu'il est fait application de l'article L. 225-27-1 du présent code, les candidats ou listes de candidats sont présentés par une ou plusieurs organisations syndicales représentatives au sens de l'article L. 2122-1 du code du travail.
+
+Lorsqu'il y a un seul siège à pourvoir pour l'ensemble du corps électoral, l'élection a lieu au scrutin majoritaire à deux tours. Lorsqu'il y a un seul siège à pourvoir dans un collège électoral, l'élection a lieu au scrutin majoritaire à deux tours dans ce collège. Chaque candidature doit comporter, outre le nom du candidat, celui de son remplaçant éventuel. Le candidat et son remplaçant sont de sexe différent. Est déclaré élu le candidat ayant obtenu au premier tour la majorité absolue des suffrages exprimés, au second tour la majorité relative.
+
+Dans les autres cas, l'élection a lieu au scrutin de liste à la représentation proportionnelle au plus fort reste et sans panachage. Chaque liste doit comporter un nombre de candidats double de celui des sièges à pourvoir et être composée alternativement d'un candidat de chaque sexe. Sur chacune des listes, l'écart entre le nombre des candidats de chaque sexe ne peut être supérieur à un.
+
+En cas d'égalité des voix, les candidats dont le contrat de travail est le plus ancien sont déclarés élus.
+
+Les autres modalités du scrutin sont fixées par les statuts.
+
+Un décret en Conseil d'Etat précise en tant que de besoin les modalités selon lesquelles les statuts doivent comporter des règles visant à ce que la désignation de l'ensemble des administrateurs salariés tant en application de l'article L. 225-27 que de l'article L. 225-27-1, s'opère de manière à assurer une représentation équilibrée des femmes et des hommes, conformément à l'article L. 225-18-1.
+
+Les contestations relatives à l'électorat, à l'éligibilité et à la régularité des opérations électorales sont portées devant le juge du tribunal judiciaire qui statue en dernier ressort dans les conditions prévues par le premier alinéa de l'article L. 433-11 du code du travail.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi 66-537 1966-07-24 art. 97-2 · Loi n°66-537 du 24 juillet 1966 - art. 97-2 (Ab) · Ordonnance n°2024-934 du 15 octobre 2024 - art. 4
+
 ##### Article L225-29
 
 La durée du mandat d'administrateur élu par les salariés ou désigné en application de l'article L. 225-27-1 est déterminée par les statuts, sans pouvoir excéder six ans. Le mandat est renouvelable, sauf stipulation contraire des statuts.
@@ -1235,6 +1345,35 @@ Les administrateurs élus par les salariés ou désignés en application de l'ar
 >
 
 > Loi 66-537 1966-07-24 art. 97-6 · Loi n°66-537 du 24 juillet 1966 - art. 97-6 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2019-738 du 17 juillet 2019 - art. 3
+
+##### Article L225-34
+
+I.-En cas de vacance, par décès, démission, révocation, rupture du contrat de travail ou pour toute autre cause que ce soit, d'un siège d'administrateur élu par les salariés ou désigné en application de l'article L. 225-27-1, le siège vacant est pourvu de la manière suivante :
+
+1° Lorsque l'élection a eu lieu au scrutin majoritaire à deux tours, par le remplaçant ;
+
+2° Lorsque l'élection a eu lieu au scrutin de liste, par le candidat figurant sur la même liste immédiatement après le dernier candidat élu ;
+
+3° Lorsque la désignation a eu lieu selon l'une des modalités prévues aux 2° à 4° du III de l'article L. 225-27-1, par un salarié désigné dans les mêmes conditions.
+
+Le décret en Conseil d'Etat mentionné à l'article L. 225-28 fixe les modalités permettant de pourvoir le siège vacant lorsque la mise en œuvre des dispositions ci-dessus n'assure pas la représentation équilibrée des femmes et des hommes conformément à l'article L. 225-18-1.
+
+II.-Le mandat de l'administrateur ainsi désigné prend fin à l'arrivée du terme normal du mandat des autres administrateurs élus par les salariés ou désignés en application de l'article L. 225-27-1.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi 66-537 1966-07-24 art. 97-8 · Loi n°66-537 du 24 juillet 1966 - art. 97-8 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2024-934 du 15 octobre 2024 - art. 5
 
 ##### Article L225-35
 
@@ -1753,6 +1892,33 @@ Est également réputé démissionnaire d'office le membre du conseil de surveil
 
 > Loi n°66-537 du 24 juillet 1966 - art. 129-1 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2025-229 du 12 mars 2025 - art. 28
 
+##### Article L225-71
+
+Dans les sociétés qui emploient à la clôture de deux exercices consécutifs au moins mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français, ou au moins cinq mille salariés permanents dans la société et ses filiales, directes ou indirectes, dont le siège social est fixé sur le territoire français et à l'étranger, lorsque le rapport présenté par le directoire lors de l'assemblée générale en application de l'article L. 225-102 établit que les actions détenues par le personnel de la société ainsi que par le personnel de sociétés qui lui sont liées au sens de l'article L. 225-180 représentent plus de 3 % du capital social de la société, un ou plusieurs membres du conseil de surveillance sont élus par l'assemblée générale des actionnaires sur proposition des actionnaires salariés, qui élisent les candidats proposés selon des modalités fixées par les statuts, parmi les salariés actionnaires ou, le cas échéant, parmi les salariés membres du conseil de surveillance d'un fonds commun de placement d'entreprise détenant des actions de la société. Ces membres ne sont pas pris en compte pour la détermination du nombre minimal et du nombre maximal de membres du conseil de surveillance prévus à l'article L. 225-69. La durée de leur mandat est déterminée par application de l'article L. 225-18. Toutefois, leur mandat prend fin par l'arrivée du terme ou la rupture, pour quelque cause que ce soit, de leur contrat de travail.
+
+Si l'assemblée générale extraordinaire ne s'est pas réunie dans un délai de dix-huit mois à compter de la présentation du rapport, tout salarié actionnaire peut demander au président du tribunal statuant en référé d'enjoindre sous astreinte au directoire de convoquer une assemblée générale extraordinaire et de soumettre à celle-ci les projets de résolutions tendant à modifier les statuts dans le sens prévu aux premier et dernier alinéas du présent article.
+
+Lorsqu'il est fait droit à la demande, l'astreinte et les frais de procédure sont à la charge des membres du directoire.
+
+Lorsque l'assemblée générale extraordinaire est convoquée en application du premier alinéa, elle se prononce également sur un projet de résolution prévoyant l'élection d'un ou plusieurs membres du conseil de surveillance par le personnel de la société et des filiales directes ou indirectes dont le siège social est fixé en France. Le cas échéant, ces représentants sont désignés dans les conditions prévues à l'article L. 225-79.
+
+Les membres du conseil de surveillance mentionnés au premier alinéa du présent article bénéficient à leur demande d'une formation adaptée à l'exercice de leur mandat, mise à la charge de la société, dans des conditions définies par décret en Conseil d'Etat. La durée de ce temps de formation ne peut être inférieure à quarante heures par an.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi 66-537 1966-07-24 art. 129-2 · Loi n°66-537 du 24 juillet 1966 - art. 129-2 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2024-934 du 15 octobre 2024 - art. 6
+
 ##### Article L225-72
 
 Les statuts peuvent imposer que chaque membre du conseil de surveillance soit propriétaire d'un nombre d'actions de la société, qu'ils déterminent.
@@ -1827,6 +1993,35 @@ Toute personne physique qui se trouve en infraction avec les dispositions du pr�
 
 > Loi 66-537 1966-07-24 art. 136 · Loi n°66-537 du 24 juillet 1966 - art. 136 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2025-229 du 12 mars 2025 - art. 31
 
+##### Article L225-78
+
+En cas de vacance par décès ou par démission d'un ou plusieurs sièges de membre du conseil de surveillance, ce conseil peut, entre deux assemblées générales, procéder à des nominations à titre provisoire.
+
+Lorsque le nombre des membres du conseil de surveillance est devenu inférieur au minimum légal, le directoire doit convoquer immédiatement l'assemblée générale ordinaire en vue de compléter l'effectif du conseil de surveillance.
+
+Lorsque le nombre des membres du conseil de surveillance est devenu inférieur au minimum statutaire sans toutefois être inférieur au minimum légal, le conseil de surveillance doit procéder à des nominations à titre provisoire en vue de compléter son effectif dans le délai de trois mois à compter du jour où se produit la vacance.
+
+Lorsque sa composition n'est plus conforme au premier alinéa de l'article L. 225-69-1, le conseil de surveillance doit, en tenant compte des dispositions statutaires relatives à la vacance des membres désignés en application de l'article L. 225-71, procéder à des nominations à titre provisoire afin d'y remédier dans le délai de six mois à compter du jour où se produit la vacance.
+
+Les nominations effectuées par le conseil, en vertu des premier, troisième et quatrième alinéas ci-dessus, sont soumises à ratification de la prochaine assemblée générale ordinaire. A défaut de ratification, les délibérations prises et les actes accomplis antérieurement par le conseil n'en demeurent pas moins valables.
+
+Lorsque le conseil néglige de procéder aux nominations requises ou si l'assemblée n'est pas convoquée, tout intéressé peut demander en justice la désignation d'un mandataire chargé de convoquer l'assemblée générale, à l'effet de procéder aux nominations ou de ratifier les nominations prévues au troisième alinéa.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi n°66-537 du 24 juillet 1966 - art. 137 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2024-934 du 15 octobre 2024 - art. 7
+
 ##### Article L225-79
 
 Il peut être stipulé dans les statuts que le conseil de surveillance comprend, outre les membres dont le nombre et le mode de désignation sont prévus aux articles L. 225-69 et L. 225-75, des membres élus soit par le personnel de la société, soit par le personnel de la société et celui de ses filiales directes ou indirectes dont le siège social est fixé sur le territoire français.
@@ -1881,6 +2076,44 @@ Lorsque le nombre de ces membres est inférieur au nombre prévu au II, les I à
 >
 
 > Ordonnance n°2020-1142 du 16 septembre 2020 - art. 3
+
+##### Article L225-79-3
+
+La désignation des membres du conseil de surveillance salariés, élus en application de l'article L. 225-79 et des membres du conseil de surveillance représentant les salariés, élus ou désignés en application de l'article L. 225-79-2, respecte l'obligation de représentation équilibrée des femmes et des hommes mentionnée à l'article L. 225-69-1.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 8
+
+##### Article L225-80
+
+Les conditions relatives à l'éligibilité, à l'électorat, à la composition des collèges, aux modalités du scrutin, au respect de la représentation équilibrée des femmes et des hommes, prévue à l'article L. 225-18-1, aux contestations, à la formation, à la durée et aux conditions d'exercice du mandat, à la révocation, à la protection du contrat de travail et au remplacement des membres du conseil de surveillance élus par les salariés ou désignés en application de l'article L. 225-79-2 sont fixées selon les règles définies aux articles L. 225-28 à L. 225-34.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Loi n°66-537 du 24 juillet 1966 - art. 137-2 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · Ordonnance n°2024-934 du 15 octobre 2024 - art. 9
 
 ##### Article L225-81
 
@@ -5769,6 +6002,46 @@ Par dérogation à l'article L. 225-1, pour les sociétés dont les actions sont
 ##### Paragraphe 1er : Du conseil d'administration et de la direction générale
 
 
+###### Article L22-10-3
+
+Les dispositions des articles L. 225-18-1, L. 225-23, L. 225-24, L. 225-27 à L. 225-29 et L. 225-34, relatives à la proportion minimale des administrateurs de chaque sexe, sont applicables sans condition de seuil aux sociétés dont les actions sont admises aux négociations sur un marché réglementé.
+
+Toute nomination intervenue en violation du premier alinéa et n'ayant pas pour effet de remédier à l'irrégularité de la composition du conseil est nulle. L'article 1844-12-1 du code civil n'est pas applicable.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 10
+
+###### Article L22-10-3 bis
+
+Dans les sociétés qui, à la clôture du dernier exercice, emploient un nombre moyen d'au moins deux cent cinquante salariés permanents et présentent un montant net de chiffre d'affaires d'au moins cinquante millions d'euros ou dont le total du bilan excède quarante-trois millions d'euros, et qui ne satisfont pas aux dispositions de l'article L. 22-10-3 relatives à la représentation équilibrée des femmes et des hommes, la désignation de tout administrateur est subordonnée à une procédure de sélection répondant à des conditions visant à atteindre ces objectifs, fixées par décret.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 11
+
 ###### Article L22-10-3-1
 
 Nonobstant toute disposition contraire des statuts, sont réputés présents, pour le calcul du quorum et de la majorité, les administrateurs qui participent à la réunion par un moyen de télécommunication permettant leur identification, dans des conditions déterminées par décret en Conseil d'Etat. Les statuts ou le règlement intérieur peuvent prévoir que certaines décisions ne peuvent pas être prises lors d'une réunion tenue dans ces conditions.
@@ -5882,6 +6155,62 @@ III.-Les modalités de la publicité des informations prévues au I du présent 
 
 > Ordonnance n°2023-1142 du 6 décembre 2023 - art. 6
 
+###### Article L22-10-10
+
+Dans les sociétés dont les titres sont admis aux négociations sur un marché réglementé, le rapport sur le gouvernement d'entreprise, prévu au dernier alinéa de l'article L. 225-37 contient, outre les informations mentionnées à l'article L. 225-37-4, les informations suivantes :
+
+1° La composition, ainsi que les conditions de préparation et d'organisation des travaux du conseil ;
+
+2° Lorsque la société est une grande entreprise, au sens de l'article L. 230-1, une description de la politique de diversité appliquée aux membres du conseil d'administration en ce qui concerne le genre et d'autres aspects tels que l'âge, le handicap ou les qualifications et l'expérience professionnelle, ainsi qu'une description des objectifs de cette politique, de ses modalités de mise en œuvre et des résultats obtenus au cours de l'exercice écoulé. Si la société n'applique pas une telle politique, le rapport comprend une explication des raisons le justifiant ;
+
+2° bis Lorsque, à la clôture du dernier exercice, la société emploie un nombre moyen d'au moins deux cent cinquante salariés permanents et présente un montant net de chiffre d'affaires d'au moins cinquante millions d'euros ou un total de bilan d'au moins quarante-trois millions d'euros, les modalités du respect des règles fixées aux articles L. 225-18-1, L. 225-23, L. 225-24, L. 225-27 à L. 225-29 et L. 225-34, relatives à l'équilibre entre les femmes et les hommes, ainsi que, le cas échéant, les raisons pour lesquelles la société a manqué d'y satisfaire, et une description complète des mesures qu'elle a déjà prises ou qu'elle compte prendre pour les satisfaire. Il peut être directement renvoyé à la section distincte du rapport de gestion visée à l'article L. 232-6-3, lorsque ces informations y figurent.
+
+3° Les éventuelles limitations que le conseil d'administration apporte aux pouvoirs du directeur général ;
+
+4° Lorsqu'une société se réfère volontairement à un code de gouvernement d'entreprise élaboré par les organisations représentatives des entreprises, les dispositions qui ont été écartées et les raisons pour lesquelles elles l'ont été, ainsi que le lieu où ce code peut être consulté, ou, à défaut d'une telle référence à un code, les raisons pour lesquelles la société a décidé de ne pas s'y référer ainsi que, le cas échéant, les règles retenues en complément des exigences requises par la loi ;
+
+5° Les modalités particulières de la participation des actionnaires à l'assemblée générale ou les dispositions des statuts qui prévoient ces modalités ;
+
+6° La description de la procédure mise en place par la société en application de l'article L. 22-10-12 et de sa mise en œuvre ;
+
+7° La description des principales caractéristiques des systèmes de contrôle interne et de gestion des risques de l'entreprise dans le cadre du processus d'établissement de l'information financière.
+
+Le rapport sur le gouvernement d'entreprise peut renvoyer, le cas échéant, aux informations en matière de durabilité prévues aux articles L. 232-6-3 et L. 233-28-4, afin de satisfaire à l'obligation prévue au 2°.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 12
+
+###### Article L22-10-10-1
+
+Dans les sociétés remplissant les conditions de seuil fixées au 2° bis de l'article L. 22-10-10, les informations prévues par ce dernier sont, à l'issue de l'assemblée générale ayant statué sur le rapport prévu au dernier alinéa de l'article L. 225-37, communiquées à l'Autorité des marchés financiers et publiées sur le site Internet des sociétés.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 13 · LOI n°2025-391 du 30 avril 2025 - art. 1 (V)
+
 ###### Article L22-10-11
 
 Pour les sociétés dont des titres sont admis aux négociations sur un marché réglementé, le rapport mentionné au dernier alinéa de l'article L. 225-37 expose et, le cas échéant, explique les éléments suivants lorsqu'ils sont susceptibles d'avoir une incidence en cas d'offre publique d'achat ou d'échange :
@@ -5957,11 +6286,129 @@ Lorsque les actions de la société sont admises aux négociations sur un march�
 
 > Ordonnance n°2020-1142 du 16 septembre 2020 - art. 6
 
+###### Article L22-10-18-1
+
+Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10, des objectifs quantitatifs applicables au directoire visant l'amélioration de la représentation équilibrée des femmes et les hommes sont déterminés par le conseil de surveillance.
+
+A l'occasion du renouvellement du directoire, ou du remplacement d'un ou plusieurs membres en cas de vacance, la nouvelle composition du directoire doit respecter les objectifs quantitatifs fixés, ou s'en rapprocher lorsque le nombre de sièges à pourvoir ne permet pas de les atteindre.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 14
+
+###### Article L22-10-18-2
+
+Lorsque les objectifs prévus à l'article L. 22-10-18-1 n'ont pas été fixés ou atteints, le processus de sélection des candidats en vue d'une nomination comme membre du directoire doit satisfaire à des conditions visant à atteindre ces objectifs, fixées par décret.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 14
+
 ###### Article L22-10-19
 
 Dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé, la fixation du mode et du montant de la rémunération de chacun des membres du directoire, prévue par l'article L. 225-63, est effectuée dans les conditions prévues à l'article L. 22-10-26.
 
 > Ordonnance n°2020-1142 du 16 septembre 2020 - art. 6
+
+###### Article L22-10-20
+
+Le rapport mentionné au dernier alinéa de l'article L. 225-68 inclut les informations définies aux articles L. 22-10-9 à L. 22-10-11, L. 22-10-18-1, ainsi qu'à l'article L. 225-37-4.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 15
+
+###### Article L22-10-20-1
+
+Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10, les informations concernant le respect des dispositions relatives à la représentation équilibrée des femmes et des hommes au sein du directoire et du conseil de surveillance, dont la teneur doit être conforme à celles prévues au 2° bis de l'article L. 22-10-10, sont, à l'issue de l'assemblée générale ayant statué sur le rapport prévu au dernier alinéa de l'article L. 225-68, communiquées à l'Autorité des marchés financiers, et publiées sur le site Internet des sociétés.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> LOI n°2025-391 du 30 avril 2025 - art. 1 (V)
+
+###### Article L22-10-21
+
+Les dispositions des articles L. 225-69-1, L. 225-71, L. 225-79, L. 225-79-2 et L. 225-79-3, relatives à la proportion des membres du conseil de surveillance de chaque sexe, sont applicables sans condition de seuil aux sociétés dont les actions sont admises aux négociations sur un marché réglementé.
+
+Toute nomination intervenue en violation de cet article et n'ayant pas pour effet de remédier à l'irrégularité de la composition du conseil est nulle. L'article 1844-12-1 du code civil n'est pas applicable.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 17
+
+###### Article L22-10-21 bis
+
+Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10, et qui ne satisfont pas aux dispositions de l'article L. 22-10-3 relatives à la représentation équilibrée des femmes et des hommes, la désignation de tout membre du conseil de surveillance est subordonnée à une procédure de sélection répondant à des conditions fixées par décret.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 18
 
 ###### Article L22-10-21-1
 
@@ -6624,6 +7071,46 @@ L'action en responsabilité contre les administrateurs ou le directeur général
 ### Section 2 : Dispositions propres aux sociétés en commandite par actions
 
 
+#### Article L22-10-74
+
+Les dispositions des articles L. 226-4-1, L. 225-79-2 et L. 225-79-3, relatives à la proportion des membres du conseil de surveillance de chaque sexe, sont applicables sans condition de seuil aux sociétés dont les actions sont admises aux négociations sur un marché réglementé.
+
+Toute nomination intervenue en violation du premier alinéa et n'ayant pas pour effet de remédier à l'irrégularité de la composition du conseil est nulle. L'article 1844-12-1 du code civil n'est pas applicable.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 19
+
+#### Article L22-10-74-1
+
+Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10, et qui ne satisfont pas aux dispositions de l'article L. 22-10-3 relatives à la représentation équilibrée des femmes et des hommes, la désignation de tout membre du conseil de surveillance est subordonnée à une procédure de sélection répondant à des conditions visant à assurer cet objectif, fixées par décret.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> Ordonnance n°2024-934 du 15 octobre 2024 - art. 20
+
 #### Article L22-10-75
 
 Par dérogation à l'article L. 226-8, dans les sociétés dont les actions sont admises aux négociations sur un marché règlementé, la rémunération du ou des gérants et la rémunération des membres du conseil de surveillance sont allouées dans les conditions prévues à l'article L. 22-10-76.
@@ -6676,3 +7163,30 @@ II.-Dans les sociétés dont les actions sont admises aux négociations sur un m
 Les éléments de rémunération variables ou exceptionnels attribués au titre de l'exercice écoulé au gérant ou au président du conseil de surveillance ne peuvent être versés ou attribués qu'après approbation par une assemblée générale et accord des commandités donné, sauf clause contraire, à l'unanimité, des éléments de rémunération de la personne concernée, dans les conditions prévues à l'alinéa précédent.
 
 > Ordonnance n°2020-1142 du 16 septembre 2020 - art. 6
+
+#### Article L22-10-78
+
+Dans les sociétés dont les titres sont admis aux négociations sur un marché réglementé, le rapport sur le gouvernement d'entreprise mentionné à l'article L. 226-10-1 comporte les informations, le cas échéant adaptées aux sociétés en commandite par actions, mentionnées à l'article L. 225-37-4 et aux articles L. 22-10-10 et L. 22-10-11.
+
+Dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé, le rapport sur le gouvernement d'entreprise comporte également les informations mentionnées à l'article L. 22-10-9.
+
+Ce rapport est approuvé par le conseil de surveillance et rendu public.
+
+Dans les sociétés remplissant les conditions de seuil fixées au 2° bis de l'article L. 22-10-10, les informations prévues par ce dernier sont, à l'issue de l'assemblée générale ayant statué sur le rapport sur le gouvernement d'entreprise, communiquées à l'Autorité des marchés financiers et publiées sur le site Internet des sociétés.
+
+Les commissaires aux comptes, s'il en existe, présentent, dans un rapport joint au rapport de gestion mentionné au deuxième alinéa de l'article L. 225-100, leurs observations sur ce rapport en ce qui concerne les informations mentionnées à l'article L. 22-10-11. Outre les informations requises par l'article L. 225-37-4, ils attestent de l'existence dans ce rapport de gestion des autres informations requises par les articles L. 22-10-9 et L. 22-10-10.
+
+**Notes :**
+
+> Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+>
+> I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+>
+> II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+>
+> Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+>
+> Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.
+>
+
+> LOI n°2025-391 du 30 avril 2025 - art. 1 (V)

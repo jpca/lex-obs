@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-protection-de-la-sante-et-envi — titre-III-prevention-des-risques-sanitaires-lies-a-l-environ"
-version_du: 2026-12-24
-articles: 418
+version_du: 2027-01-01
+articles: 420
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1299,6 +1299,64 @@ IV.-Les dispositions des I à III ne s'appliquent pas aux installations mentionn
 Les dispositions du II ne s'appliquent pas aux piscines ouvertes au public avant le 1er janvier 2022, à l'exception de celles qui font l'objet d'une rénovation des sols à compter de cette date.
 
 > Décret n°81-324 du 7 avril 1981 - art. 7 (M) · Décret n°81-324 du 7 avril 1981 - art. 7 (Ab) · Décret n°2025-1285 du 19 décembre 2025 - art. 1 · Code de la santé publique - art. D1332-8 (V)
+
+#### Article D1332-10
+
+I. - La personne responsable de la piscine organise et met en œuvre la surveillance des installations, du système de traitement de l'eau et de la qualité des eaux de la piscine, ainsi que du système de ventilation d'air de l'établissement.
+
+ Cette surveillance obligatoire comprend notamment :
+
+ 1° Une vérification régulière des mesures prises pour le fonctionnement des installations ;
+
+ 2° Un programme de prélèvements d'échantillons d'eau et d'analyses en fonction du type de piscines, tenant compte de leur fréquentation maximale théorique ou de la nature de l'établissement dans lequel elles se situent. Les modalités de réalisation des prélèvements d'échantillons d'eau et des analyses sont précisées par un arrêté du ministre chargé de la santé ;
+
+ 3° La tenue à jour d'un carnet sanitaire dont le contenu est défini par arrêté du ministre chargé de la santé. Les carnets sanitaires de l'année en cours et, au minimum, des deux années précédentes sont mis à disposition des agents chargés du contrôle sanitaire mentionné à l'article L. 1332-8 sur le lieu de l'établissement.
+
+II.- Le contrôle sanitaire est exercé par le directeur général de l'agence régionale de santé et comprend toute opération de vérification du respect des dispositions législatives et réglementaires relatives à la sécurité sanitaire des piscines, notamment :
+
+1° L'inspection des installations ;
+
+2° Le contrôle des mesures de sécurité sanitaire mises en œuvre ;
+
+3° La réalisation de prélèvements et d'analyses de manière inopinée ou en cas de signalements d'évènements sanitaires, de suspicion de non-conformité ou de risque pour la santé des baigneurs.
+
+III. - Les prélèvements et analyse d'échantillons d'eau effectués au titre du 2° du I et 3° du II sont réalisés, pour les paramètres le nécessitant, par un laboratoire accrédité par le Comité français d'accréditation ou par tout organisme d'accréditation équivalent européen signataire de l'accord multilatéral pris dans le cadre de la coordination européenne des organismes d'accréditation. Les frais correspondants aux prélèvements et aux analyses sont à la charge de la personne responsable de la piscine. Les prélèvements et les analyses réalisés par le laboratoire accrédité le sont conformément à des méthodes de référence fixées par un arrêté du ministre chargé de la santé.
+
+IV.- Les limites de qualité applicables aux alimentations mentionnées au deuxième alinéa des II et III de l'article D. 1332-4 sont fixées par un arrêté du ministre chargé de la santé. Une surveillance journalière et un contrôle des installations sont réalisés dans les conditions mentionnées aux I et II du présent article. En cas de non-respect des limites de qualité, l'alimentation en eau des bassins est assurée à partir d'un réseau public de distribution.
+
+V. - Les derniers résultats d'analyses issues de la surveillance mentionnée au I sont affichés par la personne responsable de la piscine de manière visible pour les usagers. Les résultats issus du 3° du II sont également affichés le cas échéant.
+
+VI.-Les dispositions prévues au IV du présent article ne s'appliquent pas aux installations mentionnées au IV de l'article D. 1332-4.
+
+**Notes :**
+
+> Conformément au II de l'article 2 du décret n° 2026-118 du 20 février 2026, ces dispositions, dans leur rédaction issue du I de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027, à l'exception des départements et régions d'outre-mer dans lesquels elles entrent en vigueur le 1er janvier 2030.
+>
+
+> Décret n°81-324 du 7 avril 1981 - art. 8 (M) · Décret n°81-324 du 7 avril 1981 - art. 8 (Ab) · Décret n°2026-118 du 20 février 2026 - art. 2 (V) · Code de la santé publique - art. D1332-9 (V)
+
+#### Article D1332-11
+
+I.-En cas de non-respect des limites de qualité définies par l'arrêté mentionné à l'article D. 1332-2 constaté lors de la surveillance des installations mentionnée au I de l'article D. 1332-10 ou à l'occasion du contrôle sanitaire mentionné au II de l'article D. 1332-10, la personne responsable de la piscine prend sans délai :
+
+1° Les mesures correctives nécessaires afin de rétablir la conformité de l'eau de piscine ;
+
+2° Les dispositions nécessaires afin de protéger les baigneurs pendant la période nécessaire au retour à la conformité de l'eau ;
+
+3° Toute disposition pour informer le directeur général de l'agence régionale de santé des incidents pouvant avoir des conséquences pour la santé des baigneurs.
+
+II.-En cas de non-respect des références de qualité définies par l'arrêté mentionné à l'article D. 1332-2 lors de la surveillance des installations mentionnée au I de l'article D. 1332-10 ou à l'occasion du contrôle sanitaire mentionné au II de l'article D. 1332-10, la personne responsable de la piscine prend, après en avoir recherché la cause, les mesures correctives nécessaires afin de rétablir la qualité de l'eau de piscine.
+
+III.-Lorsqu'il estime que l'eau de piscine ou l'hygiène de l'établissement présente un risque pour la santé des personnes ou que le bon fonctionnement des installations n'est pas assuré de manière permanente et que les limites et les références de qualité aient été ou non respectées ou satisfaites, le directeur général de l'agence régionale de santé en informe le préfet qui peut demander à la personne responsable de la piscine de restreindre, voire d'interdire l'accès au bassin ou de prendre toute autre mesure nécessaire pour protéger la santé des personnes. La personne responsable de la piscine informe le directeur général de l'agence régionale de santé de l'application des mesures prises.
+
+IV.-La personne responsable de la piscine définit une procédure interne de gestion des situations de non-respect des limites de qualité, de non-satisfaction des références de qualité et de gestion des situations exceptionnelles, notamment la présence de matières fécales ou de vomissures dans un bassin. Ces procédures sont tenues à la disposition des agents chargés du contrôle sanitaire mentionné à l'article L. 1332-8, sur le lieu de l'établissement.
+
+**Notes :**
+
+> Conformément au II de l'article 2 du décret n° 2026-118 du 20 février 2026, ces dispositions, dans leur rédaction issue du I de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027, à l'exception des départements et régions d'outre-mer dans lesquels elles entrent en vigueur le 1er janvier 2030.
+>
+
+> Décret n°81-324 du 7 avril 1981 - art. 9 (M) · Décret n°81-324 du 7 avril 1981 - art. 9 (Ab) · Décret n°2026-118 du 20 février 2026 - art. 2 (V) · Code de la santé publique - art. D1332-10 (V) · Code de la santé publique - art. D1332-12 (VT)
 
 #### Article D1332-11-1
 

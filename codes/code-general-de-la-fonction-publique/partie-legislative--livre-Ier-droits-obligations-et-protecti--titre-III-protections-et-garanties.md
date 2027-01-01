@@ -2,8 +2,8 @@
 code: "Code général de la fonction publique"
 cid_texte: LEGITEXT000044416551
 section: "partie-legislative — livre-Ier-droits-obligations-et-protecti — titre-III-protections-et-garanties"
-version_du: 2026-10-31
-articles: 54
+version_du: 2027-01-01
+articles: 56
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -225,6 +225,40 @@ En cas de non-respect de l'obligation de nominations équilibrées prévue à l'
 Le montant de cette contribution est égal au nombre de personnes manquantes au regard de l'obligation prévue à l'article L. 132-5, constaté au titre de l'année écoulée ou au titre de l'année au cours de laquelle se clôt le cycle de nominations prévu au dernier alinéa du même article, multiplié par un montant unitaire.
 
 > Loi n° 83-634 du 13 juillet 1983 - art. 6 quater, al. 6 à 7 (VT) · Ordonnance n°2021-1574 du 24 novembre 2021 - art · LOI n°2023-623 du 19 juillet 2023 - art. 4
+
+#### Article L132-9-1
+
+La proportion de personnes de même sexe parmi les personnes occupant les emplois mentionnés aux 1° à 6° de l'article L. 132-5 ne peut être inférieure à 40 %. Le respect de cette obligation est apprécié, au terme de chaque année civile, par département ministériel pour l'Etat et ses établissements publics, par autorité territoriale, par établissement public de coopération intercommunale et globalement pour les établissements publics mentionnés à l'article L. 5.
+
+Lorsque l'employeur ne se conforme pas à l'obligation prévue au premier alinéa du présent article, il dispose d'un délai de trois ans pour se mettre en conformité. Il publie, au bout d'un an, des objectifs de progression et les mesures de correction retenues. A l'expiration du délai prévu à la première phrase du présent alinéa, si les résultats obtenus sont toujours inférieurs au taux fixé, l'employeur se voit appliquer une pénalité financière.
+
+Le montant de la pénalité prévue au deuxième alinéa ne peut excéder 1 % de la rémunération brute annuelle globale de l'ensemble des personnels. Il est fixé en tenant compte de la situation initiale s'agissant de la représentation des femmes et des hommes dans le département ministériel, la collectivité territoriale, l'établissement public de coopération intercommunale ou l'établissement public mentionné à l'article L. 5, des efforts constatés en la matière ainsi que des motifs du non-respect du taux fixé.
+
+Lorsqu'une pénalité financière est appliquée, elle fait l'objet d'une publication sur le site internet du ministère chargé de la fonction publique, au plus tard trois mois après qu'elle a été prononcée.
+
+Dès lors qu'une pénalité lui est appliquée sur le fondement du présent article, l'employeur ne peut se voir appliquer la pénalité financière prévue à l'article L. 132-8.
+
+**Notes :**
+
+> Conformément au II de l'article 7 de la loi n° 2023-623 du 19 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2027. Se reporter aux conditions d'application prévues audit II.
+>
+
+> LOI n°2023-623 du 19 juillet 2023 - art. 7 (V)
+
+#### Article L132-9-2
+
+Les employeurs mentionnés à l'article L. 132-6 publient, chaque année, la répartition entre les femmes et les hommes dans les emplois soumis à l'obligation prévue à l'article L. 132-5. Cette répartition est rendue publique sur le site internet du ministère chargé de la fonction publique.
+
+En cas de non-respect de l'obligation de publication mentionnée au premier alinéa du présent article, une contribution est due, selon le cas, par le département ministériel intéressé, par la collectivité territoriale ou l'établissement public de coopération intercommunale concerné ou par l'établissement public mentionné à l'article L. 5 concerné.
+
+Le montant de cette contribution est forfaitaire.
+
+**Notes :**
+
+> Conformément au II de l'article 8 de la loi n° 2023-623 du 19 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2023-623 du 19 juillet 2023 - art. 8 (V)
 
 ### Section 3 : Suppression des écarts de rémunération entre les femmes et les hommes
 

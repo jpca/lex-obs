@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-dispositions-applicables-aux-li — titre-Ier-obligations-du-maitre-d-ouvrage-pour-la-conception"
-version_du: 2026-12-26
-articles: 62
+version_du: 2027-01-01
+articles: 65
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,6 +32,46 @@ Pour l'application du présent titre, on entend par lieux de travail les lieux d
 
 ### Section 2 : Dossier de maintenance
 
+
+#### Article R4211-3
+
+Le maître d'ouvrage élabore et transmet aux utilisateurs, au moment de la prise de possession des locaux et au plus tard dans le mois qui suit, un dossier de maintenance des lieux de travail.
+Ce dossier comporte notamment, outre les notices et dossiers techniques prévus aux articles R. 4212-7, R. 4213-4 et R. 4215-2, les dispositions prises :
+
+1° Pour le nettoyage des surfaces vitrées en élévation et en toiture en application de l'article R. 4214-2 ;
+
+2° Pour l'accès en couverture, notamment :
+
+a) Les moyens d'arrimage pour les interventions de courte durée ;
+
+b) Les possibilités de mise en place rapide de garde-corps ou de filets de protection pour les interventions plus importantes ;
+
+c) Les chemins de circulation permanents pour les interventions fréquentes ;
+
+3° Pour faciliter l'entretien des façades, notamment les moyens d'arrimage et de stabilité d'échafaudage ou de nacelle ;
+
+4° Pour faciliter les travaux d'entretien intérieur, notamment pour :
+
+a) Le ravalement des halls de grande hauteur ;
+
+b) Les accès aux machineries d'ascenseurs ;
+
+c) Les accès aux canalisations en galerie technique, ou en vide sanitaire ;
+
+5° Pour la localisation des espaces d'attente sécurisés au sens de l'article R. 144-14 du code de la construction et de l'habitation, il précise les caractéristiques de ces espaces.
+
+**Notes :**
+
+> Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Ils s'appliquent :
+>
+> 1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+>
+> 2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.
+>
+
+> Décret n°2025-1100 du 19 novembre 2025 - art. 3 · Code du travail - art. R235-5 al 1 à 12 (Ab)
 
 #### Article R4211-4
 
@@ -258,6 +298,25 @@ Les parois transparentes ou translucides sont signalées par un marquage à haut
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R235-3-7 (Ab)
 
+#### Article R4214-7
+
+Les portes et portails obéissent aux caractéristiques définies aux articles R. 4224-9 et suivants.
+
+Leurs dimensions et leurs caractéristiques sont déterminées en fonction de la nature et de l'usage des pièces ou enceintes qu'ils desservent, en tenant compte des dispositions du chapitre IV du titre IV du livre Ier du code de la construction et de l'habitation relatives à la prévention des incendies et à l'évacuation.
+
+**Notes :**
+
+> Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Ils s'appliquent :
+>
+> 1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+>
+> 2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.
+>
+
+> Décret n°2025-1100 du 19 novembre 2025 - art. 3 · Code du travail - art. R235-3-8 (Ab)
+
 #### Article R4214-8
 
 Les portes et portails automatiques comportent un système de sécurité interrompant immédiatement tout mouvement d'ouverture ou de fermeture lorsque ce mouvement peut causer un dommage à une personne.
@@ -268,6 +327,29 @@ Les portes et portails automatiques comportent un système de sécurité interro
 
 ### Section 2 : Voies de circulation et accès
 
+
+#### Article R4214-9
+
+L'implantation et les dimensions des voies de circulation, y compris les escaliers et les échelles fixes sont déterminées en tenant compte des dispositions du chapitre IV du titre IV du livre Ier du code de la construction et de l'habitation relatives à la prévention des incendies et l'évacuation.
+
+Les voies de circulation sont conçues de telle sorte que :
+
+1° Les piétons ou les véhicules puissent les utiliser facilement, en toute sécurité, conformément à leur affectation ;
+
+2° Les travailleurs employés à proximité des voies de circulation n'encourent aucun danger.
+
+**Notes :**
+
+> Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Ils s'appliquent :
+>
+> 1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+>
+> 2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.
+>
+
+> Décret n°2025-1100 du 19 novembre 2025 - art. 3 · Code du travail - art. R235-3-10 (Ab)
 
 #### Article R4214-10
 

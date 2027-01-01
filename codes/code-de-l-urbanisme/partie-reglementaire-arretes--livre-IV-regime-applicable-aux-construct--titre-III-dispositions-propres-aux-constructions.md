@@ -2,8 +2,8 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-arretes — livre-IV-regime-applicable-aux-construct — titre-III-dispositions-propres-aux-constructions"
-version_du: 2026-09-01
-articles: 9
+version_du: 2027-01-01
+articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -40,6 +40,28 @@ Le récépissé de déclaration préalable portant sur un projet de construction
 
 > Arrêté 2007-06-06 art. 2 JORF 21 juin 2007 en vigueur le 1er octobre 2007
 
+#### Article A431-3-1
+
+La demande de modification d'une non-opposition à déclaration préalable en cours de validité ou de régularisation est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16700.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
+
+#### Article A431-3-2
+
+La demande de transfert d'une non-opposition à déclaration préalable en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16701.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
+
 ### Section 2 : Permis de construire
 
 
@@ -75,6 +97,17 @@ La demande de modification d'un permis de construire en cours de validité ou de
 >
 
 > Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT) · Arrêté du 18 octobre 2024 - art. 1
+
+#### Article A431-8
+
+La demande de transfert d'un permis de construire en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16701.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
 
 ### Section 3 : Dispositions communes
 

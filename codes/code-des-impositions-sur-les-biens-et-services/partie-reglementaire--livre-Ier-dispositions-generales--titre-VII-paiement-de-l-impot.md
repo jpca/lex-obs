@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-Ier-dispositions-generales — titre-VII-paiement-de-l-impot"
 version_du: 2026-10-10
-articles: 28
+articles: 29
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -38,6 +38,19 @@ Le télérèglement des sommes dues au titre d'une imposition constatée au moye
 Les mesures réglementaires mentionnées au second alinéa de l'article L. 171-1 figurent dans les subdivisions du code propres à chaque imposition.
 
 > Décret n°2024-610 du 26 juin 2024 - art
+
+### Article D171-5
+
+Un arrêté du ministre chargé du budget et, le cas échéant, du ministre ayant autorité ou exerçant la tutelle sur le service ou l'organisme chargé de la gestion des déclarations ou de la constatation d'une imposition détermine les échéances de paiement, au plus tard au dernier jour de l'année civile qui suit la constatation.
+
+Pour les impositions mentionnées au troisième alinéa de l'article L. 171-2, l'échéance de paiement intervenant un samedi, un dimanche ou le jour d'une fête légale prévue à l'article L. 3133-1 du code du travail est reportée au premier jour suivant qui n'est ni un samedi, ni un dimanche, ni le jour d'une fête légale.
+
+**Notes :**
+
+> Conformément au 2° de l'article 7 du décret n° 2026-936 du 8 octobre 2026, ces dispositions, dans leur rédaction résultant du même 2°, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-936 du 8 octobre 2026 - art. 7
 
 ### Article D171-6
 

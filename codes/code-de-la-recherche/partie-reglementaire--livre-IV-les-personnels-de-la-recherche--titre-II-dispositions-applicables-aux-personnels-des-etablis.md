@@ -2,7 +2,7 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-reglementaire — livre-IV-les-personnels-de-la-recherche — titre-II-dispositions-applicables-aux-personnels-des-etablis"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 155
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

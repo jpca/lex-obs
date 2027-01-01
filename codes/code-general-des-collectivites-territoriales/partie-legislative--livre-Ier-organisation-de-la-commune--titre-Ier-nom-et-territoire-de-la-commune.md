@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-Ier-organisation-de-la-commune — titre-Ier-nom-et-territoire-de-la-commune"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 52
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -520,7 +520,7 @@ A compter du prochain renouvellement général des conseils municipaux suivant l
 
 V. – Pour l'application du présent article, les communes nouvelles rassemblant toutes les communes membres d'un ou de plusieurs établissements publics de coopération intercommunale à fiscalité propre sont celles qui regroupent toutes les communes membres de ces établissements au périmètre qui était le leur au 1er janvier de l'année précédant l'année de répartition.
 
-> Loi 82-1169 1982-12-31 art. 66 par. I al. 1 · Loi n°82-1169 du 31 décembre 1982 - art. 66 (Ab) · Loi n°96-142 du 21 février 1996 · LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V)
+> Loi 82-1169 1982-12-31 art. 66 par. I al. 1 · Loi n°82-1169 du 31 décembre 1982 - art. 66 (Ab) · Loi n°96-142 du 21 février 1996 · LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V)
 
 #### Article L2113-21
 
@@ -534,7 +534,7 @@ Les communes nouvelles sont éligibles aux dotations de péréquation communale 
 
 Pour l'application des plafonnements prévus aux articles L. 2334-14-1, L. 2334-21 et L. 2334-22 , le montant perçu l'année précédant la création de la commune nouvelle correspond à la somme des attributions perçues par les anciennes communes.
 
-> Loi n°96-142 du 21 février 1996 · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 248 · CODE DES COMMUNES. - art. 3 (Ab) · Code des communes L153-2 ecqc la fusion inf. ou = 100 000 h. et Loi 82-1169 1982-12-31 art. 66 par. I al. 5 (phrs 2, 3, 5 et 6)
+> Loi n°96-142 du 21 février 1996 · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 248 · CODE DES COMMUNES. - art. 3 (Ab) · Code des communes L153-2 ecqc la fusion inf. ou = 100 000 h. et Loi 82-1169 1982-12-31 art. 66 par. I al. 5 (phrs 2, 3, 5 et 6) · CODE DES COMMUNES. - art. L153-2 (Ab)
 
 #### Article L2113-22-1
 

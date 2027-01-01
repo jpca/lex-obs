@@ -2,7 +2,7 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-legislative — livre-II-l-exercice-des-activites-de-rec — titre-II-la-recherche-en-medecine-et-biologie-humaine"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-II-attributions-de-la-region — titre-III-competences-du-president-du-conseil-regional"
-version_du: 2026-10-01
-articles: 11
+version_du: 2027-01-01
+articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -21,6 +21,19 @@ Le président du conseil régional est l'organe exécutif de la région.
  Il prépare et exécute les délibérations du conseil régional.
 
 > Loi 72-619 1972-07-05 art. 11 ecqc Loi 82-213 1982-03-02 art. 25 al. 1 et 2 · Loi 96-142 1996-02-21 · Loi 96-142 1996-02-21 jorf 24 février 1996
+
+### Article L4231-2
+
+Le président du conseil régional est l'ordonnateur des dépenses de la région et prescrit l'exécution des recettes régionales, sous réserve des dispositions particulières du code général des impôts ou du code des impositions sur les biens et services relatives au recouvrement des recettes fiscales des collectivités locales.
+
+Il impute en section d'investissement les dépenses d'équipement afférentes à des biens meubles ne figurant pas sur les listes et d'une valeur inférieure à un seuil fixé par arrêté des ministres en charge des finances et des collectivités locales, sur délibérations expresses de l'assemblée.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 72-619 1972-07-05 art. 11 ecqc Loi 82-213 1982-03-02 art. 25 al. 3 · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23
 
 ### Article L4231-3
 

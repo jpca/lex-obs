@@ -2,8 +2,8 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-arretes — livre-IV-regime-applicable-aux-construct — titre-IV-dispositions-propres-aux-amenagements"
-version_du: 2026-09-01
-articles: 8
+version_du: 2027-01-01
+articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -17,6 +17,17 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ### Section 1 : Déclaration préalable
 
 
+#### Article A441-1
+
+La déclaration préalable portant sur un projet d'aménagement prévue aux articles R. 421-23 à R. 421-25 est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16703.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
+
 #### Article A441-2
 
 Le déclarant annexe à la déclaration préalable un bordereau de dépôt, établi conformément au modèle annexé au formulaire mentionné à l'article A. 441-1, identifiant celles des pièces qui sont jointes à la déclaration.
@@ -28,6 +39,28 @@ Le déclarant annexe à la déclaration préalable un bordereau de dépôt, éta
 Le récépissé de déclaration préalable portant sur un projet d'aménagement prévu aux articles R. 423-3 à R. 423-5 est établi conformément au modèle joint au formulaire mentionné à l'article A. 441-1.
 
 > Arrêté 2007-06-06 art. 2 JORF 21 juin 2007 en vigueur le 1er octobre 2007
+
+#### Article A441-3-1
+
+La demande de modification d'une non-opposition à déclaration préalable en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16700.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
+
+#### Article A441-3-2
+
+La demande de transfert d'une non-opposition à déclaration préalable en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16701.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
 
 ### Section 2 : Permis d'aménager
 
@@ -54,6 +87,28 @@ Le demandeur annexe à la demande de permis d'aménager un bordereau de dépôt,
 Le récépissé de demande de permis d'aménager prévu aux articles R. 423-3 à R. 423-5 est établi conformément au modèle joint aux formulaires mentionnés à l'article A. 441-4.
 
 > Arrêté 2007-06-06 art. 2 JORF 21 juin 2007 en vigueur le 1er octobre 2007
+
+#### Article A441-7
+
+La demande de modification d'un permis d'aménager en cours de validité ou de régularisation est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16700.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
+
+#### Article A441-8
+
+La demande de transfert d'un permis d'aménager en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation et des services publics sous le numéro Cerfa 16701.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2026-1096 du 26 novembre 2026 - art. 7 (V)
 
 ### Section 3 : Dispositions communes
 

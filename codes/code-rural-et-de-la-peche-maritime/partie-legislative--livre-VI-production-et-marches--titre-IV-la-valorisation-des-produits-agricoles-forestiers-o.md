@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-VI-production-et-marches — titre-IV-la-valorisation-des-produits-agricoles-forestiers-o"
 version_du: 2026-12-24
-articles: 83
+articles: 84
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -452,6 +452,17 @@ Le directeur exerce, également, la compétence dévolue à l'institut par le 10
 L'Institut national de l'origine et de la qualité dispose, pour toutes les dépenses qui lui incombent en application du présent titre, d'une dotation budgétaire de l'Etat. Il dispose également des ressources résultant de textes particuliers et peut en outre recevoir tous subventions, dons et legs.
 
 > Loi 98-565 1998-07-08 · Ordonnance n°2006-1547 du 7 décembre 2006 - art. 2 () JORF 8 décembre 2006 en vigueur le 1er janvier 2007
+
+##### Article L642-14
+
+L'organisme de défense et de gestion mentionné à l'article L. 642-17 peut assurer, par délégation de l'Institut national de l'origine et de la qualité, la liquidation et le recouvrement des droits acquittés par les producteurs en application de l'article L. 642-13, sans préjudice du dernier alinéa de l'article L. 642-17.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n° 98-565 du 8 juillet 1998 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 35
 
 #### Sous-section 4 : Agents
 

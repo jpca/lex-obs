@@ -2,8 +2,8 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-VI-l-organisation-des-enseignement — titre-IV-les-formations-technologiques"
-version_du: 2026-12-30
-articles: 153
+version_du: 2027-01-01
+articles: 154
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1624,6 +1624,25 @@ L'examen conduisant à la délivrance du diplôme peut prendre deux formes :
 2° Une forme progressive dans laquelle le candidat choisit de ne présenter que certaines unités constitutives du diplôme, dans les conditions prévues au deuxième alinéa de l'article D. 643-22 ; dans ce cas, il choisit de ne présenter que certaines unités constitutives du diplôme au cours d'une même session. Le règlement particulier du diplôme peut prévoir un ordre de présentation ou d'obtention des unités.
 
 > Décret n°95-665 du 9 mai 1995 - art. 16 (Ab) · Décret n°2013-756 du 19 août 2013 - Annexe (V) · Décret n°2016-1037 du 28 juillet 2016 - art. 1
+
+##### Article D643-15
+
+L'examen comporte :
+
+1° au plus neuf épreuves obligatoires et, le cas échéant, deux épreuves facultatives ; il est organisé dans les conditions fixées aux articles D. 643-15-1, D. 643-19, D. 643-20 et D. 643-23 ;
+
+2° deux épreuves de contrôle organisées pour certains candidats dans les conditions prévues à l'article D. 643-22 ; ces épreuves orales portent sur des connaissances et compétences générales
+
+L'obtention d'une note supérieure ou égale à 10 sur 20 à une épreuve de l'examen donne lieu à la délivrance d'une ou plusieurs unités. Les notes et unités correspondantes sont valables cinq ans à compter de leur date d'obtention. Les candidats qui, au terme du calcul de la moyenne conditionnant la délivrance du diplôme, échouent à l'examen et les candidats ayant choisi la forme progressive de l'examen dans les conditions prévues à l'article D. 643-14 qui n'obtiennent pas cette moyenne reçoivent une attestation reconnaissant l'acquisition des blocs de compétences correspondant aux unités auxquelles ils ont obtenu une note égale ou supérieure à 10 sur 20. Cette attestation est délivrée par le recteur de région académique.
+
+Les candidats qui n'obtiennent qu'une validation partielle des acquis de leur expérience reçoivent une attestation reconnaissant l'acquisition des blocs de compétences correspondant aux unités qu'ils ont validées. Cette attestation est délivrée par le recteur de région académique.
+
+**Notes :**
+
+> Conformément au second alinéa de l’article 3 du décret n° 2022-850 du 3 juin 2022, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°95-665 du 9 mai 1995 - art. 17 (Ab) · Décret n°2022-850 du 3 juin 2022 - art. 1
 
 ##### Article D643-15-1
 

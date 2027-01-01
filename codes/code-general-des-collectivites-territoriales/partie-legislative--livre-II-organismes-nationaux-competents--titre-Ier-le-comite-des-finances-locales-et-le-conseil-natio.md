@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-II-organismes-nationaux-competents — titre-Ier-le-comite-des-finances-locales-et-le-conseil-natio"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -50,7 +50,7 @@ Pour chaque membre du comité, titulaire ou suppléant, à l'exception des repr�
 
 En cas de vacance définitive d'un siège appartenant à un représentant des collectivités territoriales, l'association nationale d'élus locaux représentative du collège concerné désigne un nouveau membre, pour la durée du mandat restant à courir, dans le respect des conditions prévues aux quatrième à septième alinéas du présent article.
 
-> Code des communes, art. 234-20 al. 2 et 3 et 4 et 5 et 6 et 7 et 8 et 9 et 10 et 11 et 12 et 13 et 14 · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2022-217 du 21 février 2022 - art. 21 · CODE DES COMMUNES. - art. L234-20 (Ab)
+> LOI n°2022-217 du 21 février 2022 - art. 21 · CODE DES COMMUNES. - art. L234-20 (Ab) · Code des communes, art. 234-20 al. 2 et 3 et 4 et 5 et 6 et 7 et 8 et 9 et 10 et 11 et 12 et 13 et 14
 
 ### Article L1211-3
 

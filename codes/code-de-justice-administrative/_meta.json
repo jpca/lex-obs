@@ -1,5 +1,5 @@
 {
- "articles": 1276,
+ "articles": 1277,
  "cid": "LEGITEXT000006070933",
  "etat": "VIGUEUR",
  "fichiers": 74,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de justice administrative",
  "titrefull": "Code de justice administrative",
- "version_du": "2026-09-01",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2028-01-01"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "articles": 392,
+ "articles": 393,
  "cid": "LEGITEXT000006075116",
  "etat": "VIGUEUR",
  "fichiers": 31,
@@ -8,8 +8,6 @@
  "nature": "CODE",
  "titre": "Code de l'artisanat",
  "titrefull": "Code de l'artisanat",
- "version_du": "2025-12-11",
- "versions_a_venir": [
-  "2027-01-01"
- ]
+ "version_du": "2027-01-01",
+ "versions_a_venir": []
 }

@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-II-mobilites"
 version_du: 2026-10-10
-articles: 156
+articles: 158
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -38,6 +38,23 @@ Les véhicules de catégorie M1 qui ne sont pas des véhicules de tourisme en ap
 Les conditions dans lesquelles les véhicules de catégorie M1 font l'objet d'une adaptation réversible en vue d'un usage utilitaire sont, en application du 2° de l'article D. 421-0, précisées par l'arrêté du 7 novembre 2014 modifié relatif à l'adaptation réversible de série de certains types de véhicules.
 
 > Arrêté du 26 novembre 2026 - art. 1
+
+###### Article D421-1
+
+Sous réserve de l'article D. 421-2, les véhicules de tourisme de catégorie N1 mentionnés au 2° de l'article L. 421-2 sont les suivants :
+
+1° Ceux dont la carrosserie est "Camion pick-up" et qui comportent au moins cinq places assises ;
+
+1° bis ceux dont la carrosserie est “Camion”, qui sont classés hors route et comprennent au moins cinq places assises ;
+
+2° Ceux dont la carrosserie est "Camionnette" et qui comportent, ou sont susceptibles de comporter après une manipulation aisée, au moins trois rangs de places assises.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1093 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Décret n°2026-1093 du 24 novembre 2026 - art. 1
 
 ###### Article D421-2
 
@@ -363,6 +380,17 @@ Pour le véhicule se trouvant dans la situation prévue au b du 2° de l'article
 La décision prise par la région pour l'application des articles L. 421-42 et L. 421-49 entre en vigueur le premier jour du deuxième mois à compter de la date à laquelle elle devient exécutoire ou le premier jour d'un mois ultérieur fixé par cette décision.
 
 > Décret n°2024-610 du 26 juin 2024 - art · Décret n°2025-749 du 1er août 2025 - art. 1
+
+##### Article D421-25-1
+
+La décision prise par l'établissement public mentionné à l'article L. 1241-1 du code des transports pour l'application de l'article L. 421-54-1 du présent code entre en vigueur le premier jour du deuxième mois à compter de la date à laquelle elle devient exécutoire ou le premier jour d'un mois ultérieur fixé par cette décision.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1093 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1093 du 24 novembre 2026 - art. 1
 
 #### Sous-section 2 : Montant des taxes
 

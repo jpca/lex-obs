@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-VII-activites-industrielles-et-artisanales"
 version_du: 2026-10-10
-articles: 107
+articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -918,6 +918,28 @@ Mois civil
 
 > Décret n°2024-610 du 26 juin 2024 - art
 
+#### Article D471-25-1
+
+Par dérogation à l'article D. 471-4, la déclaration est souscrite par voie dématérialisée.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1093 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2026-1093 du 24 novembre 2026 - art. 1
+
+#### Article D471-26
+
+La taxe est acquittée par prélèvement bancaire.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1093 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur au 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Décret n°2026-1093 du 24 novembre 2026 - art. 1
+
 ### Section 5 : Biens des industries de l'ameublement
 
 
@@ -1209,6 +1231,129 @@ La taxe est acquittée selon les modalités suivantes :
 Les dispositions de la présente section sont applicables à la taxe sur les biens des industries du bois au sens de l'article L. 471-8.
 
 > Décret n°2024-610 du 26 juin 2024 - art
+
+#### Article A471-36
+
+Sont taxables les biens suivants, désignés par référence à la sous-catégorie de la nomenclature de produits française (code CPF) dont ils relèvent :
+
+ |
+
+ DÉSIGNATION DES BIENS TAXABLES
+ |
+
+ CODE CPF
+
+ (rév. 2.1)
+
+ |
+
+Laine de bois
+
+ |
+
+ 16.10.24(p)
+
+ |
+
+ Panneaux à base de bois
+
+ A l'exception des panneaux de particules avec placage imitant un parquet, des panneaux de particules surfacés mélaminés et des panneaux stratifiés, peints, pré-peints, laqués, enduits, imprimés, plastifiés ainsi que des lamibois, des bois lamellés-collés et des bois lamellés-croisés
+ |
+
+ 16.21.11(p)
+
+ |
+
+ 16.21.12(p)
+
+ |
+
+ 16.21.13(p)
+
+ |
+
+ 16.21.14(p)
+
+ |
+
+ 16.21.15(p)
+
+ |
+
+ 16.21.16(p)
+
+ |
+
+ 16.21.17(p)
+
+ |
+
+ 16.21.18(p)
+
+ |
+
+Fenêtres, portes-fenêtres, portes et huisseries en bois
+
+ A l'exception des portes de garages ou de jardin, des portes intérieures de communication, pleines ou vitrées, et des blocs-portes et huisseries d'intérieur
+
+ |
+
+ 16.23.11(p)
+
+ |
+
+Coffrages pour le bétonnage, bardeaux, en bois
+
+ A l'exception des bardages en bois massif
+
+ |
+
+ 16.23.12(p)
+
+ |
+
+Eléments de menuiserie et de charpente, en bois non classés ailleurs
+
+ A l'exception des escaliers
+
+ |
+
+ 16.23.19(p)
+
+ |
+
+Bâtiments préfabriqués en bois
+
+ A l'exception des saunas
+
+ |
+
+ 16.23.20(p)
+
+ |
+
+Autres articles en bois
+
+ A l'exception des cadres et éléments d'encadrement en bois et des parties de chaussures en bois
+
+ |
+
+ 16.29.14(p)
+
+ |
+
+Planches, blocs et articles similaires, en fibres de bois, agglomérés avec des liants minéraux
+
+ |
+
+ 23.65.11
+
+**Notes :**
+
+> Conformément à l'article 2 de l'arrêté du 6 novembre 2026 (NOR : ECOE2627298A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2024-610 du 26 juin 2024 - art · Arrêté du 6 novembre 2026 - art. 1
 
 #### Article A471-37
 

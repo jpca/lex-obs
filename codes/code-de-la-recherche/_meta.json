@@ -1,5 +1,5 @@
 {
- "articles": 1022,
+ "articles": 1027,
  "cid": "LEGITEXT000006071190",
  "etat": "VIGUEUR",
  "fichiers": 47,
@@ -8,8 +8,6 @@
  "nature": "CODE",
  "titre": "Code de la recherche",
  "titrefull": "Code de la recherche",
- "version_du": "2026-09-01",
- "versions_a_venir": [
-  "2027-01-01"
- ]
+ "version_du": "2027-01-01",
+ "versions_a_venir": []
 }

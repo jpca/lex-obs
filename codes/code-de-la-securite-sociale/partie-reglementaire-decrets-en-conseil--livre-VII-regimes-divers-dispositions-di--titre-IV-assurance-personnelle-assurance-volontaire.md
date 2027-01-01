@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-VII-regimes-divers-dispositions-di — titre-IV-assurance-personnelle-assurance-volontaire"
 version_du: 2026-12-25
-articles: 53
+articles: 54
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -482,6 +482,33 @@ Pour les personnes bénéficiant de l'assurance volontaire, les dispositions des
 >
 
 > Décret n°2021-554 du 5 mai 2021 - art. 2
+
+#### Article R743-3-2
+
+I. - La déclaration de maladie professionnelle est effectuée par l'assuré auprès de la caisse primaire d'assurance maladie dans les conditions fixées aux articles L. 461-5 et R. 461-5.
+
+II. - La caisse dispose d'un délai de quatre-vingt-dix jours francs pour statuer sur le caractère professionnel de la maladie ou saisir les médecins-conseils mentionnés au sixième alinéa de l'article L. 461-1 ou le comité régional de reconnaissance des maladies professionnelles mentionné au neuvième alinéa du même article.
+
+Ce délai court à compter de la date à laquelle la caisse dispose de la déclaration de la maladie professionnelle intégrant le certificat médical initial mentionné à l'article L. 461-5 et à laquelle le médecin-conseil dispose, lorsqu'ils sont nécessaires pour établir le diagnostic de la maladie, du résultat des examens médicaux complémentaires conformes aux données acquises de la science au regard des recommandations de bonnes pratiques de la Haute Autorité de santé ou des sociétés savantes.
+
+III. - La caisse engage des investigations et, dans ce cadre, elle adresse, par tout moyen conférant date certaine à sa réception, un questionnaire à la victime ou à ses représentants. Le questionnaire est retourné dans un délai de trente jours francs à compter de sa date de réception. La caisse peut en outre recourir à une enquête complémentaire.
+
+La caisse informe la victime ou ses représentants de la date d'expiration du délai de quatre-vingt-dix jours francs prévu au premier alinéa du II lors de l'envoi du questionnaire ou, le cas échéant, lors de l'ouverture de l'enquête.
+
+IV. - Lorsque la caisse saisit les médecins-conseil mentionnés au sixième alinéa de l'article L. 461-1 ou le comité régional de reconnaissance des maladies professionnelles mentionné au neuvième alinéa du même article, elle dispose d'un nouveau délai de cent-dix jours francs à compter de cette saisine pour statuer sur le caractère professionnel de la maladie. Elle en informe la victime ou ses représentants par tout moyen conférant date certaine à la réception de cette information.
+
+La caisse met le dossier mentionné à l'article R. 743-3-3, complété d'éléments définis par décret, à la disposition de la victime ou de ses représentants pendant trente jours francs. Au cours de cette période, ceux-ci peuvent le consulter, le compléter par tout élément qu'ils jugent utile et faire connaître leurs observations, qui y sont annexées. La caisse et le service du contrôle médical disposent du même délai pour compléter ce dossier.
+
+La caisse informe la victime ou ses représentants des échéances mentionnées aux deux premiers alinéas lorsqu'elle saisit les médecins-conseils mentionnés au sixième alinéa de l'article L. 461-1 où le comité régional de reconnaissance des maladies professionnelles, par tout moyen conférant date certaine à la réception de cette information.
+
+Les médecins-conseils mentionnés au sixième alinéa de l'article L. 461-1 ou le comité régional rendent leur avis motivé à la caisse dans un délai de cent jours francs à compter de leur saisine.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1303 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du 8° de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027 pour les dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.
+>
+
+> Décret n°2026-1303 du 28 décembre 2026 - art. 2
 
 #### Article R743-3-3
 

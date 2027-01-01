@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-IV-administration-generale-de-la-s — titre-III-agences-regionales-de-sante"
-version_du: 2026-12-24
-articles: 276
+version_du: 2027-01-01
+articles: 277
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -3753,6 +3753,19 @@ Un arrêté des ministres chargés de la santé et de la sécurité sociale pré
 Dans le cadre des orientations définies par le Conseil national de pilotage des agences régionales de santé et de celles résultant du projet régional de santé, le directeur général de l'agence régionale de santé établit chaque année un budget du fonds dans la région, qu'il transmet pour information au Conseil national de pilotage
 
 > Décret n°2012-1247 du 7 novembre 2012 - art. 2 (V)
+
+##### Article R1435-28-1
+
+Chaque année, le directeur général de l'agence régionale de santé répartit, dans le respect des orientations définies par le Conseil national de pilotage prévu à l'article L. 1433-1, une partie des crédits qui sont délégués à l'agence au titre du fonds d'intervention régional prévu à l'article L. 1435-8, en dotations départementales limitatives.
+
+Il arrête, sur proposition des directeurs départementaux de l'agence, les projets susceptibles d'être financés au titre de ces dotations.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-649 du 22 juillet 2026, ces dispositions, dans leur rédaction issue du décret précité, sont applicables à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-649 du 22 juillet 2026 - art. 1
 
 ##### Article R*1435-28-2
 

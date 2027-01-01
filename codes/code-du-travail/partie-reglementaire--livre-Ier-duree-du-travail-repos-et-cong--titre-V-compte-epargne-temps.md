@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-duree-du-travail-repos-et-cong — titre-V-compte-epargne-temps"
-version_du: 2026-12-26
+version_du: 2027-01-01
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

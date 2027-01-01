@@ -1,5 +1,5 @@
 {
- "articles": 1141,
+ "articles": 1142,
  "cid": "LEGITEXT000006074228",
  "etat": "VIGUEUR",
  "fichiers": 44,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de la route",
  "titrefull": "Code de la route",
- "version_du": "2026-10-25",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2029-01-01"
  ]
 }

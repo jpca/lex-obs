@@ -2,8 +2,8 @@
 code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-legislative — titre-IV-le-recouvrement-de-l-impot"
-version_du: 2026-10-01
-articles: 40
+version_du: 2027-01-01
+articles: 47
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -27,6 +27,53 @@ Ces comptables exercent également les actions liées indirectement au recouvrem
 Constituent des titres exécutoires les arrêtés, états, rôles, avis de mise en recouvrement, titres de perception ou de recettes que l'Etat, les collectivités territoriales ou les établissements publics dotés d'un comptable public délivrent pour le recouvrement des recettes de toute nature qu'ils sont habilités à recevoir.
 
 > Loi 91-650 1991-07-09 art. 2, 3 6° JORF 14 juillet 1991 · Loi n°91-650 du 9 juillet 1991 - art. 2 (VT) JORF 14 juillet 1991 · Loi - art. 98 (V) JORF 5 janvier 1993 · Décret 95-1282 1995-12-11 · Edition du 27 octobre 1995
+
+### Article L252 B
+
+I. – Dès la notification du procès-verbal mentionné à l'article L. 16-0 BA, le comptable peut procéder, par dérogation au livre V de la partie législative du code des procédures civiles d'exécution, à une ou plusieurs mesures conservatoires mentionnées aux articles L. 521-1 à L. 533-1 du code des procédures civiles d'exécution à hauteur d'un montant qui ne peut excéder :
+
+1° Pour l'impôt sur le revenu, le produit résultant de l'application, ou, pour les personnes mentionnées à l'article 1649 quater-0 B bis du code général des impôts, au montant des revenus déterminés dans les conditions prévues à cet article,
+
+au montant du chiffre d'affaires ou des recettes brutes hors taxes réalisés au titre de chaque année ou exercice pour lequel aucune obligation déclarative n'est échue, jusqu'à la date du procès-verbal de flagrance fiscale diminué d'un abattement représentatif de charges et de dépenses aux taux prévus au cinquième alinéa du 1 de l'article 50-0 du code général des impôts ou au premier alinéa du 1 de l'article 102 ter du même code, selon la nature de l'activité ;
+
+des taux prévus au 1 du I de l'article 197 du même code en vigueur pour l'imposition des revenus de la précédente année civile à la fraction de chaque part de revenu, le nombre de parts étant fixé, conformément au I de l'article 194 du même code pour l'imposition des revenus de la précédente année civile, d'après la situation et les charges de famille du contribuable constatées à la date du procès-verbal de flagrance fiscale.
+
+Ce produit ne peut être inférieur à celui résultant de l'application, au montant déterminé au deuxième alinéa du présent 1°, du taux de 33 1/3 % ;
+
+2° Pour l'impôt sur les sociétés, le produit résultant de l'application des taux prévus à l'article 219 du code général des impôts au montant du chiffre d'affaires hors taxes réalisé au titre de chaque année ou exercice pour lequel aucune obligation déclarative n'est échue, jusqu'à la date du procès-verbal de flagrance fiscale diminué d'un abattement représentatif de charges aux taux prévus au cinquième alinéa du 1 de l'article 50-0 du même code, selon la nature de l'activité. Ce produit est diminué du montant des acomptes trimestriels versés dans les conditions prévues à l'article 1668 du même code ;
+
+3° Pour la taxe sur la valeur ajoutée, le montant obtenu par application des taux prévus à l'article L. 213-151 du code des impositions sur les biens et services, selon la nature des opérations, à la base du chiffre d'affaires ou des recettes brutes hors taxes réalisés au titre de chaque période pour laquelle aucune obligation déclarative n'est échue, jusqu'à la date du procès-verbal de flagrance fiscale, et sous déduction d'un montant de taxe déductible déterminé dans les conditions prévues par les dispositions de la section 5 du chapitre III du titre Ier du livre II du même code et, le cas échéant, des titres II à IV du même livre II ;
+
+4° Pour l'amende mentionnée à l'article 1740 B du code général des impôts, le montant de cette amende.
+
+I bis. – Lorsque le procès-verbal mentionné à l'article L. 80 F fait apparaître :
+
+1° Les deux faits suivants :
+
+a) La taxe sur la valeur ajoutée afférente à une livraison de biens est devenue exigible dans les conditions prévues à l'article L. 214-2 ou à l'article L. 251-23 du code des impositions sur les biens et services sans que soit échue l'obligation déclarative prévue à l'article L. 161-1 du même code ;
+
+b) Le montant obtenu par application des taux prévus à l'article L. 213-151 du même code à la base des opérations taxables réalisées jusqu'à la date du procès-verbal précité au titre de la période comprise dans la prochaine obligation déclarative et sous déduction de la taxe déductible résultant des dispositions de la section 5 du chapitre III du titre Ier du livre II du même code et, le cas échant, des titres II à IV du même livre excède le montant de taxe sur la valeur ajoutée compris dans les factures émises durant les douze mois précédant la livraison mentionnée au a du présent 1° ;
+
+2° Et que les circonstances sont susceptibles de menacer le recouvrement de la taxe,
+
+le comptable peut, dans la limite du premier montant mentionné au b du 1° du présent I bis, procéder à la saisie à tiers débiteur de la créance dont le redevable est détenteur auprès du destinataire de la livraison à raison de celle-ci. La saisie est notifiée à l'un et à l'autre et mentionne les délais et voies de recours. Elle emporte l'effet prévu à l'article L. 523-1 du code des procédures civiles d'exécution à concurrence des sommes pour lesquelles elle est pratiquée. Le comptable ne peut en demander le paiement avant que soit échue l'obligation déclarative mentionnée au a du 1°.
+
+II. – Le juge du référé administratif mentionné à l'article L. 279, saisi dans un délai de quinze jours à compter de la signification des mesures conservatoires mentionnées au I ou de la saisie à tiers débiteur mentionnée au I bis, ordonne qu'il soit mis fin à l'exécution de ces mesures en cas d'urgence et s'il est fait état d'un moyen propre à créer, en l'état de l'instruction, un doute sérieux sur la régularité de cette procédure.
+
+Le juge du référé statue dans un délai de quinze jours. Faute d'avoir statué dans ce délai, le juge des référés est dessaisi au profit du tribunal administratif qui se prononce en urgence.
+
+La décision du juge du référé ou du tribunal administratif est susceptible d'appel devant le président de la cour administrative d'appel ou le magistrat qu'il désigne à cet effet dans le délai de huit jours. Le président ou le magistrat désigné se prononce en urgence.
+
+La décision du juge du référé, du tribunal administratif, du président de la cour administrative d'appel ou du magistrat désigné ordonnant qu'il soit mis fin à l'exécution des mesures conservatoires entraîne leur mainlevée immédiate.
+
+III. – Le paiement des impositions dues au titre de l'exercice ou de la période comprenant celle couverte par le procès-verbal prévu à l'article L. 16-0 BA entraîne la mainlevée des mesures conservatoires prévues au I, sauf si l'administration réunit des éléments permettant d'établir que les déclarations du contribuable au vu desquelles ce paiement est intervenu ne sont pas sincères. Il en va de même pour la saisie à tiers débiteur mentionnée au I bis pour le paiement de la taxe sur la valeur ajoutée qu'elle vise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ### Section I : Modalités de recouvrement et mesures préalables aux poursuites
 
@@ -415,6 +462,31 @@ Pour assurer le recouvrement des impositions établies par voie de taxation d'of
 
 > CGI 1844 bis · LOI 53-79 1953-02-07 ART. 23 (AL. 1, AL. 2 AL. DERNIER) · Décret n°78-486 du 31 mars 1978 - art. 1 (Ab) · Ordonnance n°2010-420 du 27 avril 2010 - art. 96
 
+#### 10° : Taxes sur les biens et services
+
+
+##### Article L273
+
+Les sûretés et dispositions spéciales prévues par l'article L. 270 peuvent être appliquées en matière de taxes sur les biens et services, sous réserve des adaptations nécessaires.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1852 bis · LOI 53-79 1953-02-07 ART. 23 (AL. DERNIER) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
+##### Article L273-0 A
+
+En cas d'absence ou d'insuffisance de paiement de la taxe sur les nuisances sonores aériennes mentionnée à l'article L. 422-49 du code des impositions sur les biens et services, le comptable mentionné au IV de l'article 125 de la loi n° 90-1168 du 29 décembre 1990 de finances pour 1991 peut, à l'expiration d'un délai de trente jours consécutif à l'envoi au redevable d'une mise en demeure de régulariser, requérir, auprès du juge du lieu d'exécution de la mesure, la saisie conservatoire d'un aéronef exploité par ce redevable ou lui appartenant dans les conditions prévues à l'article L. 6123-2 du code des transports.
+
+**Notes :**
+
+> Conformément à l'article 40 de l'ordonnance n° 2021-1843 du 22 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art. 11
+
 #### 11° : Créances de l'Etat faisant l'objet d'un titre de perception visé à l'article L. 252 A
 
 
@@ -497,6 +569,55 @@ En cas de contestation par un tiers auprès du tribunal administratif du permis 
 
 > CGI 1953 (AL. 1 1RE PHRASE 2EME MEMBRE DE PHRASE) · LOI 63-1316 1963-12-27 ART. 1 2 (AL. 2, AL. 3) · LOI n°2008-1443 du 30 décembre 2008 - art. 111
 
+### Article L279
+
+Pour les impositions relevant du premier alinéa de l'article L. 199, lorsque les garanties offertes par le contribuable ont été refusées, celui-ci peut, dans les quinze jours de la réception de la décision du comptable, porter la contestation, par simple demande écrite, devant le juge du référé administratif, qui est un membre du tribunal administratif désigné par le président de ce tribunal.
+
+Cette demande n'est recevable que si le redevable a consigné auprès du comptable, à un compte d'attente, une somme égale au dixième des impôts contestés. Une caution bancaire ou la remise de valeurs mobilières cotées en bourse peut tenir lieu de consignation.
+
+Le juge du référé décide dans le délai d'un mois si les garanties offertes répondent aux conditions prévues à l'article L. 277 et si, de ce fait, elles doivent être ou non acceptées par le comptable. Il peut également, dans le même délai, décider de dispenser le redevable de garanties autres que celles déjà constituées.
+
+Dans les huit jours suivant la décision du juge, le redevable et le comptable peuvent, par simple demande écrite, faire appel devant le président de la cour administrative d'appel ou le magistrat qu'il désigne à cet effet. Celui-ci, dans le délai d'un mois, décide si les garanties doivent être acceptées comme répondant aux conditions de l'article L. 277.
+
+Pendant la durée de la procédure de référé, le comptable ne peut exercer sur les biens du redevable aucune action autre que les mesures conservatoires prévues à l'article L. 277.
+
+Lorsque le juge du référé estime suffisantes les garanties initialement offertes, les sommes consignées sont restituées. Dans le cas contraire, les garanties supplémentaires à présenter sont diminuées à due concurrence.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue desdites ordonnances, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1952 2 · CGI 1952 2, 1953 (al. 2) · CGI 1953 (AL. 2 2me A 5EME LIGNES) · Loi 59-1472 1959-12-28 art. 97 · Loi 63-1316 1963-12-27 art. 1 2 (al. 2, al. 3) · Décret n°87-941 du 23 novembre 1987
+
+### Article L279 A
+
+Les dispositions de l'article L. 279 sont applicables aux impositions relevant du second alinéa du même article L. 199 et aux dispositions pour lesquelles les règles relatives aux réclamations ou au contentieux sont celles de ces impositions. Toutefois, dans ces cas, le juge du référé est un membre du tribunal judiciaire désigné par le président de ce tribunal. En appel, ces contestations sont portées devant le tribunal.
+
+Le premier alinéa n'est pas applicable aux droits de douane et aux dispositions pour lesquelles les règles relatives aux réclamations ou au contentieux sont celles des droits de douane.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
+### Article L280
+
+En matière d'impôts directs et de taxes sur les biens et services, lorsque le tribunal administratif estime qu'une demande ayant comporté un sursis de paiement a entraîné un retard abusif dans le paiement de l'impôt, il peut prononcer une majoration des droits contestés à tort.
+
+Le montant de cette majoration ne peut dépasser 1 % par mois entier écoulé entre la date de l'enregistrement de la demande au greffe et celle du jugement ou celle du paiement si l'impôt est acquitté avant le jugement.
+
+La majoration est exigible en totalité dès l'émission d'un rôle ou d'un avis de mise en recouvrement.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1954 · Décret 1948-12-09 art. 1813 · Loi 1943-08-10 art. 6 · Loi n°48-1268 du 17 août 1948 - art. 5, v. init · Loi 59-1472 1959-12-28 art. 97 (al. 10) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
 ## Chapitre III : Le contentieux du recouvrement
 
 
@@ -526,6 +647,17 @@ Les contestations relatives au recouvrement des impôts, taxes, redevances, amen
 >
 
 > Loi n°46-2914 du 23 décembre 1946 - art. 46, v. init · LOI 47-1465 1947-08-08 ART. 32 · Décret 48-1986 1948-12-09 ART. 272 5 (LOI 48-1268 1948-08-17 ART. 5) · Décret n°53-934 du 30 septembre 1953 - art. 1, v. init · Ordonnance n°58-1372 du 29 décembre 1958 - art. 10 () · CGI 1846 (AL. 1, AL. 2 1RE PHRASE, AL. 3 1RE PHRASE, 2EME PHRASE 1ER MEMBRE, AL. 4 1RE PHRASE)
+
+### Article L282
+
+Lorsqu'une tierce personne, mise en cause en vertu de dispositions autres que celles du code général des impôts ou du code des impositions sur les biens et services, conteste son obligation d'acquitter la dette, le tribunal administratif, lorsqu'il est compétent, attend pour statuer que la juridiction civile ait tranché la question de l'obligation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1846 (AL. 4 2EME PHRASE) · CGI 1917 (AL. 3 1RE LIGNE) · Loi n°46-2914 du 23 décembre 1946 - art. 46, v. init · Décret 48-1986 1948-12-09 ART. 272 5 (LOI 48-1268 1948-08-17 ART. 5) · Décret n° 81-859 du 15 septembre 1981 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
 
 ### Article L283
 

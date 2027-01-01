@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-legislative — livre-Ier-le-contrat — titre-II-regles-relatives-aux-assurances-de-dommages"
-version_du: 2026-12-13
-articles: 71
+version_du: 2027-01-01
+articles: 77
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -65,6 +65,25 @@ Toute personne ayant intérêt à la conservation d'une chose peut la faire assu
 Les déchets, diminutions et pertes subies par la chose assurée et qui proviennent de son vice propre ne sont pas à la charge de l'assureur, sauf convention contraire.
 
 > Décret 76-666 1976-07-16 · Loi 1930-07-13 art. 33
+
+### Article L121-8
+
+L'assureur ne répond pas, sauf convention contraire, des pertes et dommages occasionnés soit par la guerre étrangère, soit par la guerre civile. Excepté au titre des garanties instituées aux articles L. 12-11-1 à L. 12-11-4, il ne répond pas non plus, sauf convention contraire, des dommages causés par des émeutes.
+
+Lorsque ces risques ne sont pas couverts par le contrat :
+
+1° L'assuré doit prouver que le sinistre résulte d'un fait autre que le fait de guerre étrangère. Toutefois, lorsque le sinistre résulte d'une atteinte à un système de traitement automatisé de données au sens des articles 323-1 à 323-8 du code pénal, il appartient à l'assureur de prouver qu'il résulte d'une guerre étrangère ;
+
+2° Il appartient à l'assureur de prouver que le sinistre résulte d'une guerre civile, d'émeutes ou de mouvements populaires.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 76-666 du 16 juillet 1976 · LOI n°2026-103 du 19 février 2026 - art. 171 (V) · Loi 1930-07-13 art. 34
 
 ### Article L121-9
 
@@ -822,3 +841,93 @@ Le versement d'une somme en application de la clause d'un contrat d'assurance vi
 >
 
 > LOI n°2023-22 du 24 janvier 2023 - art. 5 (V)
+
+## Chapitre XI : L'assurance des dommages résultant d'émeutes
+
+
+### Article L12-11-1
+
+I. - Les contrats d'assurance souscrits par toute personne physique ou morale autre que l'Etat et garantissant les dommages d'incendie ou tous autres dommages à des biens situés en France ainsi que les dommages aux corps de véhicules terrestres à moteur ouvrent droit à la garantie de l'assuré contre les effets des émeutes survenues en France sur les biens faisant l'objet de tels contrats.
+
+Si l'assuré est couvert contre les pertes d'exploitation, cette garantie est étendue aux pertes d'exploitation causées par les effets des émeutes, dans les conditions prévues par le contrat correspondant.
+
+L'émeute est une action collective dirigée contre l'autorité publique, exprimant une protestation ou visant à obtenir la satisfaction de revendications d'ordre politique ou social, occasionnant des violences et causant un préjudice économique important.
+
+Sont considérés comme les effets des émeutes les dommages matériels directs en résultant, lorsque les mesures habituelles à prendre par l'assuré pour prévenir ces dommages n'ont pas pu empêcher leur survenance ou n'ont pas pu être mises en œuvre.
+
+Ne sont pas considérées comme des émeutes les actions relevant de la guerre étrangère ou de la guerre civile mentionnées à l'article L. 121-8, les attentats ou les actes de terrorisme mentionnés à l'article L. 126-2 ni les atteintes aux systèmes de traitement automatisé de données prévues aux articles 323-1 à 323-3-1 du code pénal.
+
+II. - L'émeute est constatée par une commission de qualification des émeutes, qui tient compte du nombre de participants, de l'ampleur des dommages matériels directs causés et des mesures de maintien de l'ordre dont elle a fait l'objet.
+
+Les missions, la composition, l'organisation et le fonctionnement de la commission sont précisés par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)
+
+### Article L12-11-2
+
+Les entreprises d'assurance insèrent dans les contrats d'assurance mentionnés au premier alinéa du I de l'article L. 12-11-1 une clause étendant leur garantie aux dommages mentionnés au dernier alinéa du même I. Des clauses types réputées écrites dans ces contrats sont déterminées par arrêté du ministre chargé de l'économie.
+
+La garantie ainsi instituée ne peut excepter aucun des biens couverts par le contrat.
+
+Toute clause contraire au présent chapitre est réputée non écrite.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)
+
+### Article L12-11-3
+
+Sans préjudice de stipulations plus favorables, une provision sur l'indemnisation due au titre du présent chapitre est versée à l'assuré dans les deux mois qui suivent la date de remise de l'état estimatif des biens endommagés ou des pertes subies.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)
+
+### Article L12-11-4
+
+Lorsqu'un assuré s'est vu refuser par une entreprise d'assurance l'application du présent chapitre en raison de l'importance du risque d'émeutes auquel il est soumis, il peut saisir le bureau central de tarification, qui impose à l'entreprise d'assurance concernée de le garantir contre les effets des émeutes. Lorsque le risque présente une importance ou des caractéristiques particulières, le bureau central de tarification peut demander à l'assuré qu'il lui présente une ou plusieurs autres entreprises d'assurance, dans les mêmes conditions, afin de répartir le risque entre elles.
+
+Toute entreprise d'assurance ayant maintenu son refus de garantir un assuré dans les conditions fixées par le bureau central de tarification est considérée comme ne respectant plus la réglementation en vigueur. Elle encourt, selon le cas, soit le retrait des agréments prévus aux articles L. 321-1 et L. 321-7, soit les sanctions prévues à l'article L. 363-4.
+
+Est nulle toute clause des traités de réassurance tendant à exclure le risque faisant l'objet du présent chapitre de la garantie de réassurance en raison des conditions d'assurance fixées par le bureau central de tarification.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)
+
+### Article L12-11-5
+
+Sont exclus du champ d'application du présent chapitre les contrats d'assurance garantissant les dommages subis par les corps de véhicules ferroviaires, aériens, maritimes, lacustres et fluviaux, les marchandises transportées ainsi que les installations d'énergies marines renouvelables, au sens de l'article L. 111-6.
+
+Sont également exclus du champ d'application du présent chapitre les contrats d'assurance mentionnés à l'article L. 112-10.
+
+**Notes :**
+
+> Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+>
+> Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 171 (V)

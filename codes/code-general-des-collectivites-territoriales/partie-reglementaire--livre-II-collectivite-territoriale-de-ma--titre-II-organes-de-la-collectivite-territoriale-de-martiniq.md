@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-II-collectivite-territoriale-de-ma — titre-II-organes-de-la-collectivite-territoriale-de-martiniq"
-version_du: 2026-10-01
-articles: 71
+version_du: 2027-01-01
+articles: 72
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -492,6 +492,17 @@ A l'issue de leur mandat, le président ou tout vice-président de l'assemblée,
 Pour l'application des présentes dispositions, la condition de cessation de l'activité professionnelle s'apprécie à l'issue du mandat.
 
 > Décret n°2015-1666 du 11 décembre 2015 - art. 2
+
+##### Article R7227-10
+
+La demande, accompagnée des pièces justificatives permettant de déterminer le montant de l'allocation susceptible d'être attribué, doit être adressé à l'opérateur France Travail au plus tard cinq mois après l'issue du mandat.
+
+**Notes :**
+
+> Conformément à l'article 4 du décret n° 2026-380 du 15 mai 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-380 du 15 mai 2026 - art. 3
 
 ##### Article R7227-11
 

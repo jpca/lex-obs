@@ -2,7 +2,7 @@
 code: "Code de procédure pénale"
 cid_texte: LEGITEXT000006071154
 section: "partie-reglementaire-decrets-simples — livre-IV-de-quelques-procedures-particul — titre-XVII-de-la-poursuite-de-l-instruction-et-du-jugement-d"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

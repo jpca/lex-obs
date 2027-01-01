@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-VI-dispositions-financieres-et-com — titre-II-garanties-accordees-aux-elus-locaux"
-version_du: 2026-10-01
-articles: 16
+version_du: 2027-01-01
+articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -33,6 +33,17 @@ Le taux de cotisation obligatoire mentionné à l'article L. 1621-2 du présent 
 >
 
 > Décret n°2026-1326 du 28 décembre 2026 - art. 2
+
+#### Article D1621-3
+
+Les collectivités territoriales et établissements publics de coopération intercommunale assujettis à la cotisation obligatoire au fonds de financement de l'allocation de fin de mandat transmettent chaque année, à la demande de l'opérateur France Travail, un état retraçant l'assiette ainsi que le montant de la cotisation à leur charge.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 6 du décret n° 2026-1326 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1326 du 28 décembre 2026 - art. 3
 
 ### Section 2 - Financement et gestion du droit individuel à la formation des élus locaux
 

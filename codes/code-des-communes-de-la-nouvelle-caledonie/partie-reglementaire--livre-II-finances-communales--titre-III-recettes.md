@@ -2,7 +2,7 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-reglementaire — livre-II-finances-communales — titre-III-recettes"
-version_du: 2026-08-19
+version_du: 2027-01-01
 articles: 55
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

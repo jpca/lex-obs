@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-V-dispositions-particulieres — titre-III-communes-de-la-region-d-ile-de-france"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

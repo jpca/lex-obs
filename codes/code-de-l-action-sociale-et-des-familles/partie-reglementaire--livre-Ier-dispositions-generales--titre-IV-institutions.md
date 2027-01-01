@@ -2,8 +2,8 @@
 code: "Code de l'action sociale et des familles"
 cid_texte: LEGITEXT000006074069
 section: "partie-reglementaire — livre-Ier-dispositions-generales — titre-IV-institutions"
-version_du: 2026-12-06
-articles: 159
+version_du: 2027-01-01
+articles: 163
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1610,6 +1610,91 @@ Le système d'information est hébergé auprès d'un organisme qui satisfait aux
 Un arrêté des ministres chargés des personnes handicapées et des collectivités territoriales fixe la liste et les modalités de transmission par chaque département au service statistique du ministère chargé des personnes handicapées des données statistiques agrégées mentionnées à l'article L. 247-3 et relatives aux bénéficiaires de la prestation de compensation, aux décisions mentionnées à l'article R. 245-69, aux montants versés et au nombre d'heures d'aide humaine payées par le département. Les résultats de l'exploitation des informations recueillies sont transmis aux départements et font l'objet de publications régulières.
 
 > Décret n°2004-1136 du 21 octobre 2004 · Décret n°2017-879 du 9 mai 2017 - art. 3 · Code de l'action sociale et des familles - art. R247-7 (T) · Code de l'action sociale et des familles - art. R247-7 (V)
+
+#### Sous-section 10 : Conventions relatives à l'orientation des personnes handicapées vers les établissements ou les services d'accompagnement par le travail et les établissements ou les services de réadaptation professionnelle
+
+
+##### Article D146-45
+
+Une convention conclue dans chaque département entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail précise les conditions dans lesquelles :
+
+1° L'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail formulent leurs propositions d'orientation vers les établissements ou services d'accompagnement par le travail et les établissements ou services de réadaptation professionnelle ;
+
+2° La commission des droits et de l'autonomie des personnes handicapées se prononce en matière d'orientation sur le fondement de ces propositions.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1254 du 25 décembre 2026 - art. 1
+
+##### Article D146-46
+
+La convention mentionnée à l'article D. 146-45 précise :
+
+1° Les catégories de personnes concernées ;
+
+2° La durée de la convention ;
+
+3° Les modalités d'identification des demandes relevant du deuxième alinéa de l'article L. 146-9 ;
+
+4° Les modalités d'échange d'informations et de données à caractère personnel entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail nécessaires à l'identification des demandes, à la réalisation de l'évaluation mentionnée à l'article D. 146-47, à la formulation des propositions d'orientation et à leur transmission à la maison départementale des personnes handicapées ;
+
+5° Les modalités selon lesquelles l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail réalisent l'évaluation mentionnée à l'article D. 146-47 et transmettent les propositions d'orientation mentionnées à l'article D. 146-48 ;
+
+6° Les modalités de traitement des situations pour lesquelles l'évaluation mentionnée à l'article D. 146-47 n'a pas pu être réalisée par l'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail ;
+
+7° Les modalités de suivi des décisions d'orientation ;
+
+8° Les modalités de suivi, de contrôle et d'évaluation de la convention.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1254 du 25 décembre 2026 - art. 1
+
+##### Article D146-47
+
+L'opérateur France Travail et les organismes mentionnés à l'article L. 5214-3-1 du code du travail procèdent, pour les personnes relevant du deuxième alinéa de l'article L. 146-9 du présent code, à une évaluation ayant pour objet de déterminer l'environnement professionnel ou de formation le plus adapté à leurs capacités, à leur projet et à leurs besoins de compensation.
+
+Cette évaluation est réalisée à partir des informations transmises par la maison départementale des personnes handicapées ainsi que des éléments recueillis auprès de la personne concernée mentionnés à l'article R. 146-26.
+
+La convention mentionnée à l'article D. 146-45 précise les modalités de réalisation de cette évaluation.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1254 du 25 décembre 2026 - art. 1
+
+##### Article D146-48
+
+Les propositions d'orientation formulées par l'opérateur France Travail ou par les organismes mentionnés à l'article L. 5214-3-1 du code du travail et réalisées selon des modalités définies dans la convention mentionnée à l'article D. 146-45 du présent code sont motivées.
+
+Elle comporte :
+
+1° Les éléments de diagnostic de la situation socio-professionnelle de la personne ;
+
+2° Le projet professionnel ou de formation de la personne lorsqu'il a été exprimé ;
+
+3° Les actions d'évaluation ou d'accompagnement réalisées ;
+
+4° Les environnements professionnels ou de formation examinés ;
+
+5° Les motifs justifiant l'orientation proposée ;
+
+6° Le cas échéant, les besoins de compensation identifiés.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1254 du 25 décembre 2026 - art. 1
 
 ## Chapitre VII : Institutions compétentes en matière de protection de l'enfance, d'adoption et d'accès aux origines personnelles
 

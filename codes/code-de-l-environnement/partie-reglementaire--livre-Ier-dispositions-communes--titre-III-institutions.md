@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-Ier-dispositions-communes — titre-III-institutions"
 version_du: 2026-12-30
-articles: 138
+articles: 139
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -417,6 +417,27 @@ Un arrêté conjoint des ministres de tutelle et du ministre chargé du budget p
 
 ##### Paragraphe 1 : Missions de l'agence
 
+
+###### Article R131-26-1
+
+La mission de suivi et d'observation des filières à responsabilité élargie prévue au V de l'article L. 131-3 comprend les prestations suivantes :
+
+1° Au titre de l'accompagnement des éco-organismes et systèmes individuels, la réalisation des études et évaluations préalables à leur agrément ou renouvellement d'agrément ;
+
+2° La collecte, le traitement et l'analyse des données et informations mentionnées aux articles L. 541-10-13 et L. 541-10-14 nécessaires au suivi et à l'observation des filières de responsabilité élargie du producteur ;
+
+3° La mise à disposition du public des informations mentionnées à l'article L. 541-10-14, dans les conditions prévues à cet article ;
+
+4° La réalisation de l'enquête de composition portant sur les déchets municipaux en mélange.
+
+L'agence est l'autorité administrative mentionnée aux articles L. 541-10-13 et L. 541-10-14.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 4 du décret n° 2026-1307 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1307 du 26 décembre 2026 - art. 1
 
 ##### Paragraphe 2 : Dispositions relatives à la redevance perçue par l'agence pour assurer le suivi et l'observation des filières à responsabilité élargie du producteur
 

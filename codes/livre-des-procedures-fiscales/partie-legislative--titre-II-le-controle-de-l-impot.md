@@ -2,8 +2,8 @@
 code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-legislative — titre-II-le-controle-de-l-impot"
-version_du: 2026-10-01
-articles: 324
+version_du: 2027-01-01
+articles: 379
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -56,6 +56,25 @@ Chaque audition fait l'objet d'un procès-verbal qui comporte l'identité et l'a
 Les informations ainsi recueillies sont communiquées, s'il y a lieu, au contribuable concerné dans les conditions prévues à l'article L. 76 B.
 
 > LOI n°2016-1918 du 29 décembre 2016 - art. 19
+
+#### Article L10-0 AC
+
+L'administration fiscale peut indemniser toute personne étrangère aux administrations publiques qui lui a fourni des renseignements ayant amené à la découverte :
+
+1° D'un manquement aux règles fixées à l'article 4 B, au 2 bis de l'article 39, aux articles 57,123 bis, 155 A, 209,209 B ou 238 A du code général des impôts ou au livre II du code des impositions sur les biens et services ou d'un manquement aux obligations déclaratives prévues au deuxième alinéa de l'article 1649 A ou aux articles 1649 AA ou 1649 AB du code général des impôts ;
+
+2° D'un agissement, d'un manquement ou d'une manœuvre susceptible d'être sanctionné en application du c du 1 ou du 5 de l'article 1728, des articles 1729 ou 1729-0 A, du 2 du IV ou du IV bis de l'article 1736, du I de l'article 1737 ou des articles 1758 ou 1766 du code général des impôts, lorsque le montant estimé des droits éludés est supérieur à 100 000 €.
+
+L'administration peut recevoir et exploiter ces renseignements dans le cadre des procédures prévues au présent titre, à l'exception de celle mentionnée à l'article L. 16 B du présent livre lorsque ces renseignements n'ont pas été régulièrement obtenus par la personne les ayant communiqués à l'administration.
+
+Les conditions et modalités de l'indemnisation sont déterminées par arrêté du ministre chargé du budget.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### Article L10-0 AD
 
@@ -146,6 +165,41 @@ La période mentionnée au troisième alinéa est portée à deux ans en cas de 
 
 #### 2° : Dispositions relatives aux vérifications des comptabilités
 
+
+##### Article L13
+
+I. – Les agents de l'administration des impôts vérifient sur place, en suivant les règles prévues par le présent livre, la comptabilité des contribuables astreints à tenir et à présenter des documents comptables.
+
+La vérification peut également se tenir ou se poursuivre dans tout autre lieu déterminé d'un commun accord entre le contribuable et l'administration. A défaut d'accord, l'administration peut décider de tenir ou de poursuivre la vérification dans ses locaux.
+
+II. – 1. Les contribuables autres que ceux soumis au régime défini à l'article 50-0 du code général des impôts qui tiennent une comptabilité analytique sont tenus de présenter celle-ci lorsque leur chiffre d'affaires de l'exercice excède 152,4 millions d'euros, s'il s'agit d'entreprises dont le commerce principal est de vendre des marchandises, objets, fournitures et denrées à emporter ou à consommer sur place ou de fournir le logement, ou 76,2 millions d'euros, s'il s'agit d'autres entreprises.
+
+2. Le 1 s'applique également aux contribuables qui tiennent une comptabilité analytique, quel que soit leur chiffre d'affaires :
+
+1° Lorsque le total de leur actif brut est supérieur ou égal à 400 millions d'euros à la clôture de l'exercice ;
+
+2° Ou lorsqu'ils appartiennent à l'une des catégories suivantes :
+
+a) Personnes morales ou groupements de personnes de droit ou de fait détenant à la clôture de l'exercice, directement ou indirectement, plus de la moitié du capital ou des droits de vote d'une personne morale ou d'un groupement mentionné au 1 ou au 1° du présent 2 ;
+
+b) Personnes morales ou groupements de personnes de droit ou de fait dont plus de la moitié du capital ou des droits de vote est détenue à la clôture de leur exercice, directement ou indirectement, par une personne ou un groupement mentionné aux mêmes 1 ou 1° ;
+
+c) Personnes morales qui appartiennent à un groupe relevant du régime fiscal prévu à l'article 223 A ou à l'article 223 A bis du code général des impôts lorsque celui-ci comprend au moins une personne mentionnée au 1 ou au 1° du présent 2 ;
+
+d) Membres d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services lorsque cet assujetti unique comprend au moins une personne mentionnée au 1 ou au 1° du présent 2.
+
+III. – Les sociétés commerciales qui établissent, en application de l'article L. 233-16 du code de commerce, des comptes consolidés sont tenues de les présenter.
+
+IV. – Lorsque la comptabilité est tenue au moyen de systèmes informatisés, le contrôle porte sur l'ensemble des informations, données et traitements informatiques qui concourent directement ou indirectement à la formation des résultats comptables ou fiscaux et à l'élaboration des déclarations rendues obligatoires par le code général des impôts ou le code des impositions sur les biens et services ainsi que sur la documentation relative aux analyses, à la programmation et à l'exécution des traitements.
+
+V. – Les fiducies, en la personne de leur fiduciaire, sont soumises à vérification de comptabilité dans les conditions prévues au présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Décret 55-457 1955-04-30 ART. 21 (LOI 55-349 1955-04-02)
 
 ##### Article L13-0 A
 
@@ -347,6 +401,32 @@ Le contrôle sur demande prévu à l'article L. 13 C, en tant qu'il porte sur le
 #### 2° ter : Dispositions relatives au contrôle des factures électroniques
 
 
+##### Article L13 D
+
+Les agents de l'administration des impôts s'assurent que les contrôles prévus au L. 102 B bis garantissent l'authenticité de l'origine, l'intégrité du contenu et la lisibilité des factures émises ou reçues par le contribuable.
+
+A cette fin, ils vérifient l'ensemble des informations, documents, données, traitements informatiques ou systèmes d'information constitutifs de ces contrôles ainsi que la documentation décrivant leurs modalités de réalisation.
+
+Si ces contrôles sont effectués sous forme électronique, les contribuables sont tenus de les présenter sous cette forme. Les agents de l'administration peuvent prendre copie des informations ou documents de ces contrôles et de leur documentation par tout moyen et sur tout support.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+##### Article L13 E
+
+En cas d'impossibilité d'effectuer la vérification prévue à l'article L. 13 D ou si les contrôles mentionnés au L. 102 B bis ne permettent pas d'assurer l'authenticité de l'origine, l'intégrité du contenu et la lisibilité des factures, ces dernières ne sont pas considérées comme factures d'origine, sans préjudice des dispositions des articles L. 212-9 et L. 215-11 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### 2° quater : Dispositions relatives aux copies de documents
 
 
@@ -460,6 +540,90 @@ III.-Lorsque l'imposition est établie dans les conditions prévues au I, le con
 #### I bis : Dispositions particulières à l'impôt sur le revenu ou sur les bénéfices et à la taxe sur la valeur ajoutée
 
 
+##### Article L16-0 BA
+
+I. – Lorsque, dans le cadre des procédures mentionnées aux articles L. 16 B, L. 80 F et L. 80 Q, de la vérification sur place de la taxe sur la valeur ajoutée, ainsi que dans le cadre du contrôle inopiné mentionné au dernier alinéa de l'article L. 47, les agents de l'administration des impôts ayant au moins le grade de contrôleur constatent pour un contribuable se livrant à une activité professionnelle et au titre des périodes pour lesquelles l'une des obligations déclaratives prévues aux articles 87-0 A, 170,172, et 223 du code général des impôts, ou, pour la taxe sur la valeur ajoutée, à l'article L. 161-1 du code des impositions sur les biens et services n'est pas échue, l'un au moins des faits suivants :
+
+1° L'exercice d'une activité que le contribuable n'a pas fait connaître à l'organisme mentionné au deuxième alinéa de l'article L. 123-33 du code de commerce, sauf s'il a satisfait, au titre d'une période antérieure, à l'une de ses obligations fiscales déclaratives ;
+
+1° bis L'absence du respect d'au moins deux des obligations déclaratives mentionnées au premier alinéa, au titre de la dernière période échue ;
+
+1° ter L'absence réitérée du respect d'au moins une des obligations déclaratives prévues aux articles 87-0 A, 170,172 et 223 du code général des impôts, durant les deux dernières périodes échues ;
+
+2° La délivrance de factures ne correspondant pas à la livraison d'une marchandise ou à l'exécution d'une prestation de services, ou de factures afférentes à des livraisons de biens ou à des prestations de services au titre desquelles la taxe sur la valeur ajoutée ne peut faire l'objet d'aucune déduction en application de l'article L. 226-9 du code des impositions sur les biens et services ou la comptabilisation de telles factures reçues ;
+
+3° Lorsqu'ils sont de nature à priver la comptabilité de valeur probante :
+
+a) La réitération d'achats, de ventes ou de prestations non comptabilisés ;
+
+b) L'utilisation d'un logiciel de comptabilité ou de caisse aux fins de permettre la réalisation de l'un des faits mentionnés au 1° de l'article 1743 du code général des impôts ;
+
+4° Une infraction aux interdictions mentionnées à l'article L. 8221-1 du code du travail ;
+
+5° L'absence réitérée du respect de l'obligation déclarative prévue, pour la taxe sur la valeur ajoutée, à l'article L. 161-1 du code des impositions sur les biens et services,
+
+ils peuvent, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale de la nature de celle mentionnée au premier alinéa, dresser à l'encontre de ce contribuable un procès-verbal de flagrance fiscale.
+
+Le procès-verbal de flagrance fiscale est signé par les agents de l'administration des impôts ainsi que par le contribuable, son représentant ou la personne recevant les agents de l'administration des impôts, hormis les cas dans lesquels l'infraction mentionnée au 1 de l'article 1746 du code général des impôts a été constatée. En cas de refus de signer, mention en est faite au procès-verbal.
+
+L'original du procès-verbal est conservé par l'administration des impôts et copie est notifiée au contribuable.
+
+I bis. – Lorsque les agents mentionnés au premier alinéa du I sont informés, dans les conditions prévues au 1 de l'article 1649 quater-0 B bis du code général des impôts, de l'exercice par le contribuable d'une activité entrant dans le champ d'application du 2 du même article au titre de la période en cours pour laquelle l'une des obligations déclaratives mentionnées au premier alinéa du I n'est pas échue, ils peuvent, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale, dresser à l'encontre de ce contribuable un procès-verbal de flagrance fiscale.
+
+Le procès-verbal de flagrance fiscale est signé par les agents de l'administration des impôts.
+
+L'original du procès-verbal est conservé par l'administration des impôts et copie est notifiée au contribuable.
+
+La décision de faire application du présent I bis est prise par un agent de catégorie A détenant au moins un grade fixé par décret en Conseil d'Etat, qui vise à cet effet le procès-verbal de flagrance fiscale.
+
+I ter. – Lorsqu'une infraction mentionnée au 4° du I a été constatée par des agents de contrôle autres que ceux de l'administration des impôts et que ces derniers en ont été informés dans les conditions prévues aux articles L. 82 C ou L. 101, ils peuvent, dans le cadre de l'une des procédures énumérées au premier alinéa du I du présent article, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale de la nature de celle mentionnée à ce même alinéa, dresser à l'encontre du contribuable un procès-verbal de flagrance fiscale.
+
+Le procès-verbal de flagrance fiscale est signé par les agents de l'administration des impôts ainsi que par le contribuable, son représentant ou la personne recevant les agents de l'administration des impôts, hormis les cas dans lesquels l'infraction visée au 1 de l'article 1746 du code général des impôts a été constatée. En cas de refus de signer, mention en est faite au procès-verbal.
+
+L'original du procès-verbal est conservé par l'administration des impôts et copie est notifiée au contribuable.
+
+II. – La notification du procès-verbal de flagrance fiscale permet d'effectuer les mesures conservatoires mentionnées à l'article L. 252 B.
+
+III. – Lorsque le procès-verbal de flagrance fiscale a été dressé dans le cadre de la procédure prévue à l'article L. 16 B, l'administration peut, par dérogation au VI de ce même article, utiliser pour la détermination du montant mentionné à l'article L. 252 B les informations recueillies au cours de cette procédure.
+
+Lorsque le procès-verbal de flagrance fiscale a été dressé dans le cadre de la procédure prévue à l'article L. 80 F, l'administration peut, par dérogation à l'article L. 80 H, utiliser pour la détermination du montant mentionné à l'article L. 252 B les informations recueillies au cours de cette procédure.
+
+L'administration peut se fonder, pour la détermination du montant mentionné à l'article L. 252 B, sur des renseignements et informations obtenus de tiers, en application des articles L. 81 et suivants.
+
+IV. – Pour arrêter le montant mentionné à l'article L. 252 B, l'administration est fondée à consulter sur place les registres et documents de toute nature, notamment ceux dont la tenue est prévue par le code général des impôts et par le code de commerce. A cet effet, l'administration peut obtenir ou prendre copie des documents utiles, par tous moyens et sur tous supports.
+
+Un procès-verbal relatant les opérations effectuées est établi. Il est signé par l'agent de l'administration des impôts ainsi que par le contribuable, son représentant ou la personne recevant les agents de l'administration des impôts. En cas de refus de signer, mention en est faite au procès-verbal. L'original de ce procès-verbal est conservé par l'administration et copie en est remise au contribuable.
+
+Ces opérations ne constituent pas une vérification de comptabilité au sens de l'article L. 13.
+
+V. – Le juge du référé administratif mentionné à l'article L. 279, saisi dans un délai de quinze jours à compter de la réception du procès-verbal de flagrance fiscale mentionné au I, met fin à la procédure s'il est fait état d'un moyen propre à créer, en l'état de l'instruction, un doute sérieux sur la régularité de cette procédure.
+
+Le juge du référé statue dans un délai de quinze jours. Faute d'avoir statué dans ce délai, le juge des référés est dessaisi au profit du tribunal administratif qui se prononce en urgence.
+
+La décision du juge du référé ou du tribunal administratif est susceptible d'appel devant le président de la cour administrative d'appel ou le magistrat qu'il désigne à cet effet dans le délai de huit jours. Le président ou le magistrat désigné se prononce en urgence.
+
+La décision du juge du référé, du tribunal administratif, du président de la cour administrative d'appel ou du magistrat désigné ordonnant qu'il soit mis fin à la procédure entraîne la mainlevée immédiate des mesures conservatoires éventuellement prises.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+>
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+##### Article L16 BA
+
+L'administration peut demander au preneur, dans les conditions définies à l'article L. 16 A, des justifications relatives aux travaux à raison desquels il a bénéficié du taux réduit de la taxe sur la valeur ajoutée prévu à l'article L. 213-248 ou à l'article L. 213-249 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### I ter : Taxe sur certains services numériques
 
 
@@ -477,6 +641,63 @@ Lorsque le redevable n'a pas répondu ou a répondu de façon insuffisante à la
 >
 
 > Ordonnance n°2023-1210 du 20 décembre 2023 - art. 20
+
+#### I quater : Dispositions particulières aux taxes sur les biens et services
+
+
+##### Article L16 D-0
+
+Toute personne assujettie à la taxe sur la valeur ajoutée fournit aux agents des impôts, ainsi qu'à ceux des autres services financiers désignés par décrets, pour chaque catégorie d'assujettis, tant au principal établissement que dans les succursales ou agences, toutes justifications nécessaires à la fixation des opérations imposables, sans préjudice des dispositions de l'article L. 85.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12 · Code général des impôts, CGI. - art. 286, I, 4° (VT)
+
+##### Article L16 E
+
+I.-Pour le contrôle des taxes sur les biens et services, les agents de l'administration fiscale peuvent, dans le cadre d'une vérification de comptabilité au sens de l'article L. 13, procéder ou faire procéder à des prélèvements d'échantillons, aux fins d'analyse ou d'expertise, en la présence soit du propriétaire, soit du détenteur du produit ou de la marchandise, soit d'un représentant de l'un d'eux, soit, à défaut, d'un témoin requis par les agents et n'appartenant pas à l'administration fiscale.
+
+Les modalités de réalisation des prélèvements et de conservation et de restitution des échantillons sont fixées par décret.
+
+II.-Chaque prélèvement d'échantillons fait l'objet d'un procès-verbal décrivant les opérations effectuées, notamment l'identification des échantillons, et comportant toutes les indications jugées utiles pour établir l'authenticité des échantillons prélevés.
+
+Le procès-verbal est signé par les agents de l'administration fiscale.
+
+La personne présente lors du prélèvement peut faire insérer au procès-verbal toutes les déclarations qu'elle juge utiles. Elle est invitée à signer le procès-verbal. En cas de refus de signature, mention en est portée au procès-verbal.
+
+Une copie du procès-verbal est transmise au propriétaire ou au détenteur du produit ou de la marchandise ou au représentant de l'un d'eux ayant assisté au prélèvement et à la personne chez laquelle le prélèvement a été effectué si elle est différente.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
+##### Article L16 F
+
+Les membres d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services peuvent être contrôlés dans les conditions prévues aux articles L. 13, L. 13 G, L. 47 et L. 57 du présent livre comme s'ils n'étaient pas membres de l'assujetti unique, sauf pour les livraisons et prestations à un autre membre de cet assujetti unique. Le représentant de l'assujetti unique mentionné à l'article L. 234-23 du code des impositions sur les biens et services supporte le montant des rappels de taxe sur la valeur ajoutée résultant des procédures de rectification suivies à l'égard des membres de cet assujetti unique ainsi que des intérêts de retard et pénalités correspondants.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+##### Article L16 G
+
+Lorsque, en application de l'article L. 16 F, le représentant d'un assujetti unique mentionné à l'article L. 234-23 du code des impositions sur les biens et services est amené à supporter le montant des rappels de taxe sur la valeur ajoutée résultant des procédures de rectification suivies à l'égard des membres de cet assujetti unique ainsi que des intérêts de retard et pénalités correspondants, l'administration adresse à ce représentant, préalablement à la mise en recouvrement des sommes correspondantes, un document l'informant du montant global des droits, intérêts de retard et pénalités dont il est redevable.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### I quinquies : Taxes sur le transport aérien et sur les nuisances sonores aériennes
 
@@ -796,6 +1017,17 @@ La réalité de la création d'ouvrages réalisés en un seul exemplaire ou en p
 
 > LOI n°2012-1510 du 29 décembre 2012 - art. 35
 
+#### Article L45 C
+
+Les personnes assujetties à la taxe sur la valeur ajoutée ne peuvent, pour l'ensemble de leurs opérations, opposer l'exception d'incompétence à l'encontre des agents de la direction générale des douanes et droits indirects ou de la direction générale des finances publiques qui contrôlent la régularité des déductions résultant de l'article L. 221-2 du code des impositions sur les biens et services et qui poursuivent la régularisation des déductions opérées indûment sur les taxes payées à l'une ou l'autre de ces administrations.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### Article L45 F
 
 Dans les départements d'outre-mer, l'administration peut contrôler sur le lieu d'exploitation le respect des conditions de réalisation, d'affectation, d'exploitation et de conservation des investissements ayant ouvert droit au bénéfice des dispositions prévues aux articles 199 undecies A, 199 undecies B, 199 undecies C,
@@ -851,6 +1083,47 @@ L'avis envoyé ou remis au contribuable avant l'engagement d'un examen contradic
 En cas de contrôle inopiné tendant à la constatation matérielle des éléments physiques de l'exploitation ou de l'existence et de l'état des documents comptables, l'avis de vérification de comptabilité et la charte des droits et obligations du contribuable vérifié sont remis au contribuable au début des opérations de constatations matérielles. L'examen au fond des documents comptables ne peut commencer qu'à l'issue d'un délai raisonnable permettant au contribuable de se faire assister par un conseil.
 
 > CGI 1649 septies · LOI 55-349 1955-04-02 ART. UNIQUE II 1°, IV · Loi n°77-1453 du 29 décembre 1977 - art. 4, v. init · LOI n°2016-1918 du 29 décembre 2016 - art. 14 (V)
+
+##### Article L47 A
+
+I. – Lorsque la comptabilité est tenue au moyen de systèmes informatisés, le contribuable qui fait l'objet d'une vérification de comptabilité satisfait à l'obligation de représentation des documents comptables mentionnés au premier alinéa de l'article 54 du code général des impôts en remettant au début des opérations de contrôle, sous forme dématérialisée répondant à des normes fixées par arrêté du ministre chargé du budget, une copie des fichiers des écritures comptables définies aux articles 420-1 et suivants du plan comptable général.
+
+Le premier alinéa du présent article s'applique également aux fichiers des écritures comptables de tout contribuable soumis par le code général des impôts ou le code des impositions sur les biens et services à l'obligation de tenir et de présenter des documents comptables autres que ceux mentionnés au premier alinéa du même article 54 et dont la comptabilité est tenue au moyen de systèmes informatisés.
+
+L'administration peut effectuer des tris, classements ainsi que tous calculs aux fins de s'assurer de la concordance entre la copie des enregistrements comptables et les déclarations fiscales du contribuable. L'administration détruit, avant la mise en recouvrement, les copies des fichiers transmis.
+
+II. – En présence d'une comptabilité tenue au moyen de systèmes informatisés et lorsqu'ils envisagent des traitements informatiques, les agents de l'administration fiscale indiquent par écrit au contribuable la nature des investigations souhaitées. Le contribuable formalise par écrit son choix parmi l'une des options suivantes :
+
+a) Les agents de l'administration peuvent effectuer la vérification sur le matériel utilisé par le contribuable ;
+
+b) Celui-ci peut effectuer lui-même tout ou partie des traitements informatiques nécessaires à la vérification. Dans ce cas, après, le cas échéant, la remise des copies prévue au second alinéa du présent b, l'administration précise par écrit au contribuable, ou à un mandataire désigné à cet effet, les travaux à réaliser ainsi que le délai accordé pour les effectuer. Les résultats des traitements sont alors remis sous forme dématérialisée répondant à des normes fixées par arrêté du ministre chargé du budget ;
+
+Toutefois, à la demande de l'administration, le contribuable met à sa disposition, dans les quinze jours suivant cette demande, les copies des documents, données et traitements soumis à contrôle. Ces copies sont produites sur tous supports informatiques répondant à des normes fixées par arrêté du ministre chargé du budget. L'administration peut effectuer sur ces copies tout ou partie des traitements informatiques nécessaires à la vérification. Dans ce cas, l'administration communique au contribuable, sous forme dématérialisée ou non, au choix du contribuable, le résultat des traitements informatiques qui donnent lieu à des rehaussements au plus tard lors de l'envoi de la proposition de rectification mentionnée à l'article L. 57 ;
+
+c) Le contribuable peut également demander que le contrôle ne soit pas effectué sur le matériel de l'entreprise. Il met alors à la disposition de l'administration, dans les quinze jours suivant la formalisation par écrit de son choix, les copies des documents, données et traitements soumis à contrôle. Ces copies sont produites sur tous supports informatiques, répondant à des normes fixées par arrêté du ministre chargé du budget. L'administration communique au contribuable, sous forme dématérialisée ou non au choix du contribuable, le résultat des traitements informatiques qui donnent lieu à des rehaussements au plus tard lors de l'envoi de la proposition de rectification mentionnée à l'article L. 57.
+
+Le contribuable est informé des noms et adresses administratives des agents par qui ou sous le contrôle desquels les opérations sont réalisées. L'administration détruit, avant la mise en recouvrement, les copies des fichiers transmis.
+
+III. – a. – Dans le cadre du contrôle inopiné mentionné au dernier alinéa de l'article L. 47, lorsque la comptabilité est tenue au moyen de systèmes informatisés, les agents de l'administration peuvent réaliser deux copies des fichiers relatifs aux informations, données et traitements informatiques ainsi que de la documentation relative aux analyses, à la programmation et à l'exécution des traitements mentionnés au IV de l'article L. 13.
+
+Ces copies sont scellées selon des modalités définies par arrêté du ministre chargé du budget. Une copie est remise au contribuable ou à son représentant, l'autre copie est conservée par l'administration.
+
+A l'issue du délai raisonnable mentionné au dernier alinéa de l'article L. 47, les deux copies sont confrontées.
+
+b. – Par dérogation au I, en cas d'altération des scellés ou des fichiers copiés, de non-présentation de la copie des fichiers remise au contribuable ou du fichier des écritures comptables mentionné au même I, l'administration peut effectuer des tris, classements ainsi que tous calculs sur la copie des fichiers des écritures comptables conservée par ses soins.
+
+c. – Par dérogation au II, si l'administration envisage des traitements informatiques, en cas d'altération des scellés ou des fichiers copiés, de non-présentation de la copie remise au contribuable ou d'impossibilité d'effectuer tout ou partie des traitements informatiques nécessaires au contrôle des informations, données et traitements informatiques mentionnés au IV de l'article L. 13, l'administration peut effectuer ces traitements sur la copie des fichiers conservée par ses soins.
+
+Lorsque le premier alinéa du présent c n'est pas applicable, si l'administration envisage des traitements informatiques prévus au II, elle peut, quelle que soit l'option choisie par le contribuable, consulter la copie des fichiers, mentionnée au a du présent III, qu'elle a conservée et la comparer aux fichiers, copies de fichiers nécessaires à la réalisation des traitements et résultats de traitements réalisés mis à disposition ou remis par le contribuable. Le résultat de cette comparaison est opposable au contribuable.
+
+d. – L'administration communique au contribuable, sous forme dématérialisée ou non, au choix de ce dernier, le résultat des traitements informatiques qui donnent lieu à des rehaussements au plus tard lors de l'envoi de la proposition de rectification mentionnée à l'article L. 57. L'administration détruit, avant la mise en recouvrement, la copie des fichiers mentionnée au a.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
 
 ##### Article L47 AA
 
@@ -909,6 +1182,23 @@ Lorsque, au cours d'un examen contradictoire de la situation fiscale personnelle
 
 > Edition du 22 avril 1998 · Instruction 1998-07-10 13L-6-98 · Loi - art. 86 (V) JORF 31 décembre 1997 · Loi 97-1269 1997-12-30 art. 86 II
 
+##### Article L48
+
+A l'issue d'un examen contradictoire de la situation fiscale personnelle au regard de l'impôt sur le revenu, d'une vérification de comptabilité ou d'un examen de comptabilité, lorsque des rectifications sont envisagées, l'administration doit indiquer, avant que le contribuable présente ses observations ou accepte les rehaussements proposés, dans la proposition prévue au premier alinéa de l'article L. 57 ou dans la notification mentionnée à l'article L. 76, le montant des droits, taxes et pénalités résultant de ces rectifications. Lorsqu'à un stade ultérieur de la procédure de rectification contradictoire l'administration modifie les rehaussements, pour tenir compte des observations et avis recueillis au cours de cette procédure, cette modification est portée par écrit à la connaissance du contribuable avant la mise en recouvrement, qui peut alors intervenir sans délai.
+
+Pour une société membre d'un groupe mentionné à l'article 223 A ou à l'article 223 A bis du code général des impôts, l'information prévue au premier alinéa porte, en ce qui concerne l'impôt sur les sociétés et les pénalités correspondantes, sur les montants dont elle serait redevable en l'absence d'appartenance à un groupe.
+
+Pour le redevable recourant à la faculté de mutualiser les déclarations en application de l'article L. 162-1 du code des impositions sur les biens et services ou de mutualiser les paiements en application de l'article L. 173-1 du même code, l'information prévue au premier alinéa du présent article porte, en ce qui concerne les taxes ainsi déclarées et les pénalités correspondantes, sur les montants dont ce redevable serait redevable en l'absence d'appartenance au groupe.
+
+Lorsqu'elle envisage d'accorder un échelonnement des mises en recouvrement des rappels de droits et pénalités consécutifs aux rectifications ou le bénéfice des dispositions visées au 3° de l'article L. 247 du présent livre, l'administration en informe les contribuables dans les mêmes conditions.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 septies A · LOI 55-349 1955-04-02 ART. UNIQUE II 2°, IV · LOI 63-1316 1963-12-27 ART. 24 2 · LOI n°2025-127 du 14 février 2025 - art. 38 (V) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ##### Article L49
 
 Quand elle a procédé à un examen contradictoire de la situation fiscale personnelle d'une personne physique au regard de l'impôt sur le revenu, à une vérification de comptabilité ou à un examen de comptabilité, l'administration des impôts doit en porter les résultats à la connaissance du contribuable, même en l'absence de rectification.
@@ -931,6 +1221,74 @@ Lorsqu'elle a procédé à un examen contradictoire de la situation fiscale pers
 Il est fait exception à cette règle dans les cas prévus aux articles L. 188 A et L. 188 B.
 
 > CGI 1649 quinquies A 5 (2ème PHRASE) · Loi n°75-1278 du 30 décembre 1975 - art. 67, v. init · LOI n°2009-1674 du 30 décembre 2009 - art. 23
+
+##### Article L51
+
+Lorsque la vérification de comptabilité ou l'examen de comptabilité, pour une période déterminée, au regard d'un impôt ou d'une taxe ou d'un groupe d'impôts ou de taxes, est achevé, l'administration ne peut procéder à une vérification de comptabilité ou à un examen de comptabilité de ces mêmes écritures au regard des mêmes impôts ou taxes et pour la même période.
+
+Toutefois, il est fait exception à cette règle :
+
+1° Lorsque la vérification ou l'examen de comptabilité a été limité à des opérations déterminées ;
+
+2° Dans les cas prévus à l'article L. 176 en matière de taxes sur les biens et services ;
+
+3° Dans les cas prévus à l'article L. 187 en cas d'agissements frauduleux ;
+
+4° Dans les cas où l'administration a dressé un procès-verbal de flagrance fiscale dans les conditions prévues à l'article L. 16-0 BA, au titre d'une période postérieure ;
+
+5° Dans les cas de vérification ou d'examen de la comptabilité des sociétés mères qui ont opté pour le régime prévu à l'article 223 A ou à l'article 223 A bis du code général des impôts ;
+
+5° bis Dans les cas de vérification ou d'examen de la comptabilité du représentant d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services ou d'un membre de cet assujetti unique ;
+
+6° Dans les cas prévus à l'article L. 188 A après l'intervention de la réponse de l'autorité compétente de l'autre Etat ou territoire ;
+
+7° Dans les cas prévus à l'article L. 188 B ;
+
+8° Dans les cas prévus à l'article L. 171 B.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 septies B · CGI 1968 1 (4ème LIGNE) · CGI 1974 bis (al. 1 4ème, 5ème lignes) · LOI 63-1316 1963-12-27 ART. 15 3 · Loi n°70-1199 du 21 décembre 1970 - art. 72, v. init · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+##### Article L52
+
+I. – Sous peine de nullité de l'imposition, la vérification sur place des livres ou documents comptables ne peut s'étendre sur une durée supérieure à trois mois en ce qui concerne :
+
+1° Les entreprises industrielles et commerciales ou les contribuables se livrant à une activité non commerciale dont le chiffre d'affaires ou le montant annuel des recettes brutes n'excède pas les seuils prévus au c du III de l'article 302 septies A bis du code général des impôts ;
+
+2° Les contribuables se livrant à une activité agricole, lorsque le montant annuel des recettes brutes n'excède pas la limite prévue au b du II de l'article 69 du code général des impôts.
+
+Les dispositions des trois premiers alinéas sont valables dans les cas où un même vérificateur contrôle à la fois l'assiette de plusieurs catégories différentes d'impôts ou de taxes.
+
+II. – Par dérogation au I, l'expiration du délai de trois mois n'est pas opposable à l'administration :
+
+1° Pour l'instruction des observations ou des requêtes présentées par le contribuable, après l'achèvement des opérations de vérification ;
+
+2° Pour l'examen, en vertu de l'article L. 12, des comptes financiers utilisés à titre privé et professionnel ;
+
+3° Pour la vérification, en vertu de l'article L. 13, des comptes utilisés pour l'exercice d'activités distinctes ;
+
+4° En cas de graves irrégularités privant de valeur probante la comptabilité. Dans ce cas, la vérification sur place ne peut s'étendre sur une durée supérieure à six mois.
+
+5° Elle ne l'est pas non plus pour la vérification de comptabilité de l'année ou de l'exercice au cours duquel l'administration a dressé un procès-verbal de flagrance fiscale dans les conditions prévues à l'article L. 16-0 BA, ainsi que pour la vérification des années antérieures ;
+
+6° Lorsqu'à la date d'expiration de ce délai, une enquête judiciaire ou une information ouverte par l'autorité judiciaire dans le cas mentionné à l'article L. 188 B est en cours ;
+
+7° Si le contribuable s'est livré à une activité occulte, au sens du deuxième alinéa de l'article L. 169.
+
+III. – En cas de mise en œuvre du I de l'article L. 47 A, les délais de trois ou six mois prévus, respectivement, au I et au 4° du II du présent article sont suspendus jusqu'à la remise de la copie des fichiers des écritures comptables à l'administration.
+
+En cas de mise en oeuvre du II de l'article L. 47 A, la limitation à trois mois ou à six mois de la durée de la vérification sur place est prorogée de la durée comprise entre la date du choix du contribuable pour l'une des options prévues à cet article pour la réalisation du traitement et, respectivement selon l'option choisie, soit celle de la mise à disposition du matériel et des fichiers nécessaires par l'entreprise, soit celle de la remise des résultats des traitements réalisés par l'entreprise à l'administration, soit celle de la remise des copies de fichiers nécessaires à la réalisation des traitements par l'administration. Cette dernière date fait l'objet d'une consignation par écrit.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+>
+
+> CGI 1649 septies F · Décret 55-467 1955-04-30 ART. 21 (LOI 55-349 1955-04-02) · LOI 63-1316 1963-12-27 ART. 32 · LOI n°2025-127 du 14 février 2025 - art. 38 (V)
 
 ##### Article L52 A
 
@@ -1013,6 +1371,19 @@ Hormis lorsqu'elle est adressée dans le cadre des procédures mentionnées aux 
 #### I : Procédure de redressement contradictoire
 
 
+##### Article L55
+
+Sous réserve des dispositions de l'article L. 56, lorsque l'administration des impôts constate une insuffisance, une inexactitude, une omission ou une dissimulation dans les éléments servant de base au calcul des impôts, droits, taxes, redevances ou sommes quelconques dues en vertu du code général des impôts, du code des impositions sur les biens et services ou de l'article L. 2333-55-2 du code général des collectivités territoriales, les rectifications correspondantes sont effectuées suivant la procédure de rectification contradictoire définie aux articles L. 57 à L. 61 A.
+
+Cette procédure s'applique également lorsque l'administration effectue la reconstitution du montant déclaré du bénéfice industriel ou commercial, du bénéfice non commercial, du bénéfice agricole ou du chiffre d'affaires déterminé selon un mode réel d'imposition.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 QUINQUIES A 1 (SAUF 6ème, 7ème, 8ème LIGNES) · Décret 71-290 1971-04-15 ART. 3 · LOI 63-1316 1963-12-27 ART. 24 1 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ##### Article L57
 
 L'administration adresse au contribuable une proposition de rectification qui doit être motivée de manière à lui permettre de formuler ses observations ou de faire connaître son acceptation.
@@ -1052,6 +1423,42 @@ II. – Le délai de réponse mentionné au I ne s'applique pas :
 
 > LOI n°2016-1918 du 29 décembre 2016 - art. 14 (V)
 
+##### Article L59
+
+Lorsque le désaccord persiste sur les rectifications notifiées, l'administration, si le contribuable le demande, soumet le litige à l'avis soit de la commission des impôts directs et des taxes sur les biens et services prévue à l'article 1651 du code général des impôts, soit de la Commission nationale des impôts directs et des taxes sur les biens et services prévue à l'article 1651 H du même code, soit de la Commission nationale des taxes aéronautiques prévue à l'article 1651 L bis du même code, soit du comité consultatif prévu à l'article 1653 F du même code, soit de la commission départementale de conciliation prévue à l'article 667 du même code.
+
+Les commissions peuvent également être saisies à l'initiative de l'administration.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 QUINQUIES A 3 (AL. 1) · CGI 287 3 · LOI 59-1472 1959-12-28 ART. 95 I · LOI 63-1316 1963-12-27 ART. 24 3 (AL. 1), ART. 27, ART. 28 2 · LOI 66-10 1966-01-06 ART. 24 3 · Loi n°78-1240 du 29 décembre 1978 - art. 24, v. init
+
+##### Article L59 A
+
+I.-La commission des impôts directs et des taxes sur les biens et services intervient lorsque le désaccord porte :
+
+1° Sur le montant du résultat industriel et commercial, non commercial, agricole ou du chiffre d'affaires, déterminé selon un mode réel d'imposition ;
+
+2° Sur les conditions d'application des régimes d'exonération ou d'allégements fiscaux en faveur des entreprises nouvelles, à l'exception de la qualification des dépenses de recherche mentionnées au II de l'article 244 quater B et au I de l'article 244 quater B bis du code général des impôts ;
+
+3° Sur l'application du 1° du 1 de l'article 39 et du d de l'article 111 du même code relatifs aux rémunérations non déductibles pour la détermination du résultat des entreprises industrielles ou commerciales, ou du 5 de l'article 39 du même code relatif aux dépenses que ces mêmes entreprises doivent mentionner sur le relevé prévu à l'article 54 quater du même code ;
+
+4° Sur la valeur vénale des immeubles, des fonds de commerce, des parts d'intérêts, des actions ou des parts de sociétés immobilières servant de base à la taxe sur la valeur ajoutée à laquelle ces biens et biens assimilés sont soumis en application des dispositions du livre II du code des impositions sur les biens et services.
+
+II.-Dans les domaines mentionnés au I, la commission des impôts directs et des taxes sur les biens et services peut, sans trancher une question de droit, se prononcer sur les faits susceptibles d'être pris en compte pour l'examen de cette question de droit.
+
+Par dérogation aux dispositions du premier alinéa, la commission peut se prononcer sur le caractère anormal d'un acte de gestion, sur le principe et le montant des amortissements et des provisions ainsi que sur le caractère de charges déductibles ou d'immobilisation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI L59 al. 3 · Décret n°2005-331 du 6 avril 2005 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ##### Article L59 B
 
 La commission départementale de conciliation intervient en cas d'insuffisance des prix ou évaluations ayant servi de base aux droits d'enregistrement ou à la taxe de publicité foncière dans les cas mentionnés au 2 de l'article 667 du code général des impôts ainsi qu'à l'impôt sur la fortune immobilière.
@@ -1062,6 +1469,17 @@ La commission départementale de conciliation intervient en cas d'insuffisance d
 >
 
 > CGI L59 al. 4 · Décret n°92-837 du 27 août 1992 · LOI n°2017-1837 du 30 décembre 2017 - art. 31 (V) · Livre des procédures fiscales L59 al. 4
+
+##### Article L59 C
+
+La Commission nationale des impôts directs et des taxes sur les biens et services prévue à l'article 1651 H du code général des impôts intervient pour les entreprises qui exercent une activité industrielle et commerciale sur les désaccords en matière de bénéfices industriels et commerciaux et de taxes sur les biens et services dans les mêmes conditions que celles définies à l'article L. 59 A.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ##### Article L59 C bis
 
@@ -1092,6 +1510,19 @@ Ce comité peut, sans trancher une question de droit, se prononcer sur les faits
 >
 
 > LOI n°2021-1900 du 30 décembre 2021 - art. 69 (V)
+
+##### Article L60
+
+Le rapport par lequel l'administration des impôts soumet le différend qui l'oppose au contribuable à la commission des impôts directs et des taxes sur les biens et services prévue, selon le cas, à l'article 1651 ou à l'article 1651 H du code général des impôts, à la Commission nationale des taxes aéronautiques prévue à l'article 1651 L bis du même code ou au comité consultatif prévu à l'article 1653 F du même code, ainsi que tous les autres documents dont l'administration fait état pour appuyer sa thèse, doivent être tenus à la disposition du contribuable intéressé.
+
+Cette communication doit être faite sous réserve du secret professionnel relatif aux renseignements concernant d'autres contribuables. La communication effectuée par la commission des impôts directs et des taxes sur les biens et services prévue, selon le cas, à l'article 1651 ou à l'article 1651 H dudit code doit cependant porter sur les documents contenant des indications relatives aux bénéfices ou revenus de tiers, de telle manière que l'intéressé puisse s'assurer que les points de comparaison retenus par l'administration concernent des entreprises dont l'activité est comparable à la sienne.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1651 bis 1 (SAUF 6ème, 7ème LIGNES) · Décret 55-467 1955-04-30 ART. 3 (LOI 55-349 1955-04-02) · LOI 59-1472 1959-12-28 ART. 88 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ##### Article L61
 
@@ -1238,11 +1669,58 @@ Sans préjudice de la sanction de nullité prévue à l'article 2013 du code civ
 ### Section V : Procédures d'imposition d'office
 
 
+#### Article L65
+
+Dans les cas limitativement énumérés à la présente section, les revenus ou bénéfices imposables des contribuables et les éléments servant au calcul des taxes sur les biens et services, des droits d'enregistrement et taxes assimilées ainsi que des taxes assises sur les salaires ou les rémunérations sont taxés ou évalués d'office.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 1934-07-20 ANNEXE ART. 18, ART. 24, ART. 91, ART. 128 · Décret 48-1986 1948-12-09 ART. 107 · LOI 63-1316 1963-12-27 ART. 42 3 · LOI 76-660 1976-07-19 ART. 8 I · LOI 76-1234 1976-12-29 ART. 15 (AL. 1 1RE PHRASE) · Décret n°99-383 du 18 mai 1999
+
 #### I : Taxation d'office
 
 
 ##### A : En cas de défaut ou de retard dans le dépôt des déclarations
 
+
+###### Article L66
+
+Sont taxés d'office :
+
+1° à l'impôt sur le revenu, les contribuables qui n'ont pas déposé dans le délai légal la déclaration d'ensemble de leurs revenus ou qui n'ont pas déclaré, en application des articles 150-0 E, 150 VG et 150 VH bis du code général des impôts, les gains nets et les plus-values imposables qu'ils ont réalisés, sous réserve de la procédure de régularisation prévue à l'article L. 67 ;
+
+2° à l'impôt sur les sociétés, les personnes morales passibles de cet impôt qui n'ont pas déposé dans le délai légal leur déclaration, sous réserve de la procédure de régularisation prévue à l'article L. 68 ;
+
+3° aux taxes sur les biens et services, les personnes qui n'ont pas déposé dans le délai légal les déclarations qu'elles sont tenues de souscrire en leur qualité de redevables des taxes ;
+
+4° aux droits d'enregistrement et aux taxes assimilées, les personnes qui n'ont pas déposé une déclaration ou qui n'ont pas présenté un acte à la formalité de l'enregistrement dans le délai légal, sous réserve de la procédure de régularisation prévue à l'article L. 67.
+
+Le présent 4° s'applique aux personnes mentionnées à l'article 964 du code général des impôts qui n'ont pas indiqué la valeur nette taxable de leur patrimoine imposable dans la déclaration prévue à l'article 170 du même code ou sur les annexes mentionnées à l'article 982 dudit code ou qui n'y ont pas joint ces mêmes annexes ;
+
+5° aux taxes assises sur les salaires ou les rémunérations les personnes assujetties à ces taxes qui n'ont pas déposé dans le délai légal les déclarations qu'elles sont tenues de souscrire, sous réserve de la procédure de régularisation prévue à l'article L. 68 ;
+
+6° A la taxe d'aménagement, les personnes assujetties à cette taxe qui n'ont pas déposé dans le délai légal les déclarations qu'elles sont tenues de souscrire.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 150 S (al. 1) · CGI 179 (al. 1) · CGI 223 1 (al. 4) · CGI 288 (P.) · Loi n°48-1268 du 17 août 1948 - art. 5, v. init · Décret 48-1986 1948-12-09 art. 107 (2° du L66)
+
+###### Article L66 A
+
+Par exception au 3° de l'article L. 66, un membre d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services ne peut être taxé d'office à la taxe sur la valeur ajoutée que s'il n'a pas démontré, dans les trente jours de la réception d'une mise en demeure, avoir accompli les diligences nécessaires pour permettre le respect par l'assujetti unique des obligations résultant des articles L. 161-1 à L. 161-4 ainsi que du 2° de l'article L. 234-25 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article L67
 
@@ -1316,6 +1794,17 @@ Toutefois, il n'y a pas lieu de procéder à cette mise en demeure :
 Sous réserve des dispositions particulières au mode de détermination des bénéfices industriels et commerciaux, des bénéfices agricoles et des bénéfices non commerciaux, sont taxés d'office à l'impôt sur le revenu les contribuables qui se sont abstenus de répondre aux demandes d'éclaircissements ou de justifications prévues à l'article L. 16.
 
 > CGI 179 (AL. 2) · Décret 1934-07-20 ANNEXE ART. 128 2° (LOI 1934-07-06 ART. 13) · Décret 48-1986 1948-12-09 ART. 85 (LOI 48-1268 1948-08-17 ART. 5) · Décret 81-859 1981-09-15 · Edition du 1er juillet 1981 · LOI 1941-01-13 ANNEXE I ART. 128 2°
+
+###### Article L70
+
+Les dispositions de l'article L. 69 sont applicables en matière de taxes sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 288 (P.) · LOI 63-1316 1963-12-27 ART. 42 3 · Décret n° 81-859 du 15 septembre 1981 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ###### Article L70 A
 
@@ -1422,6 +1911,21 @@ Ces dispositions s'appliquent également au contrôle du contribuable mentionné
 #### IV : Notification et suite des impositions d'office
 
 
+##### Article L76
+
+Les bases ou éléments servant au calcul des impositions d'office et leurs modalités de détermination sont portées à la connaissance du contribuable trente jours au moins avant la mise en recouvrement des impositions. Cette notification est interruptive de prescription. Lorsque le contribuable est taxé d'office en application de l'article L. 69, à l'issue d'un examen contradictoire de sa situation fiscale personnelle, la commission des impôts directs et des taxes sur les biens et services peut être saisie dans les conditions prévues à l'article L. 59.
+
+La prescription des sanctions fiscales autres que celles prévues au troisième alinéa de l'article L. 188 est interrompue par l'information notifiée au contribuable qu'elles pourront être éventuellement appliquées.
+
+Les dispositions du présent article ne sont pas applicables dans les cas prévus au deuxième alinéa de l'article L. 67.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 181 A · CGI 288 (P.) · LOI 77-1453 1977-12-29 ART. 3 II, III · LOI 78-1240 1978-12-29 ART. 2 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
 ##### Article L76 A
 
 Le contribuable qui a fait l'objet d'une imposition d'office conserve le droit de présenter une réclamation conformément à l'article L. 190.
@@ -1455,6 +1959,42 @@ L'administration est tenue d'informer le contribuable de la teneur et de l'origi
 ### Section VI : Conséquences et limites des procédures de rectification
 
 
+#### Article L77
+
+En cas de vérification simultanée des taxes sur le chiffre d'affaires et taxes assimilées, de l'impôt sur le revenu ou de l'impôt sur les sociétés, le supplément de taxes sur le chiffre d'affaires et taxes assimilées afférent à un exercice donné est déduit, pour l'assiette de l'impôt sur le revenu ou de l'impôt sur les sociétés, des résultats du même exercice, sauf demande expresse des contribuables, formulée dans le délai qui leur est imparti pour répondre à la proposition de rectification. Dans ce dernier cas, la prescription est réputée interrompue, au sens des articles L. 76 et L. 189, à hauteur des bases de l'impôt sur le revenu ou de l'impôt sur les sociétés notifiées avant déduction du supplément de taxes sur le chiffre d'affaires et taxes assimilées.
+
+Toutefois, lorsque la taxe sur la valeur ajoutée rappelée est afférente à une opération au titre de laquelle la taxe due peut être totalement ou partiellement déduite par le redevable lui-même, les dispositions prévues au premier alinéa ne s'appliquent pas au montant de la taxe déductible.
+
+Les entreprises soumises à l'impôt sur les sociétés peuvent, dans la mesure où le bénéfice correspondant aux rectifications effectuées est considéré comme distribué, par application des articles 109 et suivants du code général des impôts, à des associés ou actionnaires dont le domicile ou le siège est situé en France, demander que l'impôt sur le revenu supplémentaire dû par les bénéficiaires en raison de cette distribution soit établi sur le montant du rehaussement soumis à l'impôt sur les sociétés diminué du montant de ce dernier impôt.
+
+Lorsque les associés ou actionnaires sont domiciliés ou ont leur siège hors de France, la retenue à la source sur le revenu des capitaux mobiliers due en raison de cette distribution par application des dispositions du 2 de l'article 119 bis du code précité, est, à la demande des entreprises, établie sur le montant de la rectification soumis à l'impôt sur les sociétés, diminué du montant de ce dernier impôt. En outre, le montant de cette retenue à la source constitue un crédit d'impôt déductible de l'impôt sur le revenu dû par les bénéficiaires.
+
+Les demandes que les contribuables peuvent présenter au titre des troisième et quatrième alinéas doivent être faites au plus tard dans le délai de trente jours consécutif à la réception de la réponse aux observations prévue à l'article L. 57 ou, à défaut, d'un document spécifique les invitant à formuler lesdites demandes.
+
+L'imputation prévue aux troisième et quatrième alinéas est soumise à la condition que les associés ou actionnaires reversent dans la caisse sociale les sommes nécessaires au paiement des taxes sur le chiffre d'affaires et des taxes assimilées, de l'impôt sur les sociétés et de la retenue à la source sur les revenus de capitaux mobiliers se rapportant aux sommes qui leur ont été distribuées.
+
+En cas de contrôle d'un membre d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services, le premier alinéa du présent article s'applique à ce membre.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 septies E 1, 2 · Décret 54-1073 1954-11-04 ART. 3 I, II (LOI 54-809 1954-08-14 ART. UNIQUE) · LOI 59-1472 1959-12-28 ART. 19 I, ART. 20 · Loi n°59-1472 du 28 décembre 1959 - art. 20, v. init · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+#### Article L79
+
+Les dispositions de l'article L. 77 sont applicables, dans les mêmes conditions, en cas de vérifications séparées des taxes sur les biens et services et de l'impôt sur le revenu ou de l'impôt sur les sociétés.
+
+Toutefois, l'imputation prévue en ce qui concerne les taxes sur les biens et services n'est effectuée que si la vérification des bases de ces taxes est achevée avant celle des bases des deux autres impôts.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1649 septies E 4 · Décret 54-1073 1954-11-04 ART. 3 IV (LOI 54-809 1954-08-14 ART. UNIQUE) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
+
 #### Article L80
 
 L'administration peut effectuer toutes les compensations entre l'impôt sur le revenu, l'impôt sur les sociétés, la contribution prévue à l'article 234 nonies code général des impôts, la taxe d'apprentissage, la taxe sur les salaires, la cotisation perçue au titre de la participation des employeurs à l'effort de construction, établis au titre d'une même année.
@@ -1464,6 +2004,23 @@ Des compensations peuvent être pratiquées dans les mêmes conditions en ce qui
 Les compensations de droits sont opérées dans les mêmes conditions au profit du contribuable qui a fait l'objet d'une rectification lorsqu'il démontre qu'une taxation excessive a été établie à son détriment ou lorsque la rectification fait apparaître une double imposition.
 
 > CGI 1649 quinquies C · Edition du 1er janvier 2005 · LOI 48-809 1948-05-13 ART. 23 2 · LOI 59-1454 1959-12-26 ART. 86 (AL. 3) · LOI 59-1472 1959-12-28 ART. 1, ART. 3 · Loi n°59-1472 du 28 décembre 1959 - art. 1, v. init
+
+#### Article L80-0 A
+
+Tout montant déclaré et acquitté auprès de l'administration des douanes et droits indirects au titre de la taxe sur la valeur ajoutée à laquelle est soumise une importation et qui n'a pas été déduit par le redevable fait l'objet d'une compensation avec les montants qui auraient dû être déclarés auprès de l'administration des finances publiques et relevant de l'une des catégories suivantes :
+
+1° Tout supplément de taxe sur la valeur ajoutée à laquelle est soumise cette importation, sauf lorsque l'importation intervient dans le cadre d'une vente à distance de biens importés au sens de l'article L. 211-140 du code des impositions sur les biens et services ;
+
+2° Tout supplément de taxe sur la valeur ajoutée à laquelle est soumise une vente à distance de biens importés, lorsque l'importation intervient dans le cadre de cette vente à distance.
+
+Le présent article est applicable y compris lorsque le redevable de la taxe sur la valeur ajoutée à laquelle est soumise l'importation n'est pas la personne pour le compte de laquelle a été déclarée et acquittée la taxe sur la valeur ajoutée auprès de l'administration des douanes et droits indirects. Dans ce cas, cette autre personne est réputée avoir acquitté la taxe au nom et pour le compte du redevable.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 #### Article L80 A
 
@@ -1620,6 +2177,29 @@ La décision d'appliquer les majorations et amendes prévues aux articles 1729, 
 ## Chapitre I bis : Le droit d'enquête
 
 
+### Article L80 F
+
+Pour rechercher les manquements aux règles de facturation auxquelles sont soumis les assujettis à la taxe sur la valeur ajoutée en application des dispositions de la sous-section 2 de la section 2 du chapitre VI du titre Ier du livre II du code des impositions sur les biens et services ainsi qu'aux dispositions adoptées par les Etats membres pour l'application des articles 217 à 248 de la directive 2006/112/CE du Conseil, du 28 novembre 2006, les agents des impôts ayant au moins le grade de contrôleur peuvent se faire présenter les factures, la comptabilité matière ainsi que les livres, les registres et les documents professionnels pouvant se rapporter à des opérations ayant donné ou devant donner lieu à facturation et procéder à la constatation matérielle des éléments physiques de l'exploitation.
+
+Ils peuvent également, lorsque l'authenticité de l'origine, l'intégrité du contenu et la lisibilité des factures sont assurées par les contrôles prévus au I bis de l'article L. 102 B du présent livre, accéder à l'ensemble des informations, documents, données, traitements informatiques ou systèmes d'information constitutifs de ces contrôles et à la documentation décrivant leurs modalités de réalisation.
+
+Aux fins des deux premiers alinéas, ils peuvent avoir accès de 8 heures à 20 heures et durant les heures d'activité professionnelle de l'assujetti aux locaux à usage professionnel, à l'exclusion des parties de ces locaux affectées au domicile privé, ainsi qu'aux terrains et aux entrepôts. Ils ont également accès aux moyens de transport à usage professionnel et à leur chargement.
+
+Les agents de l'administration peuvent obtenir ou prendre copie, par tout moyen et sur tout support, des pièces se rapportant aux opérations ayant donné ou devant donner lieu à facturation. Si les contrôles prévus au I bis de l'article L. 102 B du présent livre sont effectués sous forme électronique, les assujettis sont tenus de les présenter sous cette forme. Les agents de l'administration peuvent prendre copie des informations ou documents de ces contrôles et de leur documentation par tout moyen et sur tout support.
+
+Ils peuvent recueillir sur place ou sur convocation des renseignements et justifications. Ces auditions donnent lieu à l'établissement de comptes rendus d'audition.
+
+L'enquête définie au présent article ne relève pas des procédures de contrôle de l'impôt prévues aux articles L. 10 à L. 47 A.
+
+En outre, chaque intervention fait l'objet d'un procès-verbal relatant les opérations effectuées.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ### Article L80 FA
 
 Les agents de l'administration peuvent intervenir de manière inopinée dans les locaux professionnels des entreprises émettrices et réceptrices des factures et, s'il y a lieu, dans les locaux professionnels des prestataires de services de télétransmission des factures pour contrôler la conformité du fonctionnement du système de télétransmission des factures et de la procédure de signature électronique avancée aux conditions fixées par décret.
@@ -1640,6 +2220,32 @@ Lorsque la première intervention se déroule en l'absence de l'assujetti ou, lo
 
 > Loi n°92-677 du 17 juillet 1992 - art. 106 () JORF 19 juillet 1992, art. 121 : en vigueur le 1er janvier 1993 · Décret 93-1095 1993-09-16
 
+### Article L80 H
+
+A l'issue de l'enquête prévue à l'article L. 80 F, les agents de l'administration établissent un procès-verbal consignant les manquements constatés ou l'absence de tels manquements. La liste des documents dont une copie a été délivrée lui est annexée s'il y a lieu.
+
+Le procès-verbal est établi dans les trente jours qui suivent la dernière intervention sur place ou la dernière convocation. Il est signé par les agents de l'administration ainsi que par l'assujetti ou son représentant, qui peut faire valoir ses observations dans un délai de trente jours. Celles-ci sont portées ou annexées au procès-verbal. En cas de refus de signer, mention en est faite au procès-verbal. Une copie de celui-ci est remise à l'intéressé.
+
+Les constatations du procès-verbal ne peuvent être opposées à cet assujetti ainsi qu'aux tiers concernés par la facturation que dans le cadre des procédures de contrôle mentionnées à l'article L. 47 au regard des impositions de toute nature et de la procédure d'enquête prévue à l'article L. 80 F. Elles peuvent être invoquées lorsqu'est demandée la mise en oeuvre des procédures de visite et de saisie mentionnées aux articles L. 16 B et L. 38. La mise en oeuvre du droit d'enquête ne peut donner lieu à l'application d'amendes hormis celles prévues aux 1,2 et 3 du I et au II de l'article 1737 du code général des impôts et, en cas de méconnaissance des obligations relatives aux registres mentionnés à l'article L. 216-41du code des impositions sur les biens et services, à l'article 1788 A du code général des impôts.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+### Article L80 I
+
+Les agents des douanes, ayant au moins le grade de contrôleur, peuvent disposer du droit d'enquête prévu aux articles L. 80 F à L. 80 H pour rechercher les manquements à l'application des règles de facturation afférentes aux acquisitions et livraisons, entrant dans le champ d'application de la taxe sur la valeur ajoutée, effectuées avec des Etats membres de l'Union européenne. Ils peuvent également disposer de ce droit d'enquête afin d'effectuer les recherches requises pour l'octroi et le renouvellement de l'agrément prévu à l'article L. 215-40 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°95-1282 du 11 décembre 1995 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ### Article L80 J
 
 Pour prévenir les manquements aux règles de facturation visées à l'article L. 80 I, les agents des douanes peuvent, dans le cadre des dispositions des articles 60 à 60-10 et 61 du code des douanes, procéder au contrôle des moyens de transport à usage professionnel et de leur chargement et se faire présenter les documents professionnels de toute nature en la possession du conducteur.
@@ -1653,6 +2259,34 @@ Ils peuvent se faire assister lors de ces contrôles par des agents de la direct
 ## Chapitre I ter : Le droit de contrôle des entrepôts
 
 
+### Article L80 K
+
+Pour rechercher les manquements aux obligations et formalités spécifiques au régime fiscal autorisé d'exonération de taxe sur la valeur ajoutée au sens de l'article L. 211-59 du code des impositions sur les biens et services, les agents des impôts ou des douanes ayant au moins le grade de contrôleur peuvent, dans les conditions et selon les modalités prévues aux articles L. 80 F et L. 80 G, se faire présenter les registres et les factures, ainsi que tous les documents pouvant se rapporter aux biens placés ou destinés à être placés dans un tel régime et aux opérations et prestations afférentes à ces biens. Ils peuvent également procéder à la constatation matérielle des éléments physiques de l'exploitation.
+
+Lorsque les registres sont tenus au moyen de systèmes informatisés, l'intervention porte sur l'ensemble des informations, données et traitements informatiques qui concourent directement ou indirectement à leur élaboration et à celle des déclarations rendues obligatoires en cas de cessation du régime d'exonération de taxe sur la valeur ajoutée ainsi que sur la documentation relative aux analyses, à la programmation et à l'exécution des traitements. Les agents des impôts et des douanes peuvent procéder à cette intervention selon les modalités prévues au II de l'article L. 47 A.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
+### Article L80 L
+
+A l'issue des opérations de contrôle, les agents de l'administration établissent un procès-verbal consignant les constatations opérées dans les conditions et délais fixés à l'article L. 80 H.
+
+L'interdiction d'accès aux lieux cités à l'article L. 80 F, l'opposition à la présentation ou à l'examen des documents dont la tenue ou la conservation est obligatoire et aux constatations matérielles et à la mise en oeuvre du contrôle dans les conditions prévues au II de l'article L. 47 A ainsi que l'absence de respect des obligations comptables mentionnées au 1° de l'article L. 216-45 du code des impositions sur les biens et services entraînent le retrait de l'autorisation prévue au premier alinéa de l'article L. 211-59 du même code. Ce retrait est notifié à l'intéressé à l'issue du délai de trente jours prévu à l'article L. 80 H.
+
+Les conséquences de ce retrait d'autorisation sont opposées à l'intéressé et aux redevables mentionnés par les dispositions du paragraphe 3 de la sous-section 5 de la section 1 du chapitre V du titre Ier du livre II du code des impositions sur les biens et services, au regard d'impositions de toute nature, dans le cadre des procédures de rectification mentionnées aux articles L. 55 et suivants, sauf pour l'application de l'amende prévue au b du 1, au b du 2 et au 3 de l'article 1788 A du code général des impôts.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ## Chapitre I quater : Procédure d'imposition contradictoire en matière de contributions indirectes
 
 
@@ -1662,8 +2296,165 @@ Ils peuvent se faire assister lors de ces contrôles par des agents de la direct
 ## Chapitre Ier sexies : Le droit de contrôle en matière de détention de logiciels ou de systèmes de caisse
 
 
+### Article L80 O
+
+I. - Les agents de l'administration fiscale ayant au moins le grade de contrôleur peuvent intervenir de manière inopinée, entre 8 heures et 20 heures ou, en dehors de ces heures, durant les heures d'activité, dans les locaux professionnels d'une personne assujettie à la taxe sur la valeur ajoutée, à l'exclusion des parties de ces locaux affectées au domicile privé, afin de :
+
+1° Vérifier la détention par l'assujetti du certificat permettant d'attester, pour chacun des procédés d'enregistrement des opérations qu'elle détient, du respect des obligations résultant de l'article L. 216-48 du code des impositions sur les biens et services ;
+
+2° Se faire présenter les terminaux ou les systèmes de paiement électronique utilisés par l'assujetti pour encaisser les paiements de ses clients, que ces terminaux soient reliés ou non à une caisse enregistreuse, et en relever les références ainsi que l'identifiant des comptes bancaires sur lesquels sont versés les fonds encaissés.
+
+II. - Au début de leur intervention, les agents de l'administration fiscale mentionnés au I du présent article remettent un avis d'intervention à l'assujetti ou, lorsque l'assujetti est une personne morale, à son représentant.
+
+Lorsque l'intervention se déroule en l'absence de l'assujetti ou de son représentant, l'avis d'intervention est remis à la personne recevant les agents de l'administration fiscale.
+
+III. - A l'issue de l'intervention, un procès-verbal est signé par les agents de l'administration fiscale ainsi que par l'assujetti ou, lorsque l'assujetti est une personne morale, par son représentant ou, en l'absence de ces derniers, par la personne ayant reçu les agents. En cas de refus de signer, mention en est faite au procès-verbal. Une copie de celui-ci est remise à l'assujetti ou à son représentant. En leur absence, une copie est remise à la personne ayant reçu les agents et une seconde copie est transmise à l'assujetti ou son représentant.
+
+Le procès-verbal consigne :
+
+1° Les références des logiciels ou des systèmes de caisse détenus par l'assujetti ainsi que les éventuels manquements à l'obligation de détention du certificat mentionné à l'article L. 216-48 du code des impositions sur les biens et services.
+
+Lorsque les agents de l'administration fiscale mentionnés au I du présent article constatent un manquement à cette obligation, le procès-verbal mentionne les dispositions du deuxième alinéa de l'article 1770 duodecies du code général des impôts et informe l'assujetti qu'il dispose d'un délai de trente jours pour formuler ses observations et, le cas échéant, pour fournir le certificat mentionné à l'article L. 216-48 du code des impositions sur les biens et services. Les observations de l'assujetti sont annexées au procès-verbal. Si l'intéressé apporte les justificatifs demandés dans le délai imparti, l'amende prévue à l'article 1770 duodecies dudit code n'est pas appliquée.
+
+Si l'assujetti, son représentant ou la personne ayant reçu les agents refuse l'intervention des agents de l'administration fiscale, ceux-ci en dressent procès-verbal et appliquent cette amende ;
+
+2° Les références des terminaux ou des systèmes de paiement électronique détenus par l'assujetti ainsi que les identifiants des comptes bancaires sur lesquels sont versés les fonds encaissés.
+
+Si l'assujetti, son représentant ou la personne présente refuse l'intervention des agents de l'administration fiscale ou s'abstient de leur présenter tout ou partie des terminaux ou des systèmes de paiement électronique dont il dispose, les agents en dressent procès-verbal et appliquent l'amende prévue à l'article 1770 quaterdecies du même code.
+
+IV. - L'intervention des agents de l'administration fiscale sur le fondement du présent article ne relève pas des procédures de contrôle de l'impôt régies par les articles L. 10 à L. 54 A du présent code.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
+
 ## Chapitre Ier septies : Injonction de mise en conformité fiscale
 
+
+### Article L80 P
+
+I.-Lorsqu'ils constatent qu'un assujetti à la taxe sur la valeur ajoutée non établi dans l'Union européenne et fournissant des services par voie électronique, au sens de l'article L. 211-145 du code des impositions sur les biens et services, par l'intermédiaire d'une interface en ligne, au sens du m de l'article 3 du règlement (UE) 2022/2065 du Parlement européen et du Conseil du 19 octobre 2022 relatif à un marché unique des services numériques et modifiant la directive 2000/31/ CE (règlement sur les services numériques), ne déclare pas la taxe sur la valeur ajoutée due en France, en violation de l'article L. 211-146 du même code et, de manière répétée, ne s'en acquitte pas, des agents habilités de l'administration fiscale ayant au moins le grade d'inspecteur des finances publiques adressent à l'auteur de ces manquements une demande motivée de se conformer à ses obligations dans un délai de trente jours.
+
+A défaut de réponse ou de mise en conformité à l'expiration de ce délai, ces agents adressent à l'auteur des manquements une mise en demeure de se conformer à ses obligations dans un délai de trente jours et l'informent des dispositions du II du présent article.
+
+II.-Lorsque l'auteur des manquements ne peut être identifié ou qu'il ne se conforme pas à ses obligations dans le délai fixé par cette mise en demeure, l'administration peut, en leur notifiant les adresses électroniques des interfaces en ligne :
+
+1° Demander à tout fournisseur de moteur de recherche en ligne, au sens du j de l'article 3 du règlement (UE) 2022/2065 du Parlement européen et du Conseil du 19 octobre 2022 précité, de cesser le classement de ces interfaces en ligne pour une durée de quatre mois, renouvelable une fois ;
+
+2° Demander à tout fournisseur de comparateur en ligne de cesser le référencement de ces interfaces en ligne pour une durée de quatre mois, renouvelable une fois ;
+
+3° Demander à toute personne mentionnée aux 1 et 2 du I de l'article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique de prendre toute mesure utile destinée à en limiter l'accès pour une durée de quatre mois, renouvelable une fois.
+
+Pour l'application du présent article, un comparateur en ligne s'entend de tout service de communication au public en ligne consistant en la fourniture d'informations permettant la comparaison des prix et des caractéristiques de biens et de services proposés par des professionnels.
+
+Les mesures prévues aux 1° à 3° du présent II sont mises en œuvre dans un délai fixé par l'administration, qui ne peut être inférieur à quarante-huit heures.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+### Article L80 PA
+
+I. - A. - Sont soumis aux dispositions du présent article, quel que soit leur lieu d'établissement, les entreprises qui, en qualité d'opérateurs de plateforme en ligne, mettent en relation à distance, par voie électronique, des personnes en vue de la vente d'un bien, de la fourniture d'un service ou de l'échange ou du partage d'un bien ou d'un service.
+
+B. - Sont soumis aux dispositions du présent article, lorsqu'elles sont situées en France pour les besoins de la taxe sur la valeur ajoutée en application des dispositions du livre II du code des impositions sur les biens et services :
+
+1° Les livraisons de biens ou prestations de services effectuées par l'intermédiaire d'un opérateur de plateforme en ligne à destination de personnes non assujetties ;
+
+2° Des importations de biens effectuées dans le cadre de l'exercice d'une activité par l'intermédiaire d'une plateforme en ligne.
+
+II. - Lorsqu'il existe des présomptions qu'un assujetti, quel que soit son lieu d'établissement, son domicile ou sa résidence habituelle, qui se soustrait à ses obligations en France en matière de déclaration ou de paiement de la taxe sur la valeur ajoutée à laquelle sont soumises les opérations mentionnées au B du II, l'administration peut signaler cet assujetti à l'opérateur de la plateforme en ligne, afin que celui-ci puisse prendre les mesures de nature à permettre à cet assujetti de régulariser sa situation.
+
+L'opérateur de plateforme en ligne notifie à l'administration les mesures prises au titre du présent II.
+
+III. - Si les présomptions persistent après un délai d'un mois à compter de la notification prévue au second alinéa du II ou, à défaut d'une telle notification, à compter du signalement prévu au premier alinéa du même II, l'administration peut mettre en demeure l'opérateur de plateforme en ligne de prendre des mesures supplémentaires ou, à défaut, d'exclure l'assujetti concerné de la plateforme en ligne.
+
+L'opérateur de plateforme en ligne notifie à l'administration les mesures prises au titre du présent III.
+
+IV. - En l'absence de mise en œuvre des mesures ou de l'exclusion mentionnées au III après un délai d'un mois à compter de la notification prévue au second alinéa du III ou, à défaut d'une telle notification, à compter de la mise en demeure prévue au premier alinéa du même III, l'article L. 217-8 du code des impositions sur les biens et services est applicable.
+
+V. - Les modalités d'application du présent article sont définies par arrêté du ministre chargé du budget.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12 · Code général des impôts, CGI. - art. 283 bis, sauf IV (VT) · Code général des impôts, CGI. - art. 293 A ter, sauf IV (VT)
+
+### Article L80 PB
+
+I. - Les prestataires de services de paiement mentionnés au I de l'article L. 521-1 du code monétaire et financier, à l'exception des prestataires de services d'information sur les comptes, et les offices de chèques postaux tiennent un registre détaillé des bénéficiaires et des paiements correspondant aux services de paiement définis aux 3° à 6° du II de l'article L. 314-1 du même code qu'ils fournissent.
+
+ Ce registre est tenu sous format électronique et conservé pendant une période de trois années civiles à compter de la fin de l'année civile de la date de paiement.
+
+ Sont soumis à l'obligation prévue au premier alinéa du présent I les prestataires de paiement :
+
+ 1° Dont le siège social est situé en France ou qui, n'ayant pas de siège social conformément à leur droit national, y ont leur administration centrale ;
+
+ 2° Ou qui ont en France un agent, y détiennent une succursale ou y fournissent des services de paiement.
+
+ Les prestataires de services de paiement sont soumis à l'obligation prévue au même premier alinéa lorsque, au cours d'un trimestre civil, ils fournissent des services de paiement correspondant à plus de vingt-cinq paiements transfrontaliers destinés au même bénéficiaire.
+
+ Pour les besoins de l'avant-dernier alinéa du présent I, le nombre de paiements transfrontaliers est calculé sur la base des services de paiement fournis par le prestataire de services de paiement par Etat membre de l'Union européenne et par identifiant mentionné aux 5° et 6° du II du présent I. Lorsque le prestataire de services de paiement dispose d'informations indiquant que le bénéficiaire dispose de plusieurs identifiants, le calcul est effectué par bénéficiaire. Ce calcul inclut également les paiements pour lesquels le prestataire de services de paiement a été dispensé de tenir un registre en application de l'article L. 80 PC.
+
+ II. - Pour l'application du présent article :
+
+ 1° Constitue un paiement l'opération définie au I de l'article L. 133-3 du code monétaire et financier.
+
+ Constitue également un paiement la transmission de fonds, définie comme le service pour lequel les fonds sont reçus de la part d'un payeur, sans création d'un compte de paiement au sens du I de l'article L. 314-1 du même code au nom du payeur ou du bénéficiaire, à la seule fin de transférer un montant correspondant vers un bénéficiaire ou un autre prestataire de services de paiement agissant pour le compte du bénéficiaire, et pour lequel ou pour lequel de tels fonds sont reçus pour le compte du bénéficiaire et mis à la disposition de celui-ci ;
+
+ 2° Constitue un paiement transfrontalier un paiement pour lequel le payeur se trouve dans un Etat membre de l'Union européenne et le bénéficiaire se situe dans un autre Etat membre de l'Union européenne ou dans un Etat ou territoire tiers ;
+
+ 3° Un payeur est une personne physique ou morale, titulaire d'un compte de paiement, qui autorise un ordre de paiement à partir de ce compte ou, en l'absence de compte de paiement, la personne physique ou morale donnant un ordre de paiement ;
+
+ 4° Un bénéficiaire est une personne physique ou morale qui est le destinataire prévu de fonds ayant fait l'objet d'une opération de paiement ;
+
+ 5° Le payeur est réputé se trouver dans l'Etat membre de l'Union européenne correspondant :
+
+ a) Au numéro de compte bancaire international de son compte de paiement ou à tout autre identifiant qui l'identifie et donne le lieu où il se trouve ;
+
+ b) A défaut de tels identifiants, au code d'identification des banques ou à tout autre code d'identification d'entreprise qui identifie le prestataire de services de paiement agissant en son nom et donne le lieu où il se trouve ;
+
+ 6° Le bénéficiaire est réputé se trouver dans l'Etat membre de l'Union européenne, l'Etat ou le territoire tiers correspondant :
+
+ a) Au numéro de compte bancaire international de son compte de paiement ou à tout autre identifiant qui l'identifie et donne le lieu où il se trouve ;
+
+ b) A défaut de tels identifiants, au code d'identification des banques ou à tout autre code d'identification d'entreprise qui identifie son prestataire de services de paiement et donne le lieu où il se trouve ;
+
+ 7° Les références aux territoires des Etats membres de l'Union européenne s'entendent, s'agissant de la France, du territoire métropolitain, de La Réunion et du territoire de la Guadeloupe et de la Martinique.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12 · Code général des impôts, CGI. - art. 286 sexies (VT)
+
+### Article L80 PC
+
+I. - Lorsque, pour un paiement donné, au moins l'un des prestataires de services de paiement du bénéficiaire ayant fourni le service de paiement se trouve dans un Etat membre de l'Union européenne, l'obligation prévue au I de l'article L. 80 PB ne s'applique pas au prestataire de services de paiement du payeur.
+
+ Pour les besoins du premier alinéa du présent I, le prestataire de services de paiement du bénéficiaire est réputé se trouver dans l'Etat ou le territoire déterminé par son code d'identification des banques ou par tout autre code d'identification d'entreprise qui identifie sans équivoque le prestataire de services de paiement et le lieu où il se situe.
+
+ Pour savoir s'il tient un registre des paiements transfrontaliers à destination des Etats et territoires tiers, le prestataire de services de paiement du payeur inclut dans le calcul du seuil des vingt-cinq paiements transfrontaliers chacun de ces paiements destinés au même bénéficiaire.
+
+ II. - Les prestataires de services de paiement soumis à l'obligation prévue au I de l'article L. 80 PB transmettent à l'administration fiscale, au plus tard à la fin du mois suivant le trimestre civil auquel les données de paiement se rapportent, les informations figurant au prévu au I du même article L. 80 PB.
+
+ III. - Un décret en Conseil d'Etat fixe les modalités d'application de l'article L. 80 PB et du présent article. Ce décret détermine notamment les informations qui doivent figurer sur le registre détaillé des bénéficiaires et des paiements ainsi que leurs modalités de transmission à l'administration fiscale.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 12
 
 ## Chapitre Ier octies : Le droit de contrôle de certaines obligations prévues au code monétaire et financier
 
@@ -2092,6 +2883,20 @@ Les établissements de crédit, les établissements de monnaie électronique, le
 
 > LOI n°2013-100 du 28 janvier 2013 - art. 24
 
+#### 19° : Tenues de registres pour les besoins de la taxe sur la valeur ajoutée Obligations du titulaire de l'entrepôt fiscal
+
+
+##### Article L96 B
+
+Toute personne soumise à l'obligation de tenir un registre mentionné à l'article L. 216-41 du code des impositions sur les biens et services présente ce dernier à l'administration sur sa demande.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 #### 20° : Intermédiaires pour des instruments financiers à terme
 
 
@@ -2348,6 +3153,65 @@ Les modalités d'application du présent article sont fixées par décret.
 ## Chapitre II bis : Obligation et délais de conservation des documents
 
 
+### Article L102 B
+
+I. – Les livres, registres, documents ou pièces sur lesquels peuvent s'exercer les droits de communication, d'enquête et de contrôle de l'administration sont conservés pendant un délai de dix ans à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis.
+
+Lorsqu'ils sont établis ou reçus sur support informatique, ces livres, registres, documents ou pièces sont conservés sous cette forme pendant le délai prévu au premier alinéa du présent I.
+
+Sans préjudice du même premier alinéa, lorsque les documents et pièces sont établis ou reçus sur support papier, ils peuvent être conservés sur support informatique ou sur support papier, pendant une durée égale au délai prévu au même premier alinéa. Les modalités de numérisation des factures papier sont fixées par arrêté du ministre chargé du budget.
+
+Les pièces justificatives relatives à des opérations ouvrant droit à une déduction en matière de taxes sur les biens et services sont conservées pendant le délai prévu au premier alinéa.
+
+Les registres tenus en application de l'article L. 216-44 du code des impositions sur les biens et services sont conservés pendant dix ans à compter du 31 décembre de l'année de l'opération. Un décret détermine les conditions dans lesquelles ces registres sont transmis ou mis à disposition de l'administration.
+
+I bis. - (Abrogé).
+
+II. – Lorsqu'ils ne sont pas déjà mentionnés aux I ou I bis, les informations, données ou traitements soumis au contrôle prévu au IV de l'article L. 13 sont conservés sur support informatique jusqu'à l'expiration du délai prévu au premier alinéa de l'article L. 169. La documentation relative aux analyses, à la programmation et à l'exécution des traitements est conservée jusqu'à l'expiration de la troisième année suivant celle à laquelle elle se rapporte.
+
+**Notes :**
+
+> Conformément aux I et II de l'article 36 de la loi n° 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction issue du I de l'article 36 précité ainsi que de l'ordonnance n° 2025-1247 du 17 décembre 2025, s'appliquent aux documents et aux pièces dont le délai de conservation expire après le 1*er* janvier 2027.
+>
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13 · LOI n°2026-534 du 25 juin 2026 - art. 36 (V) · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+### Article L102 B bis
+
+La conservation des factures est assurée dans des conditions déterminées par l'assujetti qui assurent, depuis l'émission jusqu'à l'expiration de la période de conservation, l'authenticité de leur origine, l'intégrité de leur contenu et leur lisibilité.
+
+Un décret détermine des procédés techniques et procédures qui sont réputés remplir ces conditions.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+### Article L102 C
+
+Pour l'application des dispositions de l'article L. 102 B, les factures émises par les assujettis ou, en leur nom et pour leur compte, par leur client ou par un tiers, ainsi que toutes les factures qu'ils ont reçues, doivent être stockées sur le territoire français, lorsque ce stockage n'est pas effectué par voie électronique garantissant un accès immédiat, complet et en ligne aux données concernées.
+
+Les assujettis ne peuvent stocker les factures transmises par voie électronique dans un pays non lié à la France par une convention prévoyant une assistance mutuelle ou n'offrant pas un droit d'accès en ligne immédiat, de téléchargement et d'utilisation de l'ensemble des données concernées.
+
+Les assujettis sont tenus de déclarer, en même temps que leur déclaration de résultats ou de bénéfices, le lieu de stockage de leurs factures ainsi que toute modification de ce lieu lorsque celui-ci est situé hors de France.
+
+Tout assujetti stockant ses factures par voie électronique sur le territoire français ou sur le territoire d'un autre Etat membre de l'Union européenne ou d'un pays lié à la France par une convention prévoyant une assistance mutuelle s'assure que l'administration a, à des fins de contrôle, un accès en ligne permettant le téléchargement et l'utilisation des données stockées.
+
+A des fins de contrôle, les autorités compétentes des Etats membres de l'Union européenne ont un droit d'accès par voie électronique, de téléchargement et d'utilisation des factures émises ou reçues, stockées sur le territoire français par ou pour le compte d'un assujetti qui est redevable de la taxe sur la valeur ajoutée dans ces Etats membres ou qui y est établi.
+
+Un décret en Conseil d'Etat détermine et fixe les conditions et modalités d'application du présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
+
 ### Article L102 D
 
 Pour l'application de l'article L. 96 J, les codes, données, traitements ainsi que la documentation doivent être conservés jusqu'à l'expiration de la troisième année suivant celle au cours de laquelle le logiciel ou le système de caisse a cessé d'être diffusé.
@@ -2552,6 +3416,19 @@ L'administration fiscale peut rendre publiques les informations suivantes relati
 ### Section II : Dérogations à la règle du secret professionnel
 
 
+#### Article L113
+
+Des dérogations à la règle du secret professionnel sont établies au profit d'administrations et autorités administratives, collectivités, services, organismes publics et autres personnes dans les cas prévus à la présente section.
+
+Ceux qui bénéficient de ces dérogations en application des articles L. 123, L. 124, L. 127, L. 130, L. 135, L. 135 B, L. 135 C, L. 135 D, L. 135 F, L. 135 H, L. 135 I, L. 135 J, L. 135 O, L. 135 ZD, L. 135 ZH, L. 136, L. 136 A, L. 139 A, L. 152, L. 152 A, L. 154, L. 158, L. 158 A, L. 163, L. 166 D et L. 166 F sont eux-mêmes soumis au secret professionnel dans les termes des articles 226-13 et 226-14 du code pénal.
+
+**Notes :**
+
+> Conformément au V de l'article 2 de la loi n° 2026-1072 du 21 novembre 2026, ces dispositions, dans leur rédaction issue du II de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1651 4 (2ème phrase) · CGI 2006 (al. dernier 2ème phrase) · CGI 2014 bis (2ème phrase) · CGI 2016 quater A (2ème al.) · CGI 2016 ter (2ème al.) · CGI 2019 (2ème phrase)
+
 #### I : Dérogations en matière d'assistance fiscale internationale
 
 
@@ -2629,6 +3506,19 @@ Les agents du crédit d'équipement des petites et moyennes entreprises peuvent 
 Les fonctionnaires chargés des fonctions de commissaire du Gouvernement auprès d'un conseil de l'ordre des experts-comptables ou des commissions mentionnées aux articles 42 bis et 49 bis de l'ordonnance n° 45-2138 du 19 septembre 1945 modifiée portant institution de l'ordre des experts-comptables et réglementant le titre et la profession d'expert-comptable peuvent recevoir de l'administration des impôts communication des renseignements nécessaires à l'accomplissement de leurs missions. Ces fonctionnaires peuvent communiquer indifféremment aux instances mentionnées ci-dessus ainsi qu'aux instances disciplinaires de l'ordre, les renseignements nécessaires à ces organismes pour se prononcer en connaissance de cause sur les demandes et sur les plaintes dont ils sont saisis ou sur les dossiers dont ils se saisissent concernant l'inscription au tableau et la discipline professionnelle. Ils peuvent également communiquer aux conseils, aux commissions et aux instances disciplinaires mentionnés au présent article les informations nécessaires à l'engagement de poursuites pour l'exercice illégal de la profession d'expert-comptable.
 
 > CGI 2015 · LOI 47-520 1947-03-21 ART. 5 · LOI n°2026-534 du 25 juin 2026 - art. 9
+
+##### Article L122
+
+Lorsque des contribuables réclament à l'Etat, aux départements, aux communes ou aux établissements publics autres que les établissements à caractère industriel et commercial des indemnités ou dommages-intérêts dont le montant dépend de leurs bénéfices ou revenus ou de la valeur de leurs biens, les collectivités publiques intéressées ainsi que les experts appelés à fournir un rapport sur ces demandes d'indemnités ou de dommages-intérêts peuvent recevoir de l'administration des impôts ou de l'administration des douanes et droits indirects communication des déclarations produites et des évaluations fournies par ces contribuables pour l'établissement ou la liquidation de l'un quelconque des impôts ou taxes prévus au code général des impôts ou au code des impositions sur les biens et services, à l'exception des droits perçus à l'occasion de mutations à titre gratuit.
+
+Sous réserve des dispositions particulières prévues en matière d'expropriation, ces déclarations et évaluations sont opposables aux demandeurs dans la mesure où elles sont antérieures au fait sur lequel se fonde leur demande.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 2016 quater B · Décret n°94-900 du 17 octobre 1994 · LOI 1936-12-31 ART. 41 · Loi 1941-01-13 annexe I art. 143 bis · Loi 62-896 1962-08-04 art. 1 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
 
 ##### Article L123
 
@@ -2765,6 +3655,17 @@ Afin de prévenir la fraude liée au revenu de solidarité active et de lutter c
 
 > LOI n°2026-534 du 25 juin 2026 - art. 3
 
+##### Article L134 E
+
+Pour les besoins de l'accomplissement de leurs missions, les agents des douanes peuvent obtenir la communication, par voie électronique, par la direction générale des finances publiques, des informations nécessaires au contrôle de la condition tenant à la résidence à laquelle est subordonnée l'exonération de taxe sur la valeur ajoutée au bénéfice des voyageurs prévue au 1° de l'article L. 213-15 du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
+
 ##### Article L135
 
 Les fonctionnaires qualifiés du ministère chargé de la marine marchande peuvent recevoir de l'administration des Impôts communication des renseignements relatifs à l'établissement de l'impôt sur les sociétés et de l'impôt sur le revenu nécessaires à la liquidation du prélèvement sur le bénéfice net des chantiers navals institué par la loi n° 51-675 du 24 mai 1951 relative à la construction navale.
@@ -2776,6 +3677,35 @@ Les fonctionnaires qualifiés du ministère chargé de la marine marchande peuve
 En application de l'article L. 6362-1-1 du code du travail, l'administration fiscale et les services chargés du contrôle de l'application de la législation du travail et du contrôle de la formation professionnelle peuvent échanger, spontanément ou sur demande, tous les documents et les informations détenus ou recueillis dans le cadre de leurs missions respectives et utiles à l'exercice de celles-ci.
 
 > LOI n°2026-534 du 25 juin 2026 - art. 38
+
+##### Article L135 D
+
+I. – Les agents de l'administration des impôts et de l'administration des douanes et droits indirects peuvent communiquer aux agents de l'Institut national de la statistique et des études économiques et aux agents des services statistiques ministériels, dans les limites et conditions prévues par la loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques, les renseignements utiles à l'établissement de statistiques.
+
+II. – Les informations communiquées en application du I par les agents de l'administration des impôts et de l'administration des douanes et portant sur les renseignements prévus aux articles L. 232-21 à L. 232-23 du code de commerce ou, pour celles n'en relevant pas, portant sur les comptes annuels déposés en application des articles 53 A, 72, 74 A, 97, 223 et 302 septies A bis du code général des impôts, peuvent l'être également, dans les mêmes limites et conditions, à des fins exclusives de réalisation d'études économiques, aux agents de services de l'Etat chargés de la réalisation d'études économiques. La liste de ces services est définie par arrêté conjoint du ministre chargé de l'économie et du ministre chargé du budget.
+
+III. – L'accès des tiers, à des fins de recherche scientifique, aux informations recueillies à l'occasion des opérations de détermination de l'assiette, de contrôle, de recouvrement ou de contentieux des impôts, droits, taxes et redevances prévus au code général des impôts ou au code des impositions sur les biens et services peut être autorisé par décision du ministre chargé du budget, après avis favorable du comité du secret statistique institué par l'article 6 bis de la loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques.
+
+L'avis du comité du secret statistique est rendu, après consultation des administrations ayant collecté les données concernées par la demande d'accès, en tenant compte :
+
+1° Des enjeux attachés à la protection de la vie privée, à la protection du secret des affaires et au respect du secret professionnel prévu aux articles 226-13 et 226-14 du code pénal ;
+
+2° De la nature et de la finalité des travaux pour l'exécution desquels la demande d'accès est formulée ;
+
+3° De la qualité de la personne qui demande l'accès aux données, de celle de l'organisme de recherche auquel elle est rattachée et des garanties qu'elle présente ;
+
+4° De la disponibilité des données demandées.
+
+L'accès aux informations s'effectue dans des conditions préservant la confidentialité des données.
+
+Les travaux issus de l'exploitation de ces données ne peuvent en aucun cas faire état des personnes auxquelles elles se rapportent ni permettre leur identification.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
 
 ##### Article L135 F
 
@@ -2810,6 +3740,21 @@ II.-Conformément au deuxième alinéa du IV de l'article L. 141-6 du code moné
 
 > Décret n°2008-295 du 1er avril 2008 - art. 1
 
+##### Article L135 J
+
+Afin de procéder à des rapprochements avec le registre national des entreprises, les chambres de métiers et de l'artisanat peuvent se faire communiquer par l'administration fiscale ou par tout autre organisme chargé de son recouvrement et de son contrôle la liste nominative des assujettis à la taxe pour frais de chambres de métiers et de l'artisanat.
+
+Les chambres de métiers et de l'artisanat et l'administration ou tout autre organisme chargé de son recouvrement et de son contrôle peuvent se communiquer mutuellement les informations nécessaires au recensement des assujettis à la taxe pour frais de chambres de métiers et de l'artisanat.
+
+Les dispositions du neuvième alinéa de l'article L. 135 B sont applicables aux informations ainsi transmises.
+
+**Notes :**
+
+> Conformément au V de l'article 2 de la loi n° 2026-1072 du 21 novembre 2026, ces dispositions, dans leur rédaction issue du IV de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-534 du 25 juin 2026 - art. 37 · LOI n°2026-1072 du 21 novembre 2026 - art. 2 (V)
+
 ##### Article L135 JA
 
 L'administration fiscale transmet à l'organisme unique mentionné au deuxième alinéa de l'article L. 123-33 du code de commerce, dans les conditions prévues au 2° de l'article L. 123-50 du même code, les informations nécessaires à l'immatriculation au registre prévu à l'article L. 123-36 dudit code des personnes exerçant une activité occulte, au sens du deuxième alinéa de l'article L. 169 du présent code, et à la radiation des personnes qui ne respectent pas l'obligation prévue au I de l'article 289 A du code général des impôts.
@@ -2834,6 +3779,17 @@ Conformément à l'article L. 214-4 du code de la sécurité intérieure, dans l
 >
 
 > Décret n°2013-464 du 3 juin 2013 - art. 1
+
+##### Article L135 O
+
+Les maires peuvent se faire communiquer par l'administration fiscale les éléments d'information relatifs à la contribution sur les eaux minérales prévue à l'article 1582 du code général des impôts que l'administration fiscale détient.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 13
 
 ##### Article L135 P
 
@@ -3096,6 +4052,17 @@ Pour l'application des articles L. 4231-1 et L. 4231-2 du code de la défense, l
 
 #### III : Dérogations au profit de diverses commissions
 
+
+##### Article L136
+
+La commission des impôts directs et des taxes sur les biens et services prévue à l'article 1651 du code général des impôts ou la Commission nationale des impôts directs et des taxes sur les biens et services prévue à l'article 1651 H du même code peut recevoir des agents des impôts communication des renseignements utiles pour lui permettre de se prononcer sur les désaccords qui lui sont soumis. Ces renseignements peuvent porter sur les éléments de comparaison extraits des déclarations d'autres contribuables.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 2006 (AL. 2 1RE PHRASE) · LOI 1941-01-13 ANNEXE I ART. 143 · LOI 65-566 1965-07-12 ART. 32 (AL. DERNIER) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ##### Article L136 A
 
@@ -3656,6 +4623,17 @@ Les informations recueillies dans le cadre des échanges d'information prévus p
 ## Chapitre IV : Les délais de prescription
 
 
+### Article L168
+
+Les omissions totales ou partielles constatées dans l'assiette de l'impôt, les insuffisances, les inexactitudes ou les erreurs d'imposition peuvent être réparées par l'administration des impôts, par l'administration des douanes et droits indirects ou par les personnes compétentes mentionnées à l'article L. 16 I selon le cas, dans les conditions et dans les délais prévus aux articles L. 169 à L. 189, sauf dispositions contraires du code général des impôts ou du code des impositions sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 1948-12-09 art. 2013 · Décret 1er Germinal AN XIII · Loi 1917-07-31 art. 54 · Loi n°48-1268 du 17 août 1948 - art. 5, v. init · Loi 63-1316 1963-12-27 art. 15 3, art. 16 · Décret n°93-1095 du 16 septembre 1993
+
 ### Section I : Impôts directs et taxes assimilées
 
 
@@ -3831,6 +4809,65 @@ Les omissions ou les erreurs concernant la taxe d'aménagement peuvent être ré
 
 > Ordonnance n°2022-883 du 14 juin 2022 - art. 6
 
+### Section II : Taxes sur les biens et services
+
+
+#### Article L176
+
+Pour les taxes sur les biens et services, le droit de reprise de l'administration s'exerce jusqu'à la fin de la troisième année suivant celle au cours de laquelle la taxe est devenue exigible.
+
+Par exception aux dispositions du premier alinéa, le droit de reprise de l'administration s'exerce jusqu'à la fin de la dixième année qui suit celle au titre de laquelle la taxe est devenue exigible lorsque l'administration a dressé un procès-verbal de flagrance fiscale dans les conditions prévues à l'article L. 16-0 BA au titre d'une année postérieure ou lorsque le contribuable exerce une activité occulte. L'activité occulte est réputée exercée lorsque le contribuable n'a pas déposé dans le délai légal les déclarations qu'il était tenu de souscrire et soit n'a pas fait connaître son activité à l'organisme mentionné au deuxième alinéa de l'article L. 123-33 du code de commerce, soit s'est livré à une activité illicite.
+
+Dans le cas où l'exercice ne correspond pas à une année civile, le délai part du début de la première période sur laquelle s'exerce le droit de reprise en matière d'impôt sur le revenu et d'impôt sur les sociétés et s'achève le 31 décembre de la troisième année suivant celle au cours de laquelle se termine cette période.
+
+En cas de recours au régime de mutualisation du paiement prévu à l'article L. 173-1 du code des impositions sur les biens et services, les premier et deuxième alinéas du présent article ne font pas obstacle à la remise en cause des montants de taxe qui ont concouru à l'exigibilité d'une créance de taxe du payeur de référence sur le Trésor public, dans la limite du montant de cette créance, y compris postérieurement à la cessation du régime de mutualisation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1968 1 (SAUF 4eme LIGNE) · LOI 63-1316 1963-12-27 ART. 15 3 (AL. 1) · LOI 66-10 1966-01-06 ART. 38, ART. 54 · Loi n°66-10 du 6 janvier 1966 - art. 38, v. init · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+#### Article L177
+
+En ce qui concerne la taxe sur la valeur ajoutée déductible en application de l'article L. 221-2 du code des impositions sur les biens et services, les redevables doivent justifier du montant de la taxe déductible et du crédit de taxe dont ils demandent à bénéficier, par la présentation de documents même établis antérieurement à l'ouverture de la période soumise au droit de reprise de l'administration.
+
+Le premier alinéa s'applique aux assujettis entités qui recourent à la faculté de mutualisation du paiement prévue à l'article L. 173-1 du même code pour la justification de la taxe déductible et du crédit de taxe dont le payeur de référence mentionné au même article a demandé à bénéficier.
+
+Le premier alinéa du présent article s'applique au représentant d'un assujetti unique au sens de l'article L. 234-2 du même code pour la justification de la taxe déductible et du crédit de taxe dont il a demandé à bénéficier.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1968 2 · LOI 63-1316 1963-12-27 ART. 15 4 · LOI 66-10 1966-01-06 ART. 38, ART. 54 · Loi n°66-10 du 6 janvier 1966 - art. 38, v. init · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+#### Article L177 A
+
+Par dérogation au premier alinéa de l'article L. 176 du présent livre, pour la taxe sur certains services numériques mentionnée à l'article L. 453-45 du code des impositions sur les biens et services, le droit de reprise de l'administration s'exerce jusqu'à la fin de la sixième année suivant celle au cours de laquelle la taxe est devenue exigible conformément à l'article L. 453-75 du même code.
+
+Par dérogation au deuxième alinéa de l'article L. 176 du présent livre, pour la taxe sur certains services numériques mentionnée à l'article L. 453-45 du code des impositions sur les biens et services, le droit de reprise de l'administration s'exerce jusqu'à la fin de la dixième année suivant celle au cours de laquelle la taxe est devenue exigible conformément à l'article L. 453-75 du même code.
+
+**Notes :**
+
+> Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+>
+
+> Ordonnance n°2023-1210 du 20 décembre 2023 - art. 20
+
+#### Article L177 B
+
+Par dérogation à l'article L. 176, le droit de reprise s'exerce jusqu'au 31 décembre de la troisième année qui suit celle au cours de laquelle l'imposition mentionnée à l'article L. 16 I est devenue exigible.
+
+**Notes :**
+
+> Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+>
+
+> Ordonnance n°2023-1210 du 20 décembre 2023 - art. 13
+
 ### Section III : Contributions indirectes
 
 
@@ -3894,6 +4931,17 @@ La valeur des biens faisant l'objet des donations antérieures ajoutée à la va
 La valeur des biens ayant fait l'objet des donations antérieures dont il est tenu compte pour l'application du quatrième alinéa de l'article 793 bis du même code peut, pour la seule appréciation de la limite mentionnée aux deuxième et troisième alinéas du même article, être rectifiée.
 
 > LOI n°2022-1726 du 30 décembre 2022 - art. 24
+
+##### Article L182
+
+En ce qui concerne la taxe sur les conventions d'assurance prévue à l'article 991 du code général des impôts, le droit de reprise de l'administration s'exerce, par dérogation au dernier alinéa du même article 991, dans le délai fixé par l'article L. 176 pour les taxes sur les biens et services.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> CGI 1971 3 · LOI 63-1316 1963-12-27 ART. 15 3 (AL. 2) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 14
 
 ##### Article L183
 

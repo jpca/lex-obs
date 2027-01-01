@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-Ier-etablissements-de-sante — titre-II-equipement-sanitaire"
-version_du: 2026-12-24
-articles: 27
+version_du: 2027-01-01
+articles: 31
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -346,6 +346,52 @@ Les conditions d'implantation des activités de soins et des équipements matér
 Les conditions techniques de fonctionnement applicables aux établissements de santé et aux activités de soins et équipements matériels lourds mentionnés à l'article L. 6122-1 sont fixées par décret.
 
 > Rapport relatif à l'ordonnance n° 2000-548 du 15 juin 2000 · Loi n°2002-303 du 4 mars 2002 · Ordonnance n°2021-583 du 12 mai 2021 - art. 2
+
+### Article L6124-2
+
+Pour des raisons de sécurité, certaines activités de soins peuvent être soumises à des conditions de fonctionnement particulières requises pour l'accueil de patients. Celles-ci sont fixées par décret pour une période maximale de cinq ans.
+
+**Notes :**
+
+> Conformément au B du III de l'article unique de la loi n° 2025-74 du 29 janvier 2025, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-74 du 29 janvier 2025 - art. unique (V)
+
+### Article L6124-3
+
+En vue de garantir la qualité des soins et des conditions d'exercice, il est défini, pour chaque spécialité et type d'activité de soin hospitalier, un ratio minimal de soignants par lit ouvert ou par nombre de passages pour les activités ambulatoires.
+
+Le ratio prévu au premier alinéa est établi par un décret, pris après avis de la Haute Autorité de santé, pour une période maximale de cinq ans. Il tient compte de la charge des soins liée à l'activité et peut distinguer les besoins spécifiques à la spécialisation et à la taille de l'établissement.
+
+**Notes :**
+
+> Conformément au B du III de l'article unique de la loi n° 2025-74 du 29 janvier 2025, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-74 du 29 janvier 2025 - art. unique (V)
+
+### Article L6124-4
+
+Dans les établissements assurant le service public hospitalier au sens du chapitre II du présent titre, l'organisation des soins propre aux services de l'établissement au regard des ratios définis en application de l'article L. 6124-3 est soumise pour approbation aux commissions médicales et aux commissions des soins infirmiers, de rééducation et médico-techniques.
+
+**Notes :**
+
+> Conformément au B du III de l'article unique de la loi n° 2025-74 du 29 janvier 2025, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-74 du 29 janvier 2025 - art. unique (V)
+
+### Article L6124-5
+
+Dans les établissements assurant le service public hospitalier au sens du chapitre II du présent titre, lorsqu'il est constaté pour une unité de soins que les ratios définis à l'article L. 6124-2 ne peuvent être respectés pendant une durée supérieure à trois jours, le chef d'établissement en informe le directeur général de l'agence régionale de santé territorialement compétent.
+
+**Notes :**
+
+> Conformément au B du III de l'article unique de la loi n° 2025-74 du 29 janvier 2025, ces dispositions entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2025-74 du 29 janvier 2025 - art. unique (V)
 
 ## Chapitre V : Dispositions pénales
 

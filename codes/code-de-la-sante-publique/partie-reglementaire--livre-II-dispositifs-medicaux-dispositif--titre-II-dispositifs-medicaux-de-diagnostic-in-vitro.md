@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-II-dispositifs-medicaux-dispositif — titre-II-dispositifs-medicaux-de-diagnostic-in-vitro"
-version_du: 2026-12-24
-articles: 36
+version_du: 2027-01-01
+articles: 40
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -258,6 +258,73 @@ Par dérogation aux dispositions de l'article R. 5222-13, lorsque le dispositif 
 L'attestation est remise par la personne responsable de la cession du dispositif ou de l'accessoire d'occasion au bénéficiaire de cette cession.
 
 > Décret n°2026-298 du 17 avril 2026 - art. 1 · Code de la santé publique - art. R665-64-59 (Ab)
+
+### Section 5 : Règles particulières de traçabilité pour certains dispositifs
+
+
+#### Article R5222-16
+
+Les professionnels de santé habilités par arrêté du ministre chargé de la santé à réaliser les tests rapides d'orientation diagnostique ou pouvant dispenser les dispositifs d'autodiagnostic mentionnés au 8° de l'article L. 4211-1 sont tenus d'en assurer la traçabilité lorsqu'ils exercent leur activité en dehors d'un établissement de santé mentionné à l'article L. 6111-1, d'un groupement de coopération sanitaire mentionné à l'article L. 6133-7 ou d'une installation mentionnée à l'article L. 6322-1.
+
+ La traçabilité a pour objet de permettre, dans les meilleurs délais, l'identification des dispositifs médicaux de diagnostic in vitro mentionnés au premier alinéa ayant provoqué un incident ou présentant un risque grave, ainsi que la prise de contact avec les personnes concernées.
+
+ La traçabilité s'applique aux tests et dispositifs inscrits sur une liste fixée par arrêté du ministre chargé de la santé.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 2 du décret n° 2026-298 du 17 avril 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur à une date fixée par l'arrêté prévu au troisième alinéa du présent article et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2026-298 du 17 avril 2026 - art. 1 · Code de la santé publique - art. R665-64-61 (Ab)
+
+#### Article R5222-17
+
+Les professionnels de santé mentionnés à l'article R. 5222-16 sont tenus d'enregistrer et de conserver sur support informatique toute donnée nécessaire, en particulier :
+
+ 1° S'agissant des données d'identification :
+
+ a) Pour la traçabilité des tests rapides d'orientation diagnostique, l'identifiant national de santé du patient auquel est destiné le dispositif prévu à l'article R. 1111-8-1 ou, à défaut, ses nom, prénom, sexe, date et lieu de naissance ;
+
+ b) Pour la traçabilité des dispositifs d'autodiagnostic, les nom, prénom et données de contact ;
+
+ 2° Le code d'identification unique du dispositif dit “IUD”, dès lors que celui-ci est disponible ou, à défaut, le nom du fabricant, la référence et le numéro de lot ou de série du dispositif ;
+
+ 3° La date de réalisation ou de dispensation du dispositif.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 2 du décret n° 2026-298 du 17 avril 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur à une date fixée par l'arrêté prévu au troisième alinéa de l'article R. 5222-16 de ce code et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-298 du 17 avril 2026 - art. 1 · Code de la santé publique - art. R665-64-62 (Ab)
+
+#### Article R5222-18
+
+Les professionnels de santé mentionnés à l'article R. 5222-16 sont responsables du traitement des données concernées. Ces données sont conservées pour :
+
+ 1° Une durée qui ne peut excéder trois ans à compter de la réalisation du test rapide d'orientation diagnostique. Un arrêté du ministre en charge de la santé fixe la durée de conservation des données ;
+
+ 2° Une durée de trois ans à compter de la dispensation du dispositif d'autodiagnostic.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 2 du décret n° 2026-298 du 17 avril 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur à une date fixée par l'arrêté prévu au troisième alinéa de l'article R. 5222-16 de ce code et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-298 du 17 avril 2026 - art. 1 · Code de la santé publique - art. R665-64-63 (Ab)
+
+#### Article R5222-19
+
+L'information des personnes concernées est assurée, conformément aux dispositions des articles 13 et 14 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données par le professionnel de santé qui enregistre les données dans son support d'information.
+
+ Les personnes dont les données sont traitées peuvent exercer leurs droits d'accès et de rectification des données ainsi que leur droit à la limitation du traitement prévus respectivement aux articles 49, 50 et 53 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés, auprès du professionnel de santé mentionné au premier alinéa.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 2 du décret n° 2026-298 du 17 avril 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur à une date fixée par l'arrêté prévu au troisième alinéa de l'article R. 5222-16 de ce code et au plus tard le 1er janvier 2027.
+>
+
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-298 du 17 avril 2026 - art. 1 · Code de la santé publique - art. R665-64-64 (Ab)
 
 ### Section 6 : Application au service de santé des armées
 

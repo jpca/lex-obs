@@ -2,7 +2,7 @@
 code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "livre-V-des-effets-de-commerce-et-des-ga — titre-II-des-garanties — annexe-5-1-annexe-aux-articles-a526-1-et-a526-2"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

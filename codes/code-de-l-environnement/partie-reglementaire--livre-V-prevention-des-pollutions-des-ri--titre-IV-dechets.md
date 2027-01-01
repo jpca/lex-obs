@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-IV-dechets"
 version_du: 2026-12-30
-articles: 681
+articles: 695
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -463,6 +463,17 @@ Dans les autres cas, les critères mentionnés au même article sont fixés conf
 
 > Décret n°2015-1827 du 30 décembre 2015 - art. 9
 
+##### Article D541-12-6
+
+L'autorité compétente pour fixer les critères de sortie du statut de déchet est le ministre chargé de l'environnement. Toutefois, lorsque les critères concernent les matières fertilisantes et les supports de culture, ils sont fixés par arrêté conjoint des ministres chargés de l'agriculture, de l'économie, de la transition écologique et de la santé.
+
+**Notes :**
+
+> Conformément au I de l'article 3 du décret n° 2026-919 du 18 septembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-919 du 18 septembre 2026 - art. 2
+
 ##### Article D541-12-7
 
 Tout producteur ou détenteur de déchets, ou le mandataire de son choix, peut demander à l'autorité compétente de fixer des critères pour que des déchets qu'il produit ou détient cessent d'avoir le statut de déchets.
@@ -496,6 +507,33 @@ L'autorité compétente peut demander la production, aux frais du demandeur, d'u
 La décision de l'autorité compétente de demander la production d'une analyse critique peut intervenir à tout moment de la procédure d'examen de la demande.
 
 > Décret n°2026-435 du 2 juin 2026 - art. 4
+
+##### Article D541-12-11
+
+Les critères de sortie du statut de déchet incluent :
+
+a) Les déchets autorisés utilisés en tant qu'intrants pour l'opération de valorisation ;
+
+b) Les procédés et techniques de traitement autorisés ;
+
+c) Les critères de qualité applicables aux matières issues de l'opération de valorisation qui cessent d'être des déchets, conformément aux normes applicables aux produits, y compris, si nécessaire, les valeurs limites pour les polluants ;
+
+d) Les exigences pour les systèmes de gestion, conformément à l'article D. 541-12-14 ;
+
+e) L'exigence d'une attestation de conformité, conformément à l'article D. 541-12-13.
+
+Ils peuvent également inclure un contrôle par un tiers, le cas échéant accrédité.
+
+Ces critères sont fixés par arrêté du ministre chargé de l'environnement ou pour les matières fertilisantes et les supports de culture par arrêté conjoint des ministres chargés de l'agriculture, de l'économie, de la transition écologique et de la santé. Ces critères peuvent être fixés pour une durée déterminée.
+
+Tout producteur ou détenteur de déchets entrant dans le champ d'application de l'arrêté mentionné à l'alinéa précédent peut mettre en œuvre la procédure de sortie de statut de déchets établie dans cet arrêté, s'il en respecte les dispositions.
+
+**Notes :**
+
+> Conformément au I de l'article 3 du décret n° 2026-919 du 18 septembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-919 du 18 septembre 2026 - art. 2
 
 ##### Article D541-12-12
 
@@ -713,6 +751,31 @@ II.-Le plan précise l'identification des installations permettant de collecter 
 >
 
 > Décret n°96-1008 du 18 novembre 1996 - art. 3 II (dernier) (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2020-1573 du 11 décembre 2020 - art. 2 (V)
+
+##### Article D541-16-1
+
+Les flux de déchets suivants font l'objet d'une planification spécifique de leur prévention et de leur gestion dans le cadre du plan régional conformément au III de l'article L. 541-13 :
+
+1° Les biodéchets. Dans ce cadre, le plan comprend notamment :
+
+– un recensement des mesures de prévention des biodéchets, dont les actions de lutte contre le gaspillage alimentaire ;
+
+– une synthèse des actions prévues concernant le déploiement du tri à la source des biodéchets par les collectivités territoriales en application de l'article L. 541-1 ;
+
+– l'identification des possibilités de mutualisation des collectes et des traitements des flux des biodéchets des ménages, des biodéchets des entreprises et des déchets organiques des exploitations agricoles ;
+
+2° Les déchets de construction et de démolition. Dans ce cadre, le plan comprend notamment l'identification en quantité et en qualité des ressources minérales secondaires mobilisables à l'échelle de la région de façon à permettre une bonne articulation avec le schéma régional des carrières défini aux articles R. 515-2 et suivants. Il comporte une planification de la collecte des déchets issus de produits ou matériaux de construction du secteur du bâtiment mentionnés au 4° de l'article L. 541-10-1. A cette fin, il estime les quantités de déchets produites sur le territoire régional ainsi que leur évolution tendancielle à l'horizon de six ans, recense les installations existantes assurant leur reprise ainsi que les capacités d'accueil dont elles disposent, et identifie les zones insuffisamment couvertes nécessitant la création de nouvelles installations pour atteindre les objectifs fixés au I de l'article R. 543-290-5.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Conformément au II de l'article 2 du décret n° 2026-1308 du 28 décembre 2026, pour sa première élaboration, la planification mentionnée au 2° du présent article peut être adoptée par délibération du conseil régional ou, pour la Corse, de l'assemblée de Corse, à l'issue d'une concertation avec les collectivités territoriales chargées du service public de gestion des déchets. Elle est insérée dans le plan régional de prévention et de gestion des déchets ou, le cas échéant, dans le rapport du schéma régional d'aménagement, de développement durable et d'égalité des territoires.
+>
+> Conformément au III de l'article 2 du décret n° 2026-1308 du 28 décembre 2026, lorsqu'un maillage territorial a été établi par les éco-organismes conformément à l'article R. 543-290-5 avant l'adoption de la planification mentionnée au 2° du présent article, il demeure applicable jusqu'à sa première révision, qui tient compte de cette planification.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 2 (VD)
 
 ##### Article D541-16-2
 
@@ -1719,6 +1782,23 @@ La récidive des infractions définies à l'article R. 541-84 est réprimée con
 
 #### Sous-section 7 : Habilitation et assermentation des agents des collectivités territoriales
 
+
+##### Article R541-85-1
+
+L'habilitation des agents des collectivités territoriales ou de leurs groupements pour constater les infractions prévues aux articles R. 633-6, R. 634-2 et R. 635-8 du code pénal est délivrée par l'autorité de nomination.
+
+Cette autorité vérifie que l'agent a suivi une formation, notamment de droit pénal et de procédure pénale, et dispose des compétences techniques et juridiques nécessaires.
+
+La décision d'habilitation précise l'objet de l'habilitation.
+
+Lorsque l'agent ne remplit plus les conditions prévues au deuxième alinéa ou que son comportement se révèle incompatible avec le bon exercice de ses missions, l'habilitation peut être suspendue ou retirée. Le procureur de la République du tribunal judiciaire de la résidence administrative de l'agent est informé de la décision de suspension ou de retrait.
+
+**Notes :**
+
+> Conformément au premier alinéa de l'article 4 du décret n° 2026-1307 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du II de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1307 du 26 décembre 2026 - art. 2
 
 ##### Article R541-85-2
 
@@ -2913,6 +2993,64 @@ Pour l'application de la présente sous-section, est considérée comme distribu
 Les produits soumis à l'obligation de reprise prévue à l'article L. 541-10-8 sont ceux qui sont mentionnés au V du même article ainsi que les produits ou matériaux de construction du secteur du bâtiment qui sont mentionnés au 4° de l'article L. 541-10-1 et les pneumatiques qui sont mentionnés au 16° de l'article L. 541-10-1.
 
 > Décret n°2023-152 du 2 mars 2023 - art. 2
+
+###### Article R541-160
+
+Les seuils de surface de vente ou le chiffre d'affaires à partir desquels les obligations de reprise s'appliquent sont les suivants :
+
+a) S'agissant des équipements électriques et électroniques mentionnés au 5° de l'article L. 541-10-1, les obligations de reprise prévues au I de l'article L. 541-10-8 s'appliquent sans seuil. Celles qui sont prévues au II du même article s'appliquent aux distributeurs disposant, dans les magasins de détails, d'une surface de vente consacrée à ces produits d'au moins 400 m2 ;
+
+b) S'agissant des contenus et contenants de produits chimiques mentionnés au 7° de l'article L. 541-10-1, à l'exception des produits pyrotechniques et des extincteurs, les obligations de reprise prévues aux I et II de l'article L. 541-10-8 s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 200 m2. Celles du I du même article s'appliquent aux distributeurs qui proposent ces produits à la vente en livraison dont le chiffre d'affaire annuel associé est supérieur à 100 000 euros ;
+
+c) S'agissant des produits pyrotechniques et des extincteurs relevant du 7° de l'article L. 541-10-1, les obligations de reprise prévues aux I et II de l'article L. 541-10-8 s'appliquent sans seuil ;
+
+d) S'agissant des éléments d'ameublement mentionnés au 10° de l'article L. 541-10-1 :
+
+-les obligations de reprise prévues au I de l'article L. 541-10-8 s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 200 m2, et aux distributeurs qui proposent ces produits à la vente en livraison dont le chiffre d'affaires annuel associé est supérieur à 100 000 euros ;
+
+-celles qui sont prévues au II du même article s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 1 000 m2 ;
+
+e) S'agissant des cartouches de gaz combustible à usage unique, les obligations de reprise prévues aux I et II de l'article L. 541-10-8 s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 1 m2 en tenant compte de chacune des étagères utilisées pour proposer les produits à la vente. Celles du I du même article s'appliquent sans seuil à ceux dont la distribution s'effectue par livraison ;
+
+f) S'agissant des jouets, des articles de sport et de loisir, ainsi que des articles de bricolage et de jardin mentionnés respectivement au 12°, 13° et 14° de l'article L. 541-10-1 :
+
+-les obligations de reprise prévues au I de l'article L. 541-10-8 s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à chacune de ces catégories de produits d'au moins 200 m2 et aux distributeurs qui proposent ces produits à la vente en livraison dont le chiffre d'affaires annuel associé est supérieur à 100 000 euros ;
+
+-les obligations de reprise prévues au II du même article s'appliquent aux distributeurs disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 400 m2. Cette obligation est toutefois limitée, pour les magasins de détail dont la surface de vente reste inférieure à 1000 m2, aux produits usagés dont toutes les dimensions extérieures sont inférieures à 160 cm et dont le transport ne nécessite pas un équipement ;
+
+g) S'agissant des produits ou matériaux de construction du secteur du bâtiment mentionnés au 4° de l'article L. 541-10-1, les obligations de reprise des déchets prévues au I et au II de l'article L. 541-10-8 s'appliquent sans seuil, dès lors que le distributeur est inclus dans le maillage territorial mentionné à l'article R. 543-290-5 ;
+
+h) S'agissant des pneumatiques mentionnés au 16° de l'article L. 541-10-1 :
+
+- les obligations de reprise prévues au I de l'article L. 541-10-8 s'appliquent sans seuil ;
+
+- les obligations de reprise prévues au II du même article s'appliquent aux distributeurs de pneumatiques destinés aux voitures particulières et camionnettes ainsi qu'aux distributeurs de pneumatiques destinés aux véhicules à moteur à deux ou trois roues disposant, dans les magasins de détail, d'une surface de vente consacrée à ces produits d'au moins 250 m2, la surface de vente étant définie comme l'ensemble des surfaces dédiées à la vente de pneumatiques, y compris les surfaces de stockages attenantes qui y sont affectées. Ces obligations de reprise ne sont applicables qu'aux déchets de pneumatiques détenus par des particuliers, dans la limite de huit pneumatiques usagés par an et par détenteur.
+
+Les distributeurs concernés par les dispositions de l'alinéa précédent peuvent demander aux personnes leur apportant des déchets de pneumatiques d'établir une attestation sur l'honneur certifiant qu'elles n'ont pas apporté plus de huit pneumatiques usagés à des distributeurs au cours de l'année.
+
+i) S'agissant des batteries mentionnées au 6° de l'article L. 541-10-1, les obligations de reprise prévues aux I et II de l'article L. 541-10-8 s'appliquent sans seuil.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 3
+
+###### Article R541-161
+
+I. - Lorsque la vente s'effectue en magasin et sans livraison, la reprise des produits usagés s'effectue sur le lieu de vente ou à proximité immédiate.
+
+Lorsque la vente s'effectue avec une livraison, la reprise des produits usagés s'effectue au point de livraison, ou auprès d'un point de collecte de proximité que le distributeur finance et organise ou fait organiser lorsqu'il s'agit de produits transportables sans équipement, ou par la mise à disposition d'une solution de renvoi sans frais pour le détenteur telle qu'un service postal ou équivalent lorsque les caractéristiques des produits usagés le permettent. Le produit usagé peut être renvoyé directement auprès d'un opérateur de la prévention ou de la gestion des déchets en contrat avec un éco-organisme agréé sur cette catégorie de produit lorsque celui-ci le propose.
+
+II. - (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 4
 
 ###### Article R541-162
 
@@ -8860,6 +8998,9 @@ Est puni de l'amende prévue pour les contraventions de la 3e classe le fait de 
 
 > Décret n°2020-1725 du 29 décembre 2020 - art. 5
 
+### Section 12 : Produits textiles, accessoires textiles et chaussures
+
+
 ### Section 13 : Biodéchets
 
 
@@ -9794,6 +9935,102 @@ La présente section précise les conditions de mise en œuvre de l'obligation d
 
 > Décret n°2021-1941 du 31 décembre 2021 - art. 1
 
+##### Article R543-289
+
+I.-Pour l'application du 4° du L. 541-10-1 et au sens de la présente section, on entend par :
+
+1° " Produits ou matériaux de construction du secteur du bâtiment " : les produits et les matériaux, y compris les revêtements de murs, sols et plafonds, qui sont destinés à être incorporés, installés ou assemblés de façon permanente dans un bâtiment ou utilisés pour les aménagements liés à son usage situés sur son terrain d'assiette, y compris ceux relatifs au stationnement des véhicules, et à l'exception des produits et matériaux utilisés uniquement pour la durée du chantier ;
+
+2° " Bâtiment " : tout bien immeuble tel que défini au 2° de l'article L. 111-1 du code de la construction et de l'habitation, quelle que soit sa destination ;
+
+3° " Déchets du bâtiment " : les déchets issus des produits ou matériaux de construction du secteur du bâtiment qui sont produits lors des opérations de construction, de rénovation, d'entretien ou de démolition d'un bâtiment et des aménagements liés à son usage.
+
+II.-La présente section s'applique aux produits ou matériaux de construction du secteur du bâtiment relevant des catégories de produits et matériaux suivantes :
+
+1° Produits et matériaux de construction constitués majoritairement en masse de minéraux ne contenant ni verre, ni laines minérales ou plâtre, relevant des familles suivantes :
+
+a) Béton et mortier ou concourant à leur préparation ;
+
+b) Chaux ;
+
+c) Pierre types calcaire, granit, grès et laves ;
+
+d) Terre cuite ou crue ;
+
+e) Ardoise ;
+
+f) Mélange bitumineux ou concourant à la préparation de mélange bitumineux, à l'exclusion des membranes bitumineuses ;
+
+g) Granulat, hormis ceux indiqués au a et au f ;
+
+h) Céramique ;
+
+i) Produits et matériaux de construction d'origine minérale non cités dans une autre famille de cette catégorie ;
+
+2° Autres produits et matériaux de construction relevant des familles suivantes :
+
+a) Produits et matériaux de construction constitués majoritairement en masse de métal, hormis ceux indiqués au d ;
+
+b) Produits et matériaux de construction constitués majoritairement en masse de bois, hormis ceux indiqués au d ;
+
+c) Mortiers, enduits, peintures, vernis, résines, produits de préparation et de mise en œuvre, y compris leur contenant, autres que ceux mentionnés au 7° de l'article L. 541-10-1 ;
+
+d) Menuiseries comportant du verre, parois vitrées et produits de construction connexes ;
+
+e) Produits et matériaux de construction à base de plâtre hormis ceux mentionnés au c ;
+
+f) Produits et matériaux de construction constitués majoritairement en masse de plastique ;
+
+g) Produits et matériaux de construction à base de membranes bitumineuses ;
+
+h) Produits et matériaux de construction à base de laine de verre ;
+
+i) Produits et matériaux de construction à base de laine de roche ;
+
+j) Produits de construction d'origine végétale, animale, ou autres matériaux non cités dans une autre famille de cette catégorie.
+
+Un arrêté du ministre de l'environnement peut préciser la liste des produits concernés.
+
+III.-Les dispositions prévues par la présente section s'appliquent également aux déchets issus de produits ou matériaux de construction du secteur du bâtiment mis en vente ou distribués avant le 1er janvier 2022, y compris ceux dont la mise en marché a été interdite avant cette date.
+
+IV.-Sont exclus du champ d'application de la présente section :
+
+1° Les terres excavées ;
+
+2° Les outils et équipements techniques industriels ;
+
+3° Les installations nucléaires de base telles que définies à l'article L. 593-2 ;
+
+4° Les monuments funéraires ;
+
+5° Les produits ou les matériaux destinés exclusivement à être employés pour la réalisation d'ouvrages de génie civil et de travaux publics.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 5
+
+##### Article R543-290
+
+I. - Pour l'application de la présente section, est considéré comme producteur, toute personne physique ou morale qui, à titre professionnel :
+
+-soit fabrique ou fait fabriquer des produits ou matériaux de construction du secteur du bâtiment qu'elle met à disposition sur le marché national sous son propre nom ou sa propre marque en vue d'être utilisés par toute personne qui réalise ou fait réaliser par un tiers des travaux de construction ou de rénovation sur le territoire national ;
+
+-soit importe ou introduit pour la première fois sur le marché national des produits ou matériaux de construction du secteur du bâtiment destinés à être utilisés sur le territoire national.
+
+Dans le cas où des produits ou matériaux de construction du secteur du bâtiment sont mis à disposition sur le marché sous la marque d'un revendeur, le revendeur est considéré comme producteur.
+
+II. - Les producteurs supportent, à l'échelle de la filière, au moins 80 % des coûts nécessaires à la fourniture de services de gestion optimisée des déchets issus de ces produits.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 6
+
 #### Sous-section 2 : Dispositions relatives aux éco-organismes
 
 
@@ -9817,17 +10054,163 @@ Le contrat type établi par l'éco-organisme conformément à l'article R. 541-1
 
 > Décret n°2021-1941 du 31 décembre 2021 - art. 1
 
+##### Article R543-290-4
+
+I. - Pour l'application du I de l'article L. 541-10-23 et de la présente sous-section, on entend par :
+
+1° " Collecte séparée " :
+
+a) La collecte de déchets du bâtiment triés à la source et collectés séparément selon tout ou partie des flux spécifiés au premier alinéa de l'article D. 543-281, y compris, le cas échéant, les autres déchets du bâtiment collectés séparément par rapport à ces flux, ou selon tout ou partie des flux correspondants aux déchets issus de chacune des catégories et familles de produits ou matériaux énumérés au II de l'article R. 543-289, et des déchets dangereux qui font l'objet d'un tri à part conformément aux dispositions de l'article L. 541-7-2 ;
+
+b) La collecte conjointe par les personnes mentionnées au II de tout ou partie des flux de déchets non dangereux qui est spécifiée au deuxième alinéa de l'article D. 543-281, sous réserve du respect du critère d'efficacité de la valorisation des déchets prévu à la deuxième phrase du même alinéa.
+
+2° " Reprise des déchets " : la reprise de déchets du bâtiment faisant l'objet d'une collecte séparée réalisée :
+
+a) Par une installation qui accueille les déchets du bâtiment apportés par leurs détenteurs ;
+
+b) Par une installation exploitée par un opérateur de gestion de déchets, qui réceptionne des déchets des entreprises du secteur du bâtiment, en provenance de leurs chantiers ou des sites de regroupement des déchets issus de leur activité.
+
+II. - Les conditions de la collecte conjointe de plusieurs flux prévue au b du 1° du I sont ouvertes :
+
+1° Aux déchèteries des collectivités locales ou leurs groupements qui assurent une collecte de déchets du bâtiment uniquement dans le cadre du service public de gestion des déchets ;
+
+2° Aux distributeurs de produits ou matériaux de construction du secteur du bâtiment qui assurent une reprise des déchets du bâtiment dès lors qu'ils sont inclus dans le maillage territorial mentionné à l'article R. 543-290-5 ;
+
+3° Aux entreprises du secteur du bâtiment mentionnées au b du 2° du I qui regroupent les déchets issus de leurs activités ;
+
+4° Aux personnes qui assurent la reprise de déchets du bâtiment produits sur le lieu d'un chantier de construction, rénovation ou démolition lorsqu'il n'est pas possible d'affecter, sur l'emprise du chantier, une surface au moins égale à 40 m2 pour le stockage des déchets.
+
+III. - L'éco-organisme peut proposer des règles de tri plus exigeantes que celles prévues au I aux personnes qui assurent une reprise des déchets du bâtiment et qui le souhaitent, en contrepartie d'une compensation financière.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 7
+
+##### Article R543-290-5
+
+I. - Le maillage territorial mentionné au II de l'article L. 541-10-23 est constitué des installations relevant du a du 2° du I de l'article R. 543-290-4, dénommées “points de maillage”, assurant la reprise sans frais des déchets du secteur du bâtiment ayant fait l'objet d'un tri permettant leur collecte séparée conformément au 1° du I de l'article R. 543-290-4.
+
+Ce maillage permet d'atteindre les objectifs suivants :
+
+1° Les installations destinées à assurer la reprise des déchets détenus par les ménages sont constituées en priorité des installations gérées par les collectivités territoriales sous contrat avec un éco-organisme dans les conditions prévues à l'article R. 541-104, le cas échéant avec le concours des distributeurs de produits ou matériaux de construction ;
+
+2° Les installations destinées à assurer la reprise des déchets détenus par les professionnels sont constituées en priorité d'installations qui ne sont pas gérées par des collectivités territoriales, le cas échéant avec le concours des distributeurs de produits ou matériaux de construction. Ces installations reprennent l'ensemble des déchets du secteur du bâtiment. Elles acceptent les apports dont le volume ou le tonnage n'excède pas 1,5 tonne ou 3 m3. Au moins la moitié d'entre elles reprend les déchets dangereux ;
+
+3° La distance ou le temps de parcours nécessaire pour accéder à un point de maillage n'excède pas les seuils définis par le cahier des charges mentionné au II de l'article L. 541-10 ;
+
+4° La capacité de collecte des installations de reprise est adaptée à la quantité estimée de déchets du bâtiment produits dans la zone considérée.
+
+II. - Chaque éco-organisme établit pour chaque région du territoire national, et pour chaque collectivité territoriale à statut particulier exerçant les compétences d'une région, un projet de maillage territorial tenant compte des plans régionaux de prévention et de gestion des déchets mentionnés à l'article L. 541-13 ou, le cas échéant, des schémas régionaux d'aménagement, de développement durable et d'égalité des territoires mentionnés à l'article L. 4251-1 du code général des collectivités territoriales.
+
+Ce projet tient compte des modalités d'accès aux installations existantes, y compris aux déchèteries des collectivités locales ou de leurs groupements qui assurent une collecte de déchets du bâtiment dans le cadre du service public de gestion des déchets.
+
+III. - Le projet de maillage est établi en concertation avec les collectivités territoriales chargées du service public de gestion des déchets, les autorités compétentes en matière de planification et de gestion des déchets, ainsi qu'avec les opérateurs des installations de reprise et les représentants des organisations professionnelles du secteur de la construction du bâtiment.
+
+Après consultation de son comité des parties prenantes, l'éco-organisme transmet ce projet de maillage, avec les avis recueillis, pour accord à l'autorité administrative compétente pour délivrer l'agrément, au plus tard dix mois à compter de la date de son agrément. L'accord de cette autorité est réputé acquis en l'absence d'opposition dans un délai de deux mois suivant la réception du projet de maillage.
+
+IV. - Le cahier des charges précise les modalités d'application du présent article, notamment :
+
+1° Les critères de distance ou de temps de parcours pour accéder à un point de maillage ;
+
+2° Les conditions de déploiement progressif des installations de reprise des déchets prévues par le projet de maillage.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 8
+
+##### Article R543-290-6
+
+I. - Pour mettre en œuvre la responsabilité élargie des producteurs de produits et de matériaux de construction du secteur du bâtiment qui lui ont transféré leurs obligations en application du I de l'article L. 541-10, l'éco-organisme :
+
+-d'une part, couvre les coûts de toute personne qui assure la reprise sans frais des déchets qui font l'objet d'une collecte séparée dans les conditions définies au I de l'article R. 541-290-4 ;
+
+-d'autre part, pourvoit à la collecte de ces déchets lorsque cela est nécessaire afin d'assurer le maillage prévu à l'article R. 543-290-5.
+
+II. - Pour le transport et le traitement des produits et matériaux de construction du secteur du bâtiment usagés, l'éco-organisme pourvoit à ces opérations et, le cas échéant, contribue financièrement à ces opérations.
+
+III. - Il assure ces missions sur l'ensemble du territoire national dans les conditions prévues par la présente sous-section.
+
+IV. - Le niveau de prise en charge par l'éco-organisme peut être limité dans les conditions fixées par le cahier des charges mentionné au II de l'article L. 541-10, pour les familles de déchets dont la collecte séparée, ainsi que le transport et le traitement ultérieurs en vue de leur valorisation peuvent être assurés dans des conditions techniques et économiques ne nécessitant pas la couverture intégrale des coûts de ces opérations par la filière de responsabilité élargie des producteurs.
+
+V. - S'agissant de la reprise des déchets apportés par des détenteurs professionnels dans les installations mentionnées au a du 2° du I de l'article R. 543-290-4, l'éco-organisme peut limiter son soutien et son pourvoi aux points de maillage définis à l'article R. 543-290-5.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 9
+
 ##### Article R543-290-7
 
 Lorsqu'il pourvoit à la gestion des déchets, l'éco-organisme passe des marchés dans les conditions prévues aux I et II de l'article L. 541-10-6.
 
 > Décret n°2021-1941 du 31 décembre 2021 - art. 1
 
+##### Article R543-290-8
+
+I. - Lorsqu'il couvre les coûts liés à la reprise des déchets, l'éco-organisme établit un contrat type relatif à chacune des deux modalités de collecte séparée des flux de déchets qui sont prévues au a du 1° du I de l'article R. 543-290-4 ainsi qu'à la collecte conjointe prévue au b du 1° du I du même article, dans les conditions prévues aux articles R. 541-104 et R. 541-105.
+
+Ce contrat type précise respectivement :
+
+1° Les modalités de la couverture des coûts supportés par toute personne assurant la reprise des déchets du bâtiment, y compris les coûts afférents aux opérations de collecte, et les obligations qui lui incombent en matière de traçabilité de ces déchets ;
+
+2° Les modalités de la collecte séparée des déchets auprès des personnes qui ont assuré cette reprise, afin que l'éco-organisme pourvoie à leur transport et leur traitement.
+
+II. - L'éco-organisme peut permettre aux personnes qui le souhaitent de céder sans frais à un opérateur de traitement des déchets de leur choix les déchets dont elles ont assuré la reprise. Dans ce cas, l'éco-organisme inclut dans le contrat type les dispositions relatives à la prise en charge des coûts du transport et du traitement de ces déchets ainsi que les dispositions relatives aux performances de valorisation et de traçabilité de ces déchets.
+
+III. - Pour les déchets du bâtiment collectés en mélange avec d'autres types de déchets dans le cadre du service public de gestion des déchets, l'éco-organisme peut pourvoir ou contribuer à la prise en charge des coûts supportés par les collectivités ou leurs groupements pour le transport et le traitement des déchets sous réserve que la performance de réemploi et des différents modes de valorisation des déchets du bâtiment ainsi collectés soit au moins équivalente aux objectifs correspondants qui sont fixés par le cahier des charges.
+
+IV. - Les montants des soutiens financiers prévus par le contrat type sont déterminés sur la base des coûts de référence qui sont supportés par l'éco-organisme pour les opérations de gestion des déchets comparables auxquelles il pourvoit. Lorsque l'éco-organisme ne dispose pas de ces coûts de référence en raison du déploiement progressif de son activité, l'éco-organisme justifie des montants des soutiens financiers qu'il propose de sorte à ce qu'ils correspondent à des coûts présentant un bon rapport coût-efficacité.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 10
+
+##### Article R543-290-10
+
+Les producteurs qui assurent eux-mêmes ou organisent pour leur compte des opérations de gestion de déchets du bâtiment participant à l'atteinte des objectifs fixés à l'éco-organisme bénéficient de la déduction prévue au troisième alinéa du I de l'article L. 541-10-23. Pour calculer le montant de cette déduction, l'éco-organisme respecte les conditions visées à l'article R. 541-120.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 12
+
 ##### Article R543-290-11
 
 L'éco-organisme peut limiter la prise en charge des coûts de gestion des déchets issus des produits ou matériaux de construction du secteur du bâtiment dont la mise en marché a été interdite avant le 1er janvier 2022 aux déchets ménagers et assimilés, au sens de l'article R. 2224-23 du code général des collectivités territoriales, qui sont collectés dans le cadre du service public de gestion des déchets. Le coût annuel de gestion de ces déchets est pris en charge pour moitié par les producteurs de produits ou matériaux mentionnés au 1° du II de l'article R. 543-289 et pour l'autre moitié par les producteurs de produits ou matériaux mentionnés au 2° du II de l'article R. 543-289.
 
 > Décret n°2021-1941 du 31 décembre 2021 - art. 1
+
+##### Article R543-290-12
+
+Lorsque plusieurs éco-organismes sont agréés pour les produits ou matériaux de construction du secteur du bâtiment, y compris pour des catégories différentes de produits ou matériaux de construction du secteur du bâtiment, ces éco-organismes mettent en place un organisme coordonnateur chargé des missions suivantes :
+
+1° Il met en place un guichet unique offrant aux détenteurs de déchets du bâtiment un accès simplifié aux différents services de la reprise des déchets ;
+
+2° Il établit le maillage territorial commun aux éco-organismes défini selon les dispositions prévues à l'article R. 543-290-5 et définit les modalités de gestion conjointe des points de reprise afin que toute installation de reprise des déchets incluse dans le maillage propose aux détenteurs de reprendre au moins l'ensemble des flux de déchets spécifiés au premier alinéa de l'article D. 543-281 ;
+
+3° Il formule une proposition de contrat type mentionné à l'article R. 543-290-8 unique destiné aux collectivités qui assurent la reprise des déchets du bâtiment dans le cadre du service public de gestion des déchets ;
+
+4° Lorsque des éco-organismes sont agréés pour une même catégorie de produits ou matériaux de construction du secteur du bâtiment, ils s'assurent de la cohérence des modalités de la prise en charge des coûts de gestion des déchets issus des produits et matériaux de construction du secteur du bâtiment dont la mise en marché est désormais interdite mentionnés à l'article R. 543-290-11.
+
+**Notes :**
+
+> Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1308 du 28 décembre 2026 - art. 13
 
 ### Section 20 : Méthanisation de déchets non dangereux ou de matières végétales brutes
 

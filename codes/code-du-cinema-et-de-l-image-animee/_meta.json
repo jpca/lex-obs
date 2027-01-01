@@ -1,5 +1,5 @@
 {
- "articles": 2057,
+ "articles": 2059,
  "cid": "LEGITEXT000020908868",
  "etat": "VIGUEUR",
  "fichiers": 61,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code du cinéma et de l'image animée",
  "titrefull": "Code du cinéma et de l'image animée",
- "version_du": "2026-11-01",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2029-01-01",
   "2030-01-01"
  ]

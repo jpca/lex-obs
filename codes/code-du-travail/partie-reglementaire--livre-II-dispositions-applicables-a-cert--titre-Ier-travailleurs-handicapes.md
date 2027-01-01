@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-dispositions-applicables-a-cert — titre-Ier-travailleurs-handicapes"
-version_du: 2026-12-26
-articles: 140
+version_du: 2027-01-01
+articles: 146
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1473,6 +1473,115 @@ L'article R. 5213-78 s'applique aux entreprises adaptées de travail temporaire.
 Lorsque la commission des droits et de l'autonomie des personnes handicapées envisage l'orientation sur le marché du travail ou vers un établissement ou service d'aide par le travail, elle se prononce par une décision motivée, en tenant compte des possibilités réelles d'insertion dans le marché du travail ou au sein d'un tel établissement ou service.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V)
+
+### Section 5 bis : Référent handicap
+
+
+#### Article R5213-87-1
+
+Tout employeur relevant de l'article L. 5213-6-1 adresse au référent handicap qu'il désigne une lettre de mission précisant ses attributions ainsi que les moyens qui lui sont alloués pour faciliter l'insertion professionnelle des salariés en situation de handicap ou prévenir leur désinsertion professionnelle.
+
+L'employeur porte à la connaissance de l'ensemble des salariés de l'entreprise les coordonnées professionnelles du référent handicap par tous moyens appropriés.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
+
+#### Article R5213-87-2
+
+La lettre de mission mentionnée à l'article R. 5213-87-1 détermine notamment :
+
+1° Les activités principales du référent handicap au sein de l'entreprise, notamment sa participation aux actions de sensibilisation, ainsi qu'à l'élaboration et au suivi d'un plan d'actions destiné au développement de l'emploi, au maintien dans l'emploi et à l'évolution professionnelle des travailleurs handicapés ;
+
+2° Les modalités d'articulation avec les autres services de l'entreprise, notamment les ressources humaines, le service de prévention et de santé au travail et le comité social et économique ;
+
+3° Les modalités d'accès aux informations nécessaires à l'exercice de ses attributions, dans le respect des règles relatives à la protection des données à caractère personnel ;
+
+4° Le temps consacré à l'exercice des missions du référent handicap ainsi que, le cas échéant, les modalités de formation prévues pour l'exercice de ses fonctions ;
+
+5° Les modalités de l'obligation de discrétion à l'égard des informations à caractère personnel que le référent handicap est amené à connaître dans le cadre de ses échanges avec les personnes en situation de handicap.
+
+Sur sa demande, le référent handicap peut être assisté par l'association mentionnée à l'article L. 5214-1 pour réaliser un diagnostic de la situation de l'entreprise et contribuer à l'élaboration du plan d'actions mentionné au 1°. La mise en œuvre de ce plan peut s'appuyer sur des partenariats associant notamment les entreprises adaptées, les opérateurs du service public de l'emploi, les plateformes départementales d'emploi accompagné ainsi que les établissements ou services d'accompagnement par le travail.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
+
+#### Article R5213-87-3
+
+Le référent handicap dispose du temps nécessaire et des moyens requis pour exercer ses missions.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
+
+#### Article R5213-87-4
+
+Le référent handicap bénéficie d'une formation lui permettant d'exercer ses missions. Cette formation comprend au minimum :
+
+1° Une sensibilisation aux différentes formes de handicap ;
+
+2° Une formation relative aux discriminations, notamment celles fondées sur le handicap ;
+
+3° Une information sur les obligations légales de l'employeur en matière d'emploi des travailleurs handicapés, les dispositifs mobilisables pour l'insertion professionnelle et le maintien en emploi des personnes en situation de handicap.
+
+La formation peut être assurée par l'employeur, un organisme de formation ou tout organisme spécialisé dans l'insertion et le maintien en emploi des travailleurs handicapés, sous réserve qu'ils disposent de la certification qualité délivrée dans les conditions prévues à l'article L. 6316-1.
+
+En outre, le référent handicap accède, dans les conditions définies par l'association mentionnée à l'article L. 5214-1, aux ressources, outils et dispositifs de professionnalisation mis à sa disposition, ainsi qu'au réseau national des référents handicap destiné à favoriser l'échange de pratiques.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
+
+#### Article R5213-87-5
+
+Le référent handicap est associé, à l'initiative de l'employeur, à la demande du comité social et économique ou à sa demande, aux travaux relatifs :
+
+1° A la définition et à la mise en œuvre de la politique d'emploi et de santé au travail des travailleurs handicapés ;
+
+2° Aux actions de prévention de la désinsertion professionnelle ;
+
+3° A la préparation ou à la conclusion de conventions contribuant au développement de l'emploi et au maintien dans l'emploi des travailleurs handicapés, notamment celles conclues avec l'association mentionnée à l'article L. 5214-1.
+
+Ces conventions peuvent prévoir des partenariats, notamment avec les entreprises adaptées, les plateformes départementales d'emploi accompagné, les opérateurs du service public de l'emploi et les établissements ou services d'accompagnement par le travail.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
+
+#### Article R5213-87-6
+
+Le référent handicap établit annuellement un bilan de son activité, portant notamment sur :
+
+1° Les actions ou les réalisations du plan d'action engagées au titre de ses missions ;
+
+2° Les informations et orientations réalisées auprès des salariés ;
+
+3° Le cas échéant, les besoins en formation et l'évaluation de l'adéquation entre les objectifs de la lettre de mission et les moyens alloués.
+
+Ce bilan est transmis à l'employeur et présenté au comité social et économique. Il permet d'éclairer les discussions menées dans le cadre de la négociation relative à l'insertion professionnelle et au maintien dans l'emploi des travailleurs handicapés mentionnée au 4° de l'article L. 2242-17.
+
+**Notes :**
+
+> er janvier 2027. Les référents handicaps désignés avant la date mentionnée au premier alinéa bénéficient dans les douze mois suivant l'entrée en vigueur dudit décret d'une lettre de mission conforme aux dispositions des articles R. 5213-87-1 et R. 5213-87-2 du code du travail, ainsi que de la formation mentionnée à l'article R. 5213-87-4 du même code.
+>
+
+> Décret n°2026-1265 du 26 décembre 2026 - art. 1
 
 ### Section 6 : Modalités de mise en œuvre et cahier des charges du dispositif d'emploi accompagné
 

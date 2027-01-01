@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-II-produits-chimiques-biocides-et-substances-a-l-etat"
 version_du: 2026-12-30
-articles: 92
+articles: 96
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1114,6 +1114,21 @@ Toute décision prise par le directeur général du Comité français d'accrédi
 
 > Décret n°2012-232 du 17 février 2012 - art. 2
 
+### Article R523-13
+
+Chaque fabricant, importateur et distributeur d'une substance à l'état nanoparticulaire, en l'état ou contenue dans un mélange sans y être liée, ou de matériaux destinés à rejeter cette substance dans des conditions normales ou raisonnablement prévisibles d'utilisation effectuent la déclaration exigée à l'article L. 523-1 dès lors qu'il produit, importe ou distribue au moins 100 grammes par an de cette substance.
+
+Cette déclaration est adressée chaque année, avant le 1er mai, au ministre chargé de l'environnement. Elle se rapporte à l'année civile précédente et mentionne les données exigées à l'article L. 523-1. La gestion des déclarations et des données qu'elles contiennent est assurée par le ministre chargé de l'environnement.
+
+Un arrêté conjoint des ministres chargés de l'environnement, de l'agriculture, de la santé, du travail et de l'industrie précise le contenu et les conditions de présentation de cette déclaration.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1133 du 7 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1133 du 7 décembre 2026 - art. 1
+
 ### Article R523-14
 
 Lorsque la production, l'importation ou la distribution de la substance à l'état nanoparticulaire, en l'état ou contenue dans un mélange sans y être liée, ou de matériaux destinés à rejeter cette substance dans des conditions normales ou raisonnablement prévisibles d'utilisation, se fait dans le cadre d'une activité de recherche et développement scientifiques sans mise sur le marché, le déclarant peut se contenter de ne déclarer que son identité et le secteur d'activité concerné
@@ -1127,6 +1142,28 @@ Lorsque les fabricants, importateurs et distributeurs visés à l'article R. 523
 Un arrêté conjoint des ministres chargés de l'environnement et de la recherche précise le contenu et les conditions de présentation de cette déclaration unique.
 
 > Décret n°2012-232 du 17 février 2012 - art. 2
+
+### Article R523-16
+
+Si la déclaration mentionnée aux articles R. 523-13 à R. 523-15 est incomplète, le ministre chargé de l'environnement demande au déclarant de la compléter ou d'apporter les précisions nécessaires dans un délai de deux mois.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1133 du 7 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1133 du 7 décembre 2026 - art. 2
+
+### Article R523-17
+
+Les informations mentionnées à l'article L. 523-2 sont transmises au ministre chargé de l'environnement dans un délai de deux mois suivant la réception de la demande de leur communication.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1133 du 7 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1133 du 7 décembre 2026 - art. 3
 
 ### Article R523-18
 
@@ -1143,6 +1180,21 @@ Lorsque la production, l'importation ou la distribution de la substance à l'ét
 La mise à disposition du public prévue aux articles L. 523-1 et L. 523-2 est réalisée chaque année au plus tard six mois après la date limite de déclaration
 
 > Décret n°2012-232 du 17 février 2012 - art. 2
+
+### Article R523-20
+
+Lorsqu'une personne tenue de faire une déclaration au titre de l'article L. 523-1 du code de l'environnement souhaite faire usage de la dérogation relative à la mise à disposition du public prévue au troisième alinéa de cet article, elle le signale dans sa déclaration. Elle transmet alors une demande justifiée de dérogation au ministre de la défense dans un délai maximum de cinq jours à compter de la date de la déclaration.
+
+La dérogation est accordée par décision du ministre de la défense. La dérogation est notifiée au demandeur et transmise au ministre chargé de l'environnement. En l'absence de décision explicite à l'issue d'un délai de trois mois à compter de la réception de la demande, celle-ci est réputée rejetée.
+
+Un arrêté conjoint du ministre de la défense et du ministre chargé de l'environnement précise les conditions de présentation et d'instruction des demandes de dérogation.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1133 du 7 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1133 du 7 décembre 2026 - art. 4
 
 ### Article R523-21
 

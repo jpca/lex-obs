@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-Ier-les-dispositifs-en-faveur-de-l — titre-III-aides-a-l-insertion-a-l-acces-et-au-retour-a-l-emp"
-version_du: 2026-12-26
-articles: 130
+version_du: 2027-01-01
+articles: 137
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -519,6 +519,174 @@ Sous réserve des dispositions de l'article L. 5132-17, un décret en Conseil d'
 Un décret détermine la liste des employeurs habilités à mettre en œuvre les ateliers et chantiers d'insertion mentionnée à l'article L. 5132-15.
 
 > Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2011-867 du 20 juillet 2011 - art. 16 · Code du travail - art. L322-4-16-3 (Ab) · Code du travail - art. L322-4-16-8 (Ab) · Code du travail L322-4-16-3 5 alinéa 3, L322-4-16-8 alinéa 1 V2
+
+## Chapitre II bis : Territoires zéro chômeur de longue durée
+
+
+### Section 1 : Objet
+
+
+#### Article L5132-18
+
+Le dispositif dénommé “territoires zéro chômeur de longue durée” a pour objet de permettre aux personnes volontaires privées durablement d'emploi mentionnées au III de l'article L. 5132-19 de bénéficier de contrats de travail en vue de faciliter leur insertion professionnelle.
+
+Dans ce cadre, des modalités spécifiques d'accueil et d'accompagnement sont mises en œuvre.
+
+Ce dispositif contribue également au développement des territoires, notamment par la création d'activités économiques supplémentaires à celles y étant déjà présentes.
+
+Les collectivités territoriales, les établissements publics de coopération intercommunale ou les groupes de collectivités territoriales volontaires peuvent mettre en place, selon les modalités prévues au présent chapitre, un territoire zéro chômeur de longue durée. Leur coopération s'organise au sein de la commission mentionnée au deuxième alinéa du IV de l'article L. 5311-10.
+
+Tous les cinq ans, une évaluation des actions menées dans le cadre du dispositif “territoires zéro chômeur de longue durée”, de leur coût et de leur articulation avec les autres actions conduites par les acteurs du réseau pour l'emploi mentionnés à l'article L. 5311-7 est réalisée afin de proposer des évolutions et des améliorations de leur efficacité. Elle analyse également leur contribution à la lutte contre le chômage de longue durée et leur impact en termes d'insertion professionnelle des personnes privées durablement d'emploi ainsi que le rapport entre les coûts et les bénéfices des territoires zéro chômeur de longue durée.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 de la loi précitée, entrent en vigueur le 1er janvier 2027
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 1
+
+### Section 2 : Entreprises à but d'emploi
+
+
+#### Article L5132-19
+
+I. - Dans les territoires zéro chômeur de longue durée habilités en application de l'article L. 5132-21, les entreprises à but d'emploi concluent avec les personnes volontaires privées durablement d'emploi des contrats de travail mentionnés au premier alinéa de l'article L. 5132-23 pour lutter contre le chômage de longue durée et soutenir l'insertion durable dans l'emploi des personnes qui en sont privées.
+
+II. - Les entreprises à but d'emploi relèvent du secteur de l'économie sociale et solidaire. Elles sont prioritairement constituées par des personnes morales porteuses de structures d'insertion par l'activité économique mentionnées à l'article L. 5132-4 ou de structures agréées en qualité d'entreprises adaptées en application de l'article L. 5213-13.
+
+III. - Dans le cadre du dispositif “territoires zéro chômeur de longue durée”, peuvent être embauchées par les entreprises mentionnées au I du présent article les personnes volontaires privées durablement d'emploi depuis au moins un an malgré l'accomplissement d'actes positifs de recherche d'emploi, domiciliées depuis au moins six mois dans le territoire concerné et rencontrant des difficultés sociales et professionnelles particulières, après qu'ont été examinées par la commission mentionnée au deuxième alinéa du IV de l'article L. 5311-10 les possibilités d'accéder à un emploi, y compris au sein de structures d'insertion par l'activité économique mentionnées à l'article L. 5132-4 ou de structures agréées en qualité d'entreprises adaptées en application de l'article L. 5213-13.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 de la loi précitée, entrent en vigueur le 1er janvier 2027
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 1
+
+### Section 3 : Conventionnement des entreprises à but d'emploi
+
+
+#### Article L5132-20
+
+I. - Le représentant de l'Etat dans le département peut conclure, pour une durée maximale de cinq ans, une convention de financement avec une entreprise à but d'emploi à condition que soit partie à la convention au moins l'une de ces autorités :
+
+ 1° Le président du conseil régional ;
+
+ 2° Le président du conseil départemental ;
+
+ 3° Le président de l'assemblée de Mayotte, le président de l'assemblée de Guyane et le président du conseil exécutif de Martinique ;
+
+ 4° Le président d'un établissement public de coopération intercommunale ;
+
+ 5° Le président d'une collectivité à statut particulier ;
+
+ 6° Un maire.
+
+ Tout membre partie à la convention est libre de s'en retirer lors de son renouvellement.
+
+ II. - Seule l'embauche des personnes volontaires privées durablement d'emploi mentionnées au III de l'article L. 5132-19 ouvre droit aux aides financières de l'Etat, dans la limite des crédits disponibles en loi de finances.
+
+ L'Etat finance une fraction de la rémunération des emplois occupés par ces personnes lorsqu'elles sont salariées par l'entreprise à but d'emploi.
+
+ Les collectivités territoriales et les groupements mentionnés au I du présent article concourent au financement de cette aide dans les mesures respectives retenues par la convention de financement prévue au même I. Le montant global de ces concours est déterminé selon des modalités définies par décret en Conseil d'Etat. Il ne peut excéder, par salarié embauché en équivalent temps plein par l'entreprise à but d'emploi, le montant forfaitaire mentionné à l'article L. 262-3 du code de l'action sociale et des familles.
+
+ L'Etat peut contribuer au financement du démarrage et du développement de l'entreprise à but d'emploi.
+
+ L'Etat peut également contribuer, lorsque la situation économique de l'entreprise à but d'emploi le justifie et à titre temporaire, à la poursuite de l'activité de l'entreprise et au maintien de l'emploi.
+
+ Le département, les collectivités territoriales, leurs groupements et tout organisme privé ou public volontaires peuvent financer, à titre complémentaire, les entreprises à but d'emploi.
+
+ III. - Un décret en Conseil d'Etat détermine les modalités d'application du présent article, notamment :
+
+ 1° Le contenu ainsi que les conditions d'exécution, de suivi, de renouvellement et de contrôle des conventions de financement prévues au I ;
+
+ 2° Les modalités de bénéfice, de calcul et de versement des aides financières allouées aux entreprises à but d'emploi par l'Etat, les collectivités territoriales et les groupements signataires de ces conventions de financement.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+> Conformément au II de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 de la loi précitée, sont applicables :
+>
+> 1° A compter du 1er janvier 2027, aux conventionnements prévus au second alinéa du VIII du présent article ;
+>
+> 2° A compter du 1er janvier 2029, dans les autres cas.
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 2 (VD)
+
+### Section 4 : Habilitation des territoires zéro chômeur de longue durée
+
+
+#### Article L5132-21
+
+I. - Lorsque l'offre d'insertion existante et le besoin du territoire le justifient, une ou plusieurs collectivités territoriales ou un ou plusieurs établissements publics de coopération intercommunale ou groupes de collectivités territoriales peuvent saisir le comité départemental mentionné au 2° du I de l'article L. 5311-10, dans les conditions mentionnées au premier alinéa du IV du même article L. 5311-10, de leur projet de proposer un territoire à l'habilitation.
+
+ II. - Sous réserve de respecter les conditions d'habilitation définies dans un cahier des charges fixé par arrêté du ministre chargé de l'emploi, les collectivités territoriales, les établissements publics de coopération intercommunale ou les groupes de collectivités territoriales peuvent proposer la candidature d'un territoire à l'habilitation au représentant de l'Etat dans le département et au président du conseil départemental. Cette candidature comporte notamment une proposition de trajectoire d'embauche prévisionnelle.
+
+ Ce cahier des charges prend en compte les spécificités des outre-mer et de la Corse.
+
+ III. - Sur proposition conjointe du représentant de l'Etat dans le département et du président du conseil départemental, le territoire peut être habilité par arrêté du ministre chargé de l'emploi, sous réserve d'avoir recueilli les avis mentionnés au premier alinéa du IV de l'article L. 5311-10 et au 1° du I de l'article L. 5132-22.
+
+ IV. - Sur proposition conjointe du représentant de l'Etat dans le département et du président du conseil départemental, il peut être mis fin à l'habilitation mentionnée au III du présent article par arrêté du ministre chargé de l'emploi, lorsque le territoire ne remplit plus les conditions d'habilitation fixées par le cahier des charges prévu au II, selon des modalités définies par décret en Conseil d'Etat.
+
+ Lorsqu'il est mis fin à l'habilitation, le représentant de l'Etat dans le département et le président du conseil départemental mettent fin au conventionnement de l'entreprise à but d'emploi, selon des modalités définies par décret en Conseil d'Etat.
+
+ La fin du conventionnement interrompt le versement des aides financières prévues à l'article L. 5132-20.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 2 (VD)
+
+#### Article L5132-22
+
+Une mission d'activation des territoires zéro chômeur de longue durée est exercée par une association représentant ces territoires, qui :
+
+ 1° Accompagne les collectivités territoriales, les établissements publics de coopération intercommunale et les groupements de communes volontaires dans l'élaboration de la candidature d'un territoire à l'habilitation mentionnée à l'article L. 5132-21, formule un avis sur cette candidature et les accompagne pour une durée de cinq ans à compter de cette habilitation ;
+
+ 2° Accompagne les entreprises à but d'emploi pour la durée de la convention de financement prévue au I de l'article L. 5132-20 ;
+
+ 3° Participe à l'évaluation mentionnée à l'article L. 5132-18.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 de la loi précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 2 (VD)
+
+### Section 5 : Contrat de travail
+
+
+#### Article L5132-23
+
+Le contrat de travail conclu entre l'entreprise à but d'emploi mentionnée à l'article L. 5132-19 et la personne remplissant les conditions d'éligibilité définies au III du même article L. 5132-19 est un contrat à durée indéterminée à temps choisi.
+
+ Il peut être suspendu, avec l'accord du salarié, afin de permettre à celui-ci de suivre une formation ou d'accomplir une période d'essai afférente à un contrat de travail à durée indéterminée ou à durée déterminée au moins égale à six mois. En cas d'embauche à l'issue de cette période d'essai, le contrat est rompu sans préavis. L'aide financière prévue au II de l'article L. 5132-20 n'est pas versée pendant la période de suspension du contrat de travail.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 3 de la loi précitée, entrent en vigueur le 1er janvier 2027
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 3
+
+### Section 6 : Dispositions d'application
+
+
+#### Article L5132-24
+
+Un décret en Conseil d'Etat définit les modalités d'application du présent chapitre.
+
+**Notes :**
+
+> Conformément au I de l'article 4 de la loi n° 2026-1104 du 30 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 3 de la loi précitée, entrent en vigueur le 1er janvier 2027
+>
+
+> LOI n°2026-1104 du 30 novembre 2026 - art. 3
 
 ## Chapitre III : Prime de retour à l'emploi et aide personnalisée de retour à l'emploi
 

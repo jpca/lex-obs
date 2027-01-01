@@ -2,7 +2,7 @@
 code: "Code de l'artisanat"
 cid_texte: LEGITEXT000006075116
 section: "partie-legislative — livre-Ier-activites-relevant-du-secteur — titre-Ier-immatriculation-au-registre-national-des-entrepris"
-version_du: 2025-12-11
+version_du: 2027-01-01
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006075116/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

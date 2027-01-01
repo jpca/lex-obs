@@ -2,7 +2,7 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-legislative — livre-Ier-le-contrat — titre-VII-les-contrats-d-assurance-maritime-aerienne-et-aero"
-version_du: 2026-12-13
+version_du: 2027-01-01
 articles: 101
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

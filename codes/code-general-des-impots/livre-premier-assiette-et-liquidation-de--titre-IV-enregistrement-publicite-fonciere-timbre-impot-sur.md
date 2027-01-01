@@ -3,7 +3,7 @@ code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-IV-enregistrement-publicite-fonciere-timbre-impot-sur"
 version_du: 2026-10-31
-articles: 410
+articles: 417
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1020,6 +1020,19 @@ Le bénéfice de la réduction est subordonné au respect du règlement (UE) 202
 ###### 4° : Marchandises neuves
 
 
+###### Article 723
+
+Les ventes de marchandises neuves corrélatives à la cession ou à l'apport en société d'un fonds de commerce sont exonérées de tout droit proportionnel d'enregistrement lorsqu'elles donnent lieu à la perception de la taxe sur la valeur ajoutée ou en sont exemptées en application de l'article L. 211-107 du code des impositions sur les biens et services.
+
+Dans le cas contraire, les marchandises neuves garnissant le fonds ne sont assujetties qu'à un droit de 1,50 % à condition qu'il soit stipulé, en ce qui les concerne, un prix particulier, et qu'elles soient désignées et estimées article par article dans un état distinct, dont quatre exemplaires, rédigés sur des formules spéciales fournies par l'administration, doivent rester déposés au service des impôts auprès duquel la formalité est requise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ##### B : Cessions d'offices publics et ministériels
 
 
@@ -1144,6 +1157,17 @@ Sans préjudice des dispositions de l'article 1655 ter, les cessions d'actions o
 ###### Article 729
 
 Les conventions qui portent sur des parts ou actions et qui sont considérées au regard des droits d'enregistrement comme translatives à titre onéreux de propriété immobilière en vertu des articles 727, 728 et 1655 ter sont soumises à ces droits selon le tarif prévu en ce qui concerne les mutations à titre onéreux d'immeubles ou de droits immobiliers qui donnent lieu au paiement de la taxe de publicité foncière.
+
+###### Article 730
+
+Les cessions de droits sociaux assimilés à des biens immeubles en application de l'article L. 231-3 du code des impositions sur les biens et services qui donnent lieu au paiement de la taxe sur la valeur ajoutée donnent lieu à la perception d'un droit d'enregistrement de 125 €.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article 730 bis
 
@@ -2606,6 +2630,27 @@ V. – (Abrogé)
 
 > LOI n°2023-1322 du 29 décembre 2023 - art. 118
 
+###### Article 790 H
+
+Les donations entre vifs, réalisées en pleine propriété et constatées par un acte authentique signé entre le 1er janvier et le 31 décembre 2015, de terrains à bâtir au sens de l'article L. 231-7 du code des impositions sur les biens et services sont exonérées de droits de mutation à titre gratuit, dans la limite de la valeur déclarée de ces biens, lorsque l'acte de donation contient l'engagement par le donataire, pris pour lui et ses ayants cause, de réaliser et d'achever des locaux neufs destinés à l'habitation dans un délai de quatre ans à compter de la date de l'acte, à concurrence de :
+
+1° 100 000 €, lorsqu'elles sont consenties au profit d'un descendant ou d'un ascendant en ligne directe, du conjoint ou du partenaire lié par un pacte civil de solidarité ;
+
+2° 45 000 €, lorsqu'elles sont consenties au profit d'un frère ou d'une sœur ;
+
+3° 35 000 €, lorsqu'elles sont consenties au profit d'une autre personne.
+
+L'exonération est subordonnée à la condition que le donataire ou, le cas échéant, ses ayants cause justifient, à l'expiration du délai de quatre ans, de la réalisation et de l'achèvement des locaux destinés à l'habitation mentionnés au premier alinéa du présent article.
+
+L'ensemble des donations consenties par un même donateur ne peuvent être exonérées qu'à hauteur de 100 000 €.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
 ###### Article 791
 
 Le taux de la taxe de publicité foncière est réduit à 0,60 % pour les mutations entre vifs à titre gratuit.
@@ -3186,6 +3231,29 @@ II. - Sont soumis au droit d'apport ou à la taxe de publicité foncière sur la
 ###### 2° : Apports à une société, personne morale ou groupement
 
 
+###### Article 809
+
+I. - Sous réserve des dispositions relatives à la taxe sur la valeur ajoutée du livre II du code des impositions sur les biens et services :
+
+1° Les actes de formation de sociétés ou de groupements d'intérêt économique qui ne contiennent pas transmission de biens meubles ou immeubles, entre les associés ou autres personnes, sont assujettis au droit d'enregistrement ou à la taxe de publicité foncière sur le montant des apports déduction faite du passif ;
+
+2° Les apports immobiliers qui sont faits aux associations constituées conformément à la loi du 1er juillet 1901 et au livre Ier de la deuxième partie du code du travail (syndicats professionnels) sont soumis aux mêmes droits ou taxes que les apports aux sociétés civiles ou commerciales ;
+
+3° Les apports faits à une personne morale passible de l'impôt sur les sociétés par une personne non soumise à cet impôt sont assimilés à des mutations à titre onéreux dans la mesure où ils ont pour objet un immeuble ou des droits immobiliers, un fonds de commerce, une clientèle, un droit à un bail ou à une promesse de bail.
+
+I bis. - En cas d'apport réalisé dans les conditions fixées au II de l'article 151 octies, par une personne physique à une société de l'ensemble des éléments d'actif immobilisé affectés à l'exercice d'une activité professionnelle, la prise en charge du passif, dont sont grevés les biens de la nature de ceux énumérés au 3° du I qui sont compris dans l'apport, est assimilée à une mutation à titre onéreux.
+
+II. - Lorsqu'une personne morale dont les résultats ne sont pas soumis à l'impôt sur les sociétés devient passible de cet impôt, le changement de son régime fiscal rend les droits et taxes de mutation à titre onéreux exigibles sur les apports purs et simples qui lui ont été faits depuis le 1er août 1965 par des personnes non soumises audit impôt. Les droits sont perçus sur la valeur vénale des biens à la date du changement.
+
+III. - (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 9
+
 ###### Article 810
 
 I. - Les apports sont enregistrés gratuitement.
@@ -3346,6 +3414,29 @@ Cette disposition est applicable aux sociétés anonymes de crédit immobilier d
 II. - (Abrogé).
 
 > LOI n°2018-1317 du 28 décembre 2018 - art. 26 (V)
+
+###### Article 828
+
+I. - Sont enregistrés gratuitement :
+
+1° (Abrogé) ;
+
+2° Les actes par lesquels les sociétés ayant fonctionné conformément à l'objet défini à l'article 1655 ter augmentent leur capital, prorogent leur durée ou font à leurs membres, par voie de partage en nature à titre pur et simple, attribution exclusive en propriété des fractions, auxquelles ils ont vocation, d'immeubles ou groupes d'immeubles construits, acquis ou gérés par elles ; les sociétés susvisées qui ont bénéficié de prêts pour la réalisation de leur objet social peuvent se prévaloir de ces dispositions même si la répartition de ces prêts a pour effet d'enlever au partage son caractère pur et simple, pourvu que cette répartition ait été effectuée suivant les règles prévues par les organismes prêteurs.
+
+Toutefois, pour les sociétés assujetties à la taxe sur la valeur ajoutée, pour leurs livraisons de biens immeubles ou biens assimilés en application de l'article L. 231-3 du code des impositions sur les biens et services, le bénéfice de cette disposition est subordonné à la condition qu'elles justifient du règlement de la taxe due sur les opérations de construction ;
+
+3° (Devenu sans objet) ;
+
+4° Les actes de dissolution et de partage des sociétés civiles immobilières régies par les articles L. 443-6-2 et suivants du code de la construction et de l'habitation.
+
+II. - (Abrogé).
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article 828 bis
 
@@ -5230,6 +5321,23 @@ Conformément à l'article L. 322-7 du code de l'environnement, les acquisitions
 #### 7° : Collectivités locales, établissements publics locaux et sociétés publiques locales
 
 
+##### Article 1042
+
+I. – Sous réserve des dispositions relatives à la taxe sur la valeur ajoutée du livre II du code des impositions sur les biens et services, les acquisitions immobilières faites à l'amiable et à titre onéreux par les communes ou syndicats de communes, les établissements publics fonciers créés en application des articles L. 324-1 et suivants du code de l'urbanisme, les départements, les régions et par les établissements publics communaux, départementaux ou régionaux ne donnent lieu à aucune perception au profit du Trésor.
+
+Il en est de même des acquisitions de fonds de commerce réalisées par les collectivités ou établissements publics mentionnés au premier alinéa dans le cadre des articles L. 2251-1 à L. 2251-4, L. 2253-1, L. 3231-1, L. 3231-6, L. 3232-4, et des 5°, 6°, 7° et 8° de l'article L. 4211-1 du code général des collectivités territoriales, sous réserve que la délibération de l'autorité compétente pour décider l'opération fasse référence aux dispositions législatives en cause et soit annexée à l'acte.
+
+II. – Les acquisitions d'actions réalisées par les communes, les départements, les régions et leurs groupements dans le cadre de l'article L. 1522-1 du code général des collectivités territoriales ne donnent lieu à aucune perception au profit du Trésor, sous réserve que la décision de l'assemblée délibérante compétente pour décider de l'opération fasse référence à la disposition législative en cause et soit annexée à l'acte.
+
+III. – Sous réserve relatives à la taxe sur la valeur ajoutée du livre II du code des impositions sur les biens et services, les acquisitions faites à l'amiable et à titre onéreux des immeubles domaniaux reconnus inutiles par le ministre de la défense et ayant bénéficié du dispositif prévu à l'article 67 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009, d'une part, par des sociétés publiques locales créées en application de l'article L. 1531-1 du code général des collectivités territoriales et, d'autre part, par des sociétés publiques locales d'aménagement créées en application de l'article L. 327-2 du code de l'urbanisme ou par des sociétés publiques locales d'aménagement d'intérêt national créées en application de l'article L. 327-3 du même code, dès lors que ces sociétés agissent en tant que concessionnaire de l'opération d'aménagement, ne donnent lieu à aucune perception au profit du Trésor public.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 9
+
 ##### Article 1042 A
 
 Les transferts de biens, droits et obligations résultant de fusions ou de créations de communes nouvelles sont exonérés du droit d'enregistrement, de la taxe de publicité foncière ainsi que de la contribution prévue à l'article 879. Il en est de même des transferts de biens, droits et obligations effectués entre établissements publics de coopération intercommunale.
@@ -5960,6 +6068,25 @@ A défaut de ressources disponibles, sont liquidés en débet les droits d'enreg
 
 #### 1° : Achats en vue de la revente
 
+
+##### Article 1115
+
+Sous réserve des dispositions de l'article 1020, les acquisitions d'immeubles, de fonds de commerce ainsi que d'actions ou parts de sociétés immobilières réalisées par des personnes assujetties au sens de l'article L. 211-23 du code des impositions sur les biens et services sont exonérées des droits et taxes de mutation quand l'acquéreur prend l'engagement de revendre dans un délai de cinq ans.
+
+En cas d'acquisitions successives par des personnes mentionnées au premier alinéa, le délai imparti au premier acquéreur s'impose à chacune de ces personnes.
+
+(Alinéa périmé)
+
+Pour l'application de l'engagement de revendre, les transferts de droits ou de biens dans un patrimoine fiduciaire et les apports purs et simples effectués à compter du 1er janvier 1996 ne sont pas considérés comme des ventes.
+
+Pour les reventes consistant en des ventes par lots déclenchant le droit de préemption prévu à l'article 10 de la loi n° 75-1351 du 31 décembre 1975 relative à la protection des occupants de locaux à usage d'habitation ou celui prévu à l'article 15 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, le délai prévu pour l'application de l'engagement de revendre visé au premier alinéa est ramené à deux ans.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 9
 
 #### 2° : Actes de dépôt
 

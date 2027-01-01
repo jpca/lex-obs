@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-IV-autres-impositions-sectorielles — titre-III-environnement"
 version_du: 2026-10-10
-articles: 81
+articles: 101
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -105,6 +105,82 @@ L'opération irrégulière de traitement de déchets ou de déchets radioactifs 
 
 ### Section 2 : Taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives
 
+
+#### Sous-section 1 : Champ d'application
+
+
+##### Article L433-7
+
+Les règles relatives aux éléments taxables et aux territoires de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives sont déterminées par le titre Ier du livre Ier, par le chapitre unique du titre Ier du présent livre et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> Code des impositions sur les biens et services - art. L433-1 (VT) · Code des impositions sur les biens et services - art. L433-13 (VD) · LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
+##### Article L433-8
+
+Est soumise à la taxe l'installation qui remplit l'ensemble des conditions suivantes :
+
+1° Elle constitue une installation nucléaire de base, au sens de l'article L. 593-2 du code de l'environnement, qui relève de l'une des catégories suivantes :
+
+a) Les installations de traitement d'effluents liquides radioactifs ou de déchets solides radioactifs autres que les combustibles nucléaires usés ;
+
+b) Les installations d'entreposage de substances radioactives mentionnées à l'article L. 433-10 du présent code ;
+
+c) Les installations de stockage de déchets radioactifs ;
+
+2° Elle est en activité ou à l'arrêt au sens de l'article L. 433-11 ;
+
+3° Elle est située sur le territoire de taxation mentionné à l'article L. 411-5.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> Code des impositions sur les biens et services - art. L433-14 (VD) · Code des impositions sur les biens et services - art. L433-2 (VT) · LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
+##### Article L433-9
+
+La substance radioactive, les déchets radioactifs, l'entreposage de matières ou de déchets radioactifs et le stockage de déchets radioactifs s'entendent respectivement au sens des deuxième, cinquième, onzième et douzième alinéas de l'article L. 542-1-1 du code de l'environnement.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> Code des impositions sur les biens et services - art. L433-15 (V) · Code des impositions sur les biens et services - art. L433-3 (VT) · LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
+##### Article L433-10
+
+Les installations d'entreposage de substances radioactives mentionnées au b du 1° de l'article L. 433-8 comprennent :
+
+1° Les anciens réacteurs nucléaires transformés en installation entreposant leurs propres déchets radioactifs ;
+
+2° Les autres installations destinées à l'entreposage de substances radioactives.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> Code des impositions sur les biens et services - art. L433-16 (VD) · Code des impositions sur les biens et services - art. L433-4 (VT) · LOI n°2026-103 du 19 février 2026 - art. 69 (V) · LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
+##### Article L433-11
+
+L'installation est réputée être en activité à compter de la publication de l'autorisation de création prévue au I de l'article L. 593-7 du code de l'environnement et jusqu'à la veille de son arrêt définitif déterminé dans les conditions prévues au premier alinéa de l'article L. 593-26 du même code.
+
+L'installation est réputée être à l'arrêt à compter de son arrêt définitif et jusqu'à la veille de son déclassement résultant de la décision prévue à l'article L. 593-30 dudit code.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1er mars 2026.
+>
+
+> Code des impositions sur les biens et services - art. L433-17 (VD) · Code des impositions sur les biens et services - art. L433-5 (VT) · LOI n°2026-103 du 19 février 2026 - art. 81 (V)
 
 #### Sous-section 2 : Fait générateur
 
@@ -411,6 +487,18 @@ L'affectation du produit du tarif de stockage de la taxe sur les installations n
 ### Section 3 : Taxe sur les déchets radioactifs métalliques stockés et autres déchets métalliques stockés avec ces derniers
 
 
+#### Article L433-32
+
+Les règles relatives à la taxe sur les déchets radioactifs métalliques stockés et autres déchets métalliques stockés avec ces derniers sont déterminées par le les dispositions du livre Ier
+, par le titre Ier du présent livre et par la présente section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
 #### Article L433-33
 
 Est soumise à la taxe, sous réserve de l'article L. 433-35, la réception en vue de leur stockage de déchets métalliques et de déchets radioactifs métalliques dans une installation taxable au sens de l'article L. 433-34.
@@ -489,6 +577,17 @@ Le tarif et la majoration mentionnés au 2° du présent article sont indexés s
 
 > LOI n°2026-103 du 19 février 2026 - art. 81 (V)
 
+#### Article L433-39
+
+Le tarif est égal à 419,20 € par tonne.
+
+**Notes :**
+
+> Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 1° du D du I de l'article précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 81 (V)
+
 #### Article L433-40
 
 Lorsque l'opération est irrégulière, le tarif est majoré, en 2026, de 200 euros par tonne.
@@ -538,6 +637,17 @@ La taxe est acquittée au moyen d'acomptes.
 
 #### Sous-section 1 : Champ d'application
 
+
+##### Article L433-44
+
+Les règles relatives au champ d'application de la taxe sur les déchets mis en décharge sont déterminées par le titre Ier du livre Ier, par le titre Ier du présent livre et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
 
 ##### Paragraphe 1 : Dispositions générales
 
@@ -804,8 +914,30 @@ Le dernier alinéa de l'article L. 433-56 n'est pas applicable à ce tarif.
 #### Sous-section 4 : Exigibilité
 
 
+##### Article L433-63
+
+Les règles relatives à l'exigibilité de la taxe sur les déchets mis en décharge sont déterminées par le titre IV du livre Ier.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
+
 #### Sous-section 5 : Personnes soumises à l'obligation fiscale
 
+
+##### Article L433-64
+
+Les règles relatives aux personnes soumises à l'obligation fiscale pour la taxe sur les déchets mis en décharge sont déterminées par le titre V du livre Ier et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
 
 ##### Article L433-65
 
@@ -861,6 +993,17 @@ Un décret détermine les conditions dans lesquelles le redevable tient un regis
 #### Sous-section 7 : Paiement de la taxe
 
 
+##### Article L433-69
+
+Les règles relatives au paiement de la taxe sur les déchets mis en décharge sont déterminées par le titre VII du livre Ier et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
 ##### Article L433-70
 
 La taxe est acquittée au moyen d'acomptes.
@@ -893,11 +1036,33 @@ Les règles relatives au contrôle, au recouvrement et au contentieux de la taxe
 #### Sous-section 9 : Affectation
 
 
+##### Article L433-72
+
+Les règles relatives à l'affectation de la majoration mentionnée à l'article L. 433-59 sont déterminées au 11° du b de l'article L. 2331-3 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
 ### Section 5 : Taxe sur les déchets incinérés
 
 
 #### Sous-section 1 : Champ d'application
 
+
+##### Article L433-73
+
+Les règles relatives au champ d'application de la taxe sur les déchets incinérés sont déterminées par le titre I du livre Ier, par le titre Ier du présent livre et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
 
 ##### Paragraphe 1 : Dispositions générales
 
@@ -1210,8 +1375,47 @@ La majoration est fixée pour chaque année civile au plus tard le 14 octobre de
 #### Sous-section 4 : Exigibilité
 
 
+##### Article L433-94
+
+Les règles relatives à l'exigibilité de la taxe sur les déchets incinérés sont déterminées par le titre IV du livre Ier.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 1
+
 #### Sous-section 5 : Personnes soumises à l'obligation fiscale
 
+
+##### Article L433-95
+
+Les règles relatives aux personnes soumises à l'obligation fiscale pour la taxe sur les déchets incinérés sont déterminées par le titre V du livre Ier et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
+##### Article L433-96
+
+Est redevable de la taxe :
+
+1° Le titulaire de l'autorisation de l'installation où intervient la réception mentionnée au 1° de l'article L. 433-74 ou, en l'absence d'autorisation, la personne qui exploite l'installation ;
+
+2° La personne qui, au sens du 7 de l'article 3 du règlement relatif aux transferts, organise le transfert mentionné au 2° de l'article L. 433-74 du présent code ;
+
+3° Lorsque la condition mentionnée au 2° de l'article L. 433-89 n'est pas remplie, l'apporteur de déchets qui atteste de l'éligibilité au tarif mentionné au même article L. 433-89 dans les conditions prévues à l'article L. 433-99.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
 
 ##### Article L433-97
 
@@ -1238,6 +1442,32 @@ Les règles relatives à la constatation de la taxe sur les déchets incinérés
 
 > LOI n°2026-103 du 19 février 2026 - art. 81 (V)
 
+##### Article L433-99
+
+Le redevable mentionné aux 1° ou 2° de l'article L. 433-96 constate le tarif mentionné à l'article L. 433-89 sur la base d'une attestation transmise par l'apporteur des déchets certifiant que la condition mentionnée au 2° du même article L. 433-89 est remplie.
+
+L'apporteur de déchets conserve un double de l'attestation.
+
+Un arrêté conjoint des ministres chargés du budget et de l'environnement détermine les conditions de transmission de l'attestation et son contenu.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
+##### Article L433-100
+
+Le redevable mentionné au 3° de l'article L. 433-96 constate la différence entre le tarif mentionné à l'article L. 433-86 et le tarif mentionné à l'article L. 433-89.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
+
 ##### Article L433-101
 
 Un décret détermine les conditions dans lesquelles le redevable tient un registre des réceptions, des transferts et des apports qu'il effectue.
@@ -1251,6 +1481,17 @@ Un décret détermine les conditions dans lesquelles le redevable tient un regis
 
 #### Sous-section 7 : Paiement de la taxe
 
+
+##### Article L433-102
+
+Les règles relatives au paiement de la taxe sur les déchets incinérés sont déterminées par le titre VII du livre Ier et par la présente sous-section.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)
 
 ##### Article L433-103
 
@@ -1282,3 +1523,15 @@ Les règles relatives au contrôle, au recouvrement et au contentieux de la taxe
 > LOI n°2026-103 du 19 février 2026 - art. 81 (V)
 
 #### Sous-section 9 : Affectation
+
+
+##### Article L433-105
+
+Les règles relatives à l'affectation de la majoration mentionnée à l'article L. 433-91 sont déterminées par le 11° du b de l'article L. 2331-3 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V)

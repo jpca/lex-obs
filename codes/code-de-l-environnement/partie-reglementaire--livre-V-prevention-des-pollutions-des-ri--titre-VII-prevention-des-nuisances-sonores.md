@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-VII-prevention-des-nuisances-sonores"
 version_du: 2026-12-30
-articles: 118
+articles: 120
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -943,11 +943,45 @@ Les produits financiers perçus en rémunération du placement du produit de la 
 
 > Décret n°99-457 du 1 juin 1999 - art. 1 (Ab) · Décret n°2024-610 du 26 juin 2024 - art. 18
 
+###### Article R571-85-1
+
+Sont éligibles à l'aide financière mentionnée à l'article R. 571-85 :
+
+1° L'ensemble des études et opérations préalables à la réalisation des travaux de renforcement de l'isolation acoustique ;
+
+2° Les travaux de renforcement de l'isolation acoustique et de ventilation induits, conformes à la réglementation en vigueur ;
+
+3° Les honoraires de syndics, dans la limite de 5 % du montant hors taxes des travaux.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1182 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du 1° de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1182 du 11 décembre 2026 - art. 1
+
 ###### Article R571-86
 
 Les opérations d'insonorisation mentionnées au deuxième alinéa de l'article R. 571-85 n'ouvrent droit à cette aide financière que si elles concernent des locaux ou établissements existants ou autorisés, situés en tout ou partie dans les zones I, II ou III des plans de gêne sonore à la date de leur publication. Sont toutefois exclus de ce dispositif d'aide les locaux qui, à la date de la délivrance de l'autorisation de construire, étaient compris dans les zones définies par le plan d'exposition au bruit en vigueur à cette date.
 
 > Décret n°99-457 du 1 juin 1999 - art. 2 (Ab) · Décret 2007-1467 2007-10-12 JORF 16 octobre 2007
+
+###### Article R571-87-1
+
+I. – En cas de demandes groupées telles que définies par arrêté conjoint des ministres chargés de l'écologie, des transports, du logement et du budget, l'aide financière mentionnée à l'article R. 571-85 est portée dans les conditions suivantes à :
+
+1° 100 % pour les études et opérations visées au 1° et au 3° de l'article R. 571-85-1 ;
+
+2° 95 % pour les travaux visés au 2° de ce même article. Toutefois, lorsque la demande groupée est déposée entre le 1er janvier 2027 et le 31 décembre 2029 inclus et que les bénéficiaires recourent à une assistance à maîtrise d'ouvrage pour l'ensemble des opérations allant de la conception de l'opération d'insonorisation à la réception des travaux, l'aide financière est portée à 100 %.
+
+II. – Les dispositions du présent article s'appliquent sans préjudice du 3° du I de l'article R. 571-87.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1182 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du 3° de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1182 du 11 décembre 2026 - art. 1
 
 ###### Article R571-88
 

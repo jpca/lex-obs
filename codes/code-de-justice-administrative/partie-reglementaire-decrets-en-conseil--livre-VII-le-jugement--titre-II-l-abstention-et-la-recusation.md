@@ -2,7 +2,7 @@
 code: "Code de justice administrative"
 cid_texte: LEGITEXT000006070933
 section: "partie-reglementaire-decrets-en-conseil — livre-VII-le-jugement — titre-II-l-abstention-et-la-recusation"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 9
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

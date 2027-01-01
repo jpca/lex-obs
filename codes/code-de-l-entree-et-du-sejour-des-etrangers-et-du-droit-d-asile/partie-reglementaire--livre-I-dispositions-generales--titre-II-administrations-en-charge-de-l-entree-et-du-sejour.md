@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-reglementaire — livre-I-dispositions-generales — titre-II-administrations-en-charge-de-l-entree-et-du-sejour"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

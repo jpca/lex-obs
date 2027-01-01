@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-Ier-etablissements-de-sante — titre-V-personnels-medicaux-et-pharmaceutiques"
-version_du: 2026-12-24
-articles: 759
+version_du: 2027-01-01
+articles: 769
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -775,6 +775,41 @@ Les praticiens hospitaliers doivent entretenir et perfectionner leurs connaissan
 
 ###### 3. Congés
 
+
+###### Article R6152-35
+
+Les praticiens régis par la présente section ont droit :
+
+1° A un congé annuel dont la durée est définie, sur la base de vingt-cinq jours ouvrés, au prorata des obligations de service hebdomadaires ;
+
+2° A un congé au titre de la réduction du temps de travail dans les conditions définies à l'article R. 6152-801 ;
+
+3° A des jours de récupération des périodes de temps de travail additionnel, des astreintes et des déplacements lorsqu'ils n'ont pas fait l'objet d'une indemnisation.
+
+Pendant les congés et les jours de récupération mentionnés aux 1°, 2° et 3°, les praticiens perçoivent la totalité des émoluments mentionnés au 1° de l'article R. 6152-23.
+
+Le chef de service ou à défaut, le responsable de la structure interne, organise, après consultation des praticiens de la structure et sur la base de l'organisation arrêtée conformément aux dispositions du dernier alinéa de l'article R. 6152-26, la prise des jours de congé sur certaines périodes de l'année en fonction de l'activité.
+
+Pour cette prise de congé, le praticien peut utiliser des jours de congé annuel, des jours de réduction du temps de travail, des jours de récupération et des jours accumulés sur son compte épargne-temps.
+
+L'organisation du temps de présence et d'absence des personnels médicaux, pharmaceutiques et odontologiques est intégrée dans les contrats de pôle.
+
+Le directeur de l'établissement arrête le tableau des congés et jours de récupération prévus aux 1°, 2° et 3° ci-dessus après avis du chef de pôle ou, à défaut, du chef de service ou, à défaut, du responsable d'une autre structure interne et en informe la commission médicale d'établissement ;
+
+4° A des congés de maladie, longue maladie, longue durée dans des conditions fixées aux articles R. 6152-37 à R. 6152-39 ;
+
+5° (Abrogé) ;
+
+6° A un congé parental dans les conditions prévues à l'article R. 6152-45 ;
+
+7° A des congés de formation dans les conditions prévues à l'article R. 6152-49.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 84-131 1984-02-24 art. 35 · Décret n°84-131 du 24 février 1984 - art. 35 (Ab) · Décret n°2026-604 du 6 juillet 2026 - art. 20
 
 ###### Article R6152-35-2
 
@@ -2668,6 +2703,49 @@ Les montants et les modalités de versement des primes et indemnités mentionné
 #### Sous-section 5 : Congés
 
 
+##### Article R6152-358
+
+Le praticien contractuel a droit :
+
+1° A un congé annuel dont la durée est définie, sur la base de vingt-cinq jours ouvrés, au prorata des obligations de service hebdomadaires ;
+
+2° A un congé au titre de la réduction du temps de travail dans les conditions définies à l'article R. 6152-801 ;
+
+3° A des jours de récupération des périodes de temps de travail additionnel, des astreintes et des déplacements lorsqu'ils n'ont pas fait l'objet d'une indemnisation.
+
+Pendant les congés et les jours de récupération mentionnés aux 1°, 2° et 3°, le praticien contractuel perçoit la totalité de ses émoluments.
+
+Le chef de pôle, sur proposition du chef de service ou, à défaut, du responsable de la structure interne organise, après consultation des praticiens de la structure et sur la base de l'organisation arrêtée conformément aux dispositions de l'article R. 6152-350, la prise des jours de congé sur certaines périodes de l'année en fonction de l'activité.
+
+Pour cette prise de congé, le praticien peut utiliser des jours de congé annuel, des jours de réduction du temps de travail, des jours de récupération et des jours accumulés sur son compte épargne-temps.
+
+L'organisation du temps de présence et d'absence des personnels médicaux, pharmaceutiques et odontologiques est intégrée dans les contrats de pôle.
+
+Le directeur de l'établissement arrête le tableau des congés et jours de récupération prévus aux 1°, 2° et 3° ci-dessus après avis du chef de pôle ou, à défaut, du chef de service ou d'une autre structure interne et en informe la commission médicale d'établissement.
+
+4° A des congés de maladie, longue maladie, longue durée dans des conditions fixées aux articles R. 6152-361 à R. 6152-363 ;
+
+5° A un congé en cas d'accident du travail ou de maladie professionnelle dans des conditions fixées à l'article R. 6152-364 ;
+
+6° (Abrogé) ;
+
+7° A un congé parental non rémunéré, dans les conditions prévues à l'article R. 6152-45 ;
+
+8° (Abrogé) ;
+
+9° A un congé de présence parentale non rémunéré ou une réduction de quotité de temps de travail accordé au praticien dont l'enfant à charge est victime d'une maladie, d'un accident ou d'un handicap grave dans les conditions prévues à l'article R. 6152-35-2 ;
+
+10° A un congé de proche aidant pour une durée et selon les modalités fixées à l'article R. 6152-824 ;
+
+11° A des congés de formation.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
+
 ##### Article R6152-359
 
 Le congé dû au titre du 1° de l'article R. 6152-358 ne peut se reporter sur l'année suivante, sauf autorisation exceptionnelle accordée par le directeur de l'établissement après avis du chef de pôle ou, à défaut, du responsable de la structure interne.
@@ -3598,6 +3676,27 @@ Pour l'octroi et le renouvellement des congés mentionnés aux 3° et 4° du pr�
 
 > Décret n°2026-427 du 30 mai 2026 - art. 4
 
+##### Article R6152-419
+
+En sus des congés annuels qui leur sont accordés dans les conditions définies à l'article R. 6152-418, les praticiens contractuels bénéficient des congés prévus par les 2° et 3° de l'article R. 6152-35, lorsqu'ils exercent leurs fonctions à temps plein, ou des congés définis à l'article R. 6152-46, lorsqu'ils exercent leurs fonctions à temps partiel.
+
+Durant les congés susmentionnés, les praticiens contractuels perçoivent la rémunération prévue à l'article R. 6152-416.
+
+Le chef de pôle ou, à défaut, le responsable de la structure interne organise, après consultation des praticiens de la structure et sur la base de l'organisation arrêtée conformément aux dispositions des articles R. 6152-406 à R. 6152-408, la prise des jours de congé sur certaines périodes de l'année en fonction de l'activité.
+
+Pour cette prise de congé, le praticien contractuel peut utiliser des jours de congé annuel, des jours de réduction du temps de travail, des jours de récupération et des jours accumulés sur son compte épargne-temps.
+
+L'organisation du temps de présence et d'absence des praticiens contractuels est intégrée dans les contrats de pôle.
+
+Le directeur de l'établissement arrête le tableau des congés mentionnés ci-dessus après avis du chef de pôle ou, à défaut, du responsable du service, de l'unité fonctionnelle ou de toute autre structure interne dont relève le praticien.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 93-701 1993-03-27 art. 9-1 · Décret n°93-701 du 27 mars 1993 - art. 9-1 (Ab) · Décret n°2026-604 du 6 juillet 2026 - art. 20
+
 ##### Article R6152-420
 
 Les praticiens contractuels recrutés au titre de l'article R. 6152-403 et exerçant leurs fonctions à temps plein ont droit à un congé de formation dont la durée est fixée à huit jours ouvrables par an. Cette durée est fixée à cinq jours ouvrables pour les praticiens exerçant à temps partiel.
@@ -4069,6 +4168,23 @@ Le chef de pôle ou, à défaut, le responsable de la structure interne organise
 Le directeur de l'établissement arrête le tableau des congés et des jours de récupération prévus aux 1°, 2° et 3° après avis du chef de pôle ou, à défaut, du responsable du service, de l'unité fonctionnelle ou de toute autre structure interne.
 
 > Décret n°87-788 du 28 septembre 1987 - art. 13 (M) · Décret n°87-788 du 28 septembre 1987 - art. 13 (Ab) · Décret n°2012-1481 du 27 décembre 2012 - art. 4
+
+###### Article R6152-519-1
+
+Les assistants ont droit également :
+
+1° (Abrogé) ;
+
+2° (Abrogé) ;
+
+3° A un congé de présence parentale non rémunéré, dans les conditions fixées par l'article R. 6152-35-2.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
 
 ###### Article R6152-519-2
 
@@ -5814,6 +5930,22 @@ Les praticiens régis par les dispositions de la section 1 du présent chapitre 
 
 > Décret n°2026-119 du 20 février 2026 - art. 1
 
+#### Sous-section 4 bis : Autorisations spéciales d'absence et aménagements horaires
+
+
+##### Article R6152-824-2
+
+Les praticiens régis par le présent chapitre bénéficient des autorisations spéciales d'absence et des aménagements horaires prévus par l'article L. 622-2 du code général de la fonction publique et par le décret n° 2026-604 du 6 juillet 2026 relatif aux autorisations spéciales d'absence et aux aménagements horaires liés à la parentalité et à certains évènements familiaux dans la fonction publique et la magistrature pour les durées et selon les conditions fixées par ce décret.
+
+La période pendant laquelle le praticien bénéficie d'une autorisation spéciale d'absence ne peut donner lieu à des jours de récupération ni à une indemnisation au titre du temps de travail additionnel.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
+
 #### Sous-section 5 : Entretien professionnel
 
 
@@ -6084,6 +6216,41 @@ Le versement de la prime prévue au 3° est maintenu durant les congés et jours
 
 #### Sous-section 5 : Congés
 
+
+##### Article R6152-914
+
+I. - Les praticiens associés ont droit :
+
+1° A un congé annuel de vingt-cinq jours ouvrés ; lorsque les fonctions ne sont pas assurées à temps plein, ce nombre de jours est réduit proportionnellement à la durée d'activité ;
+
+2° A un congé au titre de la réduction du temps de travail, dans les conditions définies à l'article R. 6152-801 ;
+
+3° A des jours de récupération des périodes de temps de travail additionnelles, des astreintes et des déplacements en astreinte, lorsqu'ils n'ont pas fait l'objet d'une indemnisation.
+
+Le chef de pôle ou, à défaut, le responsable de la structure interne organise, après consultation des praticiens de la structure et sur la base du tableau de service, la prise des jours de congé sur certaines périodes de l'année en fonction de l'activité.
+
+Pour cette prise de congé, le praticien associé peut utiliser des jours de congé annuel, des jours de réduction du temps de travail, des jours de récupération et, le cas échéant, des jours accumulés sur le compte épargne-temps.
+
+Le directeur de l'établissement d'accueil arrête le tableau des congés et des jours de récupération mentionnés aux 1°, 2° et 3° après avis du chef de pôle ou, à défaut, du responsable du service, de l'unité fonctionnelle ou de toute autre structure interne et en informe le président de la commission médicale d'établissement.
+
+Durant ces congés et jours de récupération, les intéressés continuent à percevoir les émoluments prévus au 1° de l'article R. 6152-12 et la prime mentionnée au 3° de l'article R. 6152-913.
+
+Les congés mentionnés au présent article sont fractionnables dans la limite de la demi-journée. Ils sont pris au prorata de l'ouverture des droits dans chaque établissement en cas d'exercice dans plusieurs établissements.
+
+La durée des congés mentionnés ci-dessus pouvant être pris en une seule fois ne peut excéder trente et un jours consécutifs.
+
+II. - (Abrogé).
+
+III. - Les praticiens associés ont droit à des congés de formation d'une durée de huit jours ouvrables par an, pour mettre à jour leurs connaissances. Les droits à congé au titre de deux années peuvent être cumulés. Un arrêté du ministre chargé de la santé précise les conditions d'exercice du droit à congé de formation.
+
+Au cours de leurs congés de formation, les praticiens associés, en position d'activité, continuent à percevoir la totalité de leurs émoluments, à la charge de l'établissement de santé dont ils relèvent.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
 
 ##### Article R6152-915
 
@@ -6500,6 +6667,17 @@ Les montants et les modalités de versement des primes et indemnités mentionné
 
 #### Sous-section 5 : Congés et droit syndical
 
+
+##### Article R6152-951
+
+Les praticiens associés contractuels temporaire bénéficient des congés mentionnés au I de l'article R. 6152-914.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
 
 ##### Article R6152-952
 
@@ -7038,6 +7216,20 @@ Les dispositions de l'article R. 6153-19 relatives à la procédure devant le co
 
 > Décret n°2018-571 du 3 juillet 2018 - art. 2
 
+##### Paragraphe 3 bis : Autorisations spéciales d'absence et aménagements horaires
+
+
+###### Article R6153-1-17-1
+
+Les dispositions de l'article R. 6153-12-1 sont applicables aux docteurs juniors.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
+
 ##### Paragraphe 4 : Droit syndical
 
 
@@ -7317,6 +7509,19 @@ L'interne en odontologie exerce, par délégation et sous la responsabilité du 
 
 > Décret n°99-930 du 10 novembre 1999 - art. 5 (Ab) · Décret n°2018-571 du 3 juillet 2018 - art. 2 · Décret n°2020-1057 du 14 août 2020 - art. 2, v. init
 
+###### Article R6153-6
+
+Les internes sont soumis au règlement des établissements ou organismes dans lesquels ils exercent leur activité. Ils s'acquittent des tâches qui leur sont confiées et participent à la continuité des soins ou à la permanence pharmaceutique.
+
+Ils ne peuvent en particulier, sous peine de sanctions disciplinaires, s'absenter de leur lieu de stage qu'au titre des congés et des autorisations d'absence prévus à la sous-section 2 et des obligations liées à leur formation théorique et pratique.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°99-930 du 10 novembre 1999 - art. 6 (Ab) · Décret n°2026-604 du 6 juillet 2026 - art. 20
+
 ###### Article R6153-6-1
 
 Les dispositions des articles R. 6153-1-22 et R. 6153-1-24 sont applicables aux internes qui exercent, à titre de remplaçant, la médecine, la pharmacie ou l'odontologie dans un établissement de santé.
@@ -7446,6 +7651,17 @@ L'année de référence pour le décompte des congés des internes commence le p
  A l'issue de l'année de référence et sous réserve que le nombre de jours de congés annuels pris au cours de cette année de référence ne soit pas inférieur à vingt-quatre, l'interne a droit à une indemnité compensatrice pour chaque jour de congés annuels non pris, dans la limite de six jours ouvrables, dont les modalités de versement sont fixées par arrêté des ministres chargés de la santé et du budget.
 
 > Décret n°99-930 du 10 novembre 1999 - art. 12 (Ab) · Décret n°2023-71 du 6 février 2023 - art. 3
+
+###### Article R6153-12-1
+
+L'interne a droit à des autorisations spéciales d'absence, à un aménagement horaire pour allaitement de l'enfant et à des aménagements horaires selon les règles prévues à l'article R.6152-824-2.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-604 du 6 juillet 2026 - art. 20
 
 ###### Article R6153-13
 

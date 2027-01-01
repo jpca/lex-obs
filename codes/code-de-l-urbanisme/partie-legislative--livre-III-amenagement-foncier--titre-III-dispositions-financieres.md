@@ -2,7 +2,7 @@
 code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-legislative — livre-III-amenagement-foncier — titre-III-dispositions-financieres"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 21
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

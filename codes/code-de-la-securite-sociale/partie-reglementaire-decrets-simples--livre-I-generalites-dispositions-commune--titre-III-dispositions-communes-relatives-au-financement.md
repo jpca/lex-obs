@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-simples — livre-I-generalites-dispositions-commune — titre-III-dispositions-communes-relatives-au-financement"
 version_du: 2026-12-25
-articles: 91
+articles: 93
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1367,6 +1367,46 @@ En cas de cessation définitive d'activité, de cession totale ou de dissolution
 
 ### Section 1 : Modalités de transmission et d'échange des données déclaratives
 
+
+#### Article D138-1
+
+La Caisse nationale de l'assurance maladie et l'Agence technique de l'information sur l'hospitalisation transmettent à l'Agence centrale des organismes de sécurité sociale les montants remboursés par spécialité et par entreprise assujettie mentionnées à l'article L. 138-10.
+
+ L'Agence nationale de santé publique transmet à l'Agence centrale des organismes de sécurité sociale les montants, par entreprise, pour chaque spécialité qu'elle a acquise, en application de l'article L. 138-10.
+
+ Ces transmissions s'effectuent par voie dématérialisée, avant le 15 juin de l'année suivant celle au titre de laquelle la contribution est due.
+
+ L'Agence centrale des organismes de sécurité sociale accuse réception des informations transmises sans délai par voie dématérialisée.
+
+ Les informations transmises en application du présent article, y compris lorsqu'elles portent sur des effectifs, volumes ou montants faibles, sont traitées dans des conditions garantissant leur confidentialité. Elles ne peuvent être utilisées que pour les besoins du calcul de la contribution mentionnée à l'article L. 138-10.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1117 du 2 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1117 du 2 décembre 2026 - art. 1
+
+#### Article D138-2
+
+Le comité économique des produits de santé transmet à l'Agence centrale des organismes de sécurité sociale le montant des remises mentionnées à l'article L. 138-10, par entreprise et par catégorie de remises.
+
+ Cette transmission s'effectue par voie dématérialisée, avant le 31 juillet de l'année suivant celle au titre de laquelle la contribution mentionnée à l'article L. 138-10 est due.
+
+ L'Agence centrale des organismes de sécurité sociale accuse réception des informations transmises sans délai par voie dématérialisée.
+
+ L'Agence centrale des organismes de sécurité sociale transmet au Comité économique des produits de santé, pour chaque entreprise redevable ayant conclu un accord prévoyant le versement de la remise prévue à l'article L. 138-13, le montant dû au titre de la contribution.
+
+ Cette transmission s'effectue par voie dématérialisée, avant le 1er octobre de l'année suivant celle au titre de laquelle la contribution est due.
+
+ Le comité économique des produits de santé accuse réception des informations transmises sans délai par voie dématérialisée.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1117 du 2 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1117 du 2 décembre 2026 - art. 1
 
 ## Chapitre 8 ter : Pénalités
 

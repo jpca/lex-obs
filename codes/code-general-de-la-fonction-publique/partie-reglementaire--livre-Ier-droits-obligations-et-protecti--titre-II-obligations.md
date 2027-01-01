@@ -2,8 +2,8 @@
 code: "Code général de la fonction publique"
 cid_texte: LEGITEXT000044416551
 section: "partie-reglementaire — livre-Ier-droits-obligations-et-protecti — titre-II-obligations"
-version_du: 2026-10-31
-articles: 90
+version_du: 2027-01-01
+articles: 92
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -659,6 +659,17 @@ L'autorité hiérarchique peut s'opposer à un cumul d'activités régi par les 
 
 > Décret n°2024-1038 du 6 novembre 2024 - art
 
+#### Article R123-2-1
+
+Pour les agents publics soumis aux dispositions de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense qui envisagent d'exercer une activité entrant dans le champ du premier alinéa du IV de ce même article, les dispositions du présent chapitre s'appliquent conjointement avec celles de l'article 11 du décret n° 2026-1239 du 22 décembre 2026 relatif au contrôle des activités exercées pour le compte d'une entité étrangère et visant à éviter les détournements à des fins de terrorisme ou de prolifération. Par dérogation aux dispositions de l'article R. 123-10, le délai de naissance d'une décision implicite de refus est de trois mois. L'autorité compétente refuse l'autorisation en cas d'avis défavorable du ministre mentionné au II de l'article 33 de la loi mentionnée ci-dessus.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1239 du 22 décembre 2026 - art. 16
+
 ### Section 2 : Activités soumises à déclaration
 
 
@@ -1230,6 +1241,17 @@ b) Si, recrutés sur des fonctions d'enseignement ou de recherche, ils ont été
 >
 
 > Décret n°2024-1038 du 6 novembre 2024 - art
+
+##### Article R124-27-1
+
+Pour les agents publics soumis aux dispositions de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense qui envisagent d'exercer une activité entrant dans le champ du premier alinéa du III ou du deuxième alinéa du IV de ce même article, les dispositions du présent chapitre s'appliquent conjointement avec, respectivement, celles des articles 8 à 10 ou celles de l'article 11 du décret n° 2026-1239 du 22 décembre 2026 relatif au contrôle des activités exercées pour le compte d'une entité étrangère et visant à éviter les détournements à des fins de terrorisme ou de prolifération. Par dérogation aux dispositions de l'article L. 231-4 du code des relations entre le public et l'administration, le délai de naissance d'une décision implicite de refus est de trois mois. L'autorité compétente refuse l'autorisation en cas d'avis défavorable du ministre mentionné au II de l'article 33 de la loi mentionnée ci-dessus.
+
+**Notes :**
+
+> er janvier 2027.
+>
+
+> Décret n°2026-1239 du 22 décembre 2026 - art. 16
 
 ##### Article R124-28
 

@@ -207,7 +207,7 @@ En conséquence, le fermier déduit du montant du fermage à payer au titre de l
 > Conformément à l’article 17 de la loi n° 2022-298 du 2 mars 2022, ces dispositions entrent en vigueur le 1er janvier 2023.
 >
 
-> Loi n°91-363 du 15 avril 1991 · LOI n°2022-298 du 2 mars 2022 - art. 11
+> Loi n° 91-363 du 15 avril 1991 · LOI n°2022-298 du 2 mars 2022 - art. 11
 
 ### Section 2 : Droits et obligations du preneur en matière d'exploitation
 

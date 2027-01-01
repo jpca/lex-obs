@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-IV-organisations-et-regimes-partic — titre-II-les-fonds-de-garantie"
-version_du: 2026-12-13
-articles: 132
+version_du: 2027-01-01
+articles: 154
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1489,6 +1489,23 @@ Le conseil de surveillance de l'Union des entreprises et des salariés pour le l
 ### Section I : Dispositions générales
 
 
+#### Article R427-1
+
+Les ressources du fonds institué à l'article L. 426-1 comprennent :
+
+1° Le produit de la contribution forfaitaire annuelle instituée au V de l'article L. 426-1 ;
+
+2° Toute autre ressource éventuelle.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 5 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Conformément au deuxième alinéa de l'article 6 du décret n° 2026-1224 du 21 décembre 2026, le 2° du présent article, dans sa rédaction antérieure au décret précité, demeure applicable aux produits de ces placements ainsi qu'aux bénéfices et aux pertes résultant de leur réalisation, y compris à leur échéance.
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 5
+
 #### Article R427-2
 
 Les ressources mentionnées à l'article R. 427-1 sont destinées à couvrir :
@@ -1533,6 +1550,36 @@ Le service des impôts reverse sans délai le montant de la contribution forfait
 La gestion comptable, financière et administrative du fonds est assurée, pour le compte de celui-ci, par l'entité désignée conformément au IV de l'article L. 426-1.
 
 > Décret n°2025-1359 du 26 décembre 2025 - art. 4
+
+#### Article R427-5
+
+La gestion mentionnée à l'article R. 427-4 fait l'objet d'une comptabilité distincte de celle des autres opérations pratiquées par l'entité désignée conformément au IV de l'article L. 426-1.
+
+Les frais exposés par l'entité désignée conformément au IV de l'article L. 426-1 pour la gestion du fonds lui sont remboursés sur production de justificatifs après la clôture de chaque exercice. Des avances sur ces remboursements peuvent lui être allouées.
+
+L'entité désignée conformément au IV de l'article L. 426-1 n'est pas débitrice des engagements financiers du fonds, qui ne figurent pas à son bilan.
+
+Cette entité n'est pas tenue d'honorer les engagements du fonds au-delà du montant de la contribution qu'elle perçoit en application du V de l'article L. 426-1 déduction faite des frais mentionnés au b du 1° et au b du 2° de l'article R. 427-2 et des prélèvements effectués par l'Etat sur les actifs du fonds.
+
+Les sommes encaissées et décaissées par cette entité, pour le compte du fonds et en application de l'article R. 427-3, le sont pour compte de tiers.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 5 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 5
+
+#### Article D427-5-1
+
+Les disponibilités du fonds institué à l'article L. 426-1 sont déposées au Trésor et ne donnent lieu à aucune rémunération.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 5 du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 5
 
 #### Article R427-6
 
@@ -1624,3 +1671,348 @@ Le liquidateur ne peut acquiescer à une décision de justice, conclure une tran
 Pour la détermination du principe ou de l'étendue de leur droit à indemnisation, les tiers lésés ne peuvent citer le fonds en justice, notamment en déclaration de jugement commun. Il en est de même des assurés pour leurs actions en revendication de garantie lorsque cette décision ou cette transaction concerne un contrat pris en charge par le fonds.
 
 > Décret n°2018-612 du 16 juillet 2018 - art. 5
+
+## Chapitre VIII : Fonds de mutualisation des risques résultant d'émeutes
+
+
+### Section 1 : Modalités de cession des risques au fonds
+
+
+#### Article R428-1
+
+Pour l'application du présent chapitre, du chapitre XI du titre II du livre Ier et des dispositions prises pour leur application, les contrats mentionnés au I de l'article L. 12-11-1 peuvent être soit des contrats singuliers soit des contrats de masse. Sont des contrats singuliers :
+
+1° Les contrats couvrant les biens des collectivités territoriales, de leurs groupements et de leurs établissements publics ;
+
+2° Les contrats couvrant les biens à usage professionnel détenus par une entreprise ou les biens détenus par une association, à partir de seuils déterminés par arrêté du ministre chargé de l'économie ;
+
+3° Les contrats couvrant les dommages causés à des chantiers en cours de construction ;
+
+4° Les contrats garantissant les dommages causés aux récoltes non engrangées et aux cultures.
+
+Les autres contrats mentionnés au I de l'article L. 12-11-1, y compris ceux souscrits par un syndicat de copropriétaires, sont considérés comme des contrats de masse.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article R428-2
+
+La cession mentionnée au premier alinéa du I de l'article L. 427-1 porte, pour chaque contrat, sur l'ensemble des risques que l'entreprise d'assurance couvre en application de ce contrat au titre des garanties prévues à l'article L. 12-11-2.
+
+Lorsqu'une entreprise d'assurance cède au fonds les risques couverts par un contrat de masse, elle lui cède également ceux qui sont couverts par tous les autres contrats de masse qu'elle a conclus au titre de biens situés dans la même commune et relevant de la même catégorie, parmi les trois catégories suivantes : dommages aux biens des particuliers, dommages aux biens des entreprises, dommages aux véhicules terrestres à moteur.
+
+Un risque ne peut être cédé au fonds que par l'entreprise d'assurance qui le couvre en assurance directe. Par dérogation, un risque portant sur des biens situés en Nouvelle-Calédonie peut également être cédé au fonds par une entreprise d'assurance qui le réassure, dans des conditions précisées par arrêté du ministre chargé de l'économie. La cession au fonds de risques portant sur des biens situés en Nouvelle-Calédonie s'effectue sous réserve des conditions prévues par les conventions mentionnées à l'article L. 427-5.
+
+Pour l'application de la présente section, les arrondissements de Paris, de Lyon et de Marseille sont assimilés à des communes.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article R428-3
+
+L'entité désignée en application du premier alinéa de l'article L. 427-3 et l'entreprise d'assurance souhaitant procéder à la cession mentionnée au premier alinéa du I de l'article L. 427-1 établissent une convention.
+
+Cette convention est conclue pour une durée expirant le 31 décembre de l'année au cours de laquelle elle prend effet, sauf cas de résiliation anticipée.
+
+Cette convention prévoit notamment que :
+
+1° L'entreprise d'assurance verse à l'entité désignée en application du premier alinéa de l'article L. 427-3, pour le compte du fonds, la rétribution mentionnée au deuxième alinéa du I de l'article L. 427-1, au prorata de la période couverte ;
+
+2° Le montant des indemnisations versées par le fonds à l'entreprise d'assurance au titre des garanties cédées est égal à 90 % des dommages couverts par cette dernière au titre de ces mêmes garanties, franchise et plafond de garantie déduits ;
+
+3° L'entité désignée en application du premier alinéa de l'article L. 427-3 peut réaliser, pour le compte du fonds, des audits de l'activité de l'entreprise d'assurance relative aux garanties cédées.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article R428-4
+
+I. - Un risque est cédé au fonds le 1er janvier, sauf dans les cas prévus aux II et III du présent article, et jusqu'au terme de la convention mentionnée à l'article R. 428-3.
+
+II. - Un risque couvert par un contrat singulier peut être cédé au fonds en cours d'année lorsque :
+
+1° L'assuré est une personne morale dont l'activité débute en cours d'année ; ou
+
+2° L'assuré a changé d'assureur au terme de son contrat précédent, si le nouveau contrat prend effet le lendemain du terme du précédent.
+
+Un arrêté du ministre chargé de l'économie fixe les délais et modalités de cession applicables aux cas mentionnés au présent II.
+
+III. - Un risque couvert par un contrat de masse souscrit en cours d'année est cédé au fonds à partir de sa prise d'effet si l'entreprise d'assurance a cédé au fonds, le 1er janvier, les risques couverts par des contrats de masse qu'elle a conclus au titre de biens situés dans le ressort de la même commune et relevant de la même catégorie parmi celles mentionnées au deuxième alinéa de l'article R. 428-2.
+
+IV. - Lorsqu'en cours d'année, un contrat de masse devient un contrat singulier, ou inversement, ce changement est sans incidence sur sa cession au fonds pour l'année en cours.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-5
+
+I. - Une entreprise d'assurance ne peut céder au fonds mentionné à l'article L. 427-1 les risques résultant d'émeutes couverts par un contrat que si ce contrat satisfait aux conditions suivantes :
+
+1° S'il s'agit d'un contrat de masse, celui-ci ne prévoit ni franchise ni plafond de garantie spécifiques aux émeutes. La franchise et le plafond de garantie applicables sont ceux prévus au contrat pour les garanties dont l'extension aux émeutes est mobilisée ;
+
+2° S'il s'agit d'un contrat singulier, celui-ci :
+
+a) Prévoit pour les effets des émeutes une franchise égale au plus élevé des deux montants suivants : une fraction du montant des dommages matériels directs, déterminée par arrêté du ministre chargé de l'économie, et la franchise applicable prévue pour les garanties dont l'extension aux émeutes est mobilisée ;
+
+b) Ne prévoit ni plafond de garantie ni autre limite d'indemnisation spécifiques aux émeutes ;
+
+c) Ne prévoit aucun abattement spécifique aux émeutes lorsqu'il couvre les pertes d'exploitation.
+
+II. - Lorsque les dommages causés par des émeutes sur des biens assurés au titre de la garantie couvrant les risques résultant d'émeutes surviennent au cours d'une période de soixante-douze heures consécutives, l'ensemble de ceux-ci est réputé constituer un seul et même sinistre, soumis à une seule franchise et à un seul plafond de garantie.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+### Section 2 : Gestion du fonds
+
+
+#### Article R428-6
+
+La garantie de l'Etat mentionnée au II de l'article L. 427-1 donne lieu au versement d'une rémunération égale, chaque année, à un pourcentage des sommes perçues par le fonds l'année précédente au titre de la rétribution mentionnée au I de l'article L. 427-1 et de la contribution de solidarité mentionnée à l'article L. 427-2.
+
+Cette rémunération est versée par l'entité assurant les missions mentionnées à l'article L. 427-3 et est imputée sur le fonds institué par l'article L. 427-1.
+
+Le pourcentage mentionné au premier alinéa, le calendrier et les modalités de versement de la rémunération de la garantie de l'Etat, les conditions et modalités de la mise en jeu de cette garantie et d'éventuelles avances de l'Etat font l'objet d'une convention passée entre les ministres chargés de l'économie et du budget et cette entité.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-7
+
+Les ressources du fonds institué à l'article L. 427-1 comprennent :
+
+1° La rétribution instituée au même article L. 427-1 et le produit de la contribution de solidarité instituée à l'article L. 427-2 ;
+
+2° Les sommes reçues en vertu du mécanisme de subrogation mentionné à l'article L. 427-4 ;
+
+3° Le cas échéant, les avances de l'Etat mentionnées à l'article L. 427-3 ;
+
+4° Le cas échéant, les sommes versées en application de la garantie de l'Etat mentionnée à l'article L. 427-1 ;
+
+5° Les reversements de trop perçus.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-8
+
+Les ressources mentionnées à l'article D. 428-7 sont destinées à couvrir :
+
+1° Le montant des indemnisations versées par le fonds aux entreprises d'assurance au titre des garanties cédées au fonds ;
+
+2° Les frais de toute nature pris en charge par l'entité désignée en application du premier alinéa de l'article L. 427-3 pour la gestion comptable, financière et administrative du fonds ;
+
+3° Les frais bancaires et financiers ;
+
+4° La rémunération de la garantie de l'Etat mentionnée à l'article L. 427-1 ;
+
+5° Le cas échéant, la rémunération et le remboursement des avances de l'Etat mentionnées à l'article L. 427-3 ;
+
+6° Les reversements d'indus ;
+
+7° Les frais de secrétariat de la Commission de qualification des émeutes.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-9
+
+La contribution de solidarité instituée à l'article L. 427-2 est versée par l'entreprise d'assurance, en même temps que la taxe sur les conventions d'assurance, au service des impôts compétent pour recevoir le produit de cette taxe.
+
+Ce service reverse sans délai le montant de la contribution de solidarité à l'entité désignée en application du premier alinéa de l'article L. 427-3, qui l'inscrit sur le compte distinct mentionné au 2° du même article L. 427-3.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-10
+
+Les coûts de toute nature pris en charge par l'entité désignée en application du premier alinéa de l'article L. 427-3 pour la constitution du fonds et la gestion comptable, financière et administrative du fonds lui sont remboursés sur production de justificatifs après la clôture de chaque exercice. Des avances sur ces remboursements peuvent lui être allouées.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-11
+
+L'entité désignée en application du premier alinéa de l'article L. 427-3 n'est pas débitrice des engagements financiers du fonds institué à l'article L. 427-1, qui ne figurent pas à son bilan.
+
+Cette entité n'est pas tenue d'honorer les engagements du fonds au-delà du montant de la rétribution qu'elle perçoit au titre du deuxième alinéa du I de l'article L. 427-1, de la contribution qu'elle perçoit au titre de l'article L. 427-2 et des montants éventuels de la garantie de l'Etat au titre du II de l'article L. 427-1 et des avances de l'Etat au titre de l'article L. 427-3, déduction faite des frais supportés par cette entité, du montant de la rémunération et du remboursement des avances de l'Etat ou de la rémunération de la garantie de l'Etat.
+
+Les sommes encaissées et décaissées par cette entité, pour le compte du fonds, le sont pour compte de tiers.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-12
+
+Il est institué un conseil de gestion du fonds mentionné à l'article L. 427-1.
+
+Ce conseil est présidé par un magistrat de la Cour des comptes, désigné par le premier président de la Cour des comptes.
+
+Ce conseil comprend en outre :
+
+1° Le représentant légal de l'entité désignée en application du premier alinéa de l'article L. 427-3 ;
+
+2° Le directeur général du Trésor ou son représentant ;
+
+3° Le directeur du budget ou son représentant ;
+
+4° Deux représentants des entreprises d'assurance et un représentant des entreprises de réassurance, nommés par arrêté du ministre chargé de l'économie ;
+
+5° Trois représentants des associations de consommateurs nationales agréées mentionnées à l'article L. 811-1 du code de la consommation, nommés par arrêté du ministre chargé de la consommation.
+
+Les membres du conseil mentionnés aux 4° et 5° sont nommés pour une durée de trois ans. Leur mandat est renouvelable. Toutefois, ce mandat prend fin si son titulaire perd la qualité au titre de laquelle il a été nommé. Il est alors procédé à une nouvelle nomination pour la durée du mandat restant à courir. Il en va de même en cas de décès ou de démission.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-13
+
+Le conseil de gestion se réunit au moins une fois par an sur convocation de son président, à l'initiative de celui-ci ou à la demande du ministre chargé de l'économie ou du ministre chargé du budget.
+
+Le secrétariat du conseil de gestion est assuré par l'entité désignée en application du premier alinéa de l'article L. 427-3.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-14
+
+Le conseil de gestion analyse l'exposition du fonds, la sinistralité enregistrée et sa situation comptable et doit être consulté sur les projets de comptes annuels du fonds. Il vérifie le respect par les assureurs signataires des conventions susmentionnées et des conditions prévues à la section 1 du présent chapitre et valide les frais de gestion exposés par la caisse centrale de réassurance.
+
+Il peut être consulté par les ministres chargés de l'économie et du budget sur toute question se rapportant à l'objet du fonds, et notamment sur l'équilibre économique du fonds.
+
+Il est informé des opérations menées par le fonds.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-15
+
+Le représentant légal de l'entité désignée en application du premier alinéa de l'article L. 427-3 arrête les comptes du fonds pour l'exercice écoulé après consultation du conseil de gestion mentionné à l'article D. 428-12.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-16
+
+Le contrôle des opérations effectuées pour le compte du fonds par l'entité désignée en application du premier alinéa de l'article L. 427-3 est exercé par les commissaires aux comptes de cette entité.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-17
+
+Les disponibilités du fonds institué à l'article L. 427-1 sont déposées au Trésor et ne donnent lieu à aucune rémunération.
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+### Section 3 : Dispositions applicables dans les îles Wallis et Futuna
+
+
+#### Article R428-18
+
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |  Dispositions applicables
+ |  Dans leur rédaction résultant du
+
+ |
+R. 428-1, R. 428-2, à l'exception des deux dernières phrases de son troisième alinéa, R. 428-3 et R. 428-4
+
+ |
+décret n° 2026-1224 du 21 décembre 2026
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2
+
+#### Article D428-19
+
+Sont applicables dans les îles Wallis et Futuna les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |  Dispositions applicables
+ |  Dans leur rédaction résultant du
+
+ |
+D. 428-5
+
+ |
+décret n° 2026-1224 du 21 décembre 2026
+
+**Notes :**
+
+> Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, entrent en vigueur le 1er janvier 2027
+>
+
+> Décret n°2026-1224 du 21 décembre 2026 - art. 2

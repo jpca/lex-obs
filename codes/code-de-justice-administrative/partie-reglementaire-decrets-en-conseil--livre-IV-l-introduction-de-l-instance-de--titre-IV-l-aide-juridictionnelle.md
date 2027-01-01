@@ -2,7 +2,7 @@
 code: "Code de justice administrative"
 cid_texte: LEGITEXT000006070933
 section: "partie-reglementaire-decrets-en-conseil — livre-IV-l-introduction-de-l-instance-de — titre-IV-l-aide-juridictionnelle"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-Ier-principes-generaux-de-la-decen — titre-unique-libre-administration-des-collectivites-territor"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

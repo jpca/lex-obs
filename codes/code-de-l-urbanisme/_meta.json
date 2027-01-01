@@ -1,5 +1,5 @@
 {
- "articles": 2443,
+ "articles": 2453,
  "cid": "LEGITEXT000006074075",
  "etat": "VIGUEUR",
  "fichiers": 92,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de l'urbanisme",
  "titrefull": "Code de l'urbanisme",
- "version_du": "2026-09-01",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2029-01-01",
   "2222-02-22"
  ]

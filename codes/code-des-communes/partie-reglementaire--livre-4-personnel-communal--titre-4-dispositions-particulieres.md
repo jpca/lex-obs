@@ -2,8 +2,8 @@
 code: "Code des communes"
 cid_texte: LEGITEXT000006070162
 section: "partie-reglementaire — livre-4-personnel-communal — titre-4-dispositions-particulieres"
-version_du: 2026-08-13
-articles: 90
+version_du: 2027-01-01
+articles: 91
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070162/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -656,6 +656,31 @@ Un congé d'une durée maximale de douze jours ouvrables par an, pris en une ou 
 
 ##### PARAGRAPHE 3 : Autorisations spéciales d'absence
 
+
+###### Article R*444-109
+
+Des autorisations spéciales d'absence, n'entrant pas en compte dans le calcul des congés payés annuels, peuvent être accordées :
+
+1° Aux fonctionnaires occupant des fonctions publiques électives dans la limite de la durée totale des sessions des assemblées dont ils font partie, lorsque la condition à laquelle le 5° de l'article R. 444-127 subordonne le détachement n'est pas réalisée ;
+
+2° Aux représentants dûment mandatés des syndicats à l'occasion de la convocation des congrès professionnels, syndicaux, fédéraux, confédéraux et internationaux ainsi que des organismes directeurs dont ils sont membres élus ;
+
+3° (Abrogé) ;
+
+4° Aux fonctionnaires participant aux congrès nationaux ou internationaux de leur spécialité ;
+
+5° Aux fonctionnaires fréquentant les cours de formation professionnelle et de perfectionnement qui leur sont destinés.
+
+En outre, des avantages spéciaux peuvent être accordés aux personnels des services de radiologie et de radiothérapie.
+
+Le conseil de Paris fixe par des délibérations les modalités d'application du présent article.
+
+**Notes :**
+
+> Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret 76-1041 1976-11-16 ART. 93 · Décret n°77-373 du 28 mars 1977 · Décret n°2026-604 du 6 juillet 2026 - art. 23
 
 ##### PARAGRAPHE 4 : Congés de maladie
 

@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-IV-prevention-de-certains-risques — titre-II-prevention-des-risques-biologiques"
-version_du: 2026-12-26
+version_du: 2027-01-01
 articles: 44
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

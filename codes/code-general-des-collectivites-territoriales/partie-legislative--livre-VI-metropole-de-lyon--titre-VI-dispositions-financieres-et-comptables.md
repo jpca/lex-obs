@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-VI-metropole-de-lyon — titre-VI-dispositions-financieres-et-comptables"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 25
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -320,7 +320,7 @@ IV. – Pour l'application de l'article L. 3334-6 au département du Rhône :
 > Conformément à la formule exécutoire de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant de la loi précitée, entrent en vigueur immédiatement.
 >
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2025-1403 du 30 décembre 2025 - art. 38 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2025-1403 du 30 décembre 2025 - art. 38 (V)
 
 ## CHAPITRE IV : Dépenses
 

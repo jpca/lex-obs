@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-III-energies-alcools-et-tabacs — titre-II-taxes-ne-relevant-pas-du-regime-general-d-accise"
 version_du: 2026-10-10
-articles: 46
+articles: 52
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -345,6 +345,241 @@ Les réacteurs sont répartis dans les sous-catégories suivantes, en fonction d
 
 > Décret n°2025-944 du 8 septembre 2025 - art. 1
 
+###### Article A322-42
+
+Pour chaque sous-catégorie de réacteurs nucléaires mentionnée à l'article D. 322-40, relevant de la catégorie mentionnée au 2° de l'article L. 322-42, les tarifs annuels, exprimés en millions d'euros, sont les suivants :
+
+ |
+
+ Sous-catégorie de réacteur
+ |
+
+ Tarif de base en activité
+
+(M €)
+
+ |
+
+ Tarif de base à l'arrêt
+
+(M €)
+
+ |
+
+ Tarif de recherche
+
+(M €)
+
+ |
+
+ Tarif de conception
+
+(M €)
+
+ |
+
+ Tarif d'accompagnement
+
+(M €)
+
+ |
+
+ Réacteurs de faible puissance
+ |
+
+ 1,797
+ |
+
+ 0,408
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de moyenne puissance
+ |
+
+ 2,995
+ |
+
+ 0,408
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de forte puissance
+ |
+
+ 2,995
+ |
+
+ 0,408
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de très forte puissance
+ |
+
+ 2,995
+ |
+
+ 0,408
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
+###### Article A322-43
+
+Pour chaque sous-catégorie de réacteurs nucléaires mentionnée à l'article D. 322-40, relevant de la catégorie mentionnée au 3° de l'article L. 322-42, les tarifs annuels, exprimés en millions d'euros, sont les suivants :
+
+ |
+
+ Sous-catégorie de réacteur
+ |
+
+ Tarif de base en activité
+
+(M €)
+
+ |
+
+ Tarif de base à l'arrêt
+
+(M €)
+
+ |
+
+ Tarif de recherche
+
+(M €)
+
+ |
+
+ Tarif de conception
+
+(M €)
+
+ |
+
+Tarif d'accompagnement
+
+(M €)
+
+ |
+
+ Réacteurs de faible puissance
+ |
+
+ 0,413
+ |
+
+ 0,277
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de moyenne puissance
+ |
+
+ 0,676
+ |
+
+ 0,277
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de forte puissance
+ |
+
+ 0,676
+ |
+
+ 0,277
+ |
+
+ 0,918
+ |
+
+ 2,340
+ |
+
+ 0,75
+
+ |
+
+ Réacteurs de très forte puissance
+ |
+
+0,676
+
+ | 0,277
+ | 0,918
+ | 2,340
+ |
+
+ 0,75
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
 ###### Sous-Paragraphe 2 : Tarifs applicables aux installations de retraitement du combustible nucléaire usé
 
 
@@ -385,6 +620,105 @@ Les installations de retraitement du combustible nucléaire usé sont réparties
 >
 
 > Décret n°2025-1279 du 22 décembre 2025 - art. 1
+
+###### Article A322-46
+
+Pour chaque sous-catégorie d'installations de retraitement de combustible nucléaire usé mentionnée à l'article D. 322-45, les tarifs annuels, exprimés en millions d'euros, sont les suivants :
+
+ |
+
+ Sous-catégorie
+
+ d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+ |
+
+ Tarif de recherche
+
+ (M €)
+ |
+
+ Tarif de conception
+
+ (M €)
+ |
+
+ Tarif d'accompagnement
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 2,356
+ |
+
+ 1,380
+ |
+
+ 0,815
+ |
+
+ 1,710
+ |
+
+ 0,7364
+
+ |
+
+ Installations moyennes
+ |
+
+ 4,213
+ |
+
+ 2,260
+ |
+
+ 0,815
+ |
+
+ 1,710
+ |
+
+ 0,7364
+
+ |
+
+ Grandes installations
+ |
+
+ 6,069
+ |
+
+ 2,700
+ |
+
+ 0,815
+ |
+
+ 1,710
+ |
+
+ 0,7364
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
 
 ###### Sous-Paragraphe 3 : Tarifs applicables aux installations de fabrication de combustibles nucléaires
 
@@ -437,6 +771,61 @@ Les installations de fabrication de combustibles nucléaires sont réparties dan
 
 > Décret n°2025-944 du 8 septembre 2025 - art. 1
 
+###### Article A322-49
+
+Pour chaque sous-catégorie d'installation de fabrication de combustibles nucléaires mentionnée à l'article D. 322-48, le tarif annuel de base, exprimé en millions d'euros, est le suivant :
+
+ |
+
+ Sous-catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 0,909
+ |
+
+ 0,599
+
+ |
+
+ Installations moyennes
+ |
+
+ 1,528
+ |
+
+ 0,909
+
+ |
+
+ Grandes installations
+ |
+
+ 2,146
+ |
+
+ 1,218
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
 ###### Sous-Paragraphe 4 : Tarifs applicables aux installations de séparation des isotopes des combustibles nucléaires
 
 
@@ -482,8 +871,118 @@ Les installations de séparation des isotopes des combustibles nucléaires sont 
 
 > Décret n°2025-944 du 8 septembre 2025 - art. 1
 
+###### Article A322-52
+
+Pour chaque sous-catégorie d'installations de séparation des isotopes des combustibles nucléaires mentionnée à l'article D. 322-51, le tarif annuel de base, exprimé en millions d'euros, est le suivant :
+
+ |
+
+ Sous-catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 1,528
+ |
+
+ 0,553
+
+ |
+
+ Grandes installations
+ |
+
+ 2,146
+ |
+
+ 0,685
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
 ###### Sous-Paragraphe 5 : Tarifs applicables aux autres installations nucléaires de base et aux usines de conversion en hexafluorure d'uranium
 
+
+###### Article A322-53
+
+Pour chaque catégorie d'installations mentionnée à l'article L. 322-57, autres que celles mentionnées aux articles D. 322-48 et D. 322-51, le tarif annuel de base, exprimé en millions d'euros, est, pour chaque installation, le suivant :
+
+ |
+
+ Catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Usine de conversion en hexafluorure d'uranium
+ |
+
+ 0,568
+ |
+
+ 0,429
+
+ |
+
+ Usine de préparation et de transformation des substances radioactives
+ |
+
+ 0,702
+ |
+
+ 0,423
+
+ |
+
+ Accélérateur de particules et irradiateurs
+ |
+
+ 0,045
+ |
+
+ 0,032
+
+ |
+
+ Laboratoires et ateliers de maintenance ou d'expertise de pièces radioactives
+ |
+
+ 0,260
+ |
+
+ 0,235
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
 
 ##### Paragraphe 2 : Constatation de la taxe
 

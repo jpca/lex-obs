@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-Ier-dispositions-generales — titre-VII-paiement-de-l-impot"
 version_du: 2026-10-10
-articles: 10
+articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -21,6 +21,21 @@ Les modalités selon lesquelles les sommes dues au titre des impositions sont ac
 Ce décret détermine notamment les conditions dans lesquelles les dettes ou créances qui en résultent pour une même imposition ou pour des impositions différentes peuvent être acquittées ou remboursées au moyen d'un règlement unique ou d'une imputation sur une créance ou une dette de taxe sur la valeur ajoutée.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M)
+
+### Article L171-2
+
+Les montants dus au titre des impositions constatées par déclaration sont acquittés par le déclarant lors du dépôt de cette dernière. Toutefois, lorsque cette déclaration est la déclaration en douane, l'acquittement intervient dans les conditions prévues par les dispositions régissant les droits de douane.
+
+En cas de déclaration lors de l'importation, un arrêté du ministre chargé du budget peut, par dérogation au premier alinéa, déterminer des échéances de paiement spécifiques, qui ne peuvent être fixées au-delà du dernier jour de l'année civile qui suit cette déclaration.
+
+Les montants dus au titre des impositions qui ne sont pas constatées par déclaration sont acquittés aux échéances déterminées par décret, au plus tard à la fin de l'année qui suit la constatation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 1
 
 ### Article L171-3
 
@@ -110,6 +125,17 @@ Il acquitte également les intérêts de retard et les pénalités en cas de man
 Lorsque plusieurs personnes sont redevables d'une même dette fiscale, elles sont tenues solidairement au paiement.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 158 quinquies (Ab), II
+
+### Article L174-2
+
+Les personnes recourant à la faculté de mutualisation des déclarations mentionnée à l'article L. 162-1 sont solidairement tenues au paiement des pénalités applicables en cas de manquement aux obligations déclaratives, à hauteur des montants qu'elles devraient acquitter en l'absence de recours au régime.
+
+**Notes :**
+
+> Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2025-127 du 14 février 2025 - art. 38 (V)
 
 ### Article L174-3
 

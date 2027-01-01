@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-II-administration-et-services-comm — titre-V-interventions-en-matiere-economique-et-sociale"
-version_du: 2026-10-01
-articles: 18
+version_du: 2027-01-01
+articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -41,6 +41,23 @@ Pour compléter les aides visées à l'alinéa précédent, la commune peut pass
 Les communes ainsi que leurs groupements peuvent attribuer des subventions de fonctionnement aux structures locales des organisations syndicales représentatives dans des conditions fixées par décret en Conseil d'Etat. Les organisations ainsi subventionnées sont tenues de présenter au conseil municipal un rapport détaillant l'utilisation de la subvention.
 
 > Loi 96-142 1996-02-21 · Loi 2004-809 2004-08-13 art. 1 I 7° JORF 17 août 2004 en vigueur le 1er janvier 2005
+
+### Article L2251-4
+
+La commune peut attribuer des subventions à des entreprises existantes ayant pour objet l'exploitation de salles de spectacle cinématographique dans des conditions fixées par décret en Conseil d'Etat. Ces subventions ne peuvent être attribuées qu'aux établissements qui, quel que soit le nombre de leurs salles, réalisent en moyenne hebdomadaire moins de 7 500 entrées ou qui font l'objet d'un classement art et essai dans des conditions fixées par décret.
+
+Des subventions peuvent également être attribuées à ces mêmes entreprises pour la création d'un nouvel établissement répondant aux critères mentionnés au premier alinéa. Les conditions d'attribution de ces subventions sont fixées par décret en Conseil d'Etat.
+
+Ces aides ne peuvent bénéficier aux entreprises spécialisées dans la projection de films auxquels s'applique l'article L. 213-242 du code des impositions sur les biens et services.
+
+Ces aides sont attribuées conformément aux stipulations d'une convention conclue entre l'exploitant et la commune.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 82-213 1982-03-02 art. 5 par. IV · Loi n°82-213 du 2 mars 1982 - art. 5 (Ab) · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23
 
 ### Article L2251-5
 

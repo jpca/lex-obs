@@ -2,7 +2,7 @@
 code: "Code des communes"
 cid_texte: LEGITEXT000006070162
 section: "partie-reglementaire — livre-2-finances-communales — titre-3-recettes"
-version_du: 2026-08-13
+version_du: 2027-01-01
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070162/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

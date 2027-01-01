@@ -1,5 +1,5 @@
 {
- "articles": 648,
+ "articles": 653,
  "cid": "LEGITEXT000006074073",
  "etat": "VIGUEUR",
  "fichiers": 42,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code du tourisme",
  "titrefull": "Code du tourisme",
- "version_du": "2026-09-03",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
-  "2027-01-01",
   "2029-01-01",
   "2034-01-01"
  ]

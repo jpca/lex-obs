@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-III-environnement"
 version_du: 2026-10-10
-articles: 10
+articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -48,6 +48,51 @@ Les installations de traitement d'effluents liquides radioactifs ou de déchets 
 
 > Décret n°2026-685 du 27 juillet 2026 - art. 1
 
+###### Article A433-2
+
+Pour chaque sous-catégorie d'installations mentionnée à l'article D. 433-1, le tarif annuel de base, exprimé en millions d'euros, est le suivant :
+
+ |
+
+ Sous-catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 0,540
+ |
+
+ 0,415
+
+ |
+
+ Grandes installations
+ |
+
+ 1,290
+ |
+
+ 0,790
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
 ##### Paragraphe 2 : Tarifs applicables aux installations d'entreposage de substances radioactives
 
 
@@ -73,6 +118,90 @@ Ces installations sont réparties dans les sous-catégories suivantes, détermin
 
 > Décret n°2026-685 du 27 juillet 2026 - art. 1
 
+###### Article A433-4
+
+Pour chaque sous-catégorie d'installations mentionnée à l'article D. 433-3, le tarif annuel de base, exprimé en millions d'euros, est le suivant :
+
+ |
+
+ Sous-catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 0,250
+ |
+
+ 0,225
+
+ |
+
+ Installations moyennes
+ |
+
+ 0,274
+ |
+
+ 0,237
+
+ |
+
+ Grandes installations
+ |
+
+ 0,299
+ |
+
+ 0,250
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
+###### Article A433-5
+
+Pour les installations mentionnées au 1° de l'article L. 433-10, le tarif annuel de base, exprimé en millions d'euros, est le suivant :
+
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ 0,299
+ |
+
+ 0,250
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
+
 ##### Paragraphe 3 : Tarifs applicables aux installations de stockage de déchets radioactifs
 
 
@@ -97,6 +226,61 @@ Les installations de stockage de déchets radioactifs sont réparties dans les s
  | Supérieure ou égale à 1 500 000
 
 > Décret n°2026-685 du 27 juillet 2026 - art. 1
+
+###### Article A433-7
+
+Pour chaque sous-catégorie d'installations mentionnée à l'article D. 433-6, le tarif annuel de base, exprimé en millions euros, est le suivant :
+
+ |
+
+ Sous-catégorie d'installation
+ |
+
+ Tarif de base en activité
+
+ (M €)
+ |
+
+ Tarif de base à l'arrêt
+
+ (M €)
+
+ |
+
+ Petites installations
+ |
+
+ 2,366
+ |
+
+ 0,215
+
+ |
+
+ Installations moyennes
+ |
+
+ 4,532
+ |
+
+ 0,230
+
+ |
+
+ Grandes installations
+ |
+
+ 6,698
+ |
+
+ 0,245
+
+**Notes :**
+
+> Conformément à l'article 4 de l'arrêté du 8 septembre 2025 (NOR : ECOE2515084A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Arrêté du 8 septembre 2025 - art. 2
 
 #### Sous-section 2 : Constatation de la taxe
 

@@ -3,7 +3,7 @@ code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-legislative — livre-VI-les-dispositions-relatives-au-p — titre-VI-les-biocarburants-et-bioliquides"
 version_du: 2026-12-27
-articles: 2
+articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -40,3 +40,14 @@ La programmation pluriannuelle de l'énergie fixe un objectif d'incorporation de
 >
 
 > Ordonnance n°2021-235 du 3 mars 2021 - art. 4
+
+### Article L661-2
+
+Les aides publiques prévues à l'article 300 bis du code général des impôts en faveur de la production et de la consommation des biocarburants et bioliquides sont subordonnées au respect des critères de durabilité et de réduction des émissions de gaz à effet de serre mentionnés au chapitre Ier du titre VIII du livre II.
+
+**Notes :**
+
+> Conformément au D du II de l'article 64 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue du C dudit II, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n°2026-103 du 19 février 2026 - art. 64 (V)

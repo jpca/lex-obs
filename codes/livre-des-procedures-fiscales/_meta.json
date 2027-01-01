@@ -1,5 +1,5 @@
 {
- "articles": 811,
+ "articles": 884,
  "cid": "LEGITEXT000006069583",
  "etat": "VIGUEUR",
  "fichiers": 16,
@@ -8,10 +8,9 @@
  "nature": "CODE",
  "titre": "Livre des procédures fiscales",
  "titrefull": "Livre des procédures fiscales",
- "version_du": "2026-10-01",
+ "version_du": "2027-01-01",
  "versions_a_venir": [
   "2026-04-12",
-  "2027-01-01",
   "2029-01-01",
   "2030-01-01",
   "2030-07-01"

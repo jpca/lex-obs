@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-III-energies-alcools-et-tabacs — titre-Ier-regime-general-d-accise"
 version_du: 2026-10-10
-articles: 175
+articles: 244
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,35 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre Ier : DISPOSITIONS GÉNÉRALES
 
+
+### Section 1 : Champ d'application
+
+
+#### Article L311-1
+
+Les produits soumis à accise s'entendent des produits suivants :
+
+1° Les produits énergétiques au sens de l'article L. 312-3 et l'électricité ;
+
+2° Les boissons alcooliques et l'alcool au sens de l'article L. 313-2 ;
+
+3° Les produits du tabac susceptibles d'être fumés au sens de l'article L. 314-4, à l'exception des produits de la catégorie fiscale des autres tabacs à fumer au sens de l'article L. 314-16 pour lesquels la condition prévue au 1° de l'article L. 314-15 n'est pas remplie.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+#### Article L311-2
+
+Pour l'application du régime général d'accise, les cinq territoires mentionnés à l'article L. 112-4 sont regardés comme des territoires de taxation distincts.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 302 C, 1° et 2° (Ab) · Code des douanes - art. 158 bis (Ab) · Code des douanes - art. 158 quater, I (Ab) · Code des douanes - art. 268 ter (Ab)
+
+#### Article L311-3
+
+Par dérogation au 2° de l'article L. 112-2, pour l'application du régime général d'accise, ne sont pas considérés comme des territoires tiers vis-à-vis de la métropole les territoires suivants :
+1° Le Mont Athos ;
+2° Celui de la commune Campione d'Italie et les eaux italiennes du lac de Lugano.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 302 C, 3°, b (Ab) · Code des douanes - art. 158 quater, II (Ab)
 
 ### Section 2 : Fait générateur
 
@@ -73,6 +102,21 @@ Sont exonérés de l'accise les produits qui sont fournis à des voyageurs qui l
 Sont exonérés de l'accise, dans la limite des contingents attribués par l'administration, les produits consommés dans le cadre des relations diplomatiques et consulaires.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 158 septies, I, a (Ab)
+
+##### Article L311-10
+
+Peuvent être exonérés de l'accise, dans les conditions prévues par les conventions qui s'y rapportent, les produits consommés dans les conditions suivantes :
+
+1° Par les organismes internationaux reconnus par la France et par leurs membres ;
+
+2° Dans le cadre des accords internationaux autorisés en application de l'article 396 de la directive 2006/112/ CE du 28 novembre 2006 relative au système commun de la taxe sur la valeur ajoutée .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code des douanes - art. 158 septies, I, b (Ab)
 
 ##### Article L311-11
 
@@ -148,6 +192,23 @@ Par dérogation à l'article L. 311-12, l'accise n'est pas exigible :
 #### Sous-section 1 : Mise à la consommation
 
 
+##### Article L311-15
+
+La mise à la consommation d'un produit s'entend, sous réserve de l'article L. 311-15-1, de :
+
+1° L'intervention du fait générateur de l'accise mentionné à l'article L. 311-4 en dehors d'un régime de suspension de l'accise ;
+
+2° La sortie d'un régime de suspension de l'accise ;
+
+3° La détention ou le stockage du produit en dehors d'un régime de suspension de l'accise alors que l'accise n'a été acquittée ni sur le territoire de taxation ni sur celui des autres Etats membres de l'Union européenne en application des dispositions qui y sont applicables et qui transposent la directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d'accise , ainsi que les directives mentionnées à son article premier.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, CGI. - art. 302 D, I, 1, al. 3 à 5 (M) · Code des douanes - art. 158 quinquies, I, al. 4, ph. 1 (Ab)
+
 ##### Article L311-15-1
 
 Ne constituent pas des mises à la consommation :
@@ -164,6 +225,51 @@ Ne constituent pas des mises à la consommation :
 >
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art. 37
+
+##### Article L311-16
+
+Le régime de suspension de l'accise s'entend de l'une des situations suivantes :
+
+1° L'ensemble des mesures mentionnées à l'article L. 311-40 portant sur des produits soumis à accise situés sur le territoire de taxation et placés dans une situation particulière faisant l'objet d'une autorisation administrative dédiée, délivrée lorsque les produits ne sont pas susceptibles d'être consommés autrement que pour la production de produits soumis à accise et lorsque l'application du régime n'induit aucun risque de pertes de recettes fiscales ;
+
+2° Les dispositions transposant, dans les autres Etats membres de l'Union européenne, la directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d'accise.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3 · Code général des impôts, CGI. - art. 302 D (M)
+
+##### Article L311-16-1
+
+Un décret détermine les éléments suivants :
+
+1° Les procédures de délivrance et de retrait de l'autorisation mentionnée au 1° de l'article L. 311-16 ;
+
+2° Les règles essentielles de fonctionnement spécifiques à chaque catégorie de régime, selon la nature des produits concernés et le régime fiscal dont ils relèvent ;
+
+3° Les évènements constitutifs d'une sortie du régime. Un tel évènement est caractérisé lorsque le régime a rempli sa fonction pour un bien déterminé, lorsqu'est intervenu un évènement incompatible avec les mesures mentionnées à l'article L. 311-40 ou en cas de cessation du régime de suspension.
+
+Chaque autorisation peut également déterminer les règles spécifiques à la situation qu'elle régit compte tenu de ses spécificités.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3
+
+##### Article L311-17
+
+Lorsque les règles prises en application de l'article L. 311-16 permettent le placement en suspension d'un produit pour lequel l'accise est déjà devenue exigible dans les cas mentionnés aux 1° et 2° de l'article L. 311-12, les montants d'accise supportés pour ce produit sont remboursés dans les conditions prévues au chapitre III du titre V du livre Ier.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3 · Code général des impôts, CGI. - art. 302 G, IV (M)
 
 #### Sous-section 2 : Déplacement à des fins commerciales
 
@@ -222,6 +328,21 @@ Elle intervient sur le territoire de taxation lors de la réception des produits
 >
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art. 37 · Code général des impôts, CGI. - art. 302 U bis, II, al. 1 (VT) · Code des douanes - art. 158 undecies, II (VT)
+
+##### Article L311-22
+
+Pour l'application de l'article L. 311-21, une personne agissant en tant que particulier s'entend de toute personne qui remplit l'ensemble des conditions suivantes :
+
+1° Elle n'est pas une entreprise ;
+
+2° Elle ne dispose pas, dans l'Etat membre de l'Union européenne de destination, de l'autorisation de recevoir des produits qui circulent entre les territoires des Etats membres de l'Union européenne mentionnée au 2° de l'article L. 311-39 ou prévue par les dispositions équivalentes transposant, dans les autres Etats membres de l'Union européenne, la directive 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d'accise .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, CGI. - art. 302 U bis, II, al. 1 (VT) · Code des douanes - art. 158 undecies, II (VT)
 
 #### Sous-section 4 : Changement d'utilisation
 
@@ -289,6 +410,17 @@ Est redevable de l'accise devenue exigible lors de la mise à la consommation :
 3° Dans le cas mentionné au 3° de l'article L. 311-15, celui qui détient le produit.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 302 D, I, 2 (M) · Code général des impôts, CGI. - art. 575 E bis, III (M) · Code des douanes - art. 158 nonies, II, al. 2 (VT) · Code des douanes - art. 158 quinquies, I, al. 9, ph. 2 (Ab)
+
+###### Article L311-27
+
+En cas de sortie d'un régime de suspension de l'accise, est également redevable de l'accise devenue exigible lors de la mise à la consommation toute personne autorisée en application du 1° de l'article L. 311-16.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3 · Code général des impôts, CGI. - art. 302 D, I, 2 (M) · Code des douanes - art. 158 quinquies, I, al. 5 (Ab)
 
 ###### Article L311-28
 
@@ -496,6 +628,133 @@ Par dérogation à l'article L. 171-2, le paiement de l'accise intervient à des
 
 ## Chapitre II : ÉNERGIES
 
+
+### Section 1 : Champ d'application
+
+
+#### Article L312-1
+
+Les règles relatives au champ d'application pour l'accise sur les énergies sont déterminées par les dispositions du titre Ier du livre Ier, par celles de la section 1 du chapitre Ier du présent titre et par celles de la présente section.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 5
+
+#### Sous-section 1 : Produits taxables
+
+
+##### Article L312-2
+
+Sont soumis à l'accise :
+1° En tant que carburant :
+a) Les produits énergétiques au sens de l'article L. 312-3, utilisés comme carburant au sens de l'article L. 312-7 ;
+b) Les autres produits utilisés comme carburant, à l'exception des produits mentionnés à l'article L. 312-9 ;
+c) Les produits autres que ceux mentionnés aux a et b et mélangés à ces derniers, à l'exception des produits mentionnés à l'article L. 312-9 ;
+2° En tant que combustible :
+a) Les produits énergétiques au sens de l'article L. 312-3, utilisés comme combustible au sens de l'article L. 312-8 ;
+b) Les autres hydrocarbures utilisés comme combustible, à l'exception de la tourbe ;
+3° L'électricité.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 265 bis, 1, a (Ab) · Code des douanes - art. 265, 3 (Ab) · Code des douanes - art. 266 quinquies B, 1 (Ab) · Code des douanes - art. 266 quinquies C, 1 (Ab) · Code des douanes - art. 266 quinquies, 1 (Ab)
+
+##### Article L312-3
+
+Les produits énergétiques s'entendent, indépendamment de leur utilisation effective et, sous réserve du dernier alinéa, de leur destination finale, des produits suivants :
+1° Les combustibles minéraux, à l'exception de la tourbe, les huiles minérales et produits de leur distillation, les cires bitumineuses et les cires minérales ;
+2° Les hydrocarbures de constitution chimique définie présentés isolément et leurs mélanges d'isomères, autres que ceux relevant du 1° et à l'exclusion de leurs dérivés halogénés, sulfonés, nitrés ou nitrosés ;
+3° Les préparations, autres que celles relevant des 1° ou 2°, à base d'huile ou de graisse pour le traitement des matières textiles, du cuir, des pelleteries ou d'autres matières similaires ;
+4° Les additifs préparés pour huiles minérales ou pour autres liquides utilisés aux mêmes fins ;
+5° Les alkylbenzènes en mélange et les alkylnaphtalènes en mélange ;
+6° Les graisses et huiles animales ou végétales, à l'exclusion des graisses et huiles animales non chimiquement modifiées et non mélangées à d'autres graisses, du glycérol et des eaux et lessives glycérineuses, des cires végétales et d'insectes, du dégras et des résidus provenant du traitement de ces produits ;
+7° Le méthanol d'origine non synthétique ;
+8° Les biodiesels et ses mélanges autres que ceux relevant du 1° ;
+9° Les autres produits chimiques et préparations des industries chimiques ou des industries connexes déterminés par arrêté du ministre chargé du budget et qui remplissent l'ensemble des conditions suivantes :
+a) Ils sont susceptibles d'être utilisés comme carburant ou combustible ou d'être mélangés à des produits destinés à être utilisés à de telles fins ;
+b) Il ne s'agit ni de préparations antirouilles contenant des amines comme éléments actifs ni de solvants ou diluants composites inorganiques pour vernis et produits similaires.
+Toutefois, les produits mentionnés aux 6° à 9° détenus en amont de leur utilisation finale ne sont qualifiés de produits énergétiques que lorsqu'il ressort de leur composition, de leur état, de leur conditionnement ou de tout autre élément pertinent qu'ils sont destinés à être utilisés comme carburant ou combustible ou à être mélangés à un produit destiné à être utilisé comme tel.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 158 ter, al. 1 (Ab)
+
+##### Article L312-4
+
+Les charbons s'entendent des produits énergétiques suivants :
+1° Les houilles et combustibles solides obtenus à partir de la houille ;
+2° Les lignites ;
+3° Les cokes et semi-cokes de houille, de lignite ou de tourbe et le charbon de cornue.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies B, 1 (Ab)
+
+##### Article L312-5
+
+Les gaz naturels s'entendent parmi les gaz de pétrole et autres hydrocarbures gazeux liquéfiés ou à l'état gazeux, de ceux classés en tant que gaz naturel dans la nomenclature mentionnée à l'article L. 111-3.
+
+**Notes :**
+
+> Conformément à l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 1 · Code des douanes - art. 266 quinquies, 1 (Ab)
+
+##### Article L312-6
+
+Les produits assimilés aux produits énergétiques s'entendent des produits mentionnés aux b et c du 1° et au b du 2° de l'article L. 312-2.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 265, 3 (Ab)
+
+##### Article L312-7
+
+L'utilisation d'un produit comme carburant s'entend de sa combustion en vue de produire directement de l'énergie mécanique, y compris lorsque cette énergie est par la suite transformée.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L312-8
+
+L'utilisation d'un produit comme combustible s'entend de sa combustion en vue de produire directement de l'énergie thermique, y compris lorsque cette énergie est par la suite transformée.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art
+
+##### Article L312-9
+
+Ne sont pas soumis à l'accise sur les énergies :
+
+1° Le bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires, le bois en plaquettes ou en particules, les sciures, déchets et débris de bois et le charbon de bois ;
+
+2° L'alcool qui n'est pas dénaturé dans les conditions prévues à l'article L. 313-7 ou à l'article L. 313-8 dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 265 C, I, 1° (Ab)
+
+#### Sous-section 2 : Territoires de taxation
+
+
+##### Article L312-10
+
+Dans les collectivités régies par l'article 73 de la Constitution, seuls sont soumis à l'accise :
+1° Pour les produits utilisés comme carburant, ceux relevant des catégories fiscales des gazoles et des essences définies à l'article L. 312-22, à l'exception de l'essence d'aviation ;
+2° Pour les produits utilisés comme combustible, les charbons et les gaz naturels définis respectivement aux articles L. 312-4 et L. 312-5 ;
+3° L'électricité.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quater, 1 (Ab)
+
+##### Article L312-11
+
+Par dérogation à l'article L. 311-2, pour les charbons, les gaz naturels et l'électricité, les cinq territoires mentionnés à l'article L. 112-4 sont regardés comme un territoire de taxation unique.
+
+Pour l'électricité, le territoire de taxation comprend également le territoire de Saint-Pierre-et-Miquelon et des îles Wallis et Futuna. Les dispositions du présent code relatives à l'accise sur l'électricité sont applicables dans ces collectivités.
+
+> LOI n° 2015-1786 du 29 décembre 2015 - art. 14, II (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init
 
 ### Section 2 : Fait générateur
 
@@ -1029,6 +1288,17 @@ Les niveaux d'intensité énergétique mentionnés à l'article L. 312-44 sont a
 ###### Sous-sous-paragraphe 3 : Désignation des activités économiques
 
 
+###### Article L312-47
+
+Pour l'application du présent paragraphe, la nomenclature statistique des activités économiques s'entend de la nomenclature établie par le règlement (CE) n° 1893/2006 du Parlement européen et du Conseil du 20 décembre 2006 établissant la nomenclature statistique des activités économiques NACE Rév. 2 et modifiant le règlement (CEE) n° 3037/90 du Conseil ainsi que certains règlements (CE) relatifs à des domaines statistiques spécifiques .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
 ###### Sous-Paragraphe 2 : Transports
 
 
@@ -1156,6 +1426,19 @@ Relève d'un tarif réduit de l'accise l'électricité consommée pour les besoi
 
 > Décret n°2010-1725 du 30 décembre 2010 - art. 5, tiret 3 (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies C, 8, C, c (Ab)
 
+###### Article L312-51
+
+Relèvent d'un tarif réduit de l'accise les gazoles et l'électricité consommés pour les besoins de la propulsion des véhicules routiers utilisés pour le transport public collectif routier de personnes qui remplissent l'ensemble des conditions suivantes :
+1° Ils relèvent des catégories M2 ou M3 au sens du 1° de l'article L. 421-1 ou répondent aux caractéristiques des petits trains touristiques déterminées par arrêté du ministre chargé des transports ;
+2° Ils sont immatriculés dans l'Union européenne et sont utilisés par des personnes établies sur le territoire de l'Union européenne et en Irlande du Nord.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2010-1725 du 30 décembre 2010 - art. 5 (sauf tiret 3) (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 265 octies, al. 1 et 2 (Ab)
+
 ###### Article L312-52
 
 Relèvent d'un tarif réduit de l'accise les gazoles et les essences consommés pour les besoins de la propulsion des taxis au sens de l'article L. 3121-1 du code des transports.
@@ -1163,6 +1446,20 @@ Relèvent d'un tarif réduit de l'accise les gazoles et les essences consommés 
 L'article L. 312-42 n'est pas applicable au tarif réduit mentionné au premier alinéa dont relève le gazole.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art., v. init · Code des douanes - art. 265 sexies, al. 1 (Ab)
+
+###### Article L312-53
+
+Relèvent d'un tarif réduit de l'accise les gazoles consommés pour les besoins de la propulsion des véhicules routiers qui sont utilisés pour le transport de marchandises par des entreprises et qui remplissent l'ensemble des conditions suivantes :
+1° Ils relèvent des catégories N2 ou N3 au sens du 1° de l'article L. 421-1 ;
+2° Leur masse en charge maximale techniquement admissible est supérieure ou égale à 7,5 tonnes. Pour les véhicules tracteurs, il est tenu compte de la masse en charge maximale techniquement admissible de l'ensemble ;
+3° Ils sont immatriculés dans l'Union européenne et sont utilisés par des personnes établies sur le territoire de l'Union européenne ou de l'Irlande du Nord.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 265 septies, al. 1 à 4 (Ab)
 
 ###### Article L312-54
 
@@ -1176,6 +1473,35 @@ Pour le tarif réduit prévu au troisième alinéa du présent article, l'articl
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2023-1322 du 29 décembre 2023 - art. 94 (V) · Code des douanes - art. 265 bis, 1, e (Ab)
 
+###### Article L312-55
+
+Relèvent d'un tarif réduit de l'accise les produits taxables en tant que carburant ou combustible et consommés pour les besoins de la navigation maritime au sens de l'article L. 5000-1 du code des transports, lorsque le déplacement est inhérent à la réalisation, par l'utilisateur de l'engin flottant, d'une activité économique ou à l'exercice par les autorités publiques d'activités non économiques.
+
+L'article L. 312-42 n'est pas applicable au tarif réduit prévu au premier alinéa du présent article.
+
+Relèvent également d'un tarif réduit les produits taxables en tant que carburant ou combustible destinés à l'avitaillement des engins flottants armés pour un usage professionnel mentionné à l'article L. 5232-1 du code des transports.
+
+Pour le tarif réduit prévu au troisième alinéa du présent article, l'article L. 312-42 n'est applicable qu'aux pétroles lampants et aux gaz de pétrole liquéfiés combustible utilisés dans des secteurs autres que celui de la pêche et de l'aquaculture. Pour les autres produits utilisés dans ces secteurs, ce tarif réduit est subordonné, au titre du droit européen des aides d'Etat, au respect des conditions prévues par le règlement général de minimis. Pour les produits utilisés dans le secteur de la pêche et de l'aquaculture, ce tarif réduit est subordonné, au titre du droit européen des aides d'Etat, au respect des conditions prévues par le règlement de minimis dans le secteur de la pêche et de l'aquaculture.
+
+**Notes :**
+
+> Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 4 (V) · Code des douanes - art. 265 bis, 1, c (Ab)
+
+###### Article L312-56
+
+Relève d'un tarif réduit de l'accise l'électricité fournie lors du stationnement à quai dans les ports pour les besoins des engins mentionnés au premier alinéa de l'article L. 312-54 et au premier alinéa de l'article L. 312-55.
+Le premier alinéa est applicable jusqu'à la première des échéances mentionnées à l'article 2 de la décision d'exécution (UE) 2020/1629 du Conseil du 29 octobre 2020 autorisant la France à appliquer un taux réduit de taxation à l'électricité directement fournie aux navires se trouvant à quai dans un port, conformément à l'article 19 de la directive 2003/96/ CE .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code des douanes - art. 266 quinquies C, 8, C, h (Ab)
+
 ###### Article L312-57
 
 Relève d'un tarif réduit de l'accise, sans préjudice de l'article L. 312-17, l'électricité produite à bord des engins flottants suivants :
@@ -1185,6 +1511,44 @@ Relève d'un tarif réduit de l'accise, sans préjudice de l'article L. 312-17, 
 2° Les engins flottant armés pour la navigation maritime au sens de l'article L. 5000-1 du code des transports. L'article L. 312-42 n'est pas applicable à ce tarif réduit.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies C, 5, 3° (Ab)
+
+###### Article L312-57-1
+
+Relèvent d'un tarif réduit de l'accise les gazoles qui remplissent l'ensemble des conditions suivantes :
+
+1° Le produit est consommé pour les besoins de la réalisation de travaux statiques, à l'exclusion du déplacement des engins réalisant ces travaux, ou de travaux de terrassement ;
+
+2° Ces travaux sont réalisés pour les besoins de la manutention portuaire dans l'enceinte des ports suivants :
+
+a) Les ports maritimes mentionnés à l'article L. 5311-1 du code des transports ;
+
+b) Les ports fluviaux composant le réseau transeuropéen de transport défini à l'article 2 du règlement (UE) n° 1315/2013 du Parlement européen et du Conseil du 11 décembre 2013 sur les orientations de l'Union pour le développement du réseau transeuropéen de transport et abrogeant la décision n° 661/2010/ UE ;
+
+c) Les ports fluviaux, autres que ceux mentionnés au b du présent 2°, qui sont situés sur un itinéraire du réseau transeuropéen de transport mentionné au même b et dont tout ou partie de l'activité est dédiée au transport international de marchandises ;
+
+3° Le produit est utilisé par une entreprise dont le niveau d'intensité énergétique est au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
+###### Article L312-57-2
+
+Relève d'un tarif réduit de l'accise l'électricité qui remplit l'ensemble des conditions suivantes :
+
+1° Elle est consommée pour les besoins de la manutention portuaire dans l'enceinte des ports mentionnés au 2° de l'article L. 312-57-1 ;
+
+2° Elle est consommée par une entreprise grande consommatrice d'électricité.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6
 
 ###### Article L312-58
 
@@ -1305,6 +1669,55 @@ Relèvent d'un tarif réduit de l'accise les gazoles consommés dans les massifs
 ###### Sous-Paragraphe 4 : Procédés et activités industriels
 
 
+###### Article L312-64
+
+Les tarifs réduits pour les procédés et activités industriels, exprimés en euros par mégawattheure, les produits auxquels ils s'appliquent et les articles prévoyant leurs conditions d'application sont les suivants :
+
+ | CONSOMMATIONS
+ | CATÉGORIES FISCALES
+ | CONDITIONS D'APPLICATION
+ | TARIF RÉDUIT
+
+ À COMPTER DE 2022
+
+ (€/ MWh)
+
+ | Doubles usages
+ | Toutes
+ | L. 312-66
+ | 0
+
+ | Fabrication de produits minéraux non métalliques
+ | Toutes
+ | L. 312-67
+ | 0
+
+ | Production de biens très intensive en électricité
+ | Électricité
+ | L. 312-68
+ | 0
+
+ | Centres de stockage de données
+ | Électricité
+ | L. 312-70
+ | 10
+
+ | Extraction de minéraux industriels
+ | Gazoles
+ | L. 312-70-1
+ | 3,86
+
+ | Consommations de certaines activités industrielles exposées au prix de l'électricité
+ | Électricité
+ | Se référer à l'article L. 312-65
+
+**Notes :**
+
+> Conformément au H de l'article 94 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur au 1er janvier 2027.
+>
+
+> LOI n°2023-1322 du 29 décembre 2023 - art. 94 (V) · Code des douanes - art. 265 C, I, 2° (Ab) · Code des douanes - art. 265 bis, 2 (Ab) · Code des douanes - art. 266 quinquies B, 4, 1°, c (Ab) · Code des douanes - art. 266 quinquies C, 8, C, e (Ab) · Code des douanes - art. 266 quinquies, 4, a, 3° (Ab)
+
 ###### Article L312-65
 
 Les tarifs réduits de l'électricité consommée pour les besoins des activités industrielles exposées au prix de l'électricité mentionnés à l'article L. 312-64, déterminés en fonction de cette exposition et de l'exposition à la concurrence internationale et exprimés en euros par mégawattheure, ainsi que les articles prévoyant leurs conditions d'application sont les suivants :
@@ -1378,6 +1791,66 @@ L'article L. 312-42 n'est pas applicable à ce tarif réduit.
 
 > Décret n°2010-1725 du 30 décembre 2010 - art. 4 (V) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies C, 4, 2° (Ab)
 
+###### Article L312-70
+
+Relève d'un tarif réduit de l'accise, pour la fraction qui excède un gigawattheure sur une année civile, l'électricité consommée pour les besoins de l'infrastructure immobilière qui remplit l'ensemble des conditions suivantes :
+
+1° Elle est consacrée au stockage physique, au traitement, au transport et à la diffusion de données numériques ;
+
+2° Son accès est sécurisé ;
+
+3° Elle comprend des dispositifs spécifiques et dédiés de contrôle de son environnement thermique, de la qualité de son air, de son alimentation en énergie et de prévention des incendies ;
+
+4° Elle intègre un système de management de l'énergie conforme aux critères prévus à l'avant-dernier alinéa du I de l'article L. 233-1 du code de l'énergie ;
+
+5° L'exploitant adhère à un programme, reconnu par une autorité publique, nationale ou internationale, de mutualisation des bonnes pratiques de gestion énergétique des centres de données incluant :
+
+a) L'écoconception des centres de stockage de données ;
+
+b) L'optimisation de l'efficacité énergétique ;
+
+c) Le suivi de la consommation énergétique et la réalisation de comptes rendus périodiques y afférents ;
+
+d) La mise en œuvre de technologies de refroidissement qui répondent à des critères de performance.
+
+6° La chaleur fatale qu'elle génère est valorisée au sein d'un réseau de chaleur ou de froid ou l'infrastructure respecte un indicateur chiffré sur un horizon pluriannuel en matière d'efficacité dans l'utilisation de la puissance, déterminé par décret en fonction de l'espace occupé par les équipements informatiques et, le cas échéant, de leur utilisation ;
+
+7° L'eau qui y est utilisée à des fins de refroidissement est limitée selon un indicateur chiffré sur un horizon pluriannuel, déterminé par décret ;
+
+8° Les activités réalisées au moyen de l'infrastructure sont électro-sensibles.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 266 quinquies C, 8, C, e (Ab)
+
+###### Article L312-70-1
+
+Relèvent d'un tarif réduit de l'accise les gazoles qui remplissent l'ensemble des conditions suivantes :
+
+1° Le produit est consommé pour les besoins de la réalisation de travaux statiques, à l'exclusion du déplacement des engins réalisant ces travaux, ou de travaux de terrassement ;
+
+2° Ces travaux sont réalisés pour les besoins de l'extraction des produits suivants :
+
+a) Roches destinées à la transformation en pierre ornementale et de construction ;
+
+b) Gypse et anhydrite ;
+
+c) Pierre calcaire destinée à la production de chaux calcique et dolomitique pour l'industrie ;
+
+d) Roches et minéraux suivants, dans la mesure où leurs caractéristiques sont compatibles avec une utilisation dans l'industrie : andalousite, carbonates de calcium comprenant 95 % de calcite, sables et roches siliceux comprenant 95 % de silice, talc, micas, feldspaths, bauxite, argiles kaoliniques, diatomite, kaolin, phonolite, dolomie comprenant 85 % de dolomite, pouzzolanes ;
+
+3° Le produit est utilisé par une entreprise dont le niveau d'intensité énergétique est au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6
+
 ###### Article L312-71
 
 Relève d'un tarif réduit de l'accise l'électricité consommée dans les conditions cumulatives suivantes :
@@ -1424,6 +1897,85 @@ b) Celle mentionnée au c du même 2°, lorsqu'elle concourt directement à la r
 
 ###### Sous-Paragraphe 5 : Activités relevant du système d'échange de quotas de gaz à effet de serre dans l'Union
 
+
+###### Article L312-74
+
+Pour l'application du présent sous-paragraphe, le système d'échange de quotas de gaz à effet de serre dans l'Union pour les installations fixes ou “ SEQE-IF ” de l'UE, s'entend du système établi par la directive 2003/87/ CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d'échange de quotas d'émission de gaz à effet de serre dans l'Union et modifiant la directive 96/61/ CE du Conseil , et régissant les installations mentionnées à l'article 3 nonies de la même directive.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code des douanes - art. 265 nonies, al. 3 (Ab) · Code des douanes - art. 266 quinquies B, 4, 4° (Ab)
+
+###### Article L312-75
+
+Les tarifs réduits pour les activités relevant du système d'échange de quotas de gaz à effet de serre dans l'Union, exprimés en euros par mégawattheure, les produits auxquels ils s'appliquent et les articles prévoyant leurs conditions d'application sont les suivants :
+
+ | CONSOMMATIONS
+ | CATÉGORIES FISCALES
+ | CONDITIONS D'APPLICATION
+ | TARIF RÉDUIT
+
+ À COMPTER DE 2025
+
+ (€/ MWh)
+
+ | Installations intensives en énergie soumises au SEQE-IF de l'UE
+ | Charbons
+ |
+L. 312-76
+
+ | 4,39
+
+ | Gaz naturels combustible
+ | L. 312-76
+ | 1,52
+
+ | Installations intensives en énergie exposées à la concurrence internationale non soumises au SEQE-IF de l'UE mais relevant d'activités soumises au SEQE-IF de l'UE
+ | Gaz naturels combustible
+ | L. 312-77
+ | 1,6
+
+**Notes :**
+
+> Conformément au 3° du K du II de l'article 94 de la loi n° 2023-1322, ces dispositions prennent effet à compter du 1er janvier 2027.
+>
+
+> LOI n°2023-1322 du 29 décembre 2023 - art. 94 (M) · Code des douanes - art. 265 nonies, al. 3 (Ab) · Code des douanes - art. 266 quinquies B, 5, 4° (Ab)
+
+###### Article L312-76
+
+Relèvent d'un tarif réduit de l'accise les charbons et gaz naturels combustible consommés pour les besoins de l'installation qui remplit l'ensemble des conditions suivantes :
+
+1° Elle est exploitée par des entreprises dont le niveau d'intensité énergétique est au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée ;
+
+2° Elle est soumise au système communautaire d'échange de quotas de gaz à effet de serre dans l'Union pour les installations fixes.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 265 nonies, al. 1 et 2 (Ab)
+
+###### Article L312-77
+
+Relèvent d'un tarif réduit de l'accise les gaz naturels combustible consommés pour les besoins de l'installation qui remplit l'ensemble des conditions suivantes :
+
+1° Elle est exploitée par des entreprises dont le niveau d'intensité énergétique est au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée ;
+
+2° Elle n'est pas soumise au système communautaire d'échange de quotas de gaz à effet de serre dans l'Union pour les installations fixes ;
+
+3° Y sont réalisées une ou plusieurs des activités listées en annexe à la décision 2014/746/ UE de la Commission du 27 octobre 2014 établissant, conformément à la directive 2003/87/ CE du Parlement européen et du Conseil, la liste des secteurs et sous-secteurs considérés comme exposés à un risque important de fuite de carbone, pour la période 2015-2019, dans sa rédaction en vigueur au 31 décembre 2020.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 265 nonies, al. 3 (Ab)
 
 ##### Paragraphe 3 bis : Tarifs réduits applicables aux consommations de certaines administrations publiques
 
@@ -1595,6 +2147,23 @@ Relèvent d'un tarif particulier de l'accise, lorsqu'ils sont taxables en tant q
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies, 7 (Ab)
 
+###### Article L312-87
+
+Relève d'un tarif particulier de l'accise l'électricité qui remplit l'ensemble des conditions suivantes :
+
+1° Elle est produite à partir d'énergie éolienne, solaire thermique ou photovoltaïque, géothermique, marine, hydroélectrique, d'énergie ambiante, de la biomasse, des gaz de décharge, des gaz des stations d'épuration d'eaux usées ou de gaz produit à partir de la biomasse ;
+
+2° La puissance installée sur le site de production est inférieure à un mégawatt. Pour l'énergie solaire photovoltaïque, cette puissance s'entend de la puissance crête ;
+
+3° Elle est consommée pour les besoins des activités de la personne qui l'a produite ou des consommateurs participant à une opération d'autoconsommation collective au sens de l'article L. 315-2 du code de l'énergie.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 266 quinquies C, 5, 4°, ph. 3 et 4 (Ab)
+
 ### Section 4 : Exigibilité
 
 
@@ -1617,6 +2186,27 @@ Par dérogation à l'article L. 311-12, pour les charbons, les gaz naturels et l
 
 #### Sous-section 2 : Carburants contenus dans les réservoirs des véhicules et des conteneurs
 
+
+##### Article L312-90
+
+Par dérogation à l'article L. 311-18, ne constitue pas un déplacement à des fins commerciales, le déplacement des produits utilisés à bord des véhicules routiers ou des caissons conçus pour le transport de marchandises dans les conditions cumulatives suivantes :
+
+1° Ils sont consommés pour les besoins de la propulsion du véhicule ou du fonctionnement, pendant le transport, des systèmes dont est équipé le véhicule ou le caisson ;
+
+2° Ils sont contenus dans un réservoir qui remplit l'ensemble des conditions suivantes :
+
+a) Il est fixé à demeure par le constructeur du véhicule ou du caisson sur l'ensemble des véhicules ou caissons du même type ;
+
+b) Il est conçu et installé pour permettre la consommation directe du produit au cours du transport pour les usages mentionnés au 1°.
+
+Par dérogation à l'article L. 312-89, l'accise ne devient pas exigible lors de la consommation des produits assimilés à des produits énergétiques dans les conditions prévues au présent article.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 267 bis, al. 4 (Ab)
 
 #### Sous-section 3 : Changements des tarifs de l'accise pour les produits énergétiques
 
@@ -1653,6 +2243,18 @@ b) Dans le cas mentionné au 2° du même article L. 312-13, la personne qui con
 2° Lorsque l'accise devient exigible en application du 2° de l'article L. 312-89, la personne qui consomme le produit.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des douanes - art. 266 quinquies B, 3 (Ab) · Code des douanes - art. 266 quinquies C, 3 (Ab) · Code des douanes - art. 266 quinquies, 3 (Ab)
+
+##### Article L312-94
+
+Le redevable mentionné au a du 1° de l'article L. 312-93 est soumis à une obligation de représentation fiscale dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier
+.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code des douanes - art. 266 quinquies B, 7, 2° (Ab) · Code des douanes - art. 266 quinquies C, 8, D, al. 4 (Ab)
 
 ##### Article L312-95
 
@@ -1825,14 +2427,114 @@ Les règles relatives au contrôle, au recouvrement et au contentieux de l'accis
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art
 
+#### Article L312-106
+
+Par dérogation à l'article L. 180-1, sont régis par le code des douanes :
+
+1° Le contrôle des mesures de suivi et de gestion déterminées en application de la sous-section 3 de la section 6 du chapitre Ier du présent titre ;
+
+2° La répression de l'inobservation des mesures mentionnées au 1° du présent article.
+
+Le présent article n'est pas applicable aux charbons, aux gaz naturels ni à l'électricité
+
+**Notes :**
+
+> Conformément au C du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, dans sa rédaction résultant du 2° du X de l'article 75 de la LOI n° 2025-127 du 14 février 2025, ces dispositions entrent en vigueur le 1er janvier 2025.
+>
+
+> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M) · LOI n°2025-127 du 14 février 2025 - art. 75 (V)
+
+#### Article L312-106-1
+
+Sans préjudice de l'article L. 180-1, sont applicables au contrôle de l'accise sur les énergies les dispositions suivantes du code des douanes :
+
+1° Celles des chapitres II et III du titre II du livre IV, à l'exception :
+
+a) Des articles L. 422-17 et L. 422-18 ;
+
+b) De la sous-section 2 de la section 2 du chapitre III ;
+
+2° L'article L. 425-2.
+
+Le présent article n'est pas applicable aux charbons, aux gaz naturels ni à l'électricité.
+
+**Notes :**
+
+> Conformément au 13° du A du I de l'article 75 de la loi n° 2025-127 du 14 février 2026, dans sa rédaction résultant du 1° du VI de l'article 69 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 13° précité, entrent en vigueur au 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 13 (V)
+
 ### Section 9 : Affectation
 
+
+#### Article L312-107
+
+L'affectation du produit de l'accise sur les énergies est déterminée par les dispositions suivantes :
+
+1° S'agissant de l'accise perçue sur les gazoles et les essences en métropole, le IX de l'article 60 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 et les dispositions suivantes :
+
+a) Le I de l'article 59 de la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003) ;
+
+b) L'article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005 ;
+
+c) L'article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 ;
+
+d) L'article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ;
+
+e) L'article 39 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 ;
+
+f) Les I et II de l'article 41 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 ;
+
+g) L'article 38 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 ;
+
+h) Le dernier alinéa du 4° du a de l'article L. 4331-2 du code général des collectivités territoriales et, pour la Corse, l'article L. 4425-28-1 du même code ;
+
+i) (Abrogé) ;
+
+2° S'agissant de l'accise perçue sur les gazoles et les essences dans les collectivités régies par l'article 73 de la Constitution, les articles L. 4434-2 à L. 4434-4 du code général des collectivités territoriales ;
+
+3° S'agissant de l'accise perçue sur l'électricité :
+
+a) Les articles L. 2333-2 et L. 3333-2 du code général des collectivités territoriales ;
+
+b) Le 1° du I de l'article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 ;
+
+c) L'article L. 332-4 du code de la recherche ;
+
+4° S'agissant de la majoration prévue à l'article L. 312-37-1 du présent code :
+
+a) Le cinquième alinéa de l'article L. 111-111 du code de l'énergie ;
+
+b) Le troisième alinéa de l'article L. 111-112 du même code ;
+
+c) Le deuxième alinéa de l'article L. 121-6 dudit code.
+
+5° S'agissant de l'accise perçue sur le gaz, l'article L. 332-4 du code de la recherche.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
 
 ## Chapitre III : ALCOOLS
 
 
 ### Section 1 : Champ d'application
 
+
+#### Article L313-1
+
+Les règles relatives au champ d'application pour l'accise sur les alcools sont déterminées par les dispositions du titre Ier du livre Ier, par celles de la section 1 du chapitre Ier du présent titre et par celles de la présente section.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 5
 
 #### Article L313-2
 
@@ -1887,6 +2589,30 @@ Par dérogation à l'article L. 111-3, pour l'application de la présente sectio
 ###### Sous-Paragraphe 1 : Alcools dénaturés
 
 
+###### Article L313-7
+
+Sont exonérés de l'accise les produits taxables dont l'alcool est dénaturé totalement selon les règles propres à l'Etat membre de l'Union européenne de mise à la consommation mentionnées par le règlement (CE) n° 3199/93 de la Commission du 22 novembre 1993 relatif à la reconnaissance mutuelle des procédés pour la dénaturation complète de l'alcool en vue de l'exonération du droit d'accise .
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, CGI. - art. 302 D bis (VT), I, a
+
+###### Article L313-8
+
+Sont exonérés de l'accise les produits taxables utilisés pour les besoins de la fabrication d'un produit non destiné à la consommation humaine et dont l'alcool remplit l'ensemble des conditions suivantes :
+1° Il est incorporé à ce produit ou utilisé pour l'entretien ou le nettoyage du matériel de fabrication utilisé pour les besoins du procédé de fabrication de ce produit ;
+2° Il est dénaturé conformément à l'un des procédés autorisés, dans des conditions déterminées par décret, pour l'utilisation à laquelle il est employé.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 302 D bis (VT), I, b
+
 ###### Sous-Paragraphe 2 : Alcools utilisés dans l'alimentation humaine
 
 
@@ -1908,6 +2634,23 @@ Sont exonérés de l'accise les produits taxables utilisés pour les besoins de 
 Sont exonérés de l'accise les produits taxables utilisés pour les besoins de la fabrication d'arômes destinés à la préparation de denrées alimentaires ou de boissons lorsque le titre de ces denrées ou boissons n'excède pas 1,2 % vol.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 302 D bis (VT), II, c
+
+###### Article L313-12
+
+Sont exonérés de l'accise les produits taxables utilisés pour les besoins de la production des compléments alimentaires au sens de la directive 2002/46/ CE du Parlement européen et du Conseil du 10 juin 2002 relative au rapprochement des législations des Etats membres concernant les compléments alimentaires , lorsqu'ils remplissent l'ensemble des conditions suivantes :
+
+1° Ils contiennent de l'alcool éthylique ;
+
+2° L'unité de conditionnement n'excède pas 0,15 litre ;
+
+3° Ils sont mis sur le marché en France dans le respect de la procédure déterminée par voie réglementaire relative à l'information de l'administration sur le modèle de l'étiquetage utilisé.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 3 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, CGI. - art. 302 D bis (VT), II, j
 
 ###### Sous-Paragraphe 3 : Alcools utilisés à des fins scientifiques, médicales ou de fabrication
 
@@ -1975,6 +2718,40 @@ Les produits taxables sont répartis, selon leurs caractéristiques organoleptiq
  | Supérieur à 1,2
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 401 (Ab) · Code général des impôts, CGI. - art. 435 (Ab), I et II · Code général des impôts, CGI. - art. 438 (Ab), al. 4 et 7 · Code général des impôts, CGI. - art. 520 A (Ab), I, al. 1 à 3
+
+###### Article L313-16
+
+Par dérogation à l'article L. 313-15, les produits dont le titre excède 15 % vol relèvent de la catégorie fiscale des vins tranquilles, et non de celle des produits intermédiaires, lorsqu'ils remplissent l'ensemble des conditions suivantes :
+
+1° Leur titre est inférieur ou égal à 18 % vol ;
+
+2° Leurs caractéristiques, autres que le titre, sont celles des produits de la catégorie fiscale des vins tranquilles mentionnées à ce même article L. 313-15 ;
+
+3° Leur alcool ne résulte d'aucun enrichissement.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 438 (Ab), al. 5
+
+###### Article L313-17
+
+Par dérogation à l'article L. 313-15, les produits dont le titre n'excède pas 15 % vol relèvent de la catégorie fiscale des produits intermédiaires, et non de celle des autres boissons fermentées mousseuses ou non mousseuses, lorsqu'ils remplissent l'ensemble des conditions suivantes :
+
+1° Leur titre est supérieur à 5,5 % vol pour les boissons non mousseuses ou 8,5 % vol pour les boissons mousseuses ;
+
+2° Leurs caractéristiques, autres que le titre, sont celles des produits de la catégorie fiscale des produits intermédiaires mentionnées à ce même article L. 313-15 ;
+
+3° Leur alcool ne résulte pas entièrement d'une fermentation.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 438 (Ab), al. 6
 
 ##### Paragraphe 3 : Base d'imposition
 
@@ -2082,6 +2859,27 @@ Les produits relevant des catégories des produits de la vigne s'entendent des p
 ##### Paragraphe 1 : Petits producteurs indépendants
 
 
+###### Article L313-22
+
+Pour l'application du présent paragraphe, un producteur de produits taxables est regardé comme un petit producteur indépendant lorsque les conditions suivantes sont cumulativement remplies :
+
+1° Il n'existe aucune relation de dépendance économique ou juridique, directe ou indirecte, avec un autre producteur ;
+
+2° Les installations de production ne sont pas partagées avec un autre producteur ;
+
+3° Les procédés de production et l'exploitation commerciale ne font l'objet d'aucune coordination avec d'autres producteurs ;
+
+4° Le producteur est certifié dans les conditions prévues par les dispositions prises en application de l'article L. 313-40 ou par celles transposant, dans les autres Etats membres de l'Union européenne, l'article 23 bis de la directive 92/83/ CEE du Conseil du 19 octobre 1992 concernant l'harmonisation des structures des droits d'accises sur l'alcool et les boissons alcooliques .
+
+Lorsque plusieurs petits producteurs indépendants de tout autre producteur coopèrent, ils peuvent être assimilés à un petit producteur indépendant unique.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, annexe 3, CGIAN3. - art. 178-0 bis A (V), al. 1 à 5
+
 ###### Article L313-23
 
 Par dérogation à l'article L. 313-20, pour les produits de la catégorie fiscale des autres bières, le tarif de l'accise est celui prévu pour les produits de la catégorie fiscale des bières faiblement alcoolisées lorsque les produits sont fabriqués par un petit producteur indépendant dont la production, au cours de l'exercice comptable précédant l'année civile de l'exigibilité, n'excède pas 200 000 hectolitres.
@@ -2106,6 +2904,23 @@ Le tarif particulier prévu à l'article L. 313-25 s'applique, sans préjudice d
 
 ##### Paragraphe 3 : Spiritueux consommés outre-mer
 
+
+###### Article L313-27
+
+Par dérogation à l'article L. 313-20 et à l'article L. 313-34, relèvent des tarifs particuliers prévus au présent paragraphe les produits qui remplissent l'ensemble des conditions suivantes :
+
+1° Ils sont mis à la consommation en Guadeloupe, en Guyane, en Martinique et à La Réunion ;
+
+2° Ils sont fabriqués sur le territoire où ils sont mis à la consommation à partir d'alcool issu de matières premières récoltées sur ce même territoire.
+
+Par dérogation à l'article L. 313-19, les tarifs particuliers prévus au présent paragraphe ne sont pas indexés.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> LOI n° 63-778 du 31 juillet 1963 - art. 22 (Ab) · Loi n° 76-1220 du 28 décembre 1976 - art. 20 (P) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6
 
 ###### Article L313-28
 
@@ -2189,6 +3004,20 @@ Ces montants sont déterminés par le département de La Réunion. Le montant pr
 ##### Paragraphe 4 : Alcools consommés par le producteur
 
 
+###### Article L313-31
+
+Les tarifs particuliers prévus par le présent paragraphe s'appliquent aux produits qui remplissent l'ensemble des conditions suivantes :
+1° Ils sont fabriqués par un particulier ;
+2° Ils sont consommés par ce particulier, les membres de sa famille ou ses invités ;
+3° Ils ne sont pas vendus.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 520 bis (Ab)
+
 ###### Article L313-32
 
 Sont exonérés de l'accise les produits des catégories fiscales des bières qui ne sont pas fabriqués dans le cadre d'une activité économique.
@@ -2200,6 +3029,25 @@ Sont exonérés de l'accise les produits des catégories fiscales des bières qu
 Sont exonérés de l'accise les produits des catégories fiscales des vins, ceux relevant du premier des tarifs réduits prévus à l'article L. 313-21 et l'hydromel dont le titre excède 8,5 % et n'excède pas 15 %.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 440 bis (Ab)
+
+###### Article L313-34
+
+Sont exonérés de l'accise, dans la limite, appréciée par ménage, de 50 litres d'alcool pur fabriqués par le bouilleur de cru pendant la campagne de distillation, les produits de cette catégorie fiscale qui remplissent l'ensemble des conditions suivantes :
+
+1° Ils sont fabriqués à partir de fruits détenus par le bouilleur de cru et récoltés sur un terrain qu'il a le droit de cultiver ;
+
+2° La distillation est réalisée par le bouilleur de cru, ou par une autre personne à sa demande, et l'alcool est déplacé dans le respect des mesures de suivi et de gestion prises en application des articles L. 311-40 à L. 311-42.
+
+La cession des produits par un métayer au propriétaire du terrain sur lequel les fruits ont été cultivés est réputée ne pas constituer une vente au sens du 3° de l'article L. 313-31, dans la limite de 50 litres d'alcool pur par campagne de distillation et par ménage dont le propriétaire est membre.
+
+Pour l'application du présent article, la campagne de distillation s'entend de la période débutant le 1er septembre et s'achevant le 31 août de l'année civile suivante.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Code général des impôts, CGI. - art. 315 (Ab) · Code général des impôts, CGI. - art. 317 (Ab), al. 4 et 5
 
 ##### Paragraphe 5 : Avitaillement des navires et aéronefs
 
@@ -2328,8 +3176,122 @@ Le recouvrement de l'accise est régi par les dispositions du livre II du code g
 ### Section 9 : Affectation
 
 
+#### Article L313-45
+
+L'affectation du produit de l'accise sur les alcools aux personnes morales autres que l'Etat est déterminée par les dispositions suivantes :
+
+1° Le 5° de l'article L. 731-2 du code rural et de la pêche maritime ;
+
+2° Le 3° de l'article L. 731-3 du même code ;
+
+3° Le troisième alinéa de l'article L. 732-58 du même code.
+
+4° Par dérogation aux 1° à 3° du présent article, s'agissant de la majoration applicable outre-mer prévue à l'article L. 313-30, l'article L. 4434-1 du code général des collectivités territoriales ;
+
+ 5° Par dérogation aux 1° à 3° du présent article, s'agissant des majorations applicables outre-mer prévues à l'article L. 313-30-1, l'article L. 3443-3-2 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7
+
 ## Chapitre IV : TABACS
 
+
+### Section 1 : Champ d'application
+
+
+#### Article L314-1
+
+Les règles relatives au champ d'application pour l'accise sur les tabacs sont déterminées par les dispositions du titre Ier du livre Ier, par celles de la section 1 du chapitre Ier du présent titre et par celles de la présente section.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 5
+
+#### Article L314-2
+
+Sont soumis à l'accise les produits du tabac au sens de l'article L. 314-3 susceptibles d'être fumés au sens de l'article L. 314-4, inhalés après avoir été chauffés au sens de l'article L. 314-4-1, mâchés au sens de l'article L. 314-5 ou prisés au sens de l'article L. 314-6.
+
+**Notes :**
+
+> Conformément au A du III de l'article 15 de la loi n° 2022-1616 du 23 décembre 2022, ces dispositions entrent en vigueur le 1er mars 2023.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1616 du 23 décembre 2022 - art. 15 (V) · Code général des impôts, annexe 2, CGIAN2. - art. 275 A (Ab) · Code général des impôts, CGI. - art. 564 decies (Ab) · Code général des impôts, CGI. - art. 575 (M), al. 1
+
+#### Article L314-3
+
+Les produits du tabac s'entendent des produits qui contiennent l'une des substances suivantes :
+
+1° Du tabac ;
+
+2° Des substances mélangées au tabac et susceptibles d'être fumées, inhalées après avoir été chauffées, prisées ou mâchées avec le tabac ;
+
+3° Des substances autres que le tabac susceptibles d'être fumées et qui ne sont pas à usage médical.
+
+**Notes :**
+
+> Conformément au A du III de l'article 15 de la loi n° 2022-1616 du 23 décembre 2022, ces dispositions entrent en vigueur le 1er mars 2023.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1616 du 23 décembre 2022 - art. 15 (V) · Code général des impôts, annexe 2, CGIAN2. - art. 275 C (Ab), al. 4 · Code général des impôts, CGI. - art. 564 decies (Ab)
+
+#### Article L314-4
+
+Un produit est susceptible d'être fumé lorsqu'il peut être fumé par le consommateur final en l'état ou après une manipulation ou une transformation autre qu'industrielle.
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, annexe 2, CGIAN2. - art. 275 D (Ab), al. 3 · Code général des impôts, annexe 2, CGIAN2. - art. 275 E bis (Ab)
+
+#### Article L314-4-1
+
+Un produit est susceptible d'être inhalé après avoir été chauffé lorsqu'il remplit l'ensemble des conditions suivantes :
+
+1° Il est coupé et fractionné ;
+
+2° Il est conditionné pour la vente au détail ;
+
+3° Il est spécialement préparé pour être chauffé au moyen d'un dispositif dédié afin de produire une émission susceptible d'être inhalée par le consommateur final.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6
+
+#### Article L314-5
+
+Un produit est susceptible d'être mâché par le consommateur final lorsqu'il remplit l'ensemble des conditions suivantes :
+1° Il est présenté en rouleaux, en barres, en lanières, en cubes ou en plaques ;
+2° Il est conditionné pour la vente au détail ;
+3° Il est spécialement préparé pour être mâché.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, annexe 2, CGIAN2. - art. 275 F (Ab)
+
+#### Article L314-6
+
+Un produit est susceptible d'être prisé par le consommateur final lorsqu'il remplit l'ensemble des conditions suivantes :
+1° Il est présenté en poudre ou en grains ;
+2° Il est conditionné pour la vente au détail ;
+3° Il est spécialement préparé pour être prisé.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, annexe 2, CGIAN2. - art. 275 G (Ab)
 
 ### Section 2 : Fait générateur
 
@@ -2361,6 +3323,19 @@ L'application d'une exonération prévue par la présente sous-section est subor
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 302 D bis (VT), IV, al. 5
 
+###### Article L314-10
+
+Sont exonérés de l'accise les produits qui remplissent l'ensemble des conditions suivantes :
+1° Ils sont dénaturés ;
+2° Ils sont utilisés à des fins industrielles ou horticoles.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 302 D bis (VT), IV, al. 1 et 2
+
 ###### Article L314-11
 
 Sont exonérés de l'accise les produits détruits sous la surveillance de l'administration.
@@ -2377,6 +3352,107 @@ Sont exonérés de l'accise les produits utilisés pour les besoins de la réali
 
 ##### Paragraphe 2 : Catégories fiscales
 
+
+###### Article L314-13
+
+La catégorie fiscale des cigares et cigarillos comprend :
+
+1° Les cigares et cigarillos, qui sont les produits qui remplissent l'ensemble des conditions suivantes :
+
+a) Ils peuvent être fumés en l'état et, compte tenu de leurs caractéristiques et des attentes normales des consommateurs, sont exclusivement destinés à l'être ;
+
+b) Ils sont constitués d'un rouleau de tabac et d'une cape extérieure en tabac naturel ou reconstitué ;
+
+c) Lorsque la cape est en tabac reconstitué, l'ensemble des critères suivants sont satisfaits :
+
+- la cape extérieure est de la couleur normale des cigares et couvre entièrement le produit à l'exception, le cas échéant, de l'embout ;
+
+- le rouleau est rempli d'un mélange battu ;
+
+- la masse unitaire, sans filtre ni embout, est au moins égale à 2,3 grammes et n'excède pas 10 grammes ;
+
+- la circonférence est, sur un tiers de la longueur ou plus, au moins égale à 34 millimètres ;
+
+2° Les produits assimilés aux cigares et cigarillos, qui sont les produits constitués partiellement d'autres substances que le tabac et qui répondent aux autres conditions mentionnées au 1°.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, annexe 2, CGIAN2. - art. 275 B (Ab) · Code général des impôts, annexe 2, CGIAN2. - art. 275 C (Ab), al. 1
+
+###### Article L314-14
+
+La catégorie fiscale des cigarettes comprend les produits suivants, autres que ceux relevant de la catégorie fiscale des cigares et cigarillos :
+
+1° Les cigarettes, qui sont des rouleaux de tabacs susceptibles d'être fumés :
+
+a) En l'état ;
+
+b) Après avoir été glissés dans des tubes à cigarettes par une simple manipulation non industrielle ;
+
+c) Après avoir été enveloppés dans des feuilles de papier à cigarettes par une simple manipulation non industrielle ;
+
+2° Les produits assimilés aux cigarettes, qui sont les produits constitués partiellement ou exclusivement de substances autres que le tabac et qui remplissent l'ensemble des autres conditions mentionnées au 1°.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Code général des impôts, annexe 2, CGIAN2. - art. 275 C (Ab), al. 2 · Code général des impôts, annexe 2, CGIAN2. - art. 275 D (Ab), al. 1
+
+###### Article L314-15
+
+La catégorie fiscale des tabacs fine coupe destinés à rouler les cigarettes comprend les produits suivants, autres que ceux relevant des catégories fiscales des cigares et cigarillos et des cigarettes :
+
+1° Les produits qui remplissent l'ensemble des conditions suivantes :
+
+a) Ils satisfont à l'un des deux critères suivants :
+
+- ils sont constitués de feuilles de tabac fractionnées, filées ou pressées en plaque et sont susceptibles d'être fumés après une simple manipulation non industrielle ;
+
+- ils sont constitués de restes de feuilles de tabac ou de sous-produits obtenus dans le cadre du traitement du tabac ou de la fabrication de produits du tabac et sont conditionnés pour la vente au détail ;
+
+b) Plus de 25 % en poids des particules de tabac présentent une largeur de coupe inférieure à 1,5 millimètre ;
+
+2° Les produits assimilés à ceux mentionnés au 1°, qui sont les produits constitués partiellement ou exclusivement d'autres substances que le tabac et qui répondent aux autres conditions mentionnées au même 1°.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, annexe 2, CGIAN2. - art. 275 C (Ab), al. 3 · Code général des impôts, annexe 2, CGIAN2. - art. 275 E (Ab)
+
+###### Article L314-15-1
+
+La catégorie fiscale des tabacs à chauffer commercialisés en bâtonnets comprend les produits qui remplissent l'ensemble des conditions suivantes :
+
+1° Ils sont susceptibles d'être inhalés après avoir été chauffés par le consommateur final au sens de l'article L. 314-4-1, sans être susceptibles d'être fumés par ce dernier au sens de l'article L. 314-4 ;
+
+2° Ils ne sont pas spécialement préparés pour être utilisés au moyen de pipes à eau ;
+
+3° Ils sont commercialisés sous la forme de bâtonnets d'une longueur qui n'excède pas 45 millimètres, filtre inclus, et d'un diamètre qui n'excède pas 7 millimètres, dans lesquels le poids des substances mentionnées aux 1° et 2° de l'article L. 314-3 n'excède pas 265 milligrammes.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6
+
+###### Article L314-15-2
+
+La catégorie fiscale des autres tabacs à chauffer comprend les produits qui remplissent les conditions prévues aux 1° et 2° de l'article L. 314-15-1 sans remplir celle prévue au 3° du même article L. 314-15-1.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ###### Article L314-16
 
@@ -2404,6 +3480,23 @@ La catégorie fiscale des tabacs à priser comprend les produits du tabac suscep
 ##### Paragraphe 3 : Calcul de l'accise
 
 
+###### Article L314-19
+
+L'unité de taxation de l'accise s'entend :
+
+1° Pour les produits relevant des catégories fiscales des cigares et cigarillos et des cigarettes, du millier d'unités comptabilisées dans les conditions prévues à l'article L. 314-20 ;
+
+2° Pour les produits relevant des catégories fiscales des tabacs fine coupe destinés à rouler les cigarettes, des autres tabacs à chauffer, des autres tabacs à fumer ou à inhaler après avoir été chauffés, des tabacs à mâcher et des tabacs à priser, de la masse de tabac et des substances à fumer exprimée en milliers de grammes ;
+
+3° Pour les produits relevant des catégories fiscales des tabacs à chauffer commercialisés en bâtonnets, du millier de bâtonnets qui satisfont aux critères mentionnés au 3° de l'article L. 314-15-1.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 6 · Code général des impôts, CGI. - art. 575 (M), al. 3 et 4
+
 ###### Article L314-20
 
 Chaque rouleau de tabac relevant des catégories fiscales des cigares et cigarillos ou des cigarettes est compté comme une unité.
@@ -2425,6 +3518,27 @@ b) Le tarif de l'accise ;
 2° Le minimum de perception.
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code général des impôts, CGI. - art. 575 (M), al. 2 et 7
+
+###### Article L314-22
+
+Pour l'application du présent chapitre, le prix de vente, exprimé en euro par unité de taxation, s'entend du montant suivant :
+
+1° Si l'accise devient exigible en métropole, le prix homologué en application de l'article L. 3512-14-15 du code de la santé publique ;
+
+2° (Abrogé)
+
+3° Si l'accise devient exigible sur le territoire de l'une des collectivités régies par l'article 73 de la Constitution, un montant déterminé par le département et compris entre 66 % et 110 % du prix suivant :
+
+a) Lorsqu'un produit identique est mis à la consommation en métropole, celui mentionné au 1° ;
+
+b) A défaut le prix moyen pondéré de vente au détail en France continentale de la catégorie fiscale dont il relève, déterminé dans les conditions prévues à l'article L. 3512-14-17 du code de la santé publique.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code général des impôts, CGI. - art. 572 (M) · Code des douanes - art. 268 (Ab), 1
 
 #### Sous-section 2 : Taux, tarifs et minima de perception
 
@@ -2794,6 +3908,27 @@ Minimum de perception (en €/1 000 grammes)
 
 > LOI n°2022-1616 du 23 décembre 2022 - art. 15 (V) · Code général des impôts, CGI. - art. 575 A (Ab)
 
+##### Article L314-26
+
+Pour l'accise exigible sur le territoire des collectivités régies par l'article 73 de la Constitution et pour chaque catégorie fiscale :
+
+1° Le taux est déterminé par département dans la limite du rapport, calculé pour le produit théorique de référence de la catégorie fiscale, entre, d'une part, la somme du montant de l'accise, de la taxe sur la valeur ajoutée et du droit de licence mentionné à l'article 568 du code général des impôts qui deviennent exigibles en métropole et, d'autre part, le prix homologué. Le produit théorique de référence d'une catégorie fiscale est un produit de cette catégorie dont le prix homologué est égal au prix moyen pondéré de vente au détail en France continentale de cette catégorie, déterminé dans les conditions prévues à l'article L. 3512-14-17 du code de la santé publique ;
+
+2° Le tarif est nul ;
+
+3° Un minimum de perception peut être déterminé par le département dans les cas et limites suivants :
+
+a) Pour les produits relevant de la catégorie fiscale des cigarettes, le produit du taux mentionné au 1° par le prix moyen pondéré de vente au détail en France continentale de la catégorie fiscale des cigarettes, déterminé dans les conditions prévues à l'article L. 3512-14-17 du code de la santé publique ;
+
+b) Pour les produits relevant de la catégorie fiscale des tabacs fine coupe destinés à rouler les cigarettes, les deux tiers du montant mentionné au a.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7 · Code des douanes - art. 268 (Ab), 1
+
 ##### Article L314-27
 
 Sont exonérés de l'accise les produits d'avitaillement consommés à bord des engins flottants armés pour un usage professionnel mentionné à l'article L. 5231-1 du code des transports lors de la réalisation d'une navigation dans les eaux situées au-delà de la ligne de base déterminées en application de l'article 2 de l'ordonnance n° 2016-1687 du 8 décembre 2016 relative aux espaces maritimes relevant de la souveraineté ou de la juridiction de la République française et qui, soit est d'une durée d'au moins six heures, soit inclut une sortie de la mer territoriale au sens de l'article 5 de la même ordonnance.
@@ -2920,3 +4055,21 @@ Le recouvrement de l'accise est régi par les dispositions du livre II du code g
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2021-1843 du 22 décembre 2021 - art. 37
 
 ### Section 9 : Affectation
+
+
+#### Article L314-37
+
+L'affectation du produit de l'accise sur les tabacs aux personnes morales autres que l'Etat est déterminée par les dispositions suivantes :
+
+1° S'agissant de la fraction perçue en métropole, le 7° de l'article L. 131-8 du code de la sécurité sociale ;
+
+2° S'agissant de la fraction perçue en Corse, le 4° bis de l'article L. 4425-22 du code général des collectivités territoriales ;
+
+3° S'agissant de la fraction perçue en outre-mer, le 5° du b de l'article L. 3332-1 du code général des collectivités territoriales.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 7

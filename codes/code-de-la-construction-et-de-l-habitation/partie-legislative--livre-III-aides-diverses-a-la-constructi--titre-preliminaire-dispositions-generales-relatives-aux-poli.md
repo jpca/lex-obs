@@ -2,8 +2,8 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-III-aides-diverses-a-la-constructi — titre-preliminaire-dispositions-generales-relatives-aux-poli"
-version_du: 2026-10-09
-articles: 51
+version_du: 2027-01-01
+articles: 53
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -897,6 +897,50 @@ Les logements intermédiaires s'entendent, à l'exclusion des logements locatifs
 3° Dont le prix d'acquisition ou, pour les logements donnés en location, dont le loyer, n'excède pas, pendant la durée mentionnée au 2°, des plafonds fixés par décret en fonction de la localisation du logement, de son type et, le cas échéant, de son mode de financement, lesquels ne sauraient être inférieurs, pour les logements donnés en location, aux plafonds prévus au chapitre unique du titre III du livre III.
 
 > LOI n°2015-990 du 6 août 2015 - art. 73
+
+#### Article L302-16-1
+
+La production et la mise en location de logements intermédiaires qui remplissent les conditions prévues à l'article L. 231-74 du code des impositions sur les biens et services font l'objet d'une information de l'administration à partir du dépôt de la demande de permis de construire ou, en cas de vente en l'état futur d'achèvement, de l'acquisition, jusqu'à l'expiration de la durée au cours de laquelle un complément de taxe est susceptible d'être exigible en application de l'article L. 231-100 du même code.
+
+Un décret précise :
+
+1° La personne morale à laquelle s'impose cette obligation d'information parmi les personnes suivantes : celle pour le compte de laquelle la production du logement est réalisée, le propriétaire du logement ou le gestionnaire du logement ;
+
+2° La périodicité selon laquelle cette information est réalisée et les conditions dans lesquelles l'administration peut demander des éléments complémentaires ;
+
+3° Le contenu de cette information ;
+
+4° Les modalités selon lesquelles elle est réalisée, notamment s'agissant du format et des conditions de transmission.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
+
+#### Article L302-16-2
+
+Les manquements à l'article L. 302-16-1 entraînent l'application des amendes suivantes, appréciées pour chaque ensemble immobilier :
+
+1° 1 500 € pour les manquements suivants :
+
+a) Information non communiquée ou communiquée au delà du premier jour du deuxième mois qui suit l'échéance définie par le décret mentionné au même article L. 302-16-1 ;
+
+b) Inexactitude ou omission en cas de manquement délibéré ou de manœuvres frauduleuses ;
+
+2° 500 € en cas de défaut de production de l'information à l'échéance prévue dans les situations autres que celles mentionnées au a du 1° du présent article.
+
+Ces amendes sont recouvrées selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que la taxe sur les salaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe.
+
+Les services chargés de la réception de l'information prévue à l'article L. 302-16-1 du présent code communiquent à l'administration fiscale tout élément utile pour le contrôle de l'application de l'article L. 231-74 du code des impositions sur les biens et services ou de l'article 1384-0 A du code général des impôts.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Ordonnance n°2026-671 du 27 juillet 2026 - art. 2
 
 ### Section 6 : Dispositions particulières à la Guadeloupe, à la Guyane, à la Martinique, à La Réunion, à Mayotte et à Saint-Martin
 

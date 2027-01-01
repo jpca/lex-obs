@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-protection-de-la-sante-et-envi — titre-II-securite-sanitaire-des-eaux-et-des-aliments"
-version_du: 2026-12-24
-articles: 242
+version_du: 2027-01-01
+articles: 247
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -505,6 +505,61 @@ III.-Les dispositions du présent article ne s'appliquent pas aux eaux en boutei
 >
 
 > Décret n°2022-1720 du 29 décembre 2022 - art. 1
+
+###### Article D1321-15-2
+
+Conformément à l'article L. 1321-9-1, le programme d'analyses mentionné à l'article R. 1321-15 inclut les substances perfluoroalkylées et polyfluoroalkylées, et en particulier les molécules suivantes :
+
+1° Acide perfluorobutanoïque (PFBA) ;
+
+2° Acide perfluoropentanoïque (PFPeA) ;
+
+3° Acide perfluorohexanoïque (PFHxA) ;
+
+4° Acide perfluoroheptanoïque (PFHpA)
+
+5° Acide perfluoroctanoïque (PFOA) ;
+
+6° Acide perfluorononanoïque (PFNA) ;
+
+7° Acide perfluorodécanoïque (PFDA) ;
+
+8° Acide perfluoroundécanoïque (PFUnDA) ;
+
+9° Acide perfluorododécanoïque (PFDoDA) ;
+
+10° Acide perfluorotridécanoïque (PFTrDA) ;
+
+11° Acide perfluorobutanesulfonique (PFBS) ;
+
+12° Acide perfluoropentanesulfonique (PFPeS) ;
+
+13° Acide perfluorohexane sulfonique (PFHxS) ;
+
+14° Acide perfluoroheptane sulfonique (PFHpS) ;
+
+15° Acide perfluorooctane sulfonique (PFOS) ;
+
+16° Acide perfluorononane sulfonique (PFNS) ;
+
+17° Acide perfluorodécane sulfonique (PFDS) ;
+
+18° Acide perfluoroundécane sulfonique ;
+
+19° Acide perfluorododécane sulfonique ;
+
+20° Acide perfluorotridécane sulfonique ;
+
+21° Acide 6 : 2 fluorotélomersulfonique (6 : 2 FTSA) ;
+
+22° Acide trifluoroacétique (TFA).
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2025-1287 du 22 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2025-1287 du 22 décembre 2025 - art. 1
 
 ###### Article R1321-16
 
@@ -1027,6 +1082,51 @@ Lorsqu'il y a un risque que les limites et références de qualité définies au
 ##### Paragraphe 2 : Matériaux en contact avec l'eau
 
 
+###### Article R1321-48
+
+Les matériaux et produits mis sur le marché et destinés aux installations de production, de distribution et de conditionnement qui entrent en contact avec l'eau destinée à la consommation humaine doivent ne pas être susceptibles, dans les conditions normales ou prévisibles de leur emploi, de :
+
+ 1° Etre à l'origine, directement ou indirectement, d'un risque pour la santé humaine ;
+
+ 2° Altérer la couleur, l'odeur ou la saveur de l'eau ;
+
+ 3° Favoriser le développement de la flore microbienne ;
+
+ 4° Libérer des contaminants dans les eaux à des niveaux pouvant engendrer un non-respect des exigences de qualité de l'eau destinée à la consommation humaine.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-80 du 11 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+> Se reporter aux modalités d'application prévues par l'article 2 du même décret.
+>
+
+> Décret n°2001-1220 du 20 décembre 2001 - art. 32 (Ab) · Décret n°2003-461 du 21 mai 2003 · Décret n°2026-80 du 11 février 2026 - art. 1
+
+###### Article R1321-48-1
+
+Les matériaux et produits mentionnés à l'article R. 1321-48 respectent les exigences minimales spécifiques en matière de sécurité sanitaire relatives aux substances de départ, compositions et constituants définies par les actes d'exécution de la Commission européenne pris en application du 2 de l'article 11 de la directive (UE) 2020/2184 du Parlement européen et du Conseil du 16 décembre 2020 relative à la qualité des eaux destinées à la consommation humaine.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-80 du 11 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-80 du 11 février 2026 - art. 1
+
+###### Article R1321-48-2
+
+Les substances de départ, compositions ou constituants dont l'utilisation est autorisée ainsi que leurs modalités d'usage sont fixés, en application du 4 de l'article 11 de la directive (UE) 2020/2184 du Parlement européen et du Conseil du 16 décembre 2020, sur des listes positives européennes établies par des actes d'exécution de la Commission européenne.
+
+Les opérateurs économiques ou les autorités compétentes peuvent demander à l'agence européenne des produits chimiques, selon la procédure définie par le règlement délégué (UE) 2024/369 de la Commission du 23 janvier 2024, d'inscrire ou de retirer des substances de départ, compositions ou constituants des listes positives européennes.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-80 du 11 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-80 du 11 février 2026 - art. 1
+
 ###### Article R1321-48-3
 
 La conformité des matériaux et produits aux exigences minimales spécifiques est évaluée selon la procédure définie pour chaque groupe de produits par le règlement délégué (UE) 2024/370 de la Commission du 23 janvier 2024, par un organisme d'évaluation de la conformité accrédité et notifié.
@@ -1038,6 +1138,21 @@ Le ministre chargé de la santé notifie à la Commission européenne les organi
 Un organisme d'évaluation de la conformité accrédité et notifié peut sous-traiter ou avoir recours à une filiale pour réaliser des tâches spécifiques dans le cadre de la mission définie au premier alinéa du présent article. Il en informe le ministre chargé de la santé. Cet organisme s'assure que le sous-traitant ou la filiale est accrédité pour son domaine de compétence dans les conditions prévues au deuxième alinéa du présent article.
 
 Un arrêté du ministre chargé de la santé fixe les modalités selon lesquelles les organismes d'évaluation de la conformité sont accrédités et demandent à être notifiés.
+
+> Décret n°2026-80 du 11 février 2026 - art. 1
+
+###### Article R1321-48-4
+
+Lorsque le matériau ou le produit respecte les exigences applicables :
+
+1° L'organisme d'évaluation de la conformité délivre au fabricant, à l'importateur ou au mandataire le certificat défini par le règlement délégué (UE) 2024/370 de la Commission du 23 janvier 2024 ;
+
+2° Le fabricant ou son mandataire établit la déclaration UE de conformité prévue par le règlement délégué (UE) 2024/370 de la Commission du 23 janvier 2024 et appose sur le matériau ou le produit un marquage visible, nettement lisible et indélébile, dans les conditions prévues par le règlement délégué (UE) 2024/371 de la Commission du 23 janvier 2024.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-80 du 11 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er janvier 2027.
+>
 
 > Décret n°2026-80 du 11 février 2026 - art. 1
 

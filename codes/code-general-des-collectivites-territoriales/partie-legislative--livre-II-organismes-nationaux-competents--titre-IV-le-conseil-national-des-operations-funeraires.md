@@ -2,7 +2,7 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-II-organismes-nationaux-competents — titre-IV-le-conseil-national-des-operations-funeraires"
-version_du: 2026-10-01
+version_du: 2027-01-01
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

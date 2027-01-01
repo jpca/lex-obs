@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-II-ordre-et-securite-publics — titre-IV-cameras-mobiles"
-version_du: 2026-12-31
+version_du: 2027-01-01
 articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

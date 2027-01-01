@@ -2,8 +2,8 @@
 code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-legislative — livre-III-finances-du-departement — titre-III-recettes"
-version_du: 2026-10-01
-articles: 51
+version_du: 2027-01-01
+articles: 53
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,6 +16,65 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Section 1 : Recettes de la section de fonctionnement
 
+
+#### Article L3332-1
+
+Les recettes fiscales de la section de fonctionnement comprennent :
+
+a) Le produit des impôts et taxes dont l'assiette est établie et le recouvrement a lieu dans les formes prévues par le code général des impôts, le code des impositions sur les biens et services et le code de l'urbanisme, à savoir :
+
+1° L'imposition forfaitaire sur les entreprises de réseaux ;
+
+2° La redevance des mines ;
+
+3° La taxe départementale de publicité foncière et le droit départemental d'enregistrement ;
+
+4° La taxe départementale additionnelle à certains droits d'enregistrement ;
+
+5° (Abrogé) ;
+
+6° La contribution sur les eaux minérales ;
+
+7° Le produit de la part départementale de la taxe d'aménagement destinée au financement des dépenses des conseils d'architecture, d'urbanisme et de l'environnement, prévue à l'article 1635 quater A du code général des impôts ;
+
+8° Le reversement du Fonds national de garantie individuelle des ressources ;
+
+9° La fraction de taxe sur la valeur ajoutée prévue aux A à E du V de l'article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 ;
+
+10° La fraction du produit net de la taxe sur la valeur ajoutée perçue en application des A et B du XXV de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
+
+b) Le produit des autres contributions et taxes prévues par la législation en vigueur, en particulier :
+
+1° La taxe additionnelle départementale à la taxe de séjour ;
+
+2° S'agissant du produit de l'accise sur les énergies mentionnée à l'article L. 312-1 du code des impositions sur les biens et services :
+
+-pour la taxe perçue sur les gazoles et les essences en métropole, les fractions déterminées dans les conditions prévues au IX de l'article 60 de la loi n° 2018-1479 du 28 décembre 2019 de finances pour 2020 et mentionnées respectivement au I de l'article 59 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 et à l'article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ;
+
+-la part départementale de l'accise sur l'électricité prévue au I de l'article L. 3333-2 ;
+
+3° La taxe départementale sur les remontées mécaniques des zones de montagne ;
+
+4° La part départementale de la taxe d'aménagement destinée au financement des espaces naturels sensibles, prévue à l'article 1635 quater A du code général des impôts ;
+
+5° Dans les conditions précisées à l'article L. 3443-3-1, la fraction de l'accise sur les tabacs mentionnée à l'article L. 314-1 du code des impositions sur les biens et services perçue en outre-mer ;
+
+6° L'octroi de mer perçu par le département de la Guyane en application de la loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer ;
+
+7° Dans les conditions précisées par les articles L. 4434-2 à L. 4434-4, le produit de l'accise sur les énergies mentionnée à l'article L. 312-1 du code des impositions sur les biens et services perçue sur les gazoles et essences en outre-mer ;
+
+8° La taxe sur l'utilisation par les poids lourds de certaines voies du domaine public routier du département mentionnée à l'article L. 421-186 du code des impositions sur les biens et services ainsi que la majoration et les frais prévus aux articles L. 3333-18 ou L. 3333-19 du présent code ;
+
+9° Le produit du tarif d'accompagnement de la taxe sur les installations nucléaires de base relevant du secteur énergétique et assimilées prévu au b du 2° de l'article L. 322-50 du code des impositions sur les biens et services, dans les conditions prévues à l'article L. 542-11-1 du code de l'environnement ;
+
+10° Le produit du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services, dans les conditions prévues à l'article L. 542-10-2 du code de l'environnement.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+>
+
+> Loi 1871-08-10 art. 58 1° à 5° · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23 · Ordonnance n°2026-671 du 27 juillet 2026 - art. 2 · Loi n°1871-08-10. du 10 août 1871 - art. 58 (Ab)
 
 #### Article L3332-1-1
 
@@ -994,6 +1053,23 @@ III.-Les modalités d'application du présent article, notamment les conditions 
 ### Section 3 : Taxe départementale sur les entreprises exploitant des engins de remontée mécanique
 
 
+#### Article L3333-4
+
+Les entreprises exploitant des engins de remontée mécanique peuvent être assujetties en zone de montagne à une taxe départementale portant sur les recettes brutes provenant de la vente des titres de transport et dont le produit est versé au budget départemental.
+
+Le montant de la taxe départementale est inclus dans le prix du titre de transport et perçu sur l'usager.
+
+L'assiette de la taxe départementale ne comprend ni le montant de celle-ci, ni celui de la taxe communale prévue à l'article L. 2333-49.
+
+La taxe départementale est recouvrée par le département dans les conditions prévues par les dispositions du livre II du code général des impôts et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services et dans les conditions fixées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+>
+
+> Loi 85-30 1985-01-09 art. 85 ecqc le département · Loi n°85-30 du 9 janvier 1985 - art. 85 (Ab) · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 23 · Code du tourisme. - art. L422-15 (VD)
+
 #### Article L3333-5
 
 La taxe départementale est instituée par délibération du conseil départemental qui en fixe le taux dans la limite de 2 % des recettes brutes provenant de la vente des titres de transport.
@@ -1403,7 +1479,7 @@ Les départements reçoivent une dotation forfaitaire, une dotation de péréqua
 
 A compter de 2024, le montant de la dotation globale de fonctionnement des départements est égal à celui réparti l'année précédente. En 2026, ce montant est minoré du montant correspondant aux réductions de dotation à prévoir en 2026 en application de l'article 199-1 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. En 2017, ce montant est également minoré d'un montant de 32 millions d'euros. Cette minoration porte sur la dotation de compensation prévue à l'article L. 3334-7-1, conformément au dernier alinéa du même article L. 3334-7-1. En 2019, le montant de la dotation globale de fonctionnement des départements est minoré du montant correspondant à la réduction de dotation à prévoir en application du IX de l'article 81 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. En 2020, le montant de la dotation globale de fonctionnement des départements est minoré des montants correspondants aux réductions de dotation à prévoir en application de la dernière phase du dernier alinéa du IX de l'article 81 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 et du IX de l'article 77 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. En 2021, le montant de la dotation globale de fonctionnement des départements est minoré des montants correspondant aux réductions de dotation à prévoir en application du IX du même article 77. A compter de 2021, la dotation de compensation des départements prévue à l'article L. 3334-7-1 du présent code est minorée en application de l'article 57 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. Si le montant de la dotation de compensation est insuffisant, la différence est prélevée sur les douzièmes prévus au I de l'article L. 3332-1-1 du présent code et sur le montant des fractions de la taxe sur la valeur ajoutée versées par la voie du compte de concours financiers mentionné au II de l'article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. En 2022, le montant de la dotation globale de fonctionnement est majoré du montant correspondant aux majorations de dotation à prévoir en application du IX de l'article 77 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 et minoré du montant correspondant aux réductions de dotation à prévoir en application du VII de l'article 43 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
-> Loi 85-1268 1985-11-29 art. 31 al. 1 · Loi n°85-1268 du 29 novembre 1985 - art. 31 (Ab) · LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2026-103 du 19 février 2026 - art. 192
+> Loi 85-1268 1985-11-29 art. 31 al. 1 · Loi n°85-1268 du 29 novembre 1985 - art. 31 (Ab) · LOI n°2026-103 du 19 février 2026 - art. 192
 
 ##### Article L3334-2
 
@@ -1980,7 +2056,7 @@ b) La somme du produit déterminé par l'application aux bases départementales 
 
 VIII.-Un décret en Conseil d'Etat précise les modalités d'application du présent article.
 
-> LOI n°2025-127 du 14 février 2025 - art. 186 (V) · LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V) · Code général des collectivités territoriales - art. L3334-18 (T)
+> LOI n°2026-103 du 19 février 2026 - art. 192 · LOI n°2026-103 du 19 février 2026 - art. 196 (V) · Code général des collectivités territoriales - art. L3334-18 (T)
 
 ### Article L3335-3
 

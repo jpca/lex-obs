@@ -2,7 +2,7 @@
 code: "Code de la recherche"
 cid_texte: LEGITEXT000006071190
 section: "partie-legislative — livre-III-les-etablissements-et-organism — titre-II-les-etablissements-publics-a-caractere-administrati"
-version_du: 2026-09-01
+version_du: 2027-01-01
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
